@@ -1,0 +1,577 @@
+# Bloque 5 (a): sustantivos C1 (I)
+θηλασμός|noun|||lactancia|salud|Ο θηλασμός ωφελεί το μωρό.|La lactancia beneficia al bebé.|
+δολοφονία|noun|||asesinato|sociedad|Η δολοφονία συγκλόνισε τη χώρα.|El asesinato conmocionó al país.|
+δολοφόνος|noun|||asesino|sociedad|Ο δολοφόνος συνελήφθη.|Detuvieron al asesino.|
+τοποθεσία|noun|||ubicación; emplazamiento|lugares|Η τοποθεσία του ξενοδοχείου είναι ιδανική.|La ubicación del hotel es ideal.|
+ομιλία|noun|||discurso; charla|comunicacion|Η ομιλία του πρωθυπουργού κράτησε μία ώρα.|El discurso del primer ministro duró una hora.|
+συνδυασμός|noun|||combinación|abstracto|Ένας επιτυχημένος συνδυασμός χρωμάτων.|Una combinación de colores acertada.|
+κύπελλο|noun|||copa (trofeo)|deporte|Η ομάδα κατέκτησε το κύπελλο.|El equipo ganó la copa.|
+καλλιτέχνης|noun|||artista|cultura|Ένας ταλαντούχος καλλιτέχνης.|Un artista con talento.|
+δόση|noun|||dosis; plazo (pago)|salud|Πληρώνω το αυτοκίνητο σε δόσεις.|Pago el coche a plazos.|
+δομή|noun|||estructura|abstracto|Η δομή του κειμένου είναι σαφής.|La estructura del texto es clara.|
+φήμη|noun|||fama; rumor|comunicacion|Κυκλοφορεί μια φήμη.|Corre un rumor.|
+νόημα|noun|||sentido; significado|abstracto|Δεν έχει νόημα να περιμένουμε.|No tiene sentido esperar.|
+δείγμα|noun|||muestra|educacion|Ένα δείγμα αίματος.|Una muestra de sangre.|
+καριέρα|noun|IRR||carrera (profesional)|trabajo|Έκανε λαμπρή καριέρα.|Hizo una carrera brillante.|
+πακέτο|noun|||paquete|compras|Ήρθε ένα πακέτο για σένα.|Ha llegado un paquete para ti.|
+έκπληξη|noun|||sorpresa|emociones|Τι ευχάριστη έκπληξη!|¡Qué grata sorpresa!|
+ιδιότητα|noun|||cualidad; condición|abstracto|Μίλησε με την ιδιότητα του προέδρου.|Habló en calidad de presidente.|
+σκάφος|noun|IRR||embarcación|transporte|Το σκάφος βγήκε στο λιμάνι.|La embarcación salió al puerto.|
+σχεδιασμός|noun|||diseño; planificación|trabajo|Ο σχεδιασμός του έργου.|La planificación del proyecto.|
+βασίλισσα|noun|||reina|sociedad|Η βασίλισσα επισκέφθηκε την πόλη.|La reina visitó la ciudad.|
+ρεκόρ|noun|indecl||récord|deporte|Έσπασε το παγκόσμιο ρεκόρ.|Batió el récord mundial.|Indeclinable.
+έλλειψη|noun|||falta; carencia|abstracto|Έλλειψη χρόνου.|Falta de tiempo.|
+στίχος|noun|||verso|cultura|Οι στίχοι του τραγουδιού.|La letra de la canción.|
+σφαίρα|noun|||bala; esfera|sociedad|Μια σφαίρα τον τραυμάτισε.|Una bala lo hirió.|
+σωματείο|noun|||asociación; sindicato|sociedad|Το σωματείο των εργαζομένων.|El sindicato de trabajadores.|
+τροφή|noun|||alimento; comida|comida|Τροφή για σκύλους.|Comida para perros.|
+κόλπο|noun|||truco|abstracto|Ένα έξυπνο κόλπο.|Un truco ingenioso.|
+εκτέλεση|noun|||ejecución|abstracto|Η εκτέλεση του σχεδίου.|La ejecución del plan.|
+υπόλοιπο|noun|||resto; saldo|economia|Το υπόλοιπο του λογαριασμού.|El saldo de la cuenta.|
+μοίρα|noun|||destino; grado|abstracto|Έτσι το ήθελε η μοίρα.|Así lo quiso el destino.|
+ματς|noun|indecl||partido|deporte|Είδαμε το ματς στην τηλεόραση.|Vimos el partido en la tele.|Indeclinable.
+βιομηχανία|noun|||industria|economia|Η βιομηχανία τροφίμων.|La industria alimentaria.|
+διαχείριση|noun|||gestión|trabajo|Η διαχείριση των απορριμμάτων.|La gestión de residuos.|
+βάθος|noun|IRR||profundidad; fondo|abstracto|Στο βάθος του δρόμου.|Al fondo de la calle.|
+σημάδι|noun|||señal; marca|abstracto|Ένα καλό σημάδι.|Una buena señal.|
+άκρη|noun|||borde; extremo|lugares|Στην άκρη του δρόμου.|Al borde de la carretera.|
+σημαία|noun|||bandera|sociedad|Η ελληνική σημαία.|La bandera griega.|
+έκταση|noun|||extensión|lugares|Μια μεγάλη έκταση γης.|Una gran extensión de tierra.|
+σύντροφος|noun|||compañero; pareja|personas|Ο σύντροφός της είναι γιατρός.|Su pareja es médico.|
+επισκέπτης|noun|||visitante|viajes|Οι επισκέπτες του μουσείου.|Los visitantes del museo.|
+νους|noun|IRR||mente|abstracto|Δεν μου πέρασε από τον νου.|No se me pasó por la cabeza.|
+σταυρός|noun|||cruz|cultura|Ο Ερυθρός Σταυρός.|La Cruz Roja.|
+ομοσπονδία|noun|||federación|deporte|Η ποδοσφαιρική ομοσπονδία.|La federación de fútbol.|
+διοικητής|noun|||comandante; gobernador|sociedad|Ο διοικητής της αστυνομίας.|El jefe de policía.|
+δελτίο|noun|||boletín; parte|medios|Το δελτίο ειδήσεων.|El informativo.|
+βραδιά|noun|||velada|tiempo_libre|Μια αξέχαστη βραδιά.|Una velada inolvidable.|
+πλήθος|noun|IRR||multitud|sociedad|Ένα πλήθος ανθρώπων.|Una multitud de gente.|
+άνοδος|noun|IRR||subida; ascenso|economia|Η άνοδος των τιμών.|La subida de los precios.|
+όγκος|noun|||volumen; tumor|abstracto|Ο όγκος των εργασιών.|El volumen de trabajo.|
+άγγελος|noun|||ángel|cultura|Είσαι άγγελος!|¡Eres un ángel!|
+κενό|noun|||vacío; hueco|abstracto|Ένα κενό στη μνήμη.|Una laguna en la memoria.|
+σύμβολο|noun|||símbolo|cultura|Το περιστέρι είναι σύμβολο της ειρήνης.|La paloma es símbolo de la paz.|
+αντίσταση|noun|||resistencia|sociedad|Η Εθνική Αντίσταση.|La Resistencia Nacional.|
+πλάτος|noun|IRR||anchura|abstracto|Το πλάτος του δρόμου.|La anchura de la calle.|
+κατεύθυνση|noun|||dirección; rumbo|lugares|Προς την αντίθετη κατεύθυνση.|En dirección contraria.|
+διοργάνωση|noun|||organización (de un evento)|tiempo_libre|Η διοργάνωση των Ολυμπιακών Αγώνων.|La organización de los Juegos Olímpicos.|
+περιγραφή|noun|||descripción|comunicacion|Μια λεπτομερής περιγραφή.|Una descripción detallada.|
+αεροσκάφος|noun|IRR||aeronave|transporte|Το αεροσκάφος προσγειώθηκε.|La aeronave aterrizó.|
+συνέλευση|noun|||asamblea|sociedad|Η γενική συνέλευση.|La asamblea general.|
+σύνθεση|noun|||composición|cultura|Η σύνθεση της ομάδας.|La composición del equipo.|
+εισαγγελέας|noun|||fiscal|sociedad|Ο εισαγγελέας άσκησε δίωξη.|El fiscal presentó cargos.|
+επαγγελματίας|noun|||profesional|trabajo|Είναι πραγματικός επαγγελματίας.|Es un verdadero profesional.|
+ματιά|noun|||mirada; vistazo|abstracto|Ρίξε μια ματιά.|Échale un vistazo.|
+συμβόλαιο|noun|||contrato|trabajo|Υπέγραψε νέο συμβόλαιο.|Firmó un contrato nuevo.|
+προβολή|noun|||proyección; promoción|cultura|Η προβολή της ταινίας.|La proyección de la película.|
+επέκταση|noun|||ampliación; extensión|abstracto|Η επέκταση του μετρό.|La ampliación del metro.|
+αντιμετώπιση|noun|||afrontamiento; trato|abstracto|Η αντιμετώπιση της κρίσης.|La gestión de la crisis.|
+αφορμή|noun|||motivo; pretexto|abstracto|Με αφορμή την επέτειο.|Con motivo del aniversario.|
+τσιγάρο|noun|||cigarrillo|salud|Έκοψε το τσιγάρο.|Dejó de fumar.|
+χριστιανός|noun|||cristiano|cultura|Οι πρώτοι χριστιανοί.|Los primeros cristianos.|
+σύλληψη|noun|||detención; concepción (idea)|sociedad|Η σύλληψη του υπόπτου.|La detención del sospechoso.|
+ένταση|noun|||tensión; intensidad|abstracto|Υπάρχει ένταση μεταξύ τους.|Hay tensión entre ellos.|
+παρουσίαση|noun|||presentación|trabajo|Η παρουσίαση του βιβλίου.|La presentación del libro.|
+στοίχημα|noun|||apuesta|tiempo_libre|Κέρδισα το στοίχημα.|Gané la apuesta.|
+κύτταρο|noun|||célula|ciencia|Τα κύτταρα του σώματος.|Las células del cuerpo.|
+βοηθός|noun|||ayudante; asistente|trabajo|Ο βοηθός του σκηνοθέτη.|El ayudante del director.|
+ποικιλία|noun|||variedad|abstracto|Μεγάλη ποικιλία προϊόντων.|Gran variedad de productos.|
+ακαδημία|noun|||academia|educacion|Η Ακαδημία Αθηνών.|La Academia de Atenas.|
+αθλητισμός|noun|||deporte (actividad)|deporte|Ο αθλητισμός κάνει καλό.|El deporte sienta bien.|
+μέτρηση|noun|||medición|ciencia|Η μέτρηση της θερμοκρασίας.|La medición de la temperatura.|
+ερώτημα|noun|||cuestión; interrogante|comunicacion|Ένα κρίσιμο ερώτημα.|Una cuestión crucial.|
+ονομασία|noun|||denominación|abstracto|Προϊόν ονομασίας προέλευσης.|Producto con denominación de origen.|
+πρωταθλητής|noun|||campeón|deporte|Ο πρωταθλητής Ευρώπης.|El campeón de Europa.|
+πρακτική|noun|||práctica|trabajo|Κάνει πρακτική σε μια εταιρεία.|Hace prácticas en una empresa.|
+απόστολος|noun|||apóstol|cultura|Ο απόστολος Παύλος.|El apóstol Pablo.|
+ροή|noun|||flujo|abstracto|Η ροή της κυκλοφορίας.|El flujo del tráfico.|
+ευχή|noun|||deseo; bendición|comunicacion|Θερμές ευχές για τη γιορτή σου.|Muchas felicidades por tu santo.|
+παραμονή|noun|||víspera; estancia|tiempo|Την παραμονή των Χριστουγέννων.|En Nochebuena.|
+τέρμα|noun|||final; portería; gol|deporte|Το τέρμα του λεωφορείου.|La parada final del autobús.|
+στυλ|noun|indecl||estilo|cultura|Έχει δικό του στυλ.|Tiene su propio estilo.|Indeclinable.
+νόμισμα|noun|||moneda|economia|Το ευρώ είναι το νόμισμα της Ελλάδας.|El euro es la moneda de Grecia.|
+αυγή|noun|||alba|tiempo|Ξυπνήσαμε την αυγή.|Nos despertamos al alba.|
+ινστιτούτο|noun|||instituto|educacion|Ινστιτούτο ερευνών.|Instituto de investigación.|
+δοκιμή|noun|||prueba; ensayo|abstracto|Η δοκιμή του προϊόντος.|La prueba del producto.|
+μητροπολίτης|noun|||metropolitano (obispo)|cultura|Ο μητροπολίτης τέλεσε τη λειτουργία.|El metropolitano ofició la misa.|
+κινηματογράφος|noun|||cine|cultura|Ο ελληνικός κινηματογράφος.|El cine griego.|
+σετ|noun|indecl||juego; set|deporte|Κέρδισε το πρώτο σετ.|Ganó el primer set.|Indeclinable.
+στήριξη|noun|||apoyo|abstracto|Ευχαριστώ για τη στήριξη.|Gracias por el apoyo.|
+καλλιέργεια|noun|||cultivo; cultura (formación)|naturaleza|Η καλλιέργεια της ελιάς.|El cultivo del olivo.|
+απουσία|noun|||ausencia|abstracto|Η απουσία του ήταν αισθητή.|Su ausencia se notó.|
+βλέμμα|noun|||mirada|emociones|Ένα γλυκό βλέμμα.|Una mirada dulce.|
+δόξα|noun|||gloria|abstracto|Δόξα τω Θεώ!|¡Gracias a Dios!|
+άξονας|noun|||eje|abstracto|Ο άξονας της πολιτικής.|El eje de la política.|
+εξαίρεση|noun|||excepción|abstracto|Χωρίς εξαίρεση.|Sin excepción.|
+κινητήρας|noun|||motor|transporte|Ο κινητήρας του αυτοκινήτου.|El motor del coche.|
+γεύμα|noun|||comida (de mediodía)|comida|Επίσημο γεύμα.|Almuerzo oficial.|
+αναζήτηση|noun|||búsqueda|tecnologia|Η αναζήτηση στο διαδίκτυο.|La búsqueda en internet.|
+μετάδοση|noun|||transmisión|medios|Ζωντανή μετάδοση.|Retransmisión en directo.|
+άνοιγμα|noun|||apertura; abertura|abstracto|Το άνοιγμα των συνόρων.|La apertura de las fronteras.|
+μόδα|noun|IRR||moda|ropa|Είναι της μόδας.|Está de moda.|
+συχνότητα|noun|||frecuencia|ciencia|Η συχνότητα του ραδιοφώνου.|La frecuencia de la radio.|
+ιερέας|noun|||sacerdote|cultura|Ο ιερέας του χωριού.|El sacerdote del pueblo.|
+μάσκα|noun|||máscara; mascarilla|salud|Φόρεσε μάσκα.|Ponte la mascarilla.|
+αντιπρόεδρος|noun|||vicepresidente|sociedad|Ο αντιπρόεδρος της κυβέρνησης.|El vicepresidente del gobierno.|
+γραφή|noun|||escritura|educacion|Η γραμμική γραφή.|La escritura lineal.|
+διαταραχή|noun|||trastorno; alteración|salud|Διαταραχή ύπνου.|Trastorno del sueño.|
+χτύπημα|noun|||golpe|abstracto|Ένα δυνατό χτύπημα.|Un golpe fuerte.|
+δεκάδα|noun|||decena|cantidad|Δεκάδες άνθρωποι.|Decenas de personas.|
+επεξεργασία|noun|||procesamiento; elaboración|tecnologia|Επεξεργασία δεδομένων.|Tratamiento de datos.|
+πριγκίπισσα|noun|||princesa|sociedad|Η πριγκίπισσα του παραμυθιού.|La princesa del cuento.|
+περιορισμός|noun|||restricción; limitación|abstracto|Περιορισμοί στις μετακινήσεις.|Restricciones a los desplazamientos.|
+πρόκληση|noun|||reto; provocación|abstracto|Μια μεγάλη πρόκληση.|Un gran reto.|
+κατάληψη|noun|||ocupación; toma|sociedad|Κατάληψη του πανεπιστημίου.|Ocupación de la universidad.|
+προώθηση|noun|||promoción; impulso|economia|Η προώθηση των προϊόντων.|La promoción de los productos.|
+διάολος|noun|||diablo|cultura|Άντε στον διάολο!|¡Vete al diablo!|Coloquial.
+φιλί|noun|||beso|emociones|Ένα φιλί στο μάγουλο.|Un beso en la mejilla.|
+πρίγκιπας|noun|||príncipe|sociedad|Ο μικρός πρίγκιπας.|El principito.|
+φορτίο|noun|||carga; cargamento|transporte|Το φορτίο του φορτηγού.|La carga del camión.|
+ιστός|noun|||tejido; mástil; red|ciencia|Ο παγκόσμιος ιστός.|La red mundial.|
+ημερολόγιο|noun|||calendario; diario|tiempo|Γράφω ημερολόγιο.|Escribo un diario.|
+ύλη|noun|||materia; temario|educacion|Η ύλη των εξετάσεων.|El temario de los exámenes.|
+ίχνος|noun|IRR||huella; rastro|abstracto|Χάθηκε χωρίς ίχνος.|Desapareció sin dejar rastro.|
+κλήση|noun|||llamada; citación; multa|comunicacion|Μου έκοψαν κλήση.|Me pusieron una multa.|
+πρότυπο|noun|||modelo; norma|abstracto|Ευρωπαϊκά πρότυπα.|Normas europeas.|
+οικισμός|noun|||asentamiento; poblado|lugares|Ένας μικρός οικισμός.|Un pequeño poblado.|
+τοπίο|noun|||paisaje|naturaleza|Ένα υπέροχο τοπίο.|Un paisaje precioso.|
+παραγωγός|noun|||productor|economia|Οι παραγωγοί λαδιού.|Los productores de aceite.|
+κλάδος|noun|||rama; sector|economia|Ο κλάδος του τουρισμού.|El sector turístico.|
+δύση|noun|||oeste; ocaso|lugares|Η δύση του ηλίου.|La puesta de sol.|
+αντίγραφο|noun|||copia|trabajo|Ένα αντίγραφο του διπλώματος.|Una copia del título.|
+ανταλλαγή|noun|||intercambio|comunicacion|Ανταλλαγή απόψεων.|Intercambio de opiniones.|
+λήξη|noun|||vencimiento; fin|tiempo|Ημερομηνία λήξης.|Fecha de caducidad.|
+σκορ|noun|indecl||marcador|deporte|Το τελικό σκορ.|El resultado final.|Indeclinable.
+σύμπαν|noun|IRR||universo|ciencia|Η δημιουργία του σύμπαντος.|La creación del universo.|
+περιστατικό|noun|||incidente; caso|salud|Νέα περιστατικά της νόσου.|Nuevos casos de la enfermedad.|
+αίσθημα|noun|||sentimiento; sensación|emociones|Αίσθημα ασφάλειας.|Sensación de seguridad.|
+επιρροή|noun|||influencia|abstracto|Έχει μεγάλη επιρροή.|Tiene mucha influencia.|
+επέμβαση|noun|||intervención; operación|salud|Χειρουργική επέμβαση.|Intervención quirúrgica.|
+απελευθέρωση|noun|||liberación|sociedad|Η απελευθέρωση της πόλης.|La liberación de la ciudad.|
+βασίλειο|noun|||reino|sociedad|Το Ηνωμένο Βασίλειο.|El Reino Unido.|
+διαταγή|noun|||orden (mandato)|sociedad|Εκτελώ διαταγές.|Cumplo órdenes.|
+ανησυχία|noun|||preocupación|emociones|Εκφράζω την ανησυχία μου.|Expreso mi preocupación.|
+αδελφή|noun|||hermana|familia|Η μεγάλη μου αδελφή.|Mi hermana mayor.|
+εμπόδιο|noun|||obstáculo|abstracto|Ξεπέρασε όλα τα εμπόδια.|Superó todos los obstáculos.|
+πισίνα|noun|||piscina|tiempo_libre|Το ξενοδοχείο έχει πισίνα.|El hotel tiene piscina.|
+μάζα|noun|||masa|ciencia|Η μάζα του σώματος.|La masa del cuerpo.|
+χαμόγελο|noun|||sonrisa|emociones|Ένα πλατύ χαμόγελο.|Una amplia sonrisa.|
+στήλη|noun|||columna|medios|Γράφει στήλη σε εφημερίδα.|Escribe una columna en un periódico.|
+κόλαση|noun|||infierno|cultura|Ήταν μια κόλαση.|Fue un infierno.|
+πύργος|noun|||torre|ciudad|Ο Λευκός Πύργος.|La Torre Blanca.|
+ατμόσφαιρα|noun|||atmósfera; ambiente|abstracto|Ζεστή ατμόσφαιρα.|Un ambiente cálido.|
+κούκλα|noun|||muñeca|tiempo_libre|Η κόρη μου παίζει με την κούκλα.|Mi hija juega con la muñeca.|
+παροχή|noun|||prestación; suministro|economia|Παροχή υπηρεσιών.|Prestación de servicios.|
+κυριαρχία|noun|||soberanía; dominio|sociedad|Εθνική κυριαρχία.|Soberanía nacional.|
+στροφή|noun|||curva; giro|transporte|Επικίνδυνη στροφή.|Curva peligrosa.|
+αυτοκτονία|noun|||suicidio|salud|Πρόληψη της αυτοκτονίας.|Prevención del suicidio.|
+κλίμακα|noun|||escala|abstracto|Σε μεγάλη κλίμακα.|A gran escala.|
+διανομή|noun|||distribución; reparto|economia|Η διανομή των τροφίμων.|El reparto de alimentos.|
+αξιωματικός|noun|||oficial (militar)|sociedad|Αξιωματικός του στρατού.|Oficial del ejército.|
+διδασκαλία|noun|||enseñanza|educacion|Η διδασκαλία των ξένων γλωσσών.|La enseñanza de lenguas extranjeras.|
+άγχος|noun|IRR||ansiedad; estrés|salud|Έχω άγχος για τις εξετάσεις.|Estoy agobiado por los exámenes.|
+πλάσμα|noun|||criatura; ser|naturaleza|Ένα παράξενο πλάσμα.|Una criatura extraña.|
+συναγερμός|noun|||alarma|casa|Χτύπησε ο συναγερμός.|Sonó la alarma.|
+αμαρτία|noun|||pecado|cultura|Είναι αμαρτία να πετάς φαγητό.|Es pecado tirar comida.|
+κόπος|noun|||esfuerzo; fatiga|abstracto|Άξιζε τον κόπο.|Valió la pena.|
+κατάργηση|noun|||abolición; supresión|sociedad|Η κατάργηση του νόμου.|La derogación de la ley.|
+παρακολούθηση|noun|||seguimiento; vigilancia|abstracto|Παρακολούθηση του ασθενούς.|Seguimiento del paciente.|
+καταφύγιο|noun|||refugio|naturaleza|Ορειβατικό καταφύγιο.|Refugio de montaña.|
+αυτοκρατορία|noun|||imperio|sociedad|Η Βυζαντινή Αυτοκρατορία.|El Imperio bizantino.|
+μπάτσος|noun|||poli (coloq.)|sociedad|Ήρθαν οι μπάτσοι.|Llegó la poli.|Coloquial, despectivo.
+διατήρηση|noun|||conservación|abstracto|Η διατήρηση των μνημείων.|La conservación de los monumentos.|
+πρόθεση|noun|||intención; preposición|abstracto|Δεν είχα πρόθεση να σε προσβάλω.|No tenía intención de ofenderte.|
+αλκοόλ|noun|indecl||alcohol|salud|Δεν πίνει αλκοόλ.|No bebe alcohol.|Indeclinable.
+μονοπάτι|noun|||sendero|naturaleza|Ένα μονοπάτι στο βουνό.|Un sendero en la montaña.|
+πτώμα|noun|||cadáver|sociedad|Βρέθηκε ένα πτώμα.|Se encontró un cadáver.|
+καταγγελία|noun|||denuncia|sociedad|Έκανε καταγγελία στην αστυνομία.|Presentó una denuncia en la policía.|
+θυσία|noun|||sacrificio|abstracto|Έκανε πολλές θυσίες.|Hizo muchos sacrificios.|
+εκστρατεία|noun|||campaña|sociedad|Προεκλογική εκστρατεία.|Campaña electoral.|
+ανθρωπότητα|noun|||humanidad|sociedad|Έγκλημα κατά της ανθρωπότητας.|Crimen contra la humanidad.|
+δημιουργός|noun|||creador|cultura|Ο δημιουργός του έργου.|El creador de la obra.|
+περιεχόμενο|noun|||contenido|abstracto|Το περιεχόμενο του γράμματος.|El contenido de la carta.|
+αμφιβολία|noun|||duda|abstracto|Χωρίς καμία αμφιβολία.|Sin ninguna duda.|
+προσευχή|noun|||oración|cultura|Λέω την προσευχή μου.|Rezo mi oración.|
+σκοτάδι|noun|||oscuridad|naturaleza|Φοβάται το σκοτάδι.|Le da miedo la oscuridad.|
+όρεξη|noun|||apetito; ganas|comida|Καλή όρεξη!|¡Buen provecho!|
+εκδοχή|noun|||versión|abstracto|Η δική του εκδοχή των γεγονότων.|Su versión de los hechos.|
+μέγαρο|noun|||palacio; edificio noble|ciudad|Το Μέγαρο Μουσικής.|El Palacio de la Música.|
+αντίπαλος|noun|||adversario; rival|deporte|Νίκησε τον αντίπαλό του.|Venció a su rival.|
+πέρασμα|noun|||paso|abstracto|Με το πέρασμα του χρόνου.|Con el paso del tiempo.|
+βλάβη|noun|||avería; daño|tecnologia|Το αυτοκίνητο έπαθε βλάβη.|El coche tuvo una avería.|
+προσθήκη|noun|||añadido|abstracto|Μια χρήσιμη προσθήκη.|Un añadido útil.|
+παράταση|noun|||prórroga|tiempo|Ο αγώνας πήγε στην παράταση.|El partido fue a la prórroga.|
+πλούτος|noun|||riqueza|economia|Ο πλούτος της χώρας.|La riqueza del país.|
+υπολογισμός|noun|||cálculo|ciencia|Έκανα λάθος υπολογισμό.|Hice mal el cálculo.|
+γέννηση|noun|||nacimiento|familia|Ημερομηνία γέννησης.|Fecha de nacimiento.|
+διεξαγωγή|noun|||celebración (de evento); realización|abstracto|Η διεξαγωγή των εκλογών.|La celebración de las elecciones.|
+ανάρτηση|noun|||publicación (en redes)|tecnologia|Μια ανάρτηση στα μέσα κοινωνικής δικτύωσης.|Una publicación en las redes sociales.|
+εφιάλτης|noun|||pesadilla|emociones|Είδα εφιάλτη.|Tuve una pesadilla.|
+πλατφόρμα|noun|||plataforma|tecnologia|Ηλεκτρονική πλατφόρμα.|Plataforma electrónica.|
+κανονισμός|noun|||reglamento|sociedad|Ο κανονισμός της πολυκατοικίας.|El reglamento de la comunidad.|
+μαγεία|noun|||magia|cultura|Σαν από μαγεία.|Como por arte de magia.|
+συνομιλία|noun|||conversación|comunicacion|Μια τηλεφωνική συνομιλία.|Una conversación telefónica.|
+συμβολή|noun|||contribución; confluencia|abstracto|Η συμβολή του στην επιστήμη.|Su contribución a la ciencia.|
+σύσταση|noun|||recomendación; composición|comunicacion|Ακολούθησε τις συστάσεις του γιατρού.|Siguió las recomendaciones del médico.|
+δράστης|noun|||autor (de un delito)|sociedad|Οι δράστες διέφυγαν.|Los autores huyeron.|
+πράκτορας|noun|||agente|sociedad|Μυστικός πράκτορας.|Agente secreto.|
+σελήνη|noun|||luna|naturaleza|Η σελήνη φωτίζει τη νύχτα.|La luna ilumina la noche.|
+δημοσίευση|noun|||publicación|medios|Η δημοσίευση του άρθρου.|La publicación del artículo.|
+αναπαραγωγή|noun|||reproducción|ciencia|Η αναπαραγωγή των ζώων.|La reproducción de los animales.|
+νεολαία|noun|||juventud|sociedad|Η σημερινή νεολαία.|La juventud de hoy.|
+εγγύηση|noun|||garantía|compras|Δύο χρόνια εγγύηση.|Dos años de garantía.|
+πρωτόκολλο|noun|||protocolo; registro|trabajo|Αριθμός πρωτοκόλλου.|Número de registro.|
+κάλυψη|noun|||cobertura|medios|Δημοσιογραφική κάλυψη.|Cobertura periodística.|
+σκόνη|noun|||polvo|casa|Τα έπιπλα είναι γεμάτα σκόνη.|Los muebles están llenos de polvo.|
+μίσος|noun|IRR||odio|emociones|Μίσος και αγάπη.|Odio y amor.|
+υποδοχή|noun|||recepción; acogida|personas|Θερμή υποδοχή.|Una cálida acogida.|
+θεά|noun|||diosa|cultura|Η θεά Αθηνά.|La diosa Atenea.|
+όψη|noun|||aspecto; cara|abstracto|Η άλλη όψη του νομίσματος.|La otra cara de la moneda.|
+τεύχος|noun|IRR||número (de revista)|medios|Το νέο τεύχος του περιοδικού.|El nuevo número de la revista.|
+βλακεία|noun|||tontería|comunicacion|Μη λες βλακείες.|No digas tonterías.|
+ψηφοφόρος|noun|||votante|sociedad|Οι ψηφοφόροι ψήφισαν.|Los votantes votaron.|
+πρόκριση|noun|||clasificación (deporte)|deporte|Η πρόκριση στον τελικό.|La clasificación para la final.|
+συναλλαγή|noun|||transacción|economia|Ηλεκτρονικές συναλλαγές.|Transacciones electrónicas.|
+παραγγελία|noun|||pedido|compras|Έκανα μια παραγγελία.|Hice un pedido.|
+ένδειξη|noun|||indicio; indicación|abstracto|Δεν υπάρχει καμία ένδειξη.|No hay ningún indicio.|
+όμηρος|noun|||rehén|sociedad|Κράτησαν ομήρους.|Tomaron rehenes.|
+όφελος|noun|IRR||beneficio|economia|Προς όφελος όλων.|En beneficio de todos.|
+προέλευση|noun|||procedencia|abstracto|Χώρα προέλευσης.|País de procedencia.|
+σωτηρία|noun|||salvación|abstracto|Η μόνη σωτηρία.|La única salvación.|
+συντελεστής|noun|||coeficiente; colaborador|ciencia|Συντελεστής ΦΠΑ.|Tipo de IVA.|
+τρόμος|noun|||terror|emociones|Έτρεμε από τρόμο.|Temblaba de terror.|
+μηχάνημα|noun|||máquina; aparato|tecnologia|Ένα ακριβό μηχάνημα.|Un aparato caro.|
+αφιέρωμα|noun|||homenaje; especial (medios)|medios|Αφιέρωμα στον ποιητή.|Homenaje al poeta.|
+δυναμική|noun|||dinámica|abstracto|Η δυναμική της ομάδας.|La dinámica del grupo.|
+βάλτος|noun|||pantano|naturaleza|Ένας βάλτος με κουνούπια.|Un pantano con mosquitos.|
+πάτος|noun|||fondo|abstracto|Στον πάτο του μπουκαλιού.|En el fondo de la botella.|
+αξιωματούχος|noun|||alto cargo|sociedad|Υψηλόβαθμοι αξιωματούχοι.|Altos cargos.|
+καύσιμο|noun|||combustible|transporte|Η τιμή των καυσίμων.|El precio de los combustibles.|
+σύνδρομο|noun|||síndrome|salud|Ένα σπάνιο σύνδρομο.|Un síndrome poco común.|
+φόρμα|noun|||forma (física); chándal; formulario|deporte|Είναι σε φόρμα.|Está en forma.|
+μετακίνηση|noun|||desplazamiento|transporte|Οι μετακινήσεις στην πόλη.|Los desplazamientos en la ciudad.|
+συνεδρίαση|noun|||sesión; reunión|trabajo|Συνεδρίαση του υπουργικού συμβουλίου.|Reunión del consejo de ministros.|
+αναμέτρηση|noun|||enfrentamiento|deporte|Μια σκληρή αναμέτρηση.|Un duro enfrentamiento.|
+διάταξη|noun|||disposición; precepto|sociedad|Οι διατάξεις του νόμου.|Las disposiciones de la ley.|
+αρχιεπίσκοπος|noun|||arzobispo|cultura|Ο αρχιεπίσκοπος Αθηνών.|El arzobispo de Atenas.|
+μονή|noun|||monasterio|cultura|Η μονή του Αγίου Όρους.|El monasterio del Monte Athos.|
+τραυματίας|noun|||herido|salud|Υπάρχουν δύο τραυματίες.|Hay dos heridos.|
+τέρας|noun|IRR||monstruo|cultura|Το τέρας της λίμνης.|El monstruo del lago.|
+μυστήριο|noun|||misterio; sacramento|abstracto|Παραμένει μυστήριο.|Sigue siendo un misterio.|
+πίτσα|noun|||pizza|comida|Παραγγείλαμε πίτσα.|Pedimos pizza.|
+μεταγραφή|noun|||fichaje; transcripción|deporte|Η μεταγραφή του παίκτη.|El fichaje del jugador.|
+χάος|noun|IRR||caos|abstracto|Επικρατεί χάος.|Reina el caos.|
+φίλτρο|noun|||filtro|tecnologia|Φίλτρο νερού.|Filtro de agua.|
+σοκ|noun|indecl||conmoción; shock|emociones|Ήταν σοκ για όλους.|Fue un shock para todos.|Indeclinable.
+τουρνουά|noun|indecl||torneo|deporte|Τουρνουά τένις.|Torneo de tenis.|Indeclinable.
+παλάτι|noun|||palacio|ciudad|Το βασιλικό παλάτι.|El palacio real.|
+συμμορία|noun|||banda (de delincuentes)|sociedad|Εξαρθρώθηκε συμμορία.|Desarticularon una banda.|
+πρωτεΐνη|noun|||proteína|salud|Τροφές πλούσιες σε πρωτεΐνη.|Alimentos ricos en proteínas.|
+κυνήγι|noun|||caza|naturaleza|Η περίοδος του κυνηγιού.|La temporada de caza.|
+σκάνδαλο|noun|||escándalo|sociedad|Ένα πολιτικό σκάνδαλο.|Un escándalo político.|
+πάλη|noun|||lucha|sociedad|Η πάλη των τάξεων.|La lucha de clases.|
+νεύρο|noun|||nervio|cuerpo|Μου σπάει τα νεύρα.|Me saca de quicio.|
+θρύλος|noun|||leyenda|cultura|Ένας ζωντανός θρύλος.|Una leyenda viva.|
+κατάταξη|noun|||clasificación|deporte|Η βαθμολογική κατάταξη.|La clasificación.|
+σεμινάριο|noun|||seminario; curso|educacion|Παρακολουθώ ένα σεμινάριο.|Asisto a un curso.|
+ρεπορτάζ|noun|indecl||reportaje|medios|Ένα ρεπορτάζ για τη φτώχεια.|Un reportaje sobre la pobreza.|Indeclinable.
+τατουάζ|noun|indecl||tatuaje|cuerpo|Έχει ένα τατουάζ στο χέρι.|Tiene un tatuaje en el brazo.|Indeclinable.
+κίνητρο|noun|||incentivo; motivo|abstracto|Φορολογικά κίνητρα.|Incentivos fiscales.|
+μπάντα|noun|||banda (música); lado|cultura|Η μπάντα του δήμου.|La banda municipal.|
+αποδοχή|noun|||aceptación|abstracto|Η αποδοχή της πρότασης.|La aceptación de la propuesta.|
+φλόγα|noun|||llama|naturaleza|Η Ολυμπιακή φλόγα.|La llama olímpica.|
+τοποθέτηση|noun|||colocación; postura|abstracto|Η τοποθέτηση του υπουργού.|La postura del ministro.|
+φακός|noun|||lente; linterna; lenteja|tecnologia|Φακοί επαφής.|Lentillas.|
+αποκλεισμός|noun|||exclusión; bloqueo|sociedad|Κοινωνικός αποκλεισμός.|Exclusión social.|
+τραυματισμός|noun|||lesión|salud|Ένας σοβαρός τραυματισμός.|Una lesión grave.|
+λέσχη|noun|||club; círculo|tiempo_libre|Λέσχη ανάγνωσης.|Club de lectura.|
+συντήρηση|noun|||mantenimiento; conservación|trabajo|Η συντήρηση του κτιρίου.|El mantenimiento del edificio.|
+προσβολή|noun|||ofensa|emociones|Το θεωρώ προσβολή.|Lo considero una ofensa.|
+αντάλλαγμα|noun|||contrapartida|abstracto|Σε αντάλλαγμα.|A cambio.|
+χάλι|noun|||mal estado|abstracto|Τι χάλι είναι αυτό!|¡Qué desastre!|
+ακτινοβολία|noun|||radiación|ciencia|Πυρηνική ακτινοβολία.|Radiación nuclear.|
+δεσμός|noun|||vínculo; lazo|emociones|Ισχυροί δεσμοί φιλίας.|Fuertes lazos de amistad.|
+άρχοντας|noun|||señor; noble|sociedad|Ο άρχοντας του χωριού.|El señor del pueblo.|
+σημείωση|noun|||nota|educacion|Κράτησε σημειώσεις.|Toma apuntes.|
+δισεκατομμύριο|noun|||mil millones|numeros|Ένα δισεκατομμύριο ευρώ.|Mil millones de euros.|
+τρομοκράτης|noun|||terrorista|sociedad|Οι τρομοκράτες συνελήφθησαν.|Detuvieron a los terroristas.|
+τρύπα|noun|||agujero|abstracto|Μια τρύπα στο πανταλόνι.|Un agujero en el pantalón.|
+κεφαλή|noun|||cabeza (formal); jefatura|sociedad|Επί κεφαλής της αποστολής.|Al frente de la misión.|
+πύραυλος|noun|||cohete; misil|ciencia|Εκτόξευση πυραύλου.|Lanzamiento de un cohete.|
+κατασκευαστής|noun|||fabricante|economia|Κατασκευαστής αυτοκινήτων.|Fabricante de coches.|
+χούντα|noun|||junta (militar)|sociedad|Η πτώση της χούντας.|La caída de la junta.|
+προδοσία|noun|||traición|sociedad|Εσχάτη προδοσία.|Alta traición.|
+προειδοποίηση|noun|||advertencia; aviso|comunicacion|Χωρίς προειδοποίηση.|Sin previo aviso.|
+αναγνώστης|noun|||lector|cultura|Οι αναγνώστες της εφημερίδας.|Los lectores del periódico.|
+μετατροπή|noun|||transformación; conversión|abstracto|Η μετατροπή του κτιρίου.|La reforma del edificio.|
+επίδειξη|noun|||exhibición; demostración|abstracto|Επίδειξη δύναμης.|Demostración de fuerza.|
+υγρασία|noun|||humedad|tiempo|Υψηλή υγρασία.|Humedad alta.|
+καρπός|noun|||fruto; muñeca (anat.)|naturaleza|Ο καρπός της δουλειάς του.|El fruto de su trabajo.|
+προγραμματισμός|noun|||programación; planificación|tecnologia|Μαθαίνω προγραμματισμό.|Aprendo programación.|
+ακίνητο|noun|||inmueble|economia|Αγοραπωλησία ακινήτων.|Compraventa de inmuebles.|
+δεξαμενή|noun|||depósito; tanque|naturaleza|Δεξαμενή νερού.|Depósito de agua.|
+κλείσιμο|noun|IRR||cierre|abstracto|Το κλείσιμο του καταστήματος.|El cierre de la tienda.|
+ιππότης|noun|||caballero|cultura|Ένας μεσαιωνικός ιππότης.|Un caballero medieval.|
+πινακίδα|noun|||cartel; matrícula|transporte|Η πινακίδα του αυτοκινήτου.|La matrícula del coche.|
+ληστεία|noun|||atraco|sociedad|Ληστεία σε τράπεζα.|Atraco a un banco.|
+ύμνος|noun|||himno|cultura|Ο εθνικός ύμνος.|El himno nacional.|
+τάφος|noun|||tumba|cultura|Ο τάφος του βασιλιά.|La tumba del rey.|
+κατανομή|noun|||reparto; distribución|economia|Η κατανομή των πόρων.|El reparto de los recursos.|
+πανικός|noun|||pánico|emociones|Επικράτησε πανικός.|Cundió el pánico.|
+σφαγή|noun|||masacre|sociedad|Η σφαγή των αμάχων.|La masacre de civiles.|
+παραβίαση|noun|||violación (de norma); infracción|sociedad|Παραβίαση των ανθρωπίνων δικαιωμάτων.|Violación de los derechos humanos.|
+όραμα|noun|||visión|abstracto|Ένα όραμα για το μέλλον.|Una visión para el futuro.|
+έλεος|noun|IRR||piedad|emociones|Έλεος!|¡Piedad!|
+στέλεχος|noun|IRR||directivo; cuadro|trabajo|Στέλεχος επιχείρησης.|Directivo de empresa.|
+λίπος|noun|IRR||grasa|salud|Τρόφιμα χωρίς λίπος.|Alimentos sin grasa.|
+άλμα|noun|||salto|deporte|Άλμα εις μήκος.|Salto de longitud.|
+ένταξη|noun|||integración; adhesión|sociedad|Η ένταξη στην Ευρωπαϊκή Ένωση.|La adhesión a la Unión Europea.|
+μουσουλμάνος|noun|||musulmán|cultura|Οι μουσουλμάνοι της Θράκης.|Los musulmanes de Tracia.|
+δορυφόρος|noun|||satélite|ciencia|Τηλεπικοινωνιακός δορυφόρος.|Satélite de telecomunicaciones.|
+αποχώρηση|noun|||retirada; salida|abstracto|Η αποχώρηση του προπονητή.|La salida del entrenador.|
+σχηματισμός|noun|||formación|abstracto|Ο σχηματισμός κυβέρνησης.|La formación del gobierno.|
+κύκλωμα|noun|||circuito; red (delictiva)|tecnologia|Ηλεκτρικό κύκλωμα.|Circuito eléctrico.|
+κόμβος|noun|||nudo; nodo|transporte|Συγκοινωνιακός κόμβος.|Nudo de comunicaciones.|
+φυλάκιση|noun|||encarcelamiento; prisión|sociedad|Καταδικάστηκε σε φυλάκιση.|Fue condenado a prisión.|
+λίρα|noun|||libra|economia|Λίρα Αγγλίας.|Libra esterlina.|
+κλήρωση|noun|||sorteo|tiempo_libre|Η κλήρωση του λαχείου.|El sorteo de la lotería.|
+ημίχρονο|noun|||medio tiempo; parte (fútbol)|deporte|Στο πρώτο ημίχρονο.|En la primera parte.|
+γούστο|noun|||gusto|abstracto|Έχει καλό γούστο.|Tiene buen gusto.|
+άστρο|noun|||astro; estrella|naturaleza|Τα άστρα του ουρανού.|Las estrellas del cielo.|
+προεδρία|noun|||presidencia|sociedad|Η ελληνική προεδρία της Ένωσης.|La presidencia griega de la Unión.|
+κιβώτιο|noun|||caja|transporte|Κιβώτιο ταχυτήτων.|Caja de cambios.|
+στρέμμα|noun|||estrema (1000 m²)|cantidad|Ένα χωράφι πέντε στρεμμάτων.|Un campo de cinco estremas.|Unidad agraria griega.
+στούντιο|noun|indecl||estudio|cultura|Δουλεύει σε ένα στούντιο.|Trabaja en un estudio.|Indeclinable.
+έγκριση|noun|||aprobación|sociedad|Χρειάζεται την έγκριση του διευθυντή.|Necesita la aprobación del director.|
+κυνηγός|noun|||cazador|naturaleza|Ένας έμπειρος κυνηγός.|Un cazador experto.|
+δωρεά|noun|||donación|sociedad|Δωρεά οργάνων.|Donación de órganos.|
+επιβίωση|noun|||supervivencia|naturaleza|Ο αγώνας για επιβίωση.|La lucha por la supervivencia.|
+πατριάρχης|noun|||patriarca|cultura|Ο Οικουμενικός Πατριάρχης.|El Patriarca Ecuménico.|
+σφάλμα|noun|||error; fallo|tecnologia|Σφάλμα συστήματος.|Error del sistema.|
+εορτασμός|noun|||celebración|cultura|Ο εορτασμός της επετείου.|La celebración del aniversario.|
+πάπας|noun|||papa|cultura|Ο Πάπας της Ρώμης.|El Papa de Roma.|
+αναστολή|noun|||suspensión|sociedad|Αναστολή λειτουργίας.|Suspensión de actividad.|
+ηρεμία|noun|||calma|emociones|Χρειάζομαι ηρεμία.|Necesito calma.|
+αφαίρεση|noun|||resta; extracción; abstracción|ciencia|Πρόσθεση και αφαίρεση.|Suma y resta.|
+αεροπορία|noun|||aviación; fuerza aérea|transporte|Πολεμική αεροπορία.|Fuerza aérea.|
+βορράς|noun|||norte|lugares|Από τον βορρά ως τον νότο.|De norte a sur.|
+θέαμα|noun|||espectáculo|cultura|Ένα υπέροχο θέαμα.|Un espectáculo precioso.|
+διάλυση|noun|||disolución|sociedad|Η διάλυση της Βουλής.|La disolución del Parlamento.|
+εκατοντάδα|noun|||centenar|cantidad|Εκατοντάδες άνθρωποι.|Cientos de personas.|
+κολέγιο|noun|||colegio (privado); college|educacion|Σπουδάζει σε κολέγιο.|Estudia en un college.|
+εκδίκηση|noun|||venganza|emociones|Από εκδίκηση.|Por venganza.|
+συντάκτης|noun|||redactor|medios|Ο συντάκτης του άρθρου.|El redactor del artículo.|
+δίωξη|noun|||persecución; procesamiento|sociedad|Ποινική δίωξη.|Procesamiento penal.|
+κορμί|noun|||cuerpo|cuerpo|Ένα γυμνασμένο κορμί.|Un cuerpo entrenado.|
+τάγμα|noun|||batallón; orden (religiosa)|sociedad|Τάγμα πεζικού.|Batallón de infantería.|
+σπόρος|noun|||semilla|naturaleza|Φυτεύω σπόρους.|Planto semillas.|
+τροχιά|noun|||órbita; trayectoria|ciencia|Σε τροχιά γύρω από τη Γη.|En órbita alrededor de la Tierra.|
+εγκυμοσύνη|noun|||embarazo|salud|Στον έκτο μήνα της εγκυμοσύνης.|En el sexto mes de embarazo.|
+έμφαση|noun|||énfasis|comunicacion|Δίνω έμφαση στη γραμματική.|Hago hincapié en la gramática.|
+πλήρωμα|noun|||tripulación|transporte|Το πλήρωμα του πλοίου.|La tripulación del barco.|
+συγγενής|noun|||pariente|familia|Ένας μακρινός συγγενής.|Un pariente lejano.|
+άνθρακας|noun|||carbono; carbón|ciencia|Διοξείδιο του άνθρακα.|Dióxido de carbono.|
+περικοπή|noun|||recorte|economia|Περικοπές στους μισθούς.|Recortes salariales.|
+παγίδα|noun|||trampa|abstracto|Έπεσε στην παγίδα.|Cayó en la trampa.|
+θερμότητα|noun|||calor (físico)|ciencia|Η θερμότητα του ήλιου.|El calor del sol.|
+ανανέωση|noun|||renovación|abstracto|Ανανέωση του συμβολαίου.|Renovación del contrato.|
+υφυπουργός|noun|||viceministro; secretario de Estado|sociedad|Ο υφυπουργός Οικονομικών.|El viceministro de Hacienda.|
+απόχρωση|noun|||matiz; tono|colores|Μια απόχρωση του μπλε.|Un tono de azul.|
+πίστα|noun|||pista|deporte|Η πίστα του αεροδρομίου.|La pista del aeropuerto.|
+τακτική|noun|||táctica|abstracto|Άλλαξε τακτική.|Cambió de táctica.|
+μητρώο|noun|||registro|sociedad|Δημοτολόγιο και μητρώο αρρένων.|Padrón municipal y registro.|
+σεφ|noun|indecl||chef|comida|Ο σεφ του εστιατορίου.|El chef del restaurante.|Indeclinable.
+αλήτης|noun|||golfo; vagabundo|personas|Είναι ένας αλήτης.|Es un golfo.|
+δημοσίευμα|noun|||artículo; noticia publicada|medios|Σύμφωνα με δημοσιεύματα.|Según informaciones publicadas.|
+αντοχή|noun|||resistencia; aguante|deporte|Έχει μεγάλη αντοχή.|Tiene mucho aguante.|
+επίσκοπος|noun|||obispo|cultura|Ο επίσκοπος της πόλης.|El obispo de la ciudad.|
+αγωγός|noun|||conducto; gasoducto|tecnologia|Αγωγός φυσικού αερίου.|Gasoducto.|
+τόξο|noun|||arco|deporte|Τόξο και βέλη.|Arco y flechas.|
+προστάτης|noun|||protector; próstata|personas|Ο προστάτης της πόλης.|El protector de la ciudad.|
+υπεράσπιση|noun|||defensa|sociedad|Η υπεράσπιση του κατηγορουμένου.|La defensa del acusado.|
+κάπνισμα|noun|||tabaquismo; fumar|salud|Απαγορεύεται το κάπνισμα.|Prohibido fumar.|
+αρετή|noun|||virtud|personas|Η υπομονή είναι αρετή.|La paciencia es una virtud.|
+διαδηλωτής|noun|||manifestante|sociedad|Χιλιάδες διαδηλωτές.|Miles de manifestantes.|
+περίσταση|noun|||circunstancia; ocasión|abstracto|Για κάθε περίσταση.|Para cada ocasión.|
+αναπνοή|noun|||respiración|salud|Κράτα την αναπνοή σου.|Aguanta la respiración.|
+δαίμονας|noun|||demonio|cultura|Οι δαίμονές του.|Sus demonios.|
+διαμόρφωση|noun|||configuración; formación|abstracto|Η διαμόρφωση του χώρου.|La configuración del espacio.|
+στέφανος|noun|||corona; corona nupcial|cultura|Στέφανος ελιάς.|Corona de olivo.|
+υποβολή|noun|||presentación (de solicitud)|trabajo|Υποβολή αιτήσεων.|Presentación de solicitudes.|
+μητρόπολη|noun|||metrópoli; catedral|ciudad|Η Μητρόπολη Αθηνών.|La catedral de Atenas.|
+σύνοδος|noun|IRR||cumbre; sínodo|sociedad|Σύνοδος κορυφής.|Cumbre.|Femenino en -ος.
+δοκιμασία|noun|||prueba (dura)|abstracto|Μια δύσκολη δοκιμασία.|Una dura prueba.|
+λατρεία|noun|||adoración; culto|cultura|Λατρεία των θεών.|Culto a los dioses.|
+στράτευμα|noun|||tropa|sociedad|Τα στρατεύματα αποσύρθηκαν.|Las tropas se retiraron.|
+νεκροταφείο|noun|||cementerio|cultura|Το Α΄ Νεκροταφείο Αθηνών.|El Primer Cementerio de Atenas.|
+ενοχή|noun|||culpa; culpabilidad|emociones|Αισθήματα ενοχής.|Sentimientos de culpa.|
+οδήγηση|noun|||conducción|transporte|Δίπλωμα οδήγησης.|Carné de conducir.|
+συνταγματάρχης|noun|||coronel|sociedad|Η δικτατορία των συνταγματαρχών.|La dictadura de los coroneles.|
+σταθερότητα|noun|||estabilidad|abstracto|Οικονομική σταθερότητα.|Estabilidad económica.|
+πολεμιστής|noun|||guerrero|sociedad|Ένας γενναίος πολεμιστής.|Un guerrero valiente.|
+κατάκτηση|noun|||conquista|sociedad|Η κατάκτηση του τίτλου.|La conquista del título.|
+φύλακας|noun|||guardia; vigilante|trabajo|Ο φύλακας του μουσείου.|El vigilante del museo.|
+δάκρυο|noun|||lágrima|emociones|Δάκρυα χαράς.|Lágrimas de alegría.|
+απονομή|noun|||entrega (de premios); concesión|cultura|Η απονομή των βραβείων.|La entrega de premios.|
+παρατήρηση|noun|||observación|ciencia|Μια ενδιαφέρουσα παρατήρηση.|Una observación interesante.|
+καθαρισμός|noun|||limpieza|casa|Γενικός καθαρισμός.|Limpieza general.|
+ρήξη|noun|||ruptura|abstracto|Ρήξη με το κόμμα.|Ruptura con el partido.|
+απολογισμός|noun|||balance|economia|Ο απολογισμός της χρονιάς.|El balance del año.|
+εξώφυλλο|noun|||portada|medios|Στο εξώφυλλο του περιοδικού.|En la portada de la revista.|
+ζεύγος|noun|IRR||pareja; par|cantidad|Ένα ζεύγος παπουτσιών.|Un par de zapatos.|
+δημοσιότητα|noun|||publicidad; notoriedad|medios|Βγήκε στη δημοσιότητα.|Salió a la luz pública.|
+ακολουθία|noun|||secuencia; séquito; oficio religioso|abstracto|Μια ακολουθία αριθμών.|Una secuencia de números.|
+επενδυτής|noun|||inversor|economia|Ξένοι επενδυτές.|Inversores extranjeros.|
+εσώρουχο|noun|||ropa interior|ropa|Αγόρασα καινούρια εσώρουχα.|Compré ropa interior nueva.|
+συστατικό|noun|||ingrediente; componente|comida|Τα συστατικά της συνταγής.|Los ingredientes de la receta.|
+ασπίδα|noun|||escudo|cultura|Σπαθί και ασπίδα.|Espada y escudo.|
+δημοσιογραφία|noun|||periodismo|medios|Σπούδασε δημοσιογραφία.|Estudió periodismo.|
+επικράτεια|noun|||territorio (estatal)|lugares|Σε όλη την επικράτεια.|En todo el territorio.|
+λάμψη|noun|||brillo; destello|naturaleza|Η λάμψη του ήλιου.|El brillo del sol.|
+χωρητικότητα|noun|||capacidad (volumen)|cantidad|Η χωρητικότητα του γηπέδου.|El aforo del estadio.|
+φόντο|noun|||fondo (de imagen)|cultura|Σε λευκό φόντο.|Sobre fondo blanco.|
+ανάδειξη|noun|||realce; elección|abstracto|Η ανάδειξη της πολιτιστικής κληρονομιάς.|La puesta en valor del patrimonio cultural.|
+τρίγωνο|noun|||triángulo|ciencia|Ένα ισοσκελές τρίγωνο.|Un triángulo isósceles.|
+πτέρυγα|noun|||ala (de edificio, partido)|ciudad|Η βόρεια πτέρυγα του νοσοκομείου.|El ala norte del hospital.|
+δόγμα|noun|||dogma; doctrina|cultura|Θρησκευτικό δόγμα.|Dogma religioso.|
+γύρισμα|noun|||rodaje; giro|cultura|Τα γυρίσματα της ταινίας.|El rodaje de la película.|
+προνόμιο|noun|||privilegio|sociedad|Είναι προνόμιο να δουλεύω εδώ.|Es un privilegio trabajar aquí.|
+τρέλα|noun|||locura|emociones|Είναι τρέλα!|¡Es una locura!|
+ανοχή|noun|||tolerancia|abstracto|Μηδενική ανοχή.|Tolerancia cero.|
+ήθος|noun|IRR||ética; carácter moral|personas|Άνθρωπος με ήθος.|Persona íntegra.|
+υποψία|noun|||sospecha|sociedad|Έχω μια υποψία.|Tengo una sospecha.|
+προφήτης|noun|||profeta|cultura|Ο προφήτης Ηλίας.|El profeta Elías.|
+πάθηση|noun|||afección; dolencia|salud|Καρδιακή πάθηση.|Afección cardíaca.|
+δράκος|noun|||dragón; ogro|cultura|Ο δράκος του παραμυθιού.|El dragón del cuento.|
+εντοπισμός|noun|||localización|tecnologia|Ο εντοπισμός του σήματος.|La localización de la señal.|
+συνθέτης|noun|||compositor|cultura|Ο συνθέτης Μίκης Θεοδωράκης.|El compositor Mikis Theodorakis.|
+καταβολή|noun|||pago; abono|economia|Καταβολή του μισθού.|Abono del salario.|
+στόλος|noun|||flota|transporte|Ο ελληνικός εμπορικός στόλος.|La flota mercante griega.|
+ψεύτης|noun|||mentiroso|personas|Είσαι ψεύτης!|¡Eres un mentiroso!|
+διαμάχη|noun|||disputa; conflicto|sociedad|Μια μακρά διαμάχη.|Una larga disputa.|
+κάτοχος|noun|||titular; poseedor|sociedad|Κάτοχος διπλώματος.|Titular del carné.|
+νότος|noun|||sur|lugares|Στον νότο της χώρας.|En el sur del país.|
+λοίμωξη|noun|||infección|salud|Λοίμωξη του αναπνευστικού.|Infección respiratoria.|
+κελί|noun|||celda|sociedad|Το κελί της φυλακής.|La celda de la cárcel.|
+οικία|noun|||vivienda; residencia|casa|Η οικία του πρέσβη.|La residencia del embajador.|
+παράρτημα|noun|||anexo; sucursal|trabajo|Παράρτημα του πανεπιστημίου.|Sede del la universidad.|
+καταδίκη|noun|||condena|sociedad|Η καταδίκη του κατηγορουμένου.|La condena del acusado.|
+ψυχολόγος|noun|||psicólogo|salud|Πηγαίνει σε ψυχολόγο.|Va al psicólogo.|
+απατεώνας|noun|||estafador|sociedad|Ένας επιτήδειος απατεώνας.|Un estafador hábil.|
+κατάρα|noun|||maldición|cultura|Μια αρχαία κατάρα.|Una antigua maldición.|
+καλεσμένος|noun|||invitado|personas|Οι καλεσμένοι του γάμου.|Los invitados de la boda.|
+δάφνη|noun|||laurel|naturaleza|Φύλλα δάφνης.|Hojas de laurel.|
+εταίρος|noun|||socio|economia|Οι ευρωπαίοι εταίροι.|Los socios europeos.|
+μερίδιο|noun|||cuota; participación|economia|Μερίδιο αγοράς.|Cuota de mercado.|
+τζαμί|noun|||mezquita|cultura|Το τζαμί της πόλης.|La mezquita de la ciudad.|
+κτήμα|noun|||finca|naturaleza|Ένα κτήμα με ελιές.|Una finca de olivos.|
+γαλαξίας|noun|||galaxia|ciencia|Ο Γαλαξίας μας.|Nuestra galaxia.|
+προσανατολισμός|noun|||orientación|abstracto|Επαγγελματικός προσανατολισμός.|Orientación profesional.|
+άρνηση|noun|||negativa; negación|comunicacion|Η άρνησή του να απαντήσει.|Su negativa a responder.|
+απομόνωση|noun|||aislamiento|sociedad|Ζει σε απομόνωση.|Vive aislado.|
+καράβι|noun|||barco|transporte|Πήραμε το καράβι για τη Νάξο.|Cogimos el barco a Naxos.|
+εγκαίνια|noun|IRR||inauguración|cultura|Τα εγκαίνια της έκθεσης.|La inauguración de la exposición.|Plural.
+θρίλερ|noun|indecl||thriller|cultura|Ένα συναρπαστικό θρίλερ.|Un thriller apasionante.|Indeclinable.
+μήνυση|noun|||demanda; querella|sociedad|Του έκανε μήνυση.|Le puso una demanda.|
+πείραμα|noun|||experimento|ciencia|Ένα επιστημονικό πείραμα.|Un experimento científico.|
+κούπα|noun|||taza; copa (trofeo)|casa|Μια κούπα καφέ.|Una taza de café.|
+ευλογία|noun|||bendición|cultura|Είναι ευλογία.|Es una bendición.|
+δραχμή|noun|||dracma|economia|Η επιστροφή στη δραχμή.|La vuelta al dracma.|
+επαναστάτης|noun|||revolucionario|sociedad|Οι επαναστάτες του 1821.|Los revolucionarios de 1821.|
+επίλυση|noun|||resolución (de problema)|abstracto|Επίλυση διαφορών.|Resolución de conflictos.|
+ορίζοντας|noun|||horizonte|naturaleza|Στον ορίζοντα.|En el horizonte.|
+ζώδιο|noun|||signo del zodiaco|cultura|Τι ζώδιο είσαι;|¿De qué signo eres?|
+διαρροή|noun|||fuga; filtración|abstracto|Διαρροή πληροφοριών.|Filtración de información.|
+ευαισθησία|noun|||sensibilidad|emociones|Δείχνει μεγάλη ευαισθησία.|Muestra gran sensibilidad.|
+τροχός|noun|||rueda|transporte|Η εφεύρεση του τροχού.|La invención de la rueda.|
+μερίδα|noun|||ración|comida|Μια μερίδα πατάτες.|Una ración de patatas.|
+ξεκίνημα|noun|||comienzo|tiempo|Ένα καλό ξεκίνημα.|Un buen comienzo.|
+εμπλοκή|noun|||implicación; atasco|abstracto|Η εμπλοκή του στην υπόθεση.|Su implicación en el caso.|
+μοναχός|noun|||monje|cultura|Οι μοναχοί του Αγίου Όρους.|Los monjes del Monte Athos.|
+βρέφος|noun|IRR||bebé (formal)|familia|Βρεφική τροφή για βρέφη.|Alimento infantil para bebés.|
+φωλιά|noun|||nido|naturaleza|Η φωλιά του πουλιού.|El nido del pájaro.|
+καπιταλισμός|noun|||capitalismo|economia|Κριτική του καπιταλισμού.|Crítica del capitalismo.|
+προμήθεια|noun|||suministro; comisión|economia|Προμήθεια της τράπεζας.|Comisión del banco.|
+μασάζ|noun|indecl||masaje|salud|Ένα χαλαρωτικό μασάζ.|Un masaje relajante.|Indeclinable.
+μείγμα|noun|||mezcla|comida|Ένα μείγμα μπαχαρικών.|Una mezcla de especias.|
+ιδρυτής|noun|||fundador|sociedad|Ο ιδρυτής της εταιρείας.|El fundador de la empresa.|
+διορισμός|noun|||nombramiento|trabajo|Ο διορισμός του νέου διευθυντή.|El nombramiento del nuevo director.|
+αηδία|noun|||asco|emociones|Τι αηδία!|¡Qué asco!|
+παρέλαση|noun|||desfile|cultura|Η μαθητική παρέλαση.|El desfile escolar.|
+διαμονή|noun|||estancia; alojamiento|viajes|Η διαμονή στο ξενοδοχείο.|La estancia en el hotel.|
+φράγμα|noun|||presa (embalse)|naturaleza|Το φράγμα του Μόρνου.|La presa de Mornos.|
+ορθοδοξία|noun|||ortodoxia|cultura|Η Κυριακή της Ορθοδοξίας.|El Domingo de la Ortodoxia.|
+διαχωρισμός|noun|||separación|abstracto|Ο διαχωρισμός των εξουσιών.|La separación de poderes.|
+ομιλητής|noun|||orador; hablante|comunicacion|Ο κεντρικός ομιλητής.|El orador principal.|
+όρκος|noun|||juramento|sociedad|Ορκίστηκε με όρκο.|Prestó juramento.|
+καρχαρίας|noun|||tiburón|naturaleza|Ένας λευκός καρχαρίας.|Un tiburón blanco.|
+πειρατής|noun|||pirata|cultura|Οι πειρατές του Αιγαίου.|Los piratas del Egeo.|
+επικαιρότητα|noun|||actualidad|medios|Θέματα επικαιρότητας.|Temas de actualidad.|
+βλάκας|noun|||idiota|personas|Μην είσαι βλάκας.|No seas idiota.|
+προσόν|noun|IRR||cualificación; mérito|trabajo|Τυπικά προσόντα.|Requisitos formales.|
+μοτίβο|noun|||motivo; patrón|cultura|Ένα επαναλαμβανόμενο μοτίβο.|Un patrón que se repite.|
+δυστύχημα|noun|||accidente (mortal)|sociedad|Τροχαίο δυστύχημα.|Accidente de tráfico mortal.|
+μακιγιάζ|noun|indecl||maquillaje|cuerpo|Φοράει ελαφρύ μακιγιάζ.|Lleva un maquillaje ligero.|Indeclinable.
+τίμημα|noun|||precio (figurado)|abstracto|Πλήρωσε βαρύ τίμημα.|Pagó un alto precio.|
+αντιπροσωπεία|noun|||delegación; concesionario|sociedad|Η ελληνική αντιπροσωπεία.|La delegación griega.|
+αρρώστια|noun|||enfermedad|salud|Μια σοβαρή αρρώστια.|Una enfermedad grave.|
+απεικόνιση|noun|||representación; imagen|cultura|Η απεικόνιση της πραγματικότητας.|La representación de la realidad.|
+σφραγίδα|noun|||sello|trabajo|Υπογραφή και σφραγίδα.|Firma y sello.|
+φιγούρα|noun|||figura|cultura|Μια μυστηριώδης φιγούρα.|Una figura misteriosa.|
+πνεύμονας|noun|||pulmón|cuerpo|Οι πνεύμονες του καπνιστή.|Los pulmones del fumador.|
+τηλεφώνημα|noun|||llamada telefónica|comunicacion|Περιμένω ένα τηλεφώνημα.|Espero una llamada.|
+φιλόσοφος|noun|||filósofo|cultura|Οι αρχαίοι φιλόσοφοι.|Los filósofos antiguos.|
+συντονισμός|noun|||coordinación|trabajo|Ο συντονισμός των υπηρεσιών.|La coordinación de los servicios.|
+αθλήτρια|noun|||deportista (f)|deporte|Μια ολυμπιονίκης αθλήτρια.|Una deportista campeona olímpica.|
+υλοποίηση|noun|||ejecución; realización|trabajo|Η υλοποίηση του έργου.|La ejecución del proyecto.|
+γενοκτονία|noun|||genocidio|sociedad|Η γενοκτονία των Ποντίων.|El genocidio de los pónticos.|
+σπαθί|noun|||espada|cultura|Τράβηξε το σπαθί του.|Desenvainó la espada.|
+επίτευξη|noun|||consecución; logro|abstracto|Η επίτευξη των στόχων.|La consecución de los objetivos.|
+μαγειρική|noun|||cocina (arte)|comida|Η ελληνική μαγειρική.|La cocina griega.|
+αισθητήρας|noun|||sensor|tecnologia|Αισθητήρας κίνησης.|Sensor de movimiento.|
+καταπολέμηση|noun|||lucha (contra)|sociedad|Καταπολέμηση της διαφθοράς.|Lucha contra la corrupción.|
+εγκληματίας|noun|||delincuente; criminal|sociedad|Ένας επικίνδυνος εγκληματίας.|Un criminal peligroso.|
+εμμονή|noun|||obsesión|emociones|Έχει εμμονή με την καθαριότητα.|Tiene obsesión con la limpieza.|
+γερουσιαστής|noun|||senador|sociedad|Αμερικανός γερουσιαστής.|Senador estadounidense.|
+λείψανο|noun|||restos; reliquia|cultura|Τα λείψανα του αγίου.|Las reliquias del santo.|
+ανάσταση|noun|||resurrección|cultura|Η Ανάσταση του Χριστού.|La Resurrección de Cristo.|
+αγγελία|noun|||anuncio (clasificado)|trabajo|Αγγελία για δουλειά.|Anuncio de empleo.|
+επιταγή|noun|||cheque; mandato|economia|Πλήρωσε με επιταγή.|Pagó con cheque.|
+ταύρος|noun|||toro|naturaleza|Ένας άγριος ταύρος.|Un toro bravo.|
+σωματίδιο|noun|||partícula|ciencia|Σωματίδια σκόνης.|Partículas de polvo.|
+μεταμόρφωση|noun|||transformación; Transfiguración|cultura|Μια εντυπωσιακή μεταμόρφωση.|Una transformación espectacular.|
+χριστιανισμός|noun|||cristianismo|cultura|Η διάδοση του χριστιανισμού.|La difusión del cristianismo.|
+μεριά|noun|||lado; parte|lugares|Από την άλλη μεριά.|Por otro lado.|
+απόδραση|noun|||fuga; evasión|sociedad|Απόδραση από τη φυλακή.|Fuga de la cárcel.|
+κραυγή|noun|||grito|comunicacion|Μια κραυγή απόγνωσης.|Un grito de desesperación.|
+χορήγηση|noun|||administración (de fármaco); concesión|salud|Χορήγηση φαρμάκων.|Administración de medicamentos.|
+εραστής|noun|||amante|emociones|Είχε εραστή.|Tenía un amante.|
+αναθεώρηση|noun|||revisión|sociedad|Συνταγματική αναθεώρηση.|Reforma constitucional.|
+βιασμός|noun|||violación (delito)|sociedad|Καταδικάστηκε για βιασμό.|Fue condenado por violación.|
+εφορία|noun|||Hacienda (oficina)|economia|Πήγα στην εφορία.|Fui a Hacienda.|
+κρέμα|noun|||crema|cuerpo|Κρέμα προσώπου.|Crema facial.|
+απομάκρυνση|noun|||alejamiento; destitución|abstracto|Η απομάκρυνση του διευθυντή.|La destitución del director.|
+λωρίδα|noun|||franja; carril|transporte|Η λωρίδα των λεωφορείων.|El carril bus.|
+γέροντας|noun|||anciano|personas|Ο γέροντας του χωριού.|El anciano del pueblo.|
+αποφυγή|noun|||evitación|abstracto|Για την αποφυγή παρεξηγήσεων.|Para evitar malentendidos.|
+ληστής|noun|||ladrón; atracador|sociedad|Ο ληστής της τράπεζας.|El atracador del banco.|
+ορυχείο|noun|||mina|trabajo|Ορυχείο λιγνίτη.|Mina de lignito.|
+ακτίνα|noun|||rayo; radio|ciencia|Ακτίνες Χ.|Rayos X.|
+παράμετρος|noun|IRR||parámetro|ciencia|Όλες οι παράμετροι.|Todos los parámetros.|Femenino en -ος.
+θερμίδα|noun|||caloría|salud|Τροφές με λίγες θερμίδες.|Alimentos con pocas calorías.|
+καζίνο|noun|||casino|tiempo_libre|Έχασε λεφτά στο καζίνο.|Perdió dinero en el casino.|Indeclinable.
+κατάληξη|noun|||terminación; desenlace|abstracto|Η κατάληξη του ρήματος.|La terminación del verbo.|
+συνωμοσία|noun|||conspiración|sociedad|Θεωρίες συνωμοσίας.|Teorías de la conspiración.|
+κλίση|noun|||inclinación; declinación|abstracto|Η κλίση των ουσιαστικών.|La declinación de los sustantivos.|
+απόγονος|noun|||descendiente|familia|Απόγονος του Μεγάλου Αλεξάνδρου.|Descendiente de Alejandro Magno.|
+σκλάβος|noun|||esclavo|sociedad|Ήταν σκλάβος της δουλειάς.|Era esclavo del trabajo.|
+προδότης|noun|||traidor|sociedad|Τον θεωρούν προδότη.|Lo consideran un traidor.|
+μπλουζάκι|noun|||camiseta|ropa|Ένα λευκό μπλουζάκι.|Una camiseta blanca.|
+κριτής|noun|||juez (de concurso)|cultura|Οι κριτές του διαγωνισμού.|Los jueces del concurso.|
+τόμος|noun|||tomo|cultura|Ο πρώτος τόμος.|El primer tomo.|
+γοητεία|noun|||encanto|personas|Έχει γοητεία.|Tiene encanto.|
+κλάμα|noun|||llanto|emociones|Ξέσπασε σε κλάματα.|Rompió a llorar.|
+πάσα|noun|||pase (deporte)|deporte|Μια ωραία πάσα.|Un buen pase.|
+οντότητα|noun|||entidad|abstracto|Νομική οντότητα.|Entidad jurídica.|
+συνεδρία|noun|||sesión|salud|Συνεδρία ψυχοθεραπείας.|Sesión de psicoterapia.|
+καμπάνια|noun|||campaña (publicitaria)|medios|Διαφημιστική καμπάνια.|Campaña publicitaria.|

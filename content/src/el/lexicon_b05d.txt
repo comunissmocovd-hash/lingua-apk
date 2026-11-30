@@ -1,0 +1,40 @@
+# Bloque 5 (d): sustantivos C1 (II): abstractos, académicos y de actualidad
+αβεβαιότητα|noun|||incertidumbre|abstracto|Ζούμε σε εποχή αβεβαιότητας.|Vivimos en una época de incertidumbre.|
+αγανάκτηση|noun|||indignación|emociones|Προκάλεσε αγανάκτηση.|Provocó indignación.|
+αδράνεια|noun|||inercia; inactividad|abstracto|Η αδράνεια των αρχών.|La inacción de las autoridades.|
+αιτιολόγηση|noun|||justificación|abstracto|Χωρίς καμία αιτιολόγηση.|Sin ninguna justificación.|
+αμοιβαιότητα|noun|||reciprocidad|abstracto|Αρχή της αμοιβαιότητας.|Principio de reciprocidad.|
+ασάφεια|noun|||ambigüedad; vaguedad|comunicacion|Υπάρχει ασάφεια στον νόμο.|Hay ambigüedad en la ley.|
+ασυνέπεια|noun|||incoherencia; informalidad|abstracto|Η ασυνέπεια της πολιτικής.|La incoherencia de la política.|
+αυθαιρεσία|noun|||arbitrariedad|sociedad|Αυθαιρεσία της εξουσίας.|Arbitrariedad del poder.|
+αφθονία|noun|||abundancia|cantidad|Σε αφθονία.|En abundancia.|
+διευκρίνιση|noun|||aclaración|comunicacion|Χρειάζομαι μια διευκρίνιση.|Necesito una aclaración.|
+εκπροσώπηση|noun|||representación|sociedad|Ισότιμη εκπροσώπηση.|Representación igualitaria.|
+επιδείνωση|noun|||empeoramiento|salud|Επιδείνωση της υγείας του.|Empeoramiento de su salud.|
+καταπίεση|noun|||opresión|sociedad|Ζούσαν υπό καταπίεση.|Vivían bajo opresión.|
+λογοδοσία|noun|||rendición de cuentas|sociedad|Η λογοδοσία των πολιτικών.|La rendición de cuentas de los políticos.|
+μεθοδολογία|noun|||metodología|educacion|Η μεθοδολογία της έρευνας.|La metodología de la investigación.|
+παρέκκλιση|noun|||desviación; excepción|abstracto|Κατά παρέκκλιση.|Como excepción.|
+παρερμηνεία|noun|||malinterpretación|comunicacion|Μια παρερμηνεία των λόγων του.|Una malinterpretación de sus palabras.|
+περιθωριοποίηση|noun|||marginación|sociedad|Η περιθωριοποίηση των φτωχών.|La marginación de los pobres.|
+πιστοποίηση|noun|||certificación|educacion|Πιστοποίηση ελληνομάθειας.|Certificado de conocimiento de griego.|
+μειοψηφία|noun|||minoría|sociedad|Η μειοψηφία διαφώνησε.|La minoría discrepó.|
+προϋπόθεση|noun|||condición; requisito|abstracto|Υπό την προϋπόθεση ότι...|Con la condición de que...|
+υπευθυνότητα|noun|||responsabilidad (cualidad)|personas|Δείχνει υπευθυνότητα.|Muestra responsabilidad.|
+υπονόμευση|noun|||socavamiento|sociedad|Υπονόμευση της δημοκρατίας.|Socavamiento de la democracia.|
+αντίφαση|noun|||contradicción|abstracto|Αυτό είναι αντίφαση.|Eso es una contradicción.|
+μονοπώλιο|noun|||monopolio|economia|Κρατικό μονοπώλιο.|Monopolio estatal.|
+φοροδιαφυγή|noun|||evasión fiscal|economia|Πάταξη της φοροδιαφυγής.|Lucha contra la evasión fiscal.|
+δημογραφικό|noun|||problema demográfico|sociedad|Το δημογραφικό της Ελλάδας.|El problema demográfico de Grecia.|
+κλιματισμός|noun|||climatización|casa|Κεντρικός κλιματισμός.|Climatización central.|
+υπερθέρμανση|noun|||calentamiento; sobrecalentamiento|naturaleza|Η υπερθέρμανση του πλανήτη.|El calentamiento global.|
+ηφαίστειο|noun|||volcán|naturaleza|Το ηφαίστειο της Σαντορίνης.|El volcán de Santorini.|
+απόβλητο|noun|||residuo|naturaleza|Βιομηχανικά απόβλητα.|Residuos industriales.|
+παραπληροφόρηση|noun|||desinformación|medios|Η παραπληροφόρηση στα μέσα.|La desinformación en los medios.|
+ανταποκριτής|noun|||corresponsal|medios|Ο ανταποκριτής μας στις Βρυξέλλες.|Nuestro corresponsal en Bruselas.|
+αρθρογράφος|noun|||columnista|medios|Γνωστός αρθρογράφος.|Columnista conocido.|
+σκηνοθεσία|noun|||dirección (cine, teatro)|cultura|Σκηνοθεσία του Αγγελόπουλου.|Dirección de Angelópoulos.|
+πινακοθήκη|noun|||pinacoteca|cultura|Η Εθνική Πινακοθήκη.|La Pinacoteca Nacional.|
+γλυπτική|noun|||escultura (arte)|cultura|Η αρχαία ελληνική γλυπτική.|La escultura griega antigua.|
+διδάκτορας|noun|||doctor (título)|educacion|Διδάκτορας φιλοσοφίας.|Doctor en filosofía.|
+εξάμηνο|noun|||semestre|educacion|Στο πρώτο εξάμηνο.|En el primer semestre.|

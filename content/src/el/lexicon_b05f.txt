@@ -1,0 +1,32 @@
+# Bloque 5 (f): adjetivos y sustantivos C1 (registro culto)
+ανεκτίμητος|adj|||inestimable|abstracto|Ανεκτίμητη βοήθεια.|Ayuda inestimable.|
+ανεπαρκής|adj|||insuficiente|abstracto|Ανεπαρκής χρηματοδότηση.|Financiación insuficiente.|
+αντιφατικός|adj|||contradictorio|abstracto|Αντιφατικές δηλώσεις.|Declaraciones contradictorias.|
+αποδοτικός|adj|||rentable; eficiente|economia|Μια αποδοτική επένδυση.|Una inversión rentable.|
+αυταρχικός|adj|||autoritario|sociedad|Ένα αυταρχικό καθεστώς.|Un régimen autoritario.|
+αυτοδύναμος|adj|||autosuficiente; con mayoría absoluta|sociedad|Αυτοδύναμη κυβέρνηση.|Gobierno con mayoría absoluta.|
+διφορούμενος|adj|||ambiguo|comunicacion|Μια διφορούμενη απάντηση.|Una respuesta ambigua.|
+εγωιστικός|adj|||egoísta|personas|Μια εγωιστική στάση.|Una actitud egoísta.|
+εκτεταμένος|adj|||extenso; amplio|abstracto|Εκτεταμένες ζημιές.|Daños extensos.|
+ελκυστικός|adj|||atractivo|personas|Μια ελκυστική πρόταση.|Una propuesta atractiva.|
+ενδεικτικός|adj|||indicativo|abstracto|Ενδεικτική τιμή.|Precio orientativo.|
+επιεικής|adj|||indulgente|personas|Ο δικαστής ήταν επιεικής.|El juez fue indulgente.|
+ευνοϊκός|adj|||favorable|abstracto|Ευνοϊκές συνθήκες.|Condiciones favorables.|
+θεμιτός|adj|||legítimo; lícito|sociedad|Θεμιτός ανταγωνισμός.|Competencia leal.|
+ιεραρχικός|adj|||jerárquico|sociedad|Ιεραρχική δομή.|Estructura jerárquica.|
+μεγαλεπήβολος|adj|||grandioso; ambicioso|abstracto|Μεγαλεπήβολα σχέδια.|Planes ambiciosos.|
+μονομερής|adj|||unilateral|sociedad|Μονομερής απόφαση.|Decisión unilateral.|
+προβληματικός|adj|||problemático|abstracto|Μια προβληματική κατάσταση.|Una situación problemática.|
+ριζικός|adj|||radical; de raíz|abstracto|Ριζικές αλλαγές.|Cambios radicales.|
+συντηρητικός|adj|||conservador|sociedad|Συντηρητικό κόμμα.|Partido conservador.|
+χρονοβόρος|adj|||que lleva mucho tiempo|tiempo|Μια χρονοβόρα διαδικασία.|Un procedimiento lento.|
+αναπόφευκτος|adj|||inevitable|abstracto|Ήταν αναπόφευκτο.|Era inevitable.|
+προσβλητικός|adj|||ofensivo|comunicacion|Προσβλητικά σχόλια.|Comentarios ofensivos.|
+αδιανόητα|adv|indecl||inconcebiblemente|adverbios|Αδιανόητα ακριβό.|Increíblemente caro.|
+ανεπιφύλακτα|adv|indecl||sin reservas|adverbios|Το συστήνω ανεπιφύλακτα.|Lo recomiendo sin reservas.|
+αξιοσημείωτα|adv|indecl||notablemente|adverbios|Αξιοσημείωτα βελτιωμένο.|Notablemente mejorado.|
+αναλυτικά|adv|indecl||detalladamente|adverbios|Εξήγησε αναλυτικά.|Explicó detalladamente.|
+συνοπτικά|adv|indecl||resumidamente|adverbios|Συνοπτικά, το σχέδιο απέτυχε.|En resumen, el plan fracasó.|
+εσκεμμένα|adv|indecl||deliberadamente|adverbios|Το έκανε εσκεμμένα.|Lo hizo deliberadamente.|
+ακούσια|adv|indecl||involuntariamente|adverbios|Τον πρόσβαλε ακούσια.|Lo ofendió sin querer.|
+αισθητά|adv|indecl||sensiblemente|adverbios|Μειώθηκε αισθητά.|Disminuyó sensiblemente.|

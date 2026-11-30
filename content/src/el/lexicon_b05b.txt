@@ -1,0 +1,189 @@
+# Bloque 5 (b): adjetivos y adverbios C1
+αυτοκινούμενος|adj|||autopropulsado|transporte|Ένα αυτοκινούμενο όχημα.|Un vehículo autopropulsado.|
+αγωνιστικός|adj|||combativo; de competición|deporte|Αγωνιστικό αυτοκίνητο.|Coche de carreras.|
+υλικός|adj|||material|abstracto|Υλικές ζημιές.|Daños materiales.|
+κινητός|adj|||móvil|tecnologia|Κινητή τηλεφωνία.|Telefonía móvil.|
+διπλός|adj|||doble|cantidad|Ένα διπλό δωμάτιο.|Una habitación doble.|
+καινούριος|adj|||nuevo|adjetivos_comunes|Ένα καινούριο αυτοκίνητο.|Un coche nuevo.|
+συνολικός|adj|||total; global|cantidad|Το συνολικό κόστος.|El coste total.|
+ατομικός|adj|||individual; atómico|abstracto|Ατομική ευθύνη.|Responsabilidad individual.|
+αντίθετος|adj|||contrario; opuesto|abstracto|Είμαι αντίθετος με την απόφαση.|Estoy en contra de la decisión.|
+κορυφαίος|adj|||destacado; de primera|abstracto|Κορυφαίος επιστήμονας.|Científico destacado.|
+περιφερειακός|adj|||regional; periférico|lugares|Περιφερειακές εκλογές.|Elecciones regionales.|
+ανοικτός|adj|||abierto|abstracto|Ανοικτή επιστολή.|Carta abierta.|
+σχετικός|adj|||relativo; relacionado|abstracto|Σχετικές πληροφορίες.|Información relacionada.|
+διάφορος|adj|||diverso; vario|abstracto|Διάφορα θέματα.|Diversos temas.|
+σεξουαλικός|adj|||sexual|salud|Σεξουαλική αγωγή.|Educación sexual.|
+αγαπητός|adj|||querido; estimado|comunicacion|Αγαπητέ φίλε.|Querido amigo.|
+ταυτόχρονος|adj|||simultáneo|tiempo|Ταυτόχρονη μετάφραση.|Traducción simultánea.|
+ετήσιος|adj|||anual|tiempo|Ετήσια συνδρομή.|Suscripción anual.|
+ικανός|adj|||capaz|personas|Είναι ικανός για όλα.|Es capaz de todo.|
+ερωτικός|adj|||amoroso; erótico|emociones|Ερωτικό τραγούδι.|Canción de amor.|
+σπουδαίος|adj|||importante; notable|abstracto|Ένας σπουδαίος ποιητής.|Un gran poeta.|
+ανάλογος|adj|||análogo; proporcional|abstracto|Ανάλογη αμοιβή.|Remuneración proporcional.|
+φυσιολογικός|adj|||normal; fisiológico|salud|Είναι φυσιολογικό να φοβάσαι.|Es normal tener miedo.|
+μαζικός|adj|||masivo|sociedad|Μέσα μαζικής ενημέρωσης.|Medios de comunicación de masas.|
+έκτακτος|adj|||extraordinario; urgente|abstracto|Έκτακτη ανάγκη.|Emergencia.|
+μυστικός|adj|||secreto|abstracto|Μυστική αποστολή.|Misión secreta.|
+πυρηνικός|adj|||nuclear|ciencia|Πυρηνική ενέργεια.|Energía nuclear.|
+πανελλήνιος|adj|||panhelénico; nacional (Grecia)|sociedad|Πανελλήνιες εξετάσεις.|Exámenes nacionales de acceso.|
+λευκός|adj|||blanco|colores|Ο Λευκός Οίκος.|La Casa Blanca.|
+λειτουργικός|adj|||funcional; operativo|tecnologia|Λειτουργικό σύστημα.|Sistema operativo.|
+τραγικός|adj|||trágico|emociones|Ένα τραγικό λάθος.|Un error trágico.|
+μαγικός|adj|||mágico|cultura|Μια μαγική βραδιά.|Una noche mágica.|
+πνευματικός|adj|||espiritual; intelectual|cultura|Πνευματικά δικαιώματα.|Derechos de autor.|
+βιομηχανικός|adj|||industrial|economia|Βιομηχανική περιοχή.|Polígono industrial.|
+βρετανικός|adj|||británico|lugares|Η βρετανική κυβέρνηση.|El gobierno británico.|
+ειδικότερος|adj|||más específico|abstracto|Σε ειδικότερα θέματα.|En temas más específicos.|
+ασφαλιστικός|adj|||de seguros; de pensiones|economia|Το ασφαλιστικό σύστημα.|El sistema de pensiones.|
+καλοκαιρινός|adj|||veraniego|tiempo|Καλοκαιρινές διακοπές.|Vacaciones de verano.|
+δικαστικός|adj|||judicial|sociedad|Δικαστική απόφαση.|Resolución judicial.|
+εναλλακτικός|adj|||alternativo|abstracto|Εναλλακτικές πηγές ενέργειας.|Fuentes de energía alternativas.|
+παράξενος|adj|||extraño; raro|abstracto|Ένας παράξενος θόρυβος.|Un ruido extraño.|
+κυβερνητικός|adj|||gubernamental|sociedad|Κυβερνητική απόφαση.|Decisión gubernamental.|
+παρόμοιος|adj|||parecido|abstracto|Μια παρόμοια περίπτωση.|Un caso parecido.|
+ανώτερος|adj|||superior|abstracto|Ανώτερη εκπαίδευση.|Educación superior.|
+στατιστικός|adj|||estadístico|ciencia|Στατιστικά στοιχεία.|Datos estadísticos.|
+σωματικός|adj|||corporal; físico|cuerpo|Σωματική άσκηση.|Ejercicio físico.|
+κρυφός|adj|||oculto; secreto|abstracto|Ένα κρυφό μήνυμα.|Un mensaje oculto.|
+χρονικός|adj|||temporal|tiempo|Χρονικό διάστημα.|Período de tiempo.|
+πολεμικός|adj|||bélico; de guerra|sociedad|Πολεμικό πλοίο.|Buque de guerra.|
+ξαφνικός|adj|||repentino|tiempo|Ένας ξαφνικός θάνατος.|Una muerte repentina.|
+συνεχόμενος|adj|||continuo; consecutivo|tiempo|Τρεις συνεχόμενες νίκες.|Tres victorias consecutivas.|
+ολοκληρωμένος|adj|||completo; integral|abstracto|Μια ολοκληρωμένη λύση.|Una solución integral.|
+ξεκάθαρος|adj|||claro; inequívoco|abstracto|Μια ξεκάθαρη απάντηση.|Una respuesta clara.|
+πολλαπλός|adj|||múltiple|cantidad|Πολλαπλή επιλογή.|Opción múltiple.|
+ξύλινος|adj|||de madera|casa|Ένα ξύλινο τραπέζι.|Una mesa de madera.|
+χριστιανικός|adj|||cristiano|cultura|Χριστιανική τέχνη.|Arte cristiano.|
+ανώτατος|adj|||supremo; máximo|sociedad|Ανώτατο όριο ταχύτητας.|Límite máximo de velocidad.|
+δραματικός|adj|||dramático|emociones|Δραματική αύξηση.|Aumento dramático.|
+νεότερος|adj|||más joven; más reciente|tiempo|Νεότερα στοιχεία.|Datos más recientes.|
+μεταλλικός|adj|||metálico|naturaleza|Μεταλλικό νερό.|Agua mineral.|
+εργατικός|adj|||obrero; trabajador|trabajo|Εργατικό δίκαιο.|Derecho laboral.|
+ομοσπονδιακός|adj|||federal|sociedad|Ομοσπονδιακή κυβέρνηση.|Gobierno federal.|
+προοδευτικός|adj|||progresista; progresivo|sociedad|Προοδευτική φορολογία.|Tributación progresiva.|
+ενιαίος|adj|||único; unificado|abstracto|Ενιαία αγορά.|Mercado único.|
+κινηματογραφικός|adj|||cinematográfico|cultura|Κινηματογραφικό φεστιβάλ.|Festival de cine.|
+κρυμμένος|adj|||escondido|abstracto|Ένας κρυμμένος θησαυρός.|Un tesoro escondido.|
+τεχνητός|adj|||artificial|tecnologia|Τεχνητή νοημοσύνη.|Inteligencia artificial.|
+κοινοβουλευτικός|adj|||parlamentario|sociedad|Κοινοβουλευτική δημοκρατία.|Democracia parlamentaria.|
+ανδρικός|adj|||masculino; de hombre|ropa|Ανδρικά ρούχα.|Ropa de hombre.|
+ψυχικός|adj|||psíquico; mental|salud|Ψυχική υγεία.|Salud mental.|
+ποδοσφαιρικός|adj|||futbolístico|deporte|Ποδοσφαιρικός αγώνας.|Partido de fútbol.|
+οπτικός|adj|||óptico; visual|ciencia|Οπτική επαφή.|Contacto visual.|
+επιχειρηματικός|adj|||empresarial|economia|Επιχειρηματικό σχέδιο.|Plan de negocio.|
+επιθετικός|adj|||agresivo; ofensivo|personas|Επιθετική συμπεριφορά.|Comportamiento agresivo.|
+αδύναμος|adj|||débil|salud|Αισθάνομαι αδύναμος.|Me siento débil.|
+αμερικάνικος|adj|||americano (coloq.)|lugares|Αμερικάνικος καφές.|Café americano.|
+σκέτος|adj|||solo; sin nada|comida|Καφές σκέτος.|Café solo sin azúcar.|
+τρέχων|adj|IRR||actual; en curso|tiempo|Ο τρέχων λογαριασμός.|La cuenta corriente.|
+πρωτότυπος|adj|||original|cultura|Μια πρωτότυπη ιδέα.|Una idea original.|
+εγκληματικός|adj|||criminal|sociedad|Εγκληματική οργάνωση.|Organización criminal.|
+όρθιος|adj|||de pie|cuerpo|Έμεινε όρθιος.|Se quedó de pie.|
+τυχαίος|adj|||casual; aleatorio|abstracto|Δεν είναι τυχαίο.|No es casualidad.|
+ένοπλος|adj|||armado|sociedad|Ένοπλες δυνάμεις.|Fuerzas armadas.|
+νυχτερινός|adj|||nocturno|tiempo|Νυχτερινή ζωή.|Vida nocturna.|
+κυρίαρχος|adj|||dominante; soberano|sociedad|Κυρίαρχο κράτος.|Estado soberano.|
+αυτόνομος|adj|||autónomo|sociedad|Αυτόνομη περιοχή.|Región autónoma.|
+αυθεντικός|adj|||auténtico|abstracto|Αυθεντική ελληνική κουζίνα.|Auténtica cocina griega.|
+πιστωτικός|adj|||de crédito|economia|Πιστωτική κάρτα.|Tarjeta de crédito.|
+εκπληκτικός|adj|||asombroso|emociones|Μια εκπληκτική θέα.|Una vista asombrosa.|
+βρώμικος|adj|||sucio|casa|Βρώμικα ρούχα.|Ropa sucia.|
+μαγνητικός|adj|||magnético|ciencia|Μαγνητική τομογραφία.|Resonancia magnética.|
+πιστός|adj|||fiel|personas|Ένας πιστός φίλος.|Un amigo fiel.|
+μειωμένος|adj|||reducido|cantidad|Μειωμένη τιμή.|Precio reducido.|
+ανόητος|adj|||tonto; necio|personas|Μια ανόητη ερώτηση.|Una pregunta tonta.|
+κλινικός|adj|||clínico|salud|Κλινικές δοκιμές.|Ensayos clínicos.|
+γραμμένος|adj|||escrito|comunicacion|Γραμμένο στο χέρι.|Escrito a mano.|
+νομοθετικός|adj|||legislativo|sociedad|Νομοθετική εξουσία.|Poder legislativo.|
+παλαιός|adj|||antiguo; viejo (formal)|tiempo|Η Παλαιά Διαθήκη.|El Antiguo Testamento.|
+δεκτός|adj|||aceptado; admitido|abstracto|Η πρόταση έγινε δεκτή.|La propuesta fue aceptada.|
+άκρος|adj|||extremo|abstracto|Με άκρα προσοχή.|Con sumo cuidado.|
+καθολικός|adj|||católico; universal|cultura|Καθολική ψηφοφορία.|Sufragio universal.|
+αρχιτεκτονικός|adj|||arquitectónico|cultura|Αρχιτεκτονικός διαγωνισμός.|Concurso de arquitectura.|
+ανήλικος|adj|||menor de edad|personas|Ανήλικοι δεν επιτρέπονται.|No se admiten menores.|
+κομμουνιστικός|adj|||comunista|sociedad|Το Κομμουνιστικό Κόμμα.|El Partido Comunista.|
+παλαιότερος|adj|||más antiguo|tiempo|Σε παλαιότερες εποχές.|En épocas más antiguas.|
+διαδικτυακός|adj|||en línea; de internet|tecnologia|Διαδικτυακό μάθημα.|Clase en línea.|
+γερός|adj|||robusto; sano|salud|Είναι ακόμα γερός.|Todavía está fuerte.|
+βασιλικός|adj|||real (del rey)|sociedad|Η βασιλική οικογένεια.|La familia real.|
+άριστος|adj|||excelente|educacion|Άριστη γνώση αγγλικών.|Excelente conocimiento de inglés.|
+ανθρωπιστικός|adj|||humanitario; humanístico|sociedad|Ανθρωπιστική βοήθεια.|Ayuda humanitaria.|
+ανάποδος|adj|||al revés; difícil (persona)|abstracto|Φόρεσε την μπλούζα ανάποδα.|Se puso la camiseta del revés.|
+ασυνήθιστος|adj|||inusual|abstracto|Μια ασυνήθιστη ζέστη.|Un calor inusual.|
+αντίστροφος|adj|||inverso|abstracto|Αντίστροφη μέτρηση.|Cuenta atrás.|
+τροχαίος|adj|||de tráfico|transporte|Τροχαίο ατύχημα.|Accidente de tráfico.|
+ορατός|adj|||visible|abstracto|Ορατό με γυμνό μάτι.|Visible a simple vista.|
+ασημένιος|adj|||plateado; de plata|colores|Ασημένιο μετάλλιο.|Medalla de plata.|
+άξιος|adj|||digno; capaz|personas|Άξιος συνεργάτης.|Colaborador competente.|
+επαναστατικός|adj|||revolucionario|sociedad|Επαναστατικές ιδέες.|Ideas revolucionarias.|
+μητρικός|adj|||materno|familia|Μητρική γλώσσα.|Lengua materna.|
+αμυντικός|adj|||defensivo; de defensa|sociedad|Αμυντική πολιτική.|Política de defensa.|
+τρομοκρατικός|adj|||terrorista|sociedad|Τρομοκρατική επίθεση.|Atentado terrorista.|
+ολικός|adj|||total|cantidad|Ολική έκλειψη.|Eclipse total.|
+υποβρύχιος|adj|||submarino|naturaleza|Υποβρύχια φωτογραφία.|Fotografía submarina.|
+ένοχος|adj|||culpable|sociedad|Κρίθηκε ένοχος.|Fue declarado culpable.|
+ερευνητικός|adj|||de investigación|ciencia|Ερευνητικό πρόγραμμα.|Programa de investigación.|
+ακροδεξιός|adj|||de extrema derecha|sociedad|Ακροδεξιό κόμμα.|Partido de extrema derecha.|
+οικουμενικός|adj|||ecuménico; universal|cultura|Οικουμενική κυβέρνηση.|Gobierno de unidad nacional.|
+άσχετος|adj|||irrelevante; ignorante|abstracto|Είναι άσχετο με το θέμα.|No tiene nada que ver con el tema.|
+εκκλησιαστικός|adj|||eclesiástico|cultura|Εκκλησιαστική μουσική.|Música eclesiástica.|
+φωτογραφικός|adj|||fotográfico|cultura|Φωτογραφική μηχανή.|Cámara fotográfica.|
+ενδιάμεσος|adj|||intermedio|abstracto|Ενδιάμεσος σταθμός.|Estación intermedia.|
+δίδυμος|adj|||gemelo|familia|Δίδυμα αδέρφια.|Hermanos gemelos.|
+καταστροφικός|adj|||destructivo; desastroso|abstracto|Καταστροφικές πλημμύρες.|Inundaciones devastadoras.|
+εικονικός|adj|||virtual; ficticio|tecnologia|Εικονική πραγματικότητα.|Realidad virtual.|
+δασικός|adj|||forestal|naturaleza|Δασική πυρκαγιά.|Incendio forestal.|
+άνεργος|adj|||desempleado|trabajo|Είναι άνεργος εδώ και έναν χρόνο.|Lleva un año en paro.|
+φετινός|adj|||de este año|tiempo|Το φετινό καλοκαίρι.|El verano de este año.|
+ασφαλής|adj|||seguro|abstracto|Ένα ασφαλές μέρος.|Un lugar seguro.|
+μέτριος|adj|||mediano; mediocre|abstracto|Μέτριο μέγεθος.|Tamaño mediano.|
+σπασμένος|adj|||roto|casa|Σπασμένο τζάμι.|Cristal roto.|
+οργανικός|adj|||orgánico|ciencia|Οργανική χημεία.|Química orgánica.|
+λαμπρός|adj|||brillante|abstracto|Ένα λαμπρό μέλλον.|Un futuro brillante.|
+περιοδικός|adj|||periódico|ciencia|Ο περιοδικός πίνακας.|La tabla periódica.|
+ατρόμητος|adj|||intrépido|personas|Ένας ατρόμητος εξερευνητής.|Un explorador intrépido.|
+τηλεφωνικός|adj|||telefónico|comunicacion|Τηλεφωνικός θάλαμος.|Cabina telefónica.|
+αραβικός|adj|||árabe|lugares|Αραβικοί αριθμοί.|Números arábigos.|
+χριστουγεννιάτικος|adj|||navideño|cultura|Χριστουγεννιάτικο δέντρο.|Árbol de Navidad.|
+κινέζικος|adj|||chino|lugares|Κινέζικο φαγητό.|Comida china.|
+θερμός|adj|||caliente; cálido|tiempo|Θερμά συγχαρητήρια.|Calurosas felicitaciones.|
+αξιοθέατος|adj|||digno de verse|viajes|Τα αξιοθέατα της πόλης.|Los lugares de interés de la ciudad.|
+απευθείας|adv|indecl||directamente|adverbios|Μίλησε απευθείας με τον υπουργό.|Habló directamente con el ministro.|
+βεβαίως|adv|indecl||por supuesto|adverbios|Βεβαίως, ελάτε μέσα.|Por supuesto, pasen.|
+όντως|adv|indecl||realmente; efectivamente|adverbios|Όντως, είχες δίκιο.|Efectivamente, tenías razón.|
+πιθανόν|adv|indecl||probablemente|adverbios|Πιθανόν θα βρέξει.|Probablemente lloverá.|
+απολύτως|adv|indecl||absolutamente|adverbios|Συμφωνώ απολύτως.|Estoy totalmente de acuerdo.|
+πράγματι|adv|indecl||en efecto; realmente|adverbios|Ήταν πράγματι δύσκολο.|Fue realmente difícil.|
+παγκοσμίως|adv|indecl||mundialmente|adverbios|Γνωστός παγκοσμίως.|Conocido mundialmente.|
+συνεπώς|adv|indecl||por consiguiente|adverbios|Συνεπώς, η πρόταση απορρίπτεται.|Por consiguiente, se rechaza la propuesta.|
+ιδίως|adv|indecl||sobre todo; en particular|adverbios|Ιδίως τον χειμώνα.|Sobre todo en invierno.|
+παρακάτω|adv|indecl||más abajo; a continuación|lugares|Δείτε παρακάτω.|Véase más abajo.|
+περαιτέρω|adv|indecl||además; ulteriormente|adverbios|Χωρίς περαιτέρω καθυστέρηση.|Sin más demora.|
+πάντοτε|adv|indecl||siempre|tiempo|Πάντοτε στη διάθεσή σας.|Siempre a su disposición.|
+πέρυσι|adv|indecl||el año pasado|tiempo|Πέρυσι πήγαμε στην Κρήτη.|El año pasado fuimos a Creta.|
+διεθνώς|adv|indecl||internacionalmente|adverbios|Διεθνώς αναγνωρισμένος.|Reconocido internacionalmente.|
+ασφαλώς|adv|indecl||sin duda; por supuesto|adverbios|Ασφαλώς θα έρθω.|Por supuesto que vendré.|
+εξίσου|adv|indecl||igualmente|adverbios|Εξίσου σημαντικό.|Igualmente importante.|
+αντιθέτως|adv|indecl||al contrario|adverbios|Αντιθέτως, μου άρεσε πολύ.|Al contrario, me gustó mucho.|
+ιδιαιτέρως|adv|indecl||especialmente|adverbios|Ιδιαιτέρως σημαντικό.|Especialmente importante.|
+σαφώς|adv|indecl||claramente|adverbios|Σαφώς καλύτερο.|Claramente mejor.|
+ενόψει|adv|indecl||ante; con vistas a|adverbios|Ενόψει των εκλογών.|Ante las elecciones.|Rige genitivo.
+κυριολεκτικά|adv|indecl||literalmente|adverbios|Κυριολεκτικά πέθαινα από την πείνα.|Literalmente me moría de hambre.|
+άλλοτε|adv|indecl||en otro tiempo; a veces|tiempo|Άλλοτε ήταν πλούσιος.|En otro tiempo era rico.|
+δήθεν|adv|indecl||supuestamente|adverbios|Ήρθε δήθεν για να βοηθήσει.|Vino supuestamente a ayudar.|
+λιγάκι|adv|indecl||un poquito|cantidad|Περίμενε λιγάκι.|Espera un poquito.|
+ενώπιον|adv|indecl||ante; delante de|adverbios|Ενώπιον του δικαστηρίου.|Ante el tribunal.|Rige genitivo.
+εντούτοις|adv|indecl||no obstante|adverbios|Εντούτοις, δεν τα παράτησε.|No obstante, no se rindió.|
+ελαφρά|adv|indecl||ligeramente|adverbios|Τραυματίστηκε ελαφρά.|Resultó herido leve.|
+σταθερά|adv|indecl||de forma estable; firmemente|adverbios|Η τιμή ανεβαίνει σταθερά.|El precio sube de forma constante.|
+άνετα|adv|indecl||cómodamente; holgadamente|adverbios|Χωράμε άνετα.|Cabemos holgadamente.|
+έντονα|adv|indecl||intensamente|adverbios|Διαμαρτυρήθηκε έντονα.|Protestó enérgicamente.|
+αντίστοιχα|adv|indecl||respectivamente|adverbios|Πέντε και δέκα ευρώ αντίστοιχα.|Cinco y diez euros respectivamente.|
+ξεχωριστά|adv|indecl||por separado|adverbios|Πληρώνουμε ξεχωριστά.|Pagamos por separado.|
+στραβά|adv|indecl||torcido; mal|adverbios|Μου πήγαν όλα στραβά.|Me salió todo mal.|
+παράνομα|adv|indecl||ilegalmente|adverbios|Πάρκαρε παράνομα.|Aparcó ilegalmente.|
+πρόσφατα|adv|indecl||recientemente|tiempo|Πρόσφατα μετακόμισα.|Me he mudado hace poco.|
+σκληρά|adv|indecl||duramente|adverbios|Δουλεύει σκληρά.|Trabaja duro.|
+τυπικά|adv|indecl||formalmente|adverbios|Τυπικά είναι ακόμα παντρεμένοι.|Formalmente siguen casados.|
+δημόσια|adv|indecl||públicamente|adverbios|Ζήτησε δημόσια συγγνώμη.|Pidió perdón públicamente.|

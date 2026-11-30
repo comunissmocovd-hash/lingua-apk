@@ -1,0 +1,92 @@
+# Bloque 5 (c): verbos C1
+δημοσιεύω|verb||aor=δημοσίευσα;dep_stem=δημοσιεύσ|publicar|medios|Δημοσίευσε ένα άρθρο.|Publicó un artículo.|
+κατανοώ|verb|||comprender|abstracto|Κατανοώ τη θέση σου.|Comprendo tu postura.|
+υπολογίζω|verb|||calcular; contar con|abstracto|Υπολόγισε το κόστος.|Calculó el coste.|
+σχηματίζω|verb|||formar|abstracto|Σχημάτισαν κυβέρνηση.|Formaron gobierno.|
+λατρεύω|verb|||adorar|emociones|Λατρεύω τη θάλασσα.|Adoro el mar.|
+αποκαλώ|verb|||llamar; calificar de|comunicacion|Τον αποκάλεσε ψεύτη.|Lo llamó mentiroso.|
+γουστάρω|verb||aor=γούσταρα;dep_stem=γουστάρ|molar; gustar (coloq.)|emociones|Γουστάρω πολύ αυτό το τραγούδι.|Me mola mucho esta canción.|Coloquial.
+επιθυμώ|verb|||desear|emociones|Επιθυμώ να μιλήσω με τον διευθυντή.|Deseo hablar con el director.|
+συμπαθώ|verb|||tener simpatía por|emociones|Τον συμπαθώ πολύ.|Me cae muy bien.|
+μαντεύω|verb|||adivinar|abstracto|Μάντεψε ποιος ήρθε!|¡Adivina quién ha venido!|
+παλεύω|verb|||luchar; forcejear|abstracto|Παλεύει με την αρρώστια.|Lucha contra la enfermedad.|
+τείνω|verb|A|aor=έτεινα;dep_stem=τείν;noinfer=1|tender|abstracto|Οι τιμές τείνουν να ανεβαίνουν.|Los precios tienden a subir.|
+επικρατώ|verb|||prevalecer; imperar|abstracto|Επικρατεί ηρεμία.|Reina la calma.|
+ενεργώ|verb|||actuar|abstracto|Πρέπει να ενεργήσουμε γρήγορα.|Tenemos que actuar rápido.|
+κυριαρχώ|verb|||dominar|sociedad|Η ομάδα κυριάρχησε στο γήπεδο.|El equipo dominó en el campo.|
+δολοφονώ|verb|||asesinar|sociedad|Δολοφονήθηκε ο πρόεδρος.|Asesinaron al presidente.|
+υποχωρώ|verb|||ceder; retroceder|abstracto|Δεν θα υποχωρήσω.|No voy a ceder.|
+απέχω|verb|A|noaor=1;noinfer=1;impf=απείχα|distar; abstenerse|abstracto|Το χωριό απέχει δέκα χιλιόμετρα.|El pueblo está a diez kilómetros.|
+αποσπώ|verb|||arrancar; destinar|abstracto|Απέσπασε την προσοχή μου.|Me distrajo.|
+τερματίζω|verb|||terminar; llegar a la meta|deporte|Τερμάτισε πρώτος.|Llegó primero a la meta.|
+πηδάω|verb|B1|aor=πήδηξα;dep_stem=πηδήξ;noinfer=1|saltar|deporte|Πήδηξε από τον φράχτη.|Saltó la valla.|
+ανταποκρίνομαι|verb|DEP|aor_pass=ανταποκρίθηκα|responder; corresponder|abstracto|Ανταποκρίθηκε στην πρόσκληση.|Respondió a la invitación.|
+αντιλαμβάνομαι|verb|DEP|aor_pass=αντιλήφθηκα|percibir; darse cuenta|abstracto|Αντιλήφθηκα το λάθος μου.|Me di cuenta de mi error.|
+υπερασπίζομαι|verb|DEP|aor_pass=υπερασπίστηκα|defender|sociedad|Υπερασπίστηκε τα δικαιώματά του.|Defendió sus derechos.|
+ισχυρίζομαι|verb|DEP|aor_pass=ισχυρίστηκα|afirmar; sostener|comunicacion|Ισχυρίζεται ότι είναι αθώος.|Sostiene que es inocente.|
+σχετίζομαι|verb|DEP|aor_pass=σχετίστηκα|estar relacionado|abstracto|Αυτό σχετίζεται με την υγεία.|Esto está relacionado con la salud.|
+δραστηριοποιούμαι|verb|DEP-oume|aor_pass=δραστηριοποιήθηκα|operar; estar activo|economia|Η εταιρεία δραστηριοποιείται στον τουρισμό.|La empresa opera en el turismo.|
+προορίζομαι|verb|DEP|aor_pass=προορίστηκα|estar destinado|abstracto|Το κτίριο προορίζεται για σχολείο.|El edificio está destinado a escuela.|
+διευρύνω|verb|A|aor=διεύρυνα;dep_stem=διευρύν;aor_pass=διευρύνθηκα;noinfer=1|ampliar|abstracto|Διεύρυνε τις γνώσεις του.|Amplió sus conocimientos.|
+παραδίδω|verb|A|aor=παρέδωσα;dep_stem=παραδώσ;aor_pass=παραδόθηκα;noinfer=1|entregar|trabajo|Παρέδωσε την εργασία του.|Entregó su trabajo.|
+απονέμω|verb|A|aor=απένειμα;dep_stem=απονείμ;aor_pass=απονεμήθηκε;noinfer=1|conceder; otorgar|cultura|Του απένειμαν το βραβείο.|Le concedieron el premio.|
+αναθέτω|verb|A|aor=ανέθεσα;dep_stem=αναθέσ;aor_pass=ανατέθηκα;noinfer=1|encargar; asignar|trabajo|Μου ανέθεσαν ένα νέο έργο.|Me encargaron un nuevo proyecto.|
+συντονίζω|verb|||coordinar|trabajo|Συντονίζει την ομάδα.|Coordina el equipo.|
+επαληθεύω|verb||aor=επαλήθευσα;dep_stem=επαληθεύσ|verificar|ciencia|Επαλήθευσε τα στοιχεία.|Verificó los datos.|
+αμείβω|verb||aor=άμειψα;dep_stem=αμείψ|remunerar|trabajo|Αμείβεται καλά.|Está bien pagado.|
+ειδοποιώ|verb|||avisar|comunicacion|Ειδοποίησε την αστυνομία.|Avisó a la policía.|
+απελευθερώνω|verb|||liberar|sociedad|Απελευθέρωσαν τους ομήρους.|Liberaron a los rehenes.|
+εκφοβίζω|verb|||intimidar|sociedad|Προσπάθησε να τον εκφοβίσει.|Intentó intimidarlo.|
+δικάζω|verb|||juzgar|sociedad|Δικάζεται για απάτη.|Lo juzgan por fraude.|
+ταξινομώ|verb|||clasificar|abstracto|Ταξινόμησε τα βιβλία.|Clasificó los libros.|
+αφαιρώ|verb|||quitar; restar|abstracto|Αφαίρεσε το καπάκι.|Quitó la tapa.|
+πολλαπλασιάζω|verb||aor=πολλαπλασίασα;dep_stem=πολλαπλασιάσ|multiplicar|ciencia|Πολλαπλασίασε τα κέρδη του.|Multiplicó sus ganancias.|
+διαιρώ|verb|||dividir|ciencia|Διαίρεσε τον αριθμό με το δύο.|Dividió el número entre dos.|
+μεγεθύνω|verb|A|aor=μεγέθυνα;dep_stem=μεγεθύν;aor_pass=μεγεθύνθηκα;noinfer=1|ampliar (imagen)|tecnologia|Μεγέθυνε τη φωτογραφία.|Amplió la foto.|
+εφευρίσκω|verb|A|aor=εφηύρα;dep_stem=εφεύρ;noinfer=1|inventar|ciencia|Ποιος εφηύρε το τηλέφωνο;|¿Quién inventó el teléfono?|
+πειραματίζομαι|verb|DEP|aor_pass=πειραματίστηκα|experimentar|ciencia|Πειραματίζεται με νέα υλικά.|Experimenta con materiales nuevos.|
+μολύνομαι|verb|DEP|aor_pass=μολύνθηκα|infectarse; contaminarse|salud|Η πληγή μολύνθηκε.|La herida se infectó.|
+εμβολιάζω|verb||aor=εμβολίασα;dep_stem=εμβολιάσ|vacunar|salud|Εμβολίασαν τα παιδιά.|Vacunaron a los niños.|
+χειρουργώ|verb|||operar (cirugía)|salud|Τον χειρούργησαν χθες.|Lo operaron ayer.|
+λιποθυμώ|verb|||desmayarse|salud|Λιποθύμησε από τη ζέστη.|Se desmayó por el calor.|
+αιμορραγώ|verb|||sangrar|salud|Αιμορραγεί από τη μύτη.|Le sangra la nariz.|
+ζαλίζομαι|verb|DEP|aor_pass=ζαλίστηκα|marearse|salud|Ζαλίζομαι στο καράβι.|Me mareo en el barco.|
+ιδρώνω|verb|||sudar|cuerpo|Ίδρωσα πολύ στο γυμναστήριο.|Sudé mucho en el gimnasio.|
+χασμουριέμαι|verb|DEP-ieme|aor_pass=χασμουρήθηκα|bostezar|cuerpo|Χασμουριέται συνέχεια.|Bosteza todo el rato.|
+ροχαλίζω|verb|||roncar|cuerpo|Ο άντρας μου ροχαλίζει.|Mi marido ronca.|
+μουρμουρίζω|verb|||murmurar|comunicacion|Μουρμούρισε κάτι ακατάληπτο.|Murmuró algo incomprensible.|
+τραυλίζω|verb|||tartamudear|comunicacion|Τραυλίζει όταν αγχώνεται.|Tartamudea cuando se pone nervioso.|
+γελοιοποιώ|verb|||ridiculizar|comunicacion|Τον γελοιοποίησε μπροστά σε όλους.|Lo ridiculizó delante de todos.|
+απολογούμαι|verb|DEP-oume|aor_pass=απολογήθηκα|disculparse; declarar (en juicio)|comunicacion|Απολογήθηκε στον ανακριτή.|Declaró ante el juez instructor.|
+διαψεύδω|verb||aor=διέψευσα;dep_stem=διαψεύσ|desmentir|comunicacion|Η κυβέρνηση διέψευσε τη φήμη.|El gobierno desmintió el rumor.|
+επιβραβεύω|verb||aor=επιβράβευσα;dep_stem=επιβραβεύσ|recompensar|abstracto|Επιβράβευσαν την προσπάθειά του.|Recompensaron su esfuerzo.|
+απογοητεύομαι|verb|DEP|aor_pass=απογοητεύτηκα|decepcionarse|emociones|Απογοητεύτηκα από την ταινία.|La película me decepcionó.|
+εκνευρίζω|verb|||irritar; poner nervioso|emociones|Με εκνευρίζει η φασαρία.|El ruido me pone nervioso.|
+ενθουσιάζομαι|verb|DEP|aor_pass=ενθουσιάστηκα|entusiasmarse|emociones|Ενθουσιάστηκε με την ιδέα.|Se entusiasmó con la idea.|
+εντυπωσιάζω|verb||aor=εντυπωσίασα;dep_stem=εντυπωσιάσ|impresionar|emociones|Με εντυπωσίασε η ομιλία του.|Me impresionó su discurso.|
+περιφρονώ|verb|B2|aor=περιφρόνησα;dep_stem=περιφρονήσ;noinfer=1|despreciar|emociones|Περιφρονεί τους αδύναμους.|Desprecia a los débiles.|
+υπομένω|verb|A|aor=υπέμεινα;dep_stem=υπομείν;noinfer=1|soportar|emociones|Υπέμεινε τον πόνο.|Soportó el dolor.|
+συνταξιοδοτούμαι|verb|DEP-oume|aor_pass=συνταξιοδοτήθηκα|jubilarse|trabajo|Συνταξιοδοτήθηκε πέρυσι.|Se jubiló el año pasado.|
+απεργώ|verb|||hacer huelga|trabajo|Οι εργαζόμενοι απεργούν.|Los trabajadores están en huelga.|
+διαδηλώνω|verb|||manifestarse|sociedad|Χιλιάδες διαδήλωσαν στο κέντρο.|Miles se manifestaron en el centro.|
+νομοθετώ|verb|||legislar|sociedad|Η Βουλή νομοθετεί.|El Parlamento legisla.|
+τεκμηριώνω|verb||aor=τεκμηρίωσα;dep_stem=τεκμηριώσ|documentar; fundamentar|educacion|Τεκμηρίωσε την άποψή του.|Fundamentó su opinión.|
+συμπεραίνω|verb|A|aor=συμπέρανα;dep_stem=συμπεράν;noinfer=1|deducir; concluir|abstracto|Τι συμπεραίνεις;|¿Qué deduces?|
+απορρέω|verb|A|noaor=1;noinfer=1;impf=απέρρεα|derivarse|abstracto|Οι υποχρεώσεις που απορρέουν από τη σύμβαση.|Las obligaciones que se derivan del contrato.|
+καταστέλλω|verb|A|aor=κατέστειλα;dep_stem=καταστείλ;noinfer=1|reprimir|sociedad|Η αστυνομία κατέστειλε τη διαδήλωση.|La policía reprimió la manifestación.|
+εξεγείρομαι|verb|DEP|aor_pass=εξεγέρθηκα|sublevarse|sociedad|Ο λαός εξεγέρθηκε.|El pueblo se sublevó.|
+εισβάλλω|verb|A|aor=εισέβαλα;dep_stem=εισβάλ;noinfer=1|invadir|sociedad|Ο στρατός εισέβαλε στη χώρα.|El ejército invadió el país.|
+προπονούμαι|verb|DEP-oume|aor_pass=προπονήθηκα|entrenar(se)|deporte|Προπονείται κάθε μέρα.|Entrena cada día.|
+ισοφαρίζω|verb|||empatar (igualar el marcador)|deporte|Ισοφάρισαν στο τελευταίο λεπτό.|Empataron en el último minuto.|
+αποβάλλω|verb|A|aor=απέβαλα;dep_stem=αποβάλ;aor_pass=αποβλήθηκα;noinfer=1|expulsar|deporte|Ο διαιτητής απέβαλε τον παίκτη.|El árbitro expulsó al jugador.|
+αποταμιεύω|verb||aor=αποταμίευσα;dep_stem=αποταμιεύσ|ahorrar|economia|Αποταμιεύει για το μέλλον.|Ahorra para el futuro.|
+εξοφλώ|verb|||saldar; liquidar|economia|Εξόφλησε το δάνειο.|Saldó el préstamo.|
+πτωχεύω|verb||aor=πτώχευσα;dep_stem=πτωχεύσ|quebrar|economia|Η εταιρεία πτώχευσε.|La empresa quebró.|
+ιδιωτικοποιώ|verb|||privatizar|economia|Ιδιωτικοποίησαν το λιμάνι.|Privatizaron el puerto.|
+εισάγω|verb|A|aor=εισήγαγα;dep_stem=εισαγάγ;noinfer=1|importar; introducir|economia|Εισάγουμε πετρέλαιο.|Importamos petróleo.|
+αναδασώνω|verb|||reforestar|naturaleza|Αναδάσωσαν την καμένη έκταση.|Reforestaron la zona quemada.|
+ξεραίνομαι|verb|DEP|aor_pass=ξεράθηκα|secarse|naturaleza|Τα φυτά ξεράθηκαν.|Las plantas se secaron.|
+ανθίζω|verb|||florecer|naturaleza|Οι αμυγδαλιές ανθίζουν τον Φεβρουάριο.|Los almendros florecen en febrero.|
+σκουριάζω|verb|||oxidarse|naturaleza|Το σίδερο σκούριασε.|El hierro se oxidó.|
+βραχυκυκλώνω|verb|||provocar un cortocircuito|tecnologia|Βραχυκύκλωσε το ψυγείο.|La nevera hizo cortocircuito.|
+εγκαθιστώ|verb||aor=εγκατέστησα;dep_stem=εγκαταστήσ|instalar|tecnologia|Εγκατέστησα το πρόγραμμα.|Instalé el programa.|
