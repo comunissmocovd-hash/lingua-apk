@@ -21,6 +21,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.navigation.NavGraph.Companion.findStartDestination
 import androidx.navigation.NavHostController
@@ -83,6 +84,7 @@ fun LinguaApp(vm: AppViewModel, settings: Settings) {
                         onClick = { nav.tab(t.route) },
                         icon = { Icon(t.icon, contentDescription = null) },
                         label = { Text(t.label) },
+                        modifier = Modifier.testTag("tab_${t.route}"),
                     )
                 }
             }

@@ -1,0 +1,117 @@
+package com.lingua.app
+
+import android.graphics.Bitmap
+import androidx.compose.ui.graphics.asAndroidBitmap
+import androidx.compose.ui.test.ExperimentalTestApi
+import androidx.compose.ui.test.captureToImage
+import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.junit4.createAndroidComposeRule
+import androidx.compose.ui.test.onAllNodesWithText
+import androidx.compose.ui.test.onFirst
+import androidx.compose.ui.test.onNodeWithTag
+import androidx.compose.ui.test.onRoot
+import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performScrollToNode
+import androidx.compose.ui.test.performTextInput
+import androidx.compose.ui.test.hasSetTextAction
+import androidx.compose.ui.test.hasScrollAction
+import androidx.test.ext.junit.runners.AndroidJUnit4
+import androidx.test.platform.app.InstrumentationRegistry
+import com.lingua.app.data.ContentRepository
+import com.lingua.app.data.Lang
+import com.lingua.app.data.LexiconFilter
+import org.junit.Assert.assertEquals
+import org.junit.Assert.assertTrue
+import org.junit.Rule
+import org.junit.Test
+import org.junit.runner.RunWith
+import java.io.File
+
+@RunWith(AndroidJUnit4::class)
+class RepositoryTest {
+    private val repo = ContentRepository(InstrumentationRegistry.getInstrumentation().targetContext)
+
+    @Test fun countsPerLanguage() {
+        Lang.entries.forEach { assertEquals(150, repo.lexemes(it, LexiconFilter()).size) }
+    }
+
+    @Test fun searchByInflectedFormAndGloss() {
+        assertEquals("дочь", repo.search("дочери").first().lemma)
+        assertEquals("γράφω", repo.search("εγραψα").first().lemma)
+        assertEquals("œil", repo.search("yeux").first().lemma)
+        assertTrue(repo.search("hermana").map { it.lemma }.containsAll(listOf("αδερφή", "сестра", "sœur")))
+    }
+
+    @Test fun lexemeDetailAndGrammar() {
+        val id = repo.findByLemma(Lang.RU, "мать")!!
+        val lx = repo.lexeme(id)!!
+        assertTrue(lx.forms.any { it.form == "ма́терью" })
+        val topics = repo.topics(Lang.EL)
+        assertEquals(3, topics.size)
+        assertTrue(repo.topic(topics.first().id)!!.tables.isNotEmpty())
+    }
+}
+
+@OptIn(ExperimentalTestApi::class)
+@RunWith(AndroidJUnit4::class)
+class UiSmokeTest {
+    @get:Rule val rule = createAndroidComposeRule<MainActivity>()
+
+    private val shots: File by lazy {
+        File(InstrumentationRegistry.getInstrumentation().targetContext.getExternalFilesDir(null), "shots").apply { mkdirs() }
+    }
+
+    private fun shot(name: String) {
+        rule.waitForIdle()
+        val bmp = rule.onRoot().captureToImage().asAndroidBitmap()
+        File(shots, "$name.png").outputStream().use { bmp.compress(Bitmap.CompressFormat.PNG, 100, it) }
+    }
+
+    private fun waitText(t: String, ms: Long = 15_000) =
+        rule.waitUntil(ms) { rule.onAllNodesWithText(t, substring = true).fetchSemanticsNodes().isNotEmpty() }
+
+    @Test fun navigateMainScreens() {
+        waitText("Lingua ·")
+        shot("01_inicio")
+
+        rule.onNodeWithTag("tab_lexicon").performClick()
+        waitText("άνθρωπος")
+        shot("02_lexico_el")
+        rule.onAllNodesWithText("άνθρωπος").onFirst().performClick()
+        waitText("Declinación")
+        shot("03_ficha_anthropos")
+        rule.onNodeWithTag("tab_lexicon").performClick()
+
+        rule.onAllNodesWithText("Русский").onFirst().performClick()
+        waitText("челове́к")
+        rule.onAllNodesWithText("челове́к").onFirst().performClick()
+        waitText("Declinación")
+        shot("04_ficha_chelovek")
+
+        rule.onNodeWithTag("tab_grammar").performClick()
+        waitText("Gramática · Ruso")
+        rule.onAllNodesWithText("aspecto", substring = true).onFirst().performClick()
+        waitText("Errores frecuentes", 15_000)
+        shot("05_tema_aspecto")
+
+        rule.onNodeWithTag("tab_search").performClick()
+        rule.onAllNodes(hasSetTextAction()).onFirst().performTextInput("hermana")
+        waitText("sœur")
+        shot("06_buscar_hermana")
+
+        rule.onNodeWithTag("tab_settings").performClick()
+        waitText("Tamaño de letra")
+        rule.onAllNodesWithText("Oscuro").onFirst().performClick()
+        rule.waitForIdle()
+        shot("07_ajustes_oscuro")
+
+        rule.onNodeWithTag("tab_home").performClick()
+        rule.onAllNodesWithText("Français").onFirst().performClick()
+        waitText("Lingua · Francés")
+        rule.onNodeWithTag("tab_lexicon").performClick()
+        waitText("être")
+        rule.onAllNodesWithText("être").onFirst().performClick()
+        waitText("Presente")
+        shot("08_ficha_etre_oscuro")
+    }
+}
