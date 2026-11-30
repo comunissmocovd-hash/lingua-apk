@@ -50,3 +50,24 @@ RESOLUTIONS.update({
     **{k: {"_accept": "Locución adverbial; ninguna fuente la registra como unidad."} for k in
        ("quand même", "tout à fait", "tout de suite", "plus tard", "au moins", "nulle part", "quelque part")},
 })
+RESOLUTIONS.update({
+    "égoïsme": {"_ipa": "/egɔism/ ~ /egoizm/", "_ipa_why": "El sufijo -isme admite [ism] y [izm]; ambas fuentes recogen una variante."},
+    "optimisme": {"_ipa": "/ɔptimism/ ~ /ɔptimizm/", "_ipa_why": "El sufijo -isme admite [ism] y [izm]."},
+    "pessimisme": {"_ipa": "/pesimism/ ~ /pesimizm/", "_ipa_why": "El sufijo -isme admite [ism] y [izm]."},
+    "aller-retour": {"_accept": "Compuesto; solo Lexique da la pronunciación."},
+    "augmentation": {"_accept": "Solo Lexique da la pronunciación /ogmɑ̃tasjɔ̃/."},
+    "master": {"_accept": "Préstamo; Lexique da /mastœʁ/ (también se oye /mastɛʁ/)."},
+    **{k: {"_accept": "Plural de uso; Lexique lo lematiza en singular."} for k in ("écouteurs", "données", "frites", "pâtes", "urgences")},
+    "maternelle": {"_accept": "Sustantivo (école maternelle); Lexique lo registra como adjetivo."},
+})
+RESOLUTIONS.update({
+    "racisme": {"_ipa": "/ʁasism/ ~ /ʁasizm/", "_ipa_why": "El sufijo -isme admite [ism] y [izm]."},
+    "terrorisme": {"_ipa": "/tɛʁɔʁism/ ~ /tɛʁoʁizm/", "_ipa_why": "El sufijo -isme admite [ism] y [izm]."},
+    "sans-abri": {"_accept": "Compuesto invariable; IPA /sɑ̃zabʁi/ de ipa-dict."},
+})
+RESOLUTIONS.update({"jumelles": {"_accept": "Plural de uso (prismáticos); Lexique lo lematiza en singular."}})
+RESOLUTIONS.update({
+    "prévisions": {"_accept": "Plural de uso (prévisions météo); Lexique lo lematiza en singular."},
+    "noces": {"_accept": "Plural de uso; Lexique lo lematiza en singular."},
+    "belle-sœur": {"_accept": "Compuesto; IPA de ipa-dict."},
+})

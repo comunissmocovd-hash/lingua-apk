@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "lang": "el",
- "generated_at": "2026-11-30T18:18:09+00:00",
+ "generated_at": "2026-11-30T18:37:16+00:00",
  "sources": [
   {
    "id": "claude",
@@ -170620,7 +170620,7 @@
      "text": "Πάω στο σούπερ μάρκετ.",
      "es": "Voy al supermercado.",
      "translit": "páo sto soúper márket.",
-     "highlight": "σούπερ",
+     "highlight": "μάρκετ",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -728194,6 +728194,397 @@
     "es": "Tu amigo es un tío con estilo."
    },
    "translit": "mágkas",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:53",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Κάνω τα στραβά μάτια",
+   "literal_es": "Hago los ojos torcidos",
+   "meaning_es": "Hacer la vista gorda",
+   "register": "neutral",
+   "example": {
+    "text": "Ο διευθυντής έκανε τα στραβά μάτια.",
+    "es": "El director hizo la vista gorda."
+   },
+   "translit": "káno ta stravá mátia",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:54",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Έχω τον νου μου",
+   "literal_es": "Tengo mi mente",
+   "meaning_es": "Estar atento; vigilar",
+   "register": "neutral",
+   "example": {
+    "text": "Έχε τον νου σου στο παιδί.",
+    "es": "Vigila al niño."
+   },
+   "translit": "écho ton nou mou",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:55",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Μου την έδωσε",
+   "literal_es": "Me la dio",
+   "meaning_es": "Me sacó de quicio",
+   "register": "coloquial",
+   "example": {
+    "text": "Μου την έδωσε με την καθυστέρηση.",
+    "es": "Me sacó de quicio con el retraso."
+   },
+   "translit": "mou tin édose",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:56",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Τα έχω χαμένα",
+   "literal_es": "Las tengo perdidas",
+   "meaning_es": "Estar desconcertado",
+   "register": "coloquial",
+   "example": {
+    "text": "Τα έχω χαμένα με όλα αυτά.",
+    "es": "Estoy desconcertado con todo esto."
+   },
+   "translit": "ta écho chaména",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:57",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Βγάζω το ψωμί μου",
+   "literal_es": "Saco mi pan",
+   "meaning_es": "Ganarse el pan",
+   "register": "neutral",
+   "example": {
+    "text": "Βγάζει το ψωμί του με δυσκολία.",
+    "es": "Se gana el pan con dificultad."
+   },
+   "translit": "vgázo to psomí mou",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:58",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Ρίχνω μια ματιά",
+   "literal_es": "Echo una mirada",
+   "meaning_es": "Echar un vistazo",
+   "register": "neutral",
+   "example": {
+    "text": "Ρίξε μια ματιά στο κείμενο.",
+    "es": "Echa un vistazo al texto."
+   },
+   "translit": "ríchno mia matiá",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:59",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Πιάνω κουβέντα",
+   "literal_es": "Cojo conversación",
+   "meaning_es": "Entablar conversación",
+   "register": "neutral",
+   "example": {
+    "text": "Πιάσαμε κουβέντα στο τρένο.",
+    "es": "Entablamos conversación en el tren."
+   },
+   "translit": "piáno kouvénta",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:60",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Το ρίχνω έξω",
+   "literal_es": "Lo echo fuera",
+   "meaning_es": "Irse de juerga",
+   "register": "coloquial",
+   "example": {
+    "text": "Το Σάββατο το ρίξαμε έξω.",
+    "es": "El sábado nos fuimos de juerga."
+   },
+   "translit": "to ríchno éxo",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:proverb:61",
+   "lang": "el",
+   "kind": "proverb",
+   "text": "Κάθε εμπόδιο για καλό.",
+   "literal_es": "Todo obstáculo es para bien.",
+   "meaning_es": "No hay mal que por bien no venga",
+   "register": "neutral",
+   "example": {
+    "text": "Έχασα το τρένο, αλλά κάθε εμπόδιο για καλό.",
+    "es": "Perdí el tren, pero no hay mal que por bien no venga."
+   },
+   "translit": "káthe empódio gia kaló.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:proverb:62",
+   "lang": "el",
+   "kind": "proverb",
+   "text": "Όποιος δεν θέλει να ζυμώσει, δέκα μέρες κοσκινίζει.",
+   "literal_es": "Quien no quiere amasar, diez días cierne.",
+   "meaning_es": "Quien no quiere hacer algo, siempre encuentra excusas",
+   "register": "neutral",
+   "example": {
+    "text": "Πάντα βρίσκει δικαιολογίες· όποιος δεν θέλει να ζυμώσει, δέκα μέρες κοσκινίζει.",
+    "es": "Siempre encuentra excusas: quien no quiere, siempre halla pretextos."
+   },
+   "translit": "ópoios den thélei na zymósei, déka méres koskinízei.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:proverb:63",
+   "lang": "el",
+   "kind": "proverb",
+   "text": "Η ισχύς εν τη ενώσει.",
+   "literal_es": "La fuerza está en la unión.",
+   "meaning_es": "La unión hace la fuerza",
+   "register": "formal",
+   "example": {
+    "text": "Ας δουλέψουμε μαζί· η ισχύς εν τη ενώσει.",
+    "es": "Trabajemos juntos: la unión hace la fuerza."
+   },
+   "translit": "i ischýs en ti enósei.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:collocation:64",
+   "lang": "el",
+   "kind": "collocation",
+   "text": "παίρνω μέρος",
+   "literal_es": "tomo parte",
+   "meaning_es": "participar",
+   "register": "neutral",
+   "example": {
+    "text": "Πήρα μέρος στον διαγωνισμό.",
+    "es": "Participé en el concurso."
+   },
+   "translit": "paírno méros",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:collocation:65",
+   "lang": "el",
+   "kind": "collocation",
+   "text": "δίνω σημασία",
+   "literal_es": "doy importancia",
+   "meaning_es": "prestar atención; dar importancia",
+   "register": "neutral",
+   "example": {
+    "text": "Μη δίνεις σημασία.",
+    "es": "No le hagas caso."
+   },
+   "translit": "díno simasía",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:collocation:66",
+   "lang": "el",
+   "kind": "collocation",
+   "text": "κάνω αίτηση",
+   "literal_es": "hago solicitud",
+   "meaning_es": "presentar una solicitud",
+   "register": "neutral",
+   "example": {
+    "text": "Έκανα αίτηση για υποτροφία.",
+    "es": "Solicité una beca."
+   },
+   "translit": "káno aítisi",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:collocation:67",
+   "lang": "el",
+   "kind": "collocation",
+   "text": "βάζω τα γέλια",
+   "literal_es": "pongo las risas",
+   "meaning_es": "echarse a reír",
+   "register": "coloquial",
+   "example": {
+    "text": "Έβαλε τα γέλια.",
+    "es": "Se echó a reír."
+   },
+   "translit": "vázo ta gélia",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:slang:68",
+   "lang": "el",
+   "kind": "slang",
+   "text": "άραξε",
+   "literal_es": "—",
+   "meaning_es": "tranquilo; relájate",
+   "register": "juvenil",
+   "example": {
+    "text": "Άραξε, δεν τρέχει τίποτα.",
+    "es": "Tranqui, no pasa nada."
+   },
+   "translit": "áraxe",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:slang:69",
+   "lang": "el",
+   "kind": "slang",
+   "text": "ψιλά",
+   "literal_es": "—",
+   "meaning_es": "calderilla (dinero suelto)",
+   "register": "coloquial",
+   "example": {
+    "text": "Έχεις ψιλά;",
+    "es": "¿Tienes suelto?"
+   },
+   "translit": "psilá",
    "provenance": {
     "status": "ai_draft",
     "sources": [

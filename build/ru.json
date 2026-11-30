@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "lang": "ru",
- "generated_at": "2026-11-30T18:28:15+00:00",
+ "generated_at": "2026-11-30T18:37:56+00:00",
  "sources": [
   {
    "id": "claude",
@@ -373827,7 +373827,7 @@
    "examples": [
     {
      "text": "Я знакомлю́ тебя́ с сестро́й.",
-     "es": "Te presento a Anna.",
+     "es": "Te presento a mi hermana.",
      "highlight": "знакомлю",
      "translit": "â znakomlû́ tebấ s sestrój.",
      "provenance": {
@@ -376434,7 +376434,7 @@
    "examples": [
     {
      "text": "Роди́тели ре́дко нака́зывают сы́на.",
-     "es": "Los padres castigaron al hijo.",
+     "es": "Los padres rara vez castigan a su hijo.",
      "highlight": "наказывают",
      "translit": "rodíteli rédko nakázyvaût sýna.",
      "provenance": {
@@ -378296,7 +378296,7 @@
    "examples": [
     {
      "text": "Мы обме́ниваемся о́пытом.",
-     "es": "Intercambiamos teléfonos.",
+     "es": "Intercambiamos experiencias.",
      "highlight": "обмениваемся",
      "translit": "my obménivaemsâ ópytom.",
      "provenance": {
@@ -473546,7 +473546,7 @@
    "examples": [
     {
      "text": "Ты промо́кнешь без зонта́.",
-     "es": "Me empapé con la lluvia.",
+     "es": "Te vas a mojar sin paraguas.",
      "highlight": "промокнешь",
      "translit": "ty promóknešʹ bez zontá.",
      "provenance": {
@@ -521805,6 +521805,351 @@
     "es": "Esto es muy chulo."
    },
    "translit": "prikólʹno",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:49",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Закрыва́ть глаза́ на что-то",
+   "literal_es": "Cerrar los ojos ante algo",
+   "meaning_es": "Hacer la vista gorda",
+   "register": "neutral",
+   "example": {
+    "text": "Нельзя́ закрыва́ть глаза́ на пробле́му.",
+    "es": "No se puede hacer la vista gorda ante el problema."
+   },
+   "translit": "zakryvátʹ glazá na čto-to",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:50",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Держа́ть себя́ в рука́х",
+   "literal_es": "Tenerse en las manos",
+   "meaning_es": "Controlarse",
+   "register": "neutral",
+   "example": {
+    "text": "Держи́ себя́ в рука́х!",
+    "es": "¡Contrólate!"
+   },
+   "translit": "deržátʹ sebấ v rukáh",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:51",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Вы́йти из себя́",
+   "literal_es": "Salir de sí",
+   "meaning_es": "Perder los estribos",
+   "register": "neutral",
+   "example": {
+    "text": "Он вы́шел из себя́.",
+    "es": "Perdió los estribos."
+   },
+   "translit": "výjti iz sebấ",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:52",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Быть не в свое́й таре́лке",
+   "literal_es": "No estar en su plato",
+   "meaning_es": "No sentirse a gusto",
+   "register": "coloquial",
+   "example": {
+    "text": "Я сего́дня не в свое́й таре́лке.",
+    "es": "Hoy no me siento a gusto."
+   },
+   "translit": "bytʹ ne v svoéj tarélke",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:53",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Заруби́ть на но́су",
+   "literal_es": "Hacer una muesca en la nariz",
+   "meaning_es": "Grabárselo a fuego",
+   "register": "coloquial",
+   "example": {
+    "text": "Заруби́ себе́ на но́су!",
+    "es": "¡Que te quede bien claro!"
+   },
+   "translit": "zarubítʹ na nósu",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:54",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Сиде́ть сло́жа ру́ки",
+   "literal_es": "Estar sentado con los brazos cruzados",
+   "meaning_es": "No hacer nada",
+   "register": "neutral",
+   "example": {
+    "text": "Нельзя́ сиде́ть сло́жа ру́ки.",
+    "es": "No podemos quedarnos de brazos cruzados."
+   },
+   "translit": "sidétʹ slóža rúki",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:55",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Язы́к до Ки́ева доведёт",
+   "literal_es": "La lengua te lleva hasta Kiev",
+   "meaning_es": "Preguntando se llega a Roma",
+   "register": "neutral",
+   "example": {
+    "text": "Не бо́йся спроси́ть: язы́к до Ки́ева доведёт.",
+    "es": "No temas preguntar: preguntando se llega a Roma."
+   },
+   "translit": "âzýk do kíeva dovedët",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:proverb:56",
+   "lang": "ru",
+   "kind": "proverb",
+   "text": "Не откла́дывай на за́втра то, что мо́жно сде́лать сего́дня.",
+   "literal_es": "No dejes para mañana lo que puedes hacer hoy.",
+   "meaning_es": "No dejes para mañana lo que puedas hacer hoy",
+   "register": "neutral",
+   "example": {
+    "text": "Сде́лай сейча́с: не откла́дывай на за́втра то, что мо́жно сде́лать сего́дня.",
+    "es": "Hazlo ahora: no dejes para mañana lo que puedas hacer hoy."
+   },
+   "translit": "ne otkládyvaj na závtra to, čto móžno sdélatʹ segódnâ.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:proverb:57",
+   "lang": "ru",
+   "kind": "proverb",
+   "text": "Сло́во — серебро́, молча́ние — зо́лото.",
+   "literal_es": "La palabra es plata, el silencio es oro.",
+   "meaning_es": "En boca cerrada no entran moscas",
+   "register": "neutral",
+   "example": {
+    "text": "Лу́чше промолчи́: сло́во — серебро́, молча́ние — зо́лото.",
+    "es": "Mejor calla: en boca cerrada no entran moscas."
+   },
+   "translit": "slóvo — serebró, molčánie — zóloto.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:proverb:58",
+   "lang": "ru",
+   "kind": "proverb",
+   "text": "Нет ху́да без добра́.",
+   "literal_es": "No hay mal sin bien.",
+   "meaning_es": "No hay mal que por bien no venga",
+   "register": "neutral",
+   "example": {
+    "text": "По́езд опозда́л, но нет ху́да без добра́.",
+    "es": "El tren se retrasó, pero no hay mal que por bien no venga."
+   },
+   "translit": "net húda bez dobrá.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:collocation:59",
+   "lang": "ru",
+   "kind": "collocation",
+   "text": "принима́ть уча́стие",
+   "literal_es": "tomar participación",
+   "meaning_es": "participar",
+   "register": "neutral",
+   "example": {
+    "text": "Я принима́ю уча́стие в ко́нкурсе.",
+    "es": "Participo en el concurso."
+   },
+   "translit": "prinimátʹ učástie",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:collocation:60",
+   "lang": "ru",
+   "kind": "collocation",
+   "text": "ока́зывать по́мощь",
+   "literal_es": "prestar ayuda",
+   "meaning_es": "prestar ayuda",
+   "register": "formal",
+   "example": {
+    "text": "Врачи́ ока́зывают по́мощь.",
+    "es": "Los médicos prestan ayuda."
+   },
+   "translit": "okázyvatʹ pómoŝʹ",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:collocation:61",
+   "lang": "ru",
+   "kind": "collocation",
+   "text": "де́лать поку́пки",
+   "literal_es": "hacer compras",
+   "meaning_es": "hacer la compra",
+   "register": "neutral",
+   "example": {
+    "text": "Я де́лаю поку́пки по суббо́там.",
+    "es": "Hago la compra los sábados."
+   },
+   "translit": "délatʹ pokúpki",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:collocation:62",
+   "lang": "ru",
+   "kind": "collocation",
+   "text": "вести́ себя́",
+   "literal_es": "llevarse a sí mismo",
+   "meaning_es": "comportarse",
+   "register": "neutral",
+   "example": {
+    "text": "Веди́ себя́ хорошо́!",
+    "es": "¡Pórtate bien!"
+   },
+   "translit": "vestí sebấ",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:slang:63",
+   "lang": "ru",
+   "kind": "slang",
+   "text": "прико́л",
+   "literal_es": "—",
+   "meaning_es": "broma; cosa graciosa",
+   "register": "juvenil",
+   "example": {
+    "text": "Како́й прико́л!",
+    "es": "¡Qué gracia!"
+   },
+   "translit": "prikól",
    "provenance": {
     "status": "ai_draft",
     "sources": [

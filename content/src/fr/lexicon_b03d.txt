@@ -1,0 +1,97 @@
+# Bloque 3 (d): sustantivos concretos (B1-B2)
+abonnement|noun|abono; suscripción|transporte|Un abonnement mensuel.|Un abono mensual.|
+aller-retour|noun|billete de ida y vuelta|viajes|Un aller-retour pour Lyon.|Un billete de ida y vuelta a Lyon.|
+autoroute|noun|autopista|transporte|Prendre l'autoroute.|Coger la autopista.|
+bouchon|noun|tapón; atasco|transporte|Il y a des bouchons sur la route.|Hay atascos en la carretera.|
+consigne|noun|consigna; instrucción|viajes|Laisser ses bagages à la consigne.|Dejar el equipaje en consigna.|
+contrôleur|noun|revisor|transporte|Le contrôleur vérifie les billets.|El revisor comprueba los billetes.|
+escale|noun|escala|viajes|Un vol avec escale.|Un vuelo con escala.|
+hébergement|noun|alojamiento|viajes|Trouver un hébergement.|Encontrar alojamiento.|
+itinéraire|noun|itinerario|viajes|Un itinéraire touristique.|Un itinerario turístico.|
+panneau|noun|cartel; señal|transporte|Un panneau stop.|Una señal de stop.|
+péage|noun|peaje|transporte|L'autoroute à péage.|La autopista de peaje.|
+piéton|noun|peatón|ciudad|Une rue pour les piétons.|Una calle para peatones.|
+rond-point|noun|rotonda|transporte|Au rond-point, tournez à droite.|En la rotonda, gire a la derecha.|
+siège|noun|asiento; sede|transporte|Un siège près de la fenêtre.|Un asiento junto a la ventanilla.|
+station-service|noun|gasolinera|transporte|On s'arrête à la station-service.|Paramos en la gasolinera.|
+traversée|noun|travesía|viajes|La traversée de la Manche.|La travesía del Canal de la Mancha.|
+vacancier|noun|veraneante|viajes|Les vacanciers arrivent.|Llegan los veraneantes.|
+auberge|noun|albergue; posada|viajes|Une auberge de jeunesse.|Un albergue juvenil.|
+gîte|noun|casa rural|viajes|On loue un gîte.|Alquilamos una casa rural.|
+camping|noun|camping|viajes|On fait du camping.|Hacemos camping.|
+timbre|noun|sello; timbre (de voz)|comunicacion|Un timbre pour une lettre.|Un sello para una carta.|
+enveloppe|noun|sobre|comunicacion|Mets la lettre dans l'enveloppe.|Mete la carta en el sobre.|
+colis|noun|paquete|comunicacion|Envoyer un colis.|Enviar un paquete.|
+abonné|noun|suscriptor; abonado|medios|Les abonnés du journal.|Los suscriptores del periódico.|
+article|noun|artículo|medios|Un article intéressant.|Un artículo interesante.|
+chaîne|noun|cadena; canal|medios|Change de chaîne.|Cambia de canal.|
+émission|noun|programa; emisión|medios|Une émission de télé.|Un programa de televisión.|
+présentateur|noun|presentador|medios|Le présentateur du journal.|El presentador del telediario.|
+reportage|noun|reportaje|medios|Un reportage sur la guerre.|Un reportaje sobre la guerra.|
+rédaction|noun|redacción|medios|La rédaction du journal.|La redacción del periódico.|
+série|noun|serie|medios|Une série policière.|Una serie policíaca.|
+sous-titre|noun|subtítulo|medios|Un film avec sous-titres.|Una película con subtítulos.|
+documentaire|noun|documental|medios|Un documentaire animalier.|Un documental sobre animales.|
+réalisateur|noun|director (cine)|cultura|Un réalisateur célèbre.|Un director famoso.|
+comédien|noun|actor|cultura|Un comédien de théâtre.|Un actor de teatro.|
+séance|noun|sesión|cultura|La séance de vingt heures.|La sesión de las ocho.|
+entracte|noun|entreacto|cultura|Pendant l'entracte.|Durante el entreacto.|
+exposition|noun|exposición|cultura|Une exposition de peinture.|Una exposición de pintura.|
+galerie|noun|galería|cultura|Une galerie d'art.|Una galería de arte.|
+chef-d'œuvre|noun|obra maestra|cultura|Un chef-d'œuvre de la littérature.|Una obra maestra de la literatura.|
+patrimoine|noun|patrimonio|cultura|Le patrimoine culturel.|El patrimonio cultural.|
+festival|noun|festival|cultura|Le festival de Cannes.|El festival de Cannes.|
+concert|noun|concierto|cultura|Un concert de jazz.|Un concierto de jazz.|
+chorale|noun|coro|cultura|Elle chante dans une chorale.|Canta en un coro.|
+instrument|noun|instrumento|cultura|Tu joues d'un instrument ?|¿Tocas algún instrumento?|
+violon|noun|violín|cultura|Il joue du violon.|Toca el violín.|
+lecteur|noun|lector|cultura|Les lecteurs du journal.|Los lectores del periódico.|
+éditeur|noun|editor|cultura|Un éditeur parisien.|Un editor parisino.|
+recueil|noun|recopilación|cultura|Un recueil de poèmes.|Un poemario.|
+chapitre|noun|capítulo|cultura|Le premier chapitre.|El primer capítulo.|
+auteur|noun|autor|cultura|L'auteur du livre.|El autor del libro.|
+cinéaste|noun|cineasta|cultura|Un cinéaste français.|Un cineasta francés.|
+calendrier|noun|calendario|tiempo|Le calendrier de l'année.|El calendario del año.|
+agenda|noun|agenda|trabajo|Note-le dans ton agenda.|Apúntalo en tu agenda.|
+dossier|noun|expediente; carpeta|trabajo|Un dossier important.|Un expediente importante.|
+classeur|noun|archivador|trabajo|Range les feuilles dans le classeur.|Guarda las hojas en el archivador.|
+imprimante|noun|impresora|tecnologia|L'imprimante ne marche pas.|La impresora no funciona.|
+écouteurs|noun|auriculares|tecnologia|Mets tes écouteurs.|Ponte los auriculares.|Plural.
+enceinte|noun|altavoz; recinto|tecnologia|Une enceinte Bluetooth.|Un altavoz Bluetooth.|
+télécommande|noun|mando a distancia|tecnologia|Où est la télécommande ?|¿Dónde está el mando?|
+tablette|noun|tableta|tecnologia|Il lit sur sa tablette.|Lee en su tableta.|
+connexion|noun|conexión|tecnologia|La connexion est lente.|La conexión es lenta.|
+navigateur|noun|navegador|tecnologia|Ouvre le navigateur.|Abre el navegador.|
+données|noun|datos|tecnologia|Les données personnelles.|Los datos personales.|Plural.
+virus|noun|virus|tecnologia,salud|Un virus informatique.|Un virus informático.|
+robot|noun|robot|tecnologia|Un robot de cuisine.|Un robot de cocina.|
+préfecture|noun|prefectura|sociedad|Un rendez-vous à la préfecture.|Una cita en la prefectura.|
+formalité|noun|trámite|sociedad|Les formalités administratives.|Los trámites administrativos.|
+démarche|noun|trámite; gestión|sociedad|Faire des démarches.|Hacer trámites.|
+assurance|noun|seguro|economia|Une assurance voiture.|Un seguro de coche.|
+cotisation|noun|cotización; cuota|economia|La cotisation annuelle.|La cuota anual.|
+salarié|noun|asalariado|trabajo|Les salariés de l'entreprise.|Los empleados de la empresa.|
+patronat|noun|patronal|trabajo|Le patronat et les syndicats.|La patronal y los sindicatos.|
+syndicat|noun|sindicato|trabajo|Le syndicat appelle à la grève.|El sindicato convoca una huelga.|
+licenciement|noun|despido|trabajo|Un licenciement économique.|Un despido por causas económicas.|
+embauche|noun|contratación|trabajo|Un entretien d'embauche.|Una entrevista de trabajo.|
+télétravail|noun|teletrabajo|trabajo|Je suis en télétravail.|Estoy teletrabajando.|
+promotion|noun|ascenso; promoción|trabajo|Il a eu une promotion.|Lo ascendieron.|
+augmentation|noun|aumento|trabajo|Une augmentation de salaire.|Un aumento de sueldo.|
+carrière|noun|carrera|trabajo|Une belle carrière.|Una bonita carrera.|
+compétence|noun|competencia; habilidad|trabajo|Des compétences linguistiques.|Competencias lingüísticas.|
+diplômé|noun|titulado|educacion|Un jeune diplômé.|Un joven titulado.|
+lycée|noun|instituto|educacion|Il va au lycée.|Va al instituto.|
+collège|noun|colegio (secundaria)|educacion|Elle est au collège.|Está en secundaria.|
+maternelle|noun|educación infantil|educacion|Mon fils est en maternelle.|Mi hijo está en infantil.|
+licence|noun|grado; licencia|educacion|Une licence d'anglais.|Un grado de inglés.|
+master|noun|máster|educacion|Un master en droit.|Un máster en derecho.|
+doctorat|noun|doctorado|educacion|Il prépare un doctorat.|Prepara un doctorado.|
+enseignant|noun|docente|educacion|Les enseignants du lycée.|Los profesores del instituto.|
+dictée|noun|dictado|educacion|Une dictée en français.|Un dictado en francés.|
+vocabulaire|noun|vocabulario|educacion|Un vocabulaire riche.|Un vocabulario rico.|
+grammaire|noun|gramática|educacion|La grammaire française.|La gramática francesa.|
+orthographe|noun|ortografía|educacion|Des fautes d'orthographe.|Faltas de ortografía.|
+prononciation|noun|pronunciación|educacion|La prononciation est difficile.|La pronunciación es difícil.|
+conjugaison|noun|conjugación|educacion|La conjugaison des verbes.|La conjugación de los verbos.|
+traduction|noun|traducción|comunicacion|Une bonne traduction.|Una buena traducción.|

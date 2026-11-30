@@ -1,0 +1,16 @@
+# tipo|texto|literal|significado|registro|ejemplo|traducción del ejemplo
+idiom|Закрывать глаза на что-то|Cerrar los ojos ante algo|Hacer la vista gorda|neutral|Нельзя закрывать глаза на проблему.|No se puede hacer la vista gorda ante el problema.
+idiom|Держать себя в руках|Tenerse en las manos|Controlarse|neutral|Держи себя в руках!|¡Contrólate!
+idiom|Выйти из себя|Salir de sí|Perder los estribos|neutral|Он вышел из себя.|Perdió los estribos.
+idiom|Быть не в своей тарелке|No estar en su plato|No sentirse a gusto|coloquial|Я сегодня не в своей тарелке.|Hoy no me siento a gusto.
+idiom|Зарубить на носу|Hacer una muesca en la nariz|Grabárselo a fuego|coloquial|Заруби себе на носу!|¡Que te quede bien claro!
+idiom|Сидеть сло'жа руки|Estar sentado con los brazos cruzados|No hacer nada|neutral|Нельзя сидеть сло'жа руки.|No podemos quedarnos de brazos cruzados.
+idiom|Язык до Ки'ева доведёт|La lengua te lleva hasta Kiev|Preguntando se llega a Roma|neutral|Не бойся спросить: язык до Ки'ева доведёт.|No temas preguntar: preguntando se llega a Roma.
+proverb|Не откладывай на завтра то, что можно сделать сегодня.|No dejes para mañana lo que puedes hacer hoy.|No dejes para mañana lo que puedas hacer hoy|neutral|Сделай сейчас: не откладывай на завтра то, что можно сделать сегодня.|Hazlo ahora: no dejes para mañana lo que puedas hacer hoy.
+proverb|Слово — серебро, молчание — золото.|La palabra es plata, el silencio es oro.|En boca cerrada no entran moscas|neutral|Лучше промолчи: слово — серебро, молчание — золото.|Mejor calla: en boca cerrada no entran moscas.
+proverb|Нет худа без добра.|No hay mal sin bien.|No hay mal que por bien no venga|neutral|Поезд опоздал, но нет худа без добра.|El tren se retrasó, pero no hay mal que por bien no venga.
+collocation|принимать участие|tomar participación|participar|neutral|Я принимаю участие в конкурсе.|Participo en el concurso.
+collocation|оказывать помощь|prestar ayuda|prestar ayuda|formal|Врачи оказывают помощь.|Los médicos prestan ayuda.
+collocation|делать покупки|hacer compras|hacer la compra|neutral|Я делаю покупки по субботам.|Hago la compra los sábados.
+collocation|вести себя|llevarse a sí mismo|comportarse|neutral|Веди себя хорошо!|¡Pórtate bien!
+slang|прикол|—|broma; cosa graciosa|juvenil|Какой прикол!|¡Qué gracia!

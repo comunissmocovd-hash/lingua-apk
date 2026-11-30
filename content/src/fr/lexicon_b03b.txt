@@ -1,0 +1,142 @@
+# Bloque 3 (b): verbos (B1-B2)
+abîmer|verb|estropear|verbos_comunes|Tu vas abîmer tes chaussures.|Vas a estropear los zapatos.|
+aboutir|verb|desembocar; lograr|abstracto|Les négociations ont abouti.|Las negociaciones dieron resultado.|
+accélérer|verb|acelerar|transporte|N'accélère pas !|¡No aceleres!|
+accomplir|verb|cumplir; realizar|abstracto|Il a accompli sa mission.|Cumplió su misión.|
+accuser|verb|acusar|sociedad|On l'accuse de vol.|Lo acusan de robo.|
+acquérir|verb|adquirir|economia|Il a acquis de l'expérience.|Adquirió experiencia.|
+adapter|verb|adaptar|abstracto|Il faut s'adapter.|Hay que adaptarse.|
+affirmer|verb|afirmar|comunicacion|Il affirme qu'il est innocent.|Afirma que es inocente.|
+aggraver|verb|agravar|salud|La situation s'aggrave.|La situación empeora.|
+améliorer|verb|mejorar|abstracto|Je veux améliorer mon français.|Quiero mejorar mi francés.|
+analyser|verb|analizar|educacion|Analysez le texte.|Analicen el texto.|
+apaiser|verb|calmar|emociones|Une musique qui apaise.|Una música que calma.|
+argumenter|verb|argumentar|comunicacion|Il faut argumenter.|Hay que argumentar.|
+aspirer|verb|aspirar|abstracto|Il aspire à une vie calme.|Aspira a una vida tranquila.|
+assister|verb|asistir|educacion|J'ai assisté à la conférence.|Asistí a la conferencia.|
+associer|verb|asociar|abstracto|On associe la France au vin.|Se asocia Francia con el vino.|
+avertir|verb|advertir|comunicacion|Je t'avais averti.|Te lo había advertido.|
+bénéficier|verb|beneficiarse|economia|Il bénéficie d'une aide.|Recibe una ayuda.|
+blâmer|verb|culpar|sociedad|Ne le blâme pas.|No lo culpes.|
+bouleverser|verb|trastornar; conmover|emociones|Cette nouvelle m'a bouleversé.|Esta noticia me conmovió.|
+calculer|verb|calcular|numeros|Calcule le prix.|Calcula el precio.|
+cibler|verb|apuntar a (un público)|economia|Cette pub cible les jeunes.|Este anuncio se dirige a los jóvenes.|
+classer|verb|clasificar|abstracto|Classer les documents.|Clasificar los documentos.|
+cohabiter|verb|convivir|casa|Ils cohabitent depuis un an.|Conviven desde hace un año.|
+collaborer|verb|colaborar|trabajo|Nous collaborons avec eux.|Colaboramos con ellos.|
+comparer|verb|comparar|abstracto|Compare les prix.|Compara los precios.|
+compléter|verb|completar|educacion|Complétez les phrases.|Completen las frases.|
+comporter|verb|incluir; comportarse (pron.)|personas|Il se comporte bien.|Se porta bien.|
+concevoir|verb|concebir|abstracto|Il a conçu ce projet.|Concibió este proyecto.|
+conclure|verb|concluir|abstracto|Pour conclure…|Para concluir…|
+confirmer|verb|confirmar|comunicacion|Je confirme ma réservation.|Confirmo mi reserva.|
+consacrer|verb|dedicar|abstracto|Il consacre son temps à sa famille.|Dedica su tiempo a su familia.|
+conserver|verb|conservar|comida|Conserver au frais.|Conservar en lugar fresco.|
+consommer|verb|consumir|economia|Consommer moins d'énergie.|Consumir menos energía.|
+constater|verb|constatar|abstracto|J'ai constaté une erreur.|Constaté un error.|
+consulter|verb|consultar|salud|Consultez un médecin.|Consulte a un médico.|
+contribuer|verb|contribuir|abstracto|Il a contribué au succès.|Contribuyó al éxito.|
+contrôler|verb|controlar|abstracto|Contrôlez vos billets.|Validen sus billetes.|
+corriger|verb|corregir|educacion|Corrige tes fautes.|Corrige tus errores.|
+critiquer|verb|criticar|comunicacion|Il critique tout.|Lo critica todo.|
+cultiver|verb|cultivar|naturaleza|Il cultive des légumes.|Cultiva verduras.|
+débattre|verb|debatir|comunicacion|On a débattu du sujet.|Debatimos el tema.|
+décevoir|verb|decepcionar|emociones|Tu m'as déçu.|Me has decepcionado.|
+décrire|verb|describir|comunicacion|Décris ta maison.|Describe tu casa.|
+dédier|verb|dedicar|cultura|Il a dédié ce livre à sa mère.|Dedicó este libro a su madre.|
+définir|verb|definir|abstracto|Comment définir ce mot ?|¿Cómo definir esta palabra?|
+dénoncer|verb|denunciar|sociedad|Dénoncer une injustice.|Denunciar una injusticia.|
+dépenser|verb|gastar|economia|Il dépense trop.|Gasta demasiado.|
+déplacer|verb|desplazar|transporte|Je me déplace en métro.|Me desplazo en metro.|
+désigner|verb|designar|abstracto|Il a été désigné responsable.|Fue designado responsable.|
+développer|verb|desarrollar|economia|Développer une application.|Desarrollar una aplicación.|
+diffuser|verb|difundir; emitir|medios|Le film est diffusé ce soir.|La película se emite esta noche.|
+distinguer|verb|distinguir|abstracto|Je ne distingue pas les couleurs.|No distingo los colores.|
+distribuer|verb|repartir|economia|Distribuer des tracts.|Repartir folletos.|
+divertir|verb|divertir|tiempo_libre|Un film qui divertit.|Una película que entretiene.|
+dominer|verb|dominar|abstracto|Il domine le sujet.|Domina el tema.|
+économiser|verb|ahorrar|economia|J'économise pour les vacances.|Ahorro para las vacaciones.|
+éduquer|verb|educar|educacion|Éduquer les enfants.|Educar a los niños.|
+élire|verb|elegir (votando)|sociedad|Élire un président.|Elegir un presidente.|
+émouvoir|verb|conmover|emociones|Son histoire m'a ému.|Su historia me conmovió.|
+encourager|verb|animar; alentar|emociones|Il m'encourage toujours.|Siempre me anima.|
+endurer|verb|soportar|emociones|Endurer la douleur.|Soportar el dolor.|
+engendrer|verb|engendrar; causar|abstracto|La crise engendre le chômage.|La crisis genera paro.|
+enregistrer|verb|grabar; registrar|tecnologia|Enregistrer un message.|Grabar un mensaje.|
+enrichir|verb|enriquecer|abstracto|Les voyages enrichissent.|Los viajes enriquecen.|
+entretenir|verb|mantener|casa|Entretenir le jardin.|Mantener el jardín.|
+envisager|verb|plantearse; prever|abstracto|J'envisage de partir.|Me planteo irme.|
+estimer|verb|estimar; considerar|abstracto|J'estime que c'est juste.|Considero que es justo.|
+établir|verb|establecer|abstracto|Établir des règles.|Establecer normas.|
+évaluer|verb|evaluar|educacion|Évaluer les élèves.|Evaluar a los alumnos.|
+évoluer|verb|evolucionar|abstracto|La situation évolue.|La situación evoluciona.|
+évoquer|verb|evocar|comunicacion|Cette chanson évoque l'été.|Esta canción evoca el verano.|
+exiger|verb|exigir|abstracto|J'exige des excuses.|Exijo una disculpa.|
+expérimenter|verb|experimentar|educacion|Expérimenter une méthode.|Experimentar un método.|
+exploiter|verb|explotar|economia|Exploiter les ressources.|Explotar los recursos.|
+favoriser|verb|favorecer|abstracto|Favoriser le dialogue.|Favorecer el diálogo.|
+financer|verb|financiar|economia|Financer un projet.|Financiar un proyecto.|
+fonctionner|verb|funcionar|tecnologia|La machine ne fonctionne pas.|La máquina no funciona.|
+fonder|verb|fundar|sociedad|Il a fondé une entreprise.|Fundó una empresa.|
+garantir|verb|garantizar|abstracto|Je te garantis que c'est vrai.|Te garantizo que es verdad.|
+gaspiller|verb|desperdiciar|economia|Ne gaspille pas l'eau.|No desperdicies el agua.|
+gérer|verb|gestionar|trabajo|Il gère une équipe.|Dirige un equipo.|
+habituer|verb|acostumbrar|abstracto|Je me suis habitué.|Me he acostumbrado.|
+identifier|verb|identificar|abstracto|Identifier le problème.|Identificar el problema.|
+illustrer|verb|ilustrar|cultura|Un livre illustré.|Un libro ilustrado.|
+impliquer|verb|implicar|abstracto|Cela implique des risques.|Eso implica riesgos.|
+indiquer|verb|indicar|comunicacion|Pouvez-vous m'indiquer la gare ?|¿Puede indicarme la estación?|
+informer|verb|informar|comunicacion|Je vous informe que…|Le informo de que…|
+inspirer|verb|inspirar|cultura|La mer l'inspire.|El mar lo inspira.|
+intégrer|verb|integrar|sociedad|Il s'est bien intégré.|Se integró bien.|
+interpréter|verb|interpretar|cultura|Interpréter un rôle.|Interpretar un papel.|
+investir|verb|invertir|economia|Investir dans l'immobilier.|Invertir en inmuebles.|
+justifier|verb|justificar|comunicacion|Justifie ta réponse.|Justifica tu respuesta.|
+limiter|verb|limitar|abstracto|Limiter la vitesse.|Limitar la velocidad.|
+manifester|verb|manifestar(se)|sociedad|Ils manifestent contre la réforme.|Se manifiestan contra la reforma.|
+mentionner|verb|mencionar|comunicacion|Il n'a rien mentionné.|No mencionó nada.|
+mesurer|verb|medir|numeros|Il mesure deux mètres.|Mide dos metros.|
+modifier|verb|modificar|abstracto|Modifier un document.|Modificar un documento.|
+motiver|verb|motivar|emociones|Le professeur motive ses élèves.|El profesor motiva a sus alumnos.|
+négliger|verb|descuidar|abstracto|Ne néglige pas ta santé.|No descuides tu salud.|
+négocier|verb|negociar|economia|Négocier un contrat.|Negociar un contrato.|
+noter|verb|anotar; puntuar|educacion|Note mon numéro.|Apunta mi número.|
+obéir|verb|obedecer|familia|Obéis à tes parents.|Obedece a tus padres.|
+opposer|verb|oponer|abstracto|Je m'oppose à ce projet.|Me opongo a este proyecto.|
+organiser|verb|organizar|trabajo|Organiser une fête.|Organizar una fiesta.|
+participer|verb|participar|sociedad|Participer à un concours.|Participar en un concurso.|
+persuader|verb|persuadir|comunicacion|Il m'a persuadé de venir.|Me convenció para venir.|
+pratiquer|verb|practicar|deporte|Je pratique le yoga.|Practico yoga.|
+précéder|verb|preceder|tiempo|La nuit qui a précédé l'examen.|La noche anterior al examen.|
+préciser|verb|precisar|comunicacion|Peux-tu préciser ?|¿Puedes precisar?|
+progresser|verb|progresar|abstracto|Tu progresses vite.|Progresas rápido.|
+protester|verb|protestar|sociedad|Les habitants protestent.|Los vecinos protestan.|
+publier|verb|publicar|medios|Publier un livre.|Publicar un libro.|
+rassurer|verb|tranquilizar|emociones|Ça me rassure.|Eso me tranquiliza.|
+recommander|verb|recomendar|comunicacion|Je vous recommande ce restaurant.|Le recomiendo este restaurante.|
+réduire|verb|reducir|economia|Réduire les dépenses.|Reducir los gastos.|
+réclamer|verb|reclamar|comunicacion|Réclamer un remboursement.|Reclamar un reembolso.|
+rédiger|verb|redactar|comunicacion|Rédiger une lettre.|Redactar una carta.|
+refléter|verb|reflejar|abstracto|Cela reflète la réalité.|Eso refleja la realidad.|
+rejeter|verb|rechazar|comunicacion|Il a rejeté l'offre.|Rechazó la oferta.|
+remédier|verb|remediar|abstracto|Remédier au problème.|Remediar el problema.|
+renforcer|verb|reforzar|abstracto|Renforcer la sécurité.|Reforzar la seguridad.|
+renseigner|verb|informar(se)|comunicacion|Je me suis renseigné.|Me informé.|
+résister|verb|resistir|abstracto|Je ne peux pas résister.|No puedo resistirme.|
+résoudre|verb|resolver|abstracto|Résoudre un problème.|Resolver un problema.|
+restaurer|verb|restaurar|cultura|Restaurer un tableau.|Restaurar un cuadro.|
+révéler|verb|revelar|comunicacion|Il a révélé un secret.|Reveló un secreto.|
+satisfaire|verb|satisfacer|emociones|Satisfaire les clients.|Satisfacer a los clientes.|
+sélectionner|verb|seleccionar|abstracto|Sélectionnez une option.|Seleccione una opción.|
+simplifier|verb|simplificar|abstracto|Simplifier les démarches.|Simplificar los trámites.|
+soigner|verb|cuidar; curar|salud|Soigner un malade.|Atender a un enfermo.|
+soutenir|verb|apoyar; sostener|abstracto|Je te soutiens.|Te apoyo.|
+stimuler|verb|estimular|abstracto|Stimuler l'économie.|Estimular la economía.|
+subir|verb|sufrir; padecer|abstracto|Subir une opération.|Someterse a una operación.|Falso amigo: no significa «subir».
+suggérer|verb|sugerir|comunicacion|Je suggère une pause.|Sugiero una pausa.|
+supprimer|verb|suprimir; borrar|tecnologia|Supprime ce message.|Borra este mensaje.|
+surmonter|verb|superar|abstracto|Surmonter une difficulté.|Superar una dificultad.|
+transmettre|verb|transmitir|comunicacion|Transmettez mes salutations.|Transmita mis saludos.|
+valider|verb|validar|transporte|Validez votre ticket.|Valide su billete.|
+varier|verb|variar|abstracto|Les prix varient.|Los precios varían.|
+voter|verb|votar|sociedad|Je vote dimanche.|Voto el domingo.|

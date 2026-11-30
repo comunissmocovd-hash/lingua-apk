@@ -32,7 +32,7 @@
 защищать|verb||defender; proteger|sociedad|Мать защищает детей.|La madre protege a sus hijos.|
 защитить|verb||defender; proteger|sociedad|Защити меня!|¡Protégeme!|
 звучать|verb||sonar|comunicacion|Звучит хорошо.|Suena bien.|
-знакомить|verb||presentar (a alguien)|personas|Я знакомлю' тебя с сестрой.|Te presento a Anna.|
+знакомить|verb||presentar (a alguien)|personas|Я знакомлю' тебя с сестрой.|Te presento a mi hermana.|
 изобрести|verb||inventar|tecnologia|Кто изобрёл радио?|¿Quién inventó la radio?|
 извиняться|verb||disculparse|comunicacion|Он всегда извиняется.|Siempre se disculpa.|
 искупаться|verb||bañarse|viajes|Мы искупались в море.|Nos bañamos en el mar.|
@@ -46,7 +46,7 @@
 молиться|verb||rezar|cultura|Бабушка молится.|La abuela reza.|
 мстить|verb||vengarse|sociedad|Он хочет отомстить.|Quiere vengarse.|
 наблюдать|verb||observar|verbos_comunes|Я наблюдаю за птицами.|Observo los pájaros.|
-наказывать|verb||castigar|familia|Родители редко наказывают сына.|Los padres castigaron al hijo.|
+наказывать|verb||castigar|familia|Родители редко наказывают сына.|Los padres rara vez castigan a su hijo.|
 намекать|verb||insinuar|comunicacion|На что ты намекаешь?|¿Qué insinúas?|
 напоминать|verb||recordar (a alguien)|comunicacion|Ты напоминаешь мне брата.|Me recuerdas a mi hermano.|
 напомнить|verb||recordar (a alguien)|comunicacion|Напомни мне позвонить.|Recuérdame que llame.|
@@ -56,7 +56,7 @@
 обижать|verb||ofender|emociones|Не обижай сестру.|No ofendas a tu hermana.|
 облегчить|verb||aliviar; facilitar|salud|Лека'рство облегчило боль.|El medicamento alivió el dolor.|
 обманывать|verb||engañar|sociedad|Он всех обманывает.|Engaña a todo el mundo.|
-обмениваться|verb||intercambiar|comunicacion|Мы обмениваемся опытом.|Intercambiamos teléfonos.|
+обмениваться|verb||intercambiar|comunicacion|Мы обмениваемся опытом.|Intercambiamos experiencias.|
 образовать|verb||formar|abstracto|Они образовали группу.|Formaron un grupo.|
 описать|verb||describir|comunicacion|Опиши свою комнату.|Describe tu habitación.|
 описывать|verb||describir|comunicacion|Автор описывает природу.|El autor describe la naturaleza.|

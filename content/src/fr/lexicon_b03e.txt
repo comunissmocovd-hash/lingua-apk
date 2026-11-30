@@ -1,0 +1,122 @@
+# Bloque 3 (e): sustantivos (casa, comida, salud, naturaleza)
+chantier|noun|obra (construcción)|casa|Un chantier dans la rue.|Una obra en la calle.|
+voisinage|noun|vecindario|casa|Le voisinage est calme.|El vecindario es tranquilo.|
+studio|noun|estudio (piso)|casa|Il loue un studio.|Alquila un estudio.|
+grenier|noun|desván|casa|Les vieux jouets sont au grenier.|Los juguetes viejos están en el desván.|
+plafond|noun|techo|casa|Un plafond très haut.|Un techo muy alto.|
+plancher|noun|suelo; tarima|casa|Un plancher en bois.|Un suelo de madera.|
+volet|noun|contraventana; persiana|casa|Ferme les volets.|Cierra las persianas.|
+robinet|noun|grifo|casa|Ferme le robinet.|Cierra el grifo.|
+cheminée|noun|chimenea|casa|Un feu dans la cheminée.|Un fuego en la chimenea.|
+radiateur|noun|radiador|casa|Le radiateur est froid.|El radiador está frío.|
+lampadaire|noun|farola; lámpara de pie|casa|Un lampadaire dans le salon.|Una lámpara de pie en el salón.|
+ampoule|noun|bombilla; ampolla|casa|L'ampoule est grillée.|La bombilla está fundida.|
+matelas|noun|colchón|casa|Un matelas confortable.|Un colchón cómodo.|
+couette|noun|edredón nórdico|casa|Une couette chaude.|Un nórdico calentito.|
+nappe|noun|mantel|casa|Une nappe blanche.|Un mantel blanco.|
+vase|noun|jarrón|casa|Un vase de fleurs.|Un jarrón con flores.|
+cadre|noun|marco; ejecutivo|casa|Une photo dans un cadre.|Una foto enmarcada.|
+réveil|noun|despertador|casa|Le réveil sonne à sept heures.|El despertador suena a las siete.|
+balai|noun|escoba|casa|Passe le balai.|Barre.|
+éponge|noun|esponja|casa|Une éponge pour la vaisselle.|Una esponja para los platos.|
+torchon|noun|trapo de cocina|casa|Essuie avec le torchon.|Seca con el trapo.|
+lave-vaisselle|noun|lavavajillas|casa|Vide le lave-vaisselle.|Vacía el lavavajillas.|
+micro-ondes|noun|microondas|casa|Réchauffe au micro-ondes.|Calienta en el microondas.|
+congélateur|noun|congelador|casa|La glace est au congélateur.|El helado está en el congelador.|
+bouilloire|noun|hervidor|casa|Mets la bouilloire en marche.|Enciende el hervidor.|
+cafetière|noun|cafetera|casa|La cafetière est vide.|La cafetera está vacía.|
+grille-pain|noun|tostadora|casa|Le grille-pain est cassé.|La tostadora está rota.|
+plateau|noun|bandeja; meseta|casa|Un plateau de fromages.|Una tabla de quesos.|
+bol|noun|tazón|casa|Un bol de céréales.|Un tazón de cereales.|
+cuillère|noun|cuchara|casa|Une cuillère à soupe.|Una cuchara sopera.|
+fourchette|noun|tenedor|casa|Le couteau et la fourchette.|El cuchillo y el tenedor.|
+carafe|noun|jarra|comida|Une carafe d'eau, s'il vous plaît.|Una jarra de agua, por favor.|
+apéritif|noun|aperitivo|comida|On prend l'apéritif ?|¿Tomamos el aperitivo?|
+ingrédient|noun|ingrediente|comida|Les ingrédients de la recette.|Los ingredientes de la receta.|
+crêpe|noun|crep|comida|Des crêpes au sucre.|Creps con azúcar.|
+croissant|noun|cruasán|comida|Un café et un croissant.|Un café y un cruasán.|
+baguette|noun|barra de pan|comida|Une baguette, s'il vous plaît.|Una barra, por favor.|
+quiche|noun|quiche|comida|Une quiche lorraine.|Una quiche lorraine.|
+omelette|noun|tortilla francesa|comida|Une omelette aux champignons.|Una tortilla de champiñones.|
+purée|noun|puré|comida|Une purée de pommes de terre.|Un puré de patatas.|
+frites|noun|patatas fritas|comida|Un steak frites.|Un filete con patatas.|Plural.
+pâtes|noun|pasta|comida|Des pâtes au fromage.|Pasta con queso.|Plural.
+veau|noun|ternera|comida|Une escalope de veau.|Un escalope de ternera.|
+porc|noun|cerdo (carne)|comida|Du rôti de porc.|Asado de cerdo.|
+agneau|noun|cordero|comida|Un gigot d'agneau.|Una pierna de cordero.|
+crevette|noun|gamba|comida|Des crevettes grillées.|Gambas a la plancha.|
+saumon|noun|salmón|comida|Du saumon fumé.|Salmón ahumado.|
+thon|noun|atún|comida|Une salade au thon.|Una ensalada de atún.|
+huître|noun|ostra|comida|Des huîtres de Bretagne.|Ostras de Bretaña.|
+moule|noun|mejillón|comida|Des moules frites.|Mejillones con patatas fritas.|
+épinard|noun|espinaca|comida|Des épinards à la crème.|Espinacas a la crema.|
+courgette|noun|calabacín|comida|Une soupe de courgettes.|Una sopa de calabacín.|
+aubergine|noun|berenjena|comida|Des aubergines farcies.|Berenjenas rellenas.|
+lentille|noun|lenteja; lentilla|comida|Une soupe de lentilles.|Una sopa de lentejas.|
+persil|noun|perejil|comida|Du persil haché.|Perejil picado.|
+cannelle|noun|canela|comida|Une tarte à la cannelle.|Una tarta de canela.|
+moutarde|noun|mostaza|comida|La moutarde de Dijon.|La mostaza de Dijon.|
+miel|noun|miel|comida|Du pain au miel.|Pan con miel.|
+glaçon|noun|cubito de hielo|comida|Un jus avec des glaçons.|Un zumo con hielo.|
+champagne|noun|champán|comida|Une coupe de champagne.|Una copa de champán.|
+cidre|noun|sidra|comida|Le cidre de Normandie.|La sidra de Normandía.|
+infusion|noun|infusión|comida|Une infusion de camomille.|Una infusión de manzanilla.|
+sirop|noun|jarabe; sirope|salud,comida|Un sirop contre la toux.|Un jarabe para la tos.|
+pansement|noun|tirita; vendaje|salud|Mets un pansement.|Ponte una tirita.|
+thermomètre|noun|termómetro|salud|Prends ta température avec le thermomètre.|Tómate la temperatura con el termómetro.|
+vaccin|noun|vacuna|salud|Le vaccin contre la grippe.|La vacuna de la gripe.|
+diagnostic|noun|diagnóstico|salud|Le médecin a fait un diagnostic.|El médico hizo un diagnóstico.|
+symptôme|noun|síntoma|salud|Les symptômes de la grippe.|Los síntomas de la gripe.|
+traitement|noun|tratamiento|salud|Un traitement de trois mois.|Un tratamiento de tres meses.|
+urgences|noun|urgencias|salud|Il est aux urgences.|Está en urgencias.|Plural.
+chirurgien|noun|cirujano|salud|Un chirurgien célèbre.|Un cirujano famoso.|
+fracture|noun|fractura|salud|Une fracture du bras.|Una fractura de brazo.|
+cicatrice|noun|cicatriz|salud|Une cicatrice au visage.|Una cicatriz en la cara.|
+insomnie|noun|insomnio|salud|Il souffre d'insomnie.|Sufre de insomnio.|
+régime|noun|dieta; régimen|salud|Je suis au régime.|Estoy a dieta.|
+vitamine|noun|vitamina|salud|La vitamine C.|La vitamina C.|
+sueur|noun|sudor|cuerpo|Il est en sueur.|Está sudando.|
+respiration|noun|respiración|cuerpo|Une respiration difficile.|Una respiración difícil.|
+barbe|noun|barba|cuerpo|Il porte la barbe.|Lleva barba.|
+moustache|noun|bigote|cuerpo|Une grosse moustache.|Un gran bigote.|
+cil|noun|pestaña|cuerpo|De longs cils.|Pestañas largas.|
+paupière|noun|párpado|cuerpo|Ferme les paupières.|Cierra los párpados.|
+talon|noun|talón; tacón|cuerpo|Des chaussures à talons.|Zapatos de tacón.|
+orteil|noun|dedo del pie|cuerpo|Le gros orteil.|El dedo gordo del pie.|
+poing|noun|puño|cuerpo|Il serre les poings.|Aprieta los puños.|
+hanche|noun|cadera|cuerpo|J'ai mal à la hanche.|Me duele la cadera.|h aspirada.
+cuisse|noun|muslo|cuerpo|Une cuisse de poulet.|Un muslo de pollo.|
+mollet|noun|pantorrilla|cuerpo|Une crampe au mollet.|Un calambre en la pantorrilla.|
+foie|noun|hígado|cuerpo|Le foie gras.|El foie gras.|
+rein|noun|riñón|cuerpo|Mal aux reins.|Dolor de riñones.|
+muscle|noun|músculo|cuerpo|Des muscles forts.|Músculos fuertes.|
+squelette|noun|esqueleto|cuerpo|Le squelette humain.|El esqueleto humano.|
+éclair|noun|relámpago; pastel (éclair)|tiempo|Un éclair dans le ciel.|Un relámpago en el cielo.|
+tonnerre|noun|trueno|tiempo|Le bruit du tonnerre.|El ruido del trueno.|
+grêle|noun|granizo|tiempo|Une averse de grêle.|Una granizada.|
+averse|noun|chaparrón|tiempo|Une grosse averse.|Un buen chaparrón.|
+canicule|noun|ola de calor|tiempo|Une canicule en août.|Una ola de calor en agosto.|
+sécheresse|noun|sequía|naturaleza|La sécheresse menace les récoltes.|La sequía amenaza las cosechas.|
+inondation|noun|inundación|naturaleza|Des inondations dans le sud.|Inundaciones en el sur.|
+récolte|noun|cosecha|naturaleza|La récolte des pommes.|La cosecha de manzanas.|
+vigne|noun|viña|naturaleza|Les vignes de Bourgogne.|Las viñas de Borgoña.|
+blé|noun|trigo|naturaleza|Un champ de blé.|Un campo de trigo.|
+graine|noun|semilla|naturaleza|Planter des graines.|Plantar semillas.|
+tronc|noun|tronco|naturaleza|Le tronc de l'arbre.|El tronco del árbol.|
+chêne|noun|roble|naturaleza|Un vieux chêne.|Un viejo roble.|
+pin|noun|pino|naturaleza|Une forêt de pins.|Un bosque de pinos.|
+tulipe|noun|tulipán|naturaleza|Des tulipes rouges.|Tulipanes rojos.|
+marguerite|noun|margarita|naturaleza|Un bouquet de marguerites.|Un ramo de margaritas.|
+écureuil|noun|ardilla|naturaleza|Un écureuil dans l'arbre.|Una ardilla en el árbol.|
+hérisson|noun|erizo|naturaleza|Un hérisson dans le jardin.|Un erizo en el jardín.|h aspirada.
+grenouille|noun|rana|naturaleza|Une grenouille verte.|Una rana verde.|
+tortue|noun|tortuga|naturaleza|La tortue avance lentement.|La tortuga avanza despacio.|
+dauphin|noun|delfín|naturaleza|Des dauphins dans la mer.|Delfines en el mar.|
+baleine|noun|ballena|naturaleza|Une baleine bleue.|Una ballena azul.|
+requin|noun|tiburón|naturaleza|Un requin blanc.|Un tiburón blanco.|
+mouette|noun|gaviota|naturaleza|Les mouettes du port.|Las gaviotas del puerto.|
+pigeon|noun|paloma|naturaleza|Des pigeons sur la place.|Palomas en la plaza.|
+corbeau|noun|cuervo|naturaleza|Un corbeau noir.|Un cuervo negro.|
+aigle|noun|águila|naturaleza|Un aigle royal.|Un águila real.|
+insecte|noun|insecto|naturaleza|Une piqûre d'insecte.|Una picadura de insecto.|
+fourmi|noun|hormiga|naturaleza|Les fourmis travaillent.|Las hormigas trabajan.|

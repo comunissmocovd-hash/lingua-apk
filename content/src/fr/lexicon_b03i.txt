@@ -1,0 +1,84 @@
+# Bloque 3 (i): vocabulario B2 (trabajo, ciencia, opinión)
+argumentation|noun|argumentación|comunicacion|Une argumentation solide.|Una argumentación sólida.|
+avantageux|adj|ventajoso|economia|Une offre avantageuse.|Una oferta ventajosa.|
+chercheur|noun|investigador|educacion|Un chercheur en biologie.|Un investigador en biología.|
+découverte|noun|descubrimiento|educacion|Une découverte scientifique.|Un descubrimiento científico.|
+laboratoire|noun|laboratorio|educacion|Il travaille dans un laboratoire.|Trabaja en un laboratorio.|
+savant|noun|sabio; científico|educacion|Un grand savant.|Un gran científico.|
+science|noun|ciencia|educacion|Les sciences naturelles.|Las ciencias naturales.|
+technique|noun|técnica|tecnologia|Une nouvelle technique.|Una técnica nueva.|
+technologie|noun|tecnología|tecnologia|Les nouvelles technologies.|Las nuevas tecnologías.|
+invention|noun|invento|tecnologia|Une invention utile.|Un invento útil.|
+théorie|noun|teoría|educacion|En théorie.|En teoría.|
+statistique|noun|estadística|numeros|Les statistiques montrent que…|Las estadísticas muestran que…|
+pourcentage|noun|porcentaje|numeros|Un pourcentage élevé.|Un porcentaje elevado.|
+moyenne|noun|media; promedio|numeros|La moyenne des notes.|La media de las notas.|
+dizaine|noun|decena|numeros|Une dizaine de personnes.|Una decena de personas.|
+centaine|noun|centenar|numeros|Une centaine de mètres.|Un centenar de metros.|
+millier|noun|millar|numeros|Des milliers de personnes.|Miles de personas.|
+douzaine|noun|docena|numeros|Une douzaine d'œufs.|Una docena de huevos.|
+double|noun|doble|numeros|Le double du prix.|El doble del precio.|
+tiers|noun|tercio|numeros|Un tiers des élèves.|Un tercio de los alumnos.|
+surface|noun|superficie|numeros|La surface de l'appartement.|La superficie del piso.|
+longueur|noun|longitud|numeros|La longueur de la piscine.|La longitud de la piscina.|
+largeur|noun|anchura|numeros|La largeur de la rue.|La anchura de la calle.|
+profondeur|noun|profundidad|numeros|La profondeur du lac.|La profundidad del lago.|
+distance|noun|distancia|lugares|Quelle distance ?|¿Qué distancia?|
+kilomètre|noun|kilómetro|numeros|À dix kilomètres.|A diez kilómetros.|
+centimètre|noun|centímetro|numeros|Trente centimètres.|Treinta centímetros.|
+degré|noun|grado|tiempo|Il fait trente degrés.|Hace treinta grados.|
+température|noun|temperatura|tiempo|La température baisse.|La temperatura baja.|
+prévisions|noun|previsión|tiempo|Les prévisions météo.|La previsión meteorológica.|Plural.
+météo|noun|tiempo (meteorología)|tiempo|La météo de demain.|El tiempo de mañana.|
+décennie|noun|década|tiempo|La dernière décennie.|La última década.|
+période|noun|periodo|tiempo|Une période difficile.|Un periodo difícil.|
+délai|noun|plazo|tiempo|Dans les délais.|Dentro del plazo.|Falso amigo: no significa «retraso».
+veille|noun|víspera|tiempo|La veille de Noël.|La víspera de Navidad.|
+aube|noun|alba|tiempo|À l'aube.|Al alba.|
+crépuscule|noun|crepúsculo|tiempo|Au crépuscule.|Al anochecer.|
+horizon|noun|horizonte|naturaleza|À l'horizon.|En el horizonte.|h muda.
+falaise|noun|acantilado|naturaleza|Les falaises de la côte.|Los acantilados de la costa.|
+baie|noun|bahía; baya|naturaleza|La baie de Saint-Malo.|La bahía de Saint-Malo.|
+source|noun|fuente; manantial|naturaleza|Une source d'eau chaude.|Un manantial de agua caliente.|
+cascade|noun|cascada|naturaleza|Une belle cascade.|Una bonita cascada.|
+glacier|noun|glaciar; heladero|naturaleza|Les glaciers des Alpes.|Los glaciares de los Alpes.|
+sommet|noun|cumbre|naturaleza|Le sommet du mont Blanc.|La cumbre del Mont Blanc.|
+plaine|noun|llanura|naturaleza|Une vaste plaine.|Una vasta llanura.|
+marais|noun|marisma; pantano|naturaleza|Le marais poitevin.|La marisma de Poitou.|
+continent|noun|continente|lugares|Le continent africain.|El continente africano.|
+région|noun|región|lugares|Une région touristique.|Una región turística.|
+département|noun|departamento|lugares|Le département du Rhône.|El departamento del Ródano.|
+capitale|noun|capital|lugares|Paris est la capitale.|París es la capital.|
+banlieue|noun|extrarradio; afueras|ciudad|Il habite en banlieue.|Vive en las afueras.|
+périphérique|noun|carretera de circunvalación|transporte|Le périphérique de Paris.|La circunvalación de París.|
+centre-ville|noun|centro de la ciudad|ciudad|On se retrouve au centre-ville.|Quedamos en el centro.|
+abbaye|noun|abadía|cultura|L'abbaye du Mont-Saint-Michel.|La abadía del Mont-Saint-Michel.|
+temple|noun|templo|cultura|Un temple protestant.|Un templo protestante.|
+mosquée|noun|mezquita|cultura|La Grande Mosquée de Paris.|La Gran Mezquita de París.|
+synagogue|noun|sinagoga|cultura|Une ancienne synagogue.|Una antigua sinagoga.|
+religion|noun|religión|cultura|La liberté de religion.|La libertad religiosa.|
+croyant|noun|creyente|cultura|Il est croyant.|Es creyente.|
+prière|noun|oración|cultura|Une prière du soir.|Una oración de la noche.|
+messe|noun|misa|cultura|Aller à la messe.|Ir a misa.|
+baptême|noun|bautizo|cultura|Le baptême du bébé.|El bautizo del bebé.|
+fiançailles|noun|compromiso (de boda)|familia|Une bague de fiançailles.|Un anillo de compromiso.|Plural.
+noces|noun|bodas|familia|Les noces d'or.|Las bodas de oro.|Plural.
+naissance|noun|nacimiento|familia|La date de naissance.|La fecha de nacimiento.|
+décès|noun|fallecimiento|familia|Le décès de son père.|El fallecimiento de su padre.|
+deuil|noun|luto; duelo|familia|Être en deuil.|Estar de luto.|
+héritage|noun|herencia|familia|Un héritage important.|Una herencia importante.|
+génération|noun|generación|sociedad|La jeune génération.|La generación joven.|
+ancêtre|noun|antepasado|familia|Nos ancêtres les Gaulois.|Nuestros antepasados los galos.|
+descendant|noun|descendiente|familia|Les descendants du roi.|Los descendientes del rey.|
+parrain|noun|padrino|familia|Mon parrain m'a offert un vélo.|Mi padrino me regaló una bici.|
+marraine|noun|madrina|familia|Ma marraine est très gentille.|Mi madrina es muy amable.|
+beau-frère|noun|cuñado|familia|Mon beau-frère est médecin.|Mi cuñado es médico.|
+belle-sœur|noun|cuñada|familia|Ma belle-sœur est française.|Mi cuñada es francesa.|
+gendre|noun|yerno|familia|Son gendre est italien.|Su yerno es italiano.|
+belle-fille|noun|nuera; hijastra|familia|Sa belle-fille est gentille.|Su nuera es amable.|
+nourrisson|noun|lactante; bebé|familia|Un nourrisson de trois mois.|Un bebé de tres meses.|
+crèche|noun|guardería; belén|familia|Le bébé va à la crèche.|El bebé va a la guardería.|
+nounou|noun|niñera|familia|La nounou garde les enfants.|La niñera cuida de los niños.|
+poussette|noun|carrito de bebé|familia|Une poussette pour jumeaux.|Un carrito para gemelos.|
+couche|noun|pañal; capa|familia|Changer la couche.|Cambiar el pañal.|
+biberon|noun|biberón|familia|Le bébé boit son biberon.|El bebé toma el biberón.|

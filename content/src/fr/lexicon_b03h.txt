@@ -1,0 +1,54 @@
+# Bloque 3 (h): vocabulario variado (B1-B2)
+accent|noun|acento|comunicacion|Il a un accent espagnol.|Tiene acento español.|
+annuaire|noun|guía telefónica; directorio|comunicacion|Chercher dans l'annuaire.|Buscar en la guía.|
+bavardage|noun|charla; cotilleo|comunicacion|Assez de bavardages !|¡Basta de charla!|
+blague|noun|chiste; broma|comunicacion|Raconte-moi une blague.|Cuéntame un chiste.|
+brochure|noun|folleto|comunicacion|Une brochure touristique.|Un folleto turístico.|
+canal|noun|canal|naturaleza|Le canal du Midi.|El canal del Midi.|
+carton|noun|cartón; caja|casa|Un carton de déménagement.|Una caja de mudanza.|
+casque|noun|casco; auriculares|transporte|Mets ton casque.|Ponte el casco.|
+chaussée|noun|calzada|ciudad|La chaussée est glissante.|La calzada está resbaladiza.|
+cimetière|noun|cementerio|ciudad|Le cimetière du Père-Lachaise.|El cementerio del Père-Lachaise.|
+commissariat|noun|comisaría|ciudad|Aller au commissariat.|Ir a la comisaría.|
+croisière|noun|crucero|viajes|Une croisière en Méditerranée.|Un crucero por el Mediterráneo.|
+défilé|noun|desfile|cultura|Le défilé du 14 Juillet.|El desfile del 14 de julio.|
+dépliant|noun|folleto desplegable|comunicacion|Un dépliant publicitaire.|Un folleto publicitario.|
+dessin|noun|dibujo|cultura|Un joli dessin.|Un dibujo bonito.|
+devise|noun|divisa; lema|economia|Changer des devises.|Cambiar divisas.|
+distributeur|noun|cajero automático; máquina expendedora|economia|Un distributeur de billets.|Un cajero automático.|
+emballage|noun|envase; embalaje|compras|Un emballage en carton.|Un envase de cartón.|
+équipement|noun|equipamiento|deporte|L'équipement de ski.|El equipo de esquí.|
+étiquette|noun|etiqueta|compras|Regarde l'étiquette.|Mira la etiqueta.|
+fleuriste|noun|florista; floristería|compras|Acheter des roses chez le fleuriste.|Comprar rosas en la floristería.|
+garantie|noun|garantía|compras|Une garantie de deux ans.|Una garantía de dos años.|
+jumelles|noun|prismáticos; gemelas|tiempo_libre|Regarder avec des jumelles.|Mirar con prismáticos.|
+kiosque|noun|quiosco|ciudad|Le kiosque à journaux.|El quiosco de prensa.|
+lecture|noun|lectura|cultura|J'aime la lecture.|Me gusta leer.|Falso amigo: «conferencia» es conférence.
+manège|noun|tiovivo|tiempo_libre|Les enfants font du manège.|Los niños montan en el tiovivo.|
+marque|noun|marca|compras|Une marque connue.|Una marca conocida.|
+monnaie|noun|moneda; cambio|economia|Tu as de la monnaie ?|¿Tienes suelto?|
+paire|noun|par|cantidad|Une paire de chaussures.|Un par de zapatos.|
+panier|noun|cesta|compras|Un panier de fruits.|Una cesta de fruta.|
+passe-temps|noun|pasatiempo|tiempo_libre|Mon passe-temps préféré.|Mi pasatiempo favorito.|
+pellicule|noun|película (de foto); caspa|cultura|Un appareil à pellicule.|Una cámara de carrete.|
+photographie|noun|fotografía|cultura|Une exposition de photographie.|Una exposición de fotografía.|
+pique-nique|noun|picnic|tiempo_libre|Un pique-nique au bord de l'eau.|Un picnic junto al agua.|
+plongée|noun|buceo|deporte|Faire de la plongée.|Hacer buceo.|
+poterie|noun|cerámica|cultura|Un atelier de poterie.|Un taller de cerámica.|
+promenade|noun|paseo|tiempo_libre|Une promenade en forêt.|Un paseo por el bosque.|
+puzzle|noun|puzle|tiempo_libre|Faire un puzzle.|Hacer un puzle.|
+randonneur|noun|senderista|deporte|Les randonneurs montent.|Los senderistas suben.|
+remise|noun|descuento; entrega|compras|Une remise de dix pour cent.|Un descuento del diez por ciento.|
+ski|noun|esquí|deporte|Faire du ski.|Esquiar.|
+supermarché|noun|supermercado|compras|Faire les courses au supermarché.|Hacer la compra en el supermercado.|
+tirage|noun|sorteo; tirada|tiempo_libre|Le tirage du loto.|El sorteo de la lotería.|
+tournoi|noun|torneo|deporte|Un tournoi de tennis.|Un torneo de tenis.|
+vestiaire|noun|vestuario; guardarropa|deporte|Les vestiaires du stade.|Los vestuarios del estadio.|
+voile|noun|vela (deporte)|deporte|Faire de la voile.|Hacer vela.|
+yoga|noun|yoga|deporte|Je fais du yoga.|Hago yoga.|
+zoo|noun|zoo|tiempo_libre|On va au zoo.|Vamos al zoo.|
+amusant|adj|divertido|emociones|Un jeu amusant.|Un juego divertido.|
+nul|adj|malísimo; nulo|emociones|Ce film est nul.|Esta película es malísima.|Coloquial.
+pénible|adj|pesado; penoso|emociones|Un travail pénible.|Un trabajo penoso.|
+sympathique|adj|simpático|personas|Un garçon sympathique.|Un chico simpático.|
+superbe|adj|magnífico|adjetivos_comunes|Une vue superbe.|Una vista magnífica.|

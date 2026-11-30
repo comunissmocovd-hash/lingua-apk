@@ -7,3 +7,4 @@ android/local.properties
 *.iml
 .idea/
 __pycache__/
+build/content.db

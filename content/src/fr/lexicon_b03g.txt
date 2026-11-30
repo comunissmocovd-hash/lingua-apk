@@ -1,0 +1,84 @@
+# Bloque 3 (g): verbos (II)
+aboyer|verb|ladrar|naturaleza|Le chien aboie.|El perro ladra.|
+acheminer|verb|encaminar; transportar|transporte|Acheminer le courrier.|Encaminar el correo.|
+adhérer|verb|adherirse; afiliarse|sociedad|Il a adhéré au parti.|Se afilió al partido.|
+agacer|verb|irritar|emociones|Ce bruit m'agace.|Este ruido me irrita.|
+aménager|verb|acondicionar|casa|Aménager le grenier.|Acondicionar el desván.|
+apprivoiser|verb|domesticar|naturaleza|Apprivoiser un renard.|Domesticar un zorro.|
+arroser|verb|regar|naturaleza|Arrose les plantes.|Riega las plantas.|
+assumer|verb|asumir|abstracto|Assumer ses responsabilités.|Asumir sus responsabilidades.|
+bloquer|verb|bloquear|abstracto|La route est bloquée.|La carretera está cortada.|
+bricoler|verb|hacer bricolaje|casa|Il aime bricoler.|Le gusta el bricolaje.|
+cambrioler|verb|robar (una casa)|sociedad|On a cambriolé ma maison.|Robaron en mi casa.|
+chuchoter|verb|susurrar|comunicacion|Elle chuchote à son oreille.|Le susurra al oído.|
+circuler|verb|circular|transporte|Les bus circulent normalement.|Los autobuses circulan con normalidad.|
+cocher|verb|marcar (casilla)|educacion|Cochez la bonne réponse.|Marquen la respuesta correcta.|
+cogner|verb|golpear|verbos_comunes|Je me suis cogné la tête.|Me di un golpe en la cabeza.|
+coiffer|verb|peinar|cuerpo|Elle se coiffe.|Se peina.|
+communiquer|verb|comunicar|comunicacion|Il communique bien.|Se comunica bien.|
+confondre|verb|confundir|abstracto|Je confonds toujours les jumeaux.|Siempre confundo a los gemelos.|
+connecter|verb|conectar|tecnologia|Se connecter à internet.|Conectarse a internet.|
+consoler|verb|consolar|emociones|Il console son ami.|Consuela a su amigo.|
+contacter|verb|contactar|comunicacion|Contactez-nous.|Contáctenos.|
+correspondre|verb|corresponder; escribirse|comunicacion|Ça ne correspond pas.|Eso no cuadra.|
+cueillir|verb|recoger (fruta, flores)|naturaleza|Cueillir des fleurs.|Coger flores.|
+débrancher|verb|desenchufar|tecnologia|Débranche l'ordinateur.|Desenchufa el ordenador.|
+décorer|verb|decorar|casa|Décorer le sapin.|Decorar el árbol.|
+défiler|verb|desfilar|sociedad|Les soldats défilent.|Los soldados desfilan.|
+déguster|verb|degustar|comida|Déguster un bon vin.|Degustar un buen vino.|
+démarrer|verb|arrancar|transporte|La voiture ne démarre pas.|El coche no arranca.|
+démissionner|verb|dimitir|trabajo|Il a démissionné.|Dimitió.|
+dépanner|verb|reparar; echar una mano|transporte|Tu peux me dépanner ?|¿Me puedes echar una mano?|
+désobéir|verb|desobedecer|familia|Il désobéit souvent.|Desobedece a menudo.|
+détendre|verb|relajar|salud|Il faut te détendre.|Tienes que relajarte.|
+divorcer|verb|divorciarse|familia|Ils ont divorcé.|Se divorciaron.|
+doubler|verb|adelantar; duplicar; doblar|transporte|Interdit de doubler.|Prohibido adelantar.|
+draguer|verb|ligar (coloq.)|personas|Il drague toutes les filles.|Liga con todas las chicas.|Coloquial.
+embêter|verb|fastidiar|emociones|Arrête de m'embêter !|¡Deja de fastidiarme!|
+emménager|verb|instalarse (en una casa)|casa|On a emménagé hier.|Nos instalamos ayer.|
+emprunter|verb|pedir prestado; tomar (un camino)|economia|J'ai emprunté un livre.|Tomé prestado un libro.|
+épeler|verb|deletrear|comunicacion|Pouvez-vous épeler votre nom ?|¿Puede deletrear su nombre?|
+essuyer|verb|secar; limpiar|casa|Essuie la table.|Limpia la mesa.|
+éternuer|verb|estornudar|salud|Il éternue sans arrêt.|Estornuda sin parar.|
+étirer|verb|estirar|deporte|Étire-toi après le sport.|Estírate después del deporte.|
+fabriquer|verb|fabricar|trabajo|Fabriqué en France.|Fabricado en Francia.|
+feuilleter|verb|hojear|cultura|Feuilleter un magazine.|Hojear una revista.|
+flâner|verb|callejear|tiempo_libre|Flâner dans Paris.|Callejear por París.|
+frissonner|verb|tiritar; estremecerse|emociones|Il frissonne de froid.|Tirita de frío.|
+gâcher|verb|estropear; desperdiciar|abstracto|Tu as gâché la soirée.|Has estropeado la noche.|
+garer|verb|aparcar|transporte|Où est-ce que je peux me garer ?|¿Dónde puedo aparcar?|
+gonfler|verb|inflar|tiempo_libre|Gonfler un ballon.|Inflar un globo.|
+grimper|verb|trepar|deporte|Grimper aux arbres.|Trepar a los árboles.|
+grossir|verb|engordar|salud|J'ai grossi.|He engordado.|
+imprimer|verb|imprimir|tecnologia|Imprime ce document.|Imprime este documento.|
+klaxonner|verb|tocar el claxon|transporte|Ne klaxonne pas !|¡No toques el claxon!|
+maigrir|verb|adelgazar|salud|Il a maigri.|Ha adelgazado.|
+mâcher|verb|masticar|comida|Mâche bien.|Mastica bien.|
+marchander|verb|regatear|compras|On peut marchander au marché.|En el mercado se puede regatear.|
+mépriser|verb|despreciar|emociones|Il méprise les autres.|Desprecia a los demás.|
+mordre|verb|morder|naturaleza|Le chien m'a mordu.|El perro me mordió.|
+moucher|verb|sonar (la nariz)|salud|Mouche-toi !|¡Suénate!|
+paniquer|verb|entrar en pánico|emociones|Ne panique pas !|¡No te asustes!|
+parier|verb|apostar|tiempo_libre|Je parie qu'il va pleuvoir.|Apuesto a que va a llover.|
+patienter|verb|esperar (con paciencia)|tiempo|Veuillez patienter.|Por favor, espere.|
+peser|verb|pesar|compras|Ça pèse combien ?|¿Cuánto pesa?|
+plier|verb|doblar|casa|Plie tes vêtements.|Dobla tu ropa.|
+poster|verb|enviar por correo; publicar|comunicacion|Poster une lettre.|Echar una carta.|
+raccrocher|verb|colgar (el teléfono)|comunicacion|Il m'a raccroché au nez.|Me colgó el teléfono.|
+ralentir|verb|ralentizar; frenar|transporte|Ralentis !|¡Frena!|
+rassembler|verb|reunir|personas|Rassembler la famille.|Reunir a la familia.|
+recharger|verb|recargar|tecnologia|Recharger son téléphone.|Recargar el móvil.|
+recycler|verb|reciclar|naturaleza|Recycler le verre.|Reciclar el vidrio.|
+réparer|verb|reparar|casa|Réparer la machine à laver.|Reparar la lavadora.|
+repeindre|verb|repintar|casa|Repeindre la cuisine.|Repintar la cocina.|
+rêvasser|verb|soñar despierto|emociones|Arrête de rêvasser !|¡Deja de soñar despierto!|
+ronfler|verb|roncar|casa|Il ronfle la nuit.|Ronca por la noche.|
+rougir|verb|ruborizarse|emociones|Elle rougit facilement.|Se ruboriza con facilidad.|
+saigner|verb|sangrar|salud|Ton nez saigne.|Te sangra la nariz.|
+sangloter|verb|sollozar|emociones|L'enfant sanglote.|El niño solloza.|
+siffler|verb|silbar|comunicacion|L'arbitre siffle.|El árbitro pita.|
+stationner|verb|estacionar|transporte|Interdit de stationner.|Prohibido estacionar.|
+tousser|verb|toser|salud|Il tousse beaucoup.|Tose mucho.|
+trier|verb|clasificar; separar|naturaleza|Trier ses déchets.|Separar los residuos.|
+tutoyer|verb|tutear|comunicacion|On peut se tutoyer ?|¿Nos tuteamos?|
+vouvoyer|verb|tratar de usted|comunicacion|Il vouvoie ses beaux-parents.|Trata de usted a sus suegros.|

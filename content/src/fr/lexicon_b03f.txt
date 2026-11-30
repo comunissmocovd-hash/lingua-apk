@@ -1,0 +1,67 @@
+# Bloque 3 (f): sociedad, economía, política y adverbios (B1-B2)
+citoyenneté|noun|ciudadanía|sociedad|L'éducation à la citoyenneté.|La educación cívica.|
+électeur|noun|elector|sociedad|Les électeurs votent dimanche.|Los electores votan el domingo.|
+député|noun|diputado|sociedad|Les députés votent la loi.|Los diputados votan la ley.|
+sénat|noun|senado|sociedad|Le Sénat a voté.|El Senado ha votado.|
+assemblée|noun|asamblea|sociedad|L'Assemblée nationale.|La Asamblea Nacional.|
+opposition|noun|oposición|sociedad|Le chef de l'opposition.|El líder de la oposición.|
+réfugié|noun|refugiado|sociedad|Des réfugiés politiques.|Refugiados políticos.|
+immigré|noun|inmigrante|sociedad|Les immigrés en France.|Los inmigrantes en Francia.|
+immigration|noun|inmigración|sociedad|La politique d'immigration.|La política de inmigración.|
+intégration|noun|integración|sociedad|L'intégration des étrangers.|La integración de los extranjeros.|
+racisme|noun|racismo|sociedad|Lutter contre le racisme.|Luchar contra el racismo.|
+chômeur|noun|parado|economia|Les chômeurs cherchent du travail.|Los parados buscan trabajo.|
+croissance|noun|crecimiento|economia|La croissance économique.|El crecimiento económico.|
+inflation|noun|inflación|economia|L'inflation augmente.|La inflación aumenta.|
+consommation|noun|consumo|economia|La consommation d'énergie.|El consumo de energía.|
+consommateur|noun|consumidor|economia|Les droits du consommateur.|Los derechos del consumidor.|
+industrie|noun|industria|economia|L'industrie automobile.|La industria del automóvil.|
+budget|noun|presupuesto|economia|Un petit budget.|Un presupuesto pequeño.|
+dette|noun|deuda|economia|La dette publique.|La deuda pública.|
+épargne|noun|ahorro|economia|Un compte épargne.|Una cuenta de ahorro.|
+investissement|noun|inversión|economia|Un bon investissement.|Una buena inversión.|
+richesse|noun|riqueza|economia|La richesse d'un pays.|La riqueza de un país.|
+association|noun|asociación|sociedad|Une association sportive.|Una asociación deportiva.|
+bénévole|noun|voluntario|sociedad|Les bénévoles aident les sans-abri.|Los voluntarios ayudan a los sin techo.|
+sans-abri|noun|persona sin hogar|sociedad|Un sans-abri dort dans la rue.|Una persona sin hogar duerme en la calle.|Invariable.
+handicap|noun|discapacidad|salud|Une personne en situation de handicap.|Una persona con discapacidad.|h aspirada.
+manifestant|noun|manifestante|sociedad|Les manifestants défilent.|Los manifestantes desfilan.|
+gendarme|noun|gendarme; guardia civil|sociedad|Les gendarmes contrôlent les voitures.|Los gendarmes controlan los coches.|
+procès|noun|juicio|sociedad|Le procès commence lundi.|El juicio empieza el lunes.|
+accusé|noun|acusado|sociedad|L'accusé est innocent.|El acusado es inocente.|
+coupable|adj|culpable|sociedad|Il est coupable.|Es culpable.|
+innocent|adj|inocente|sociedad|Je suis innocent !|¡Soy inocente!|
+amende|noun|multa|sociedad|Une amende de cent euros.|Una multa de cien euros.|
+cambriolage|noun|robo (con allanamiento)|sociedad|Un cambriolage dans l'immeuble.|Un robo en el edificio.|
+terrorisme|noun|terrorismo|sociedad|La lutte contre le terrorisme.|La lucha contra el terrorismo.|
+recyclage|noun|reciclaje|naturaleza|Le recyclage du plastique.|El reciclaje del plástico.|
+plastique|noun|plástico|naturaleza|Un sac en plastique.|Una bolsa de plástico.|
+réchauffement|noun|calentamiento|naturaleza|Le réchauffement climatique.|El calentamiento global.|
+ressource|noun|recurso|naturaleza|Les ressources naturelles.|Los recursos naturales.|
+nucléaire|adj|nuclear|naturaleza|L'énergie nucléaire.|La energía nuclear.|
+solaire|adj|solar|naturaleza|Des panneaux solaires.|Paneles solares.|
+durable|adj|sostenible; duradero|naturaleza|Le développement durable.|El desarrollo sostenible.|
+écologique|adj|ecológico|naturaleza|Un geste écologique.|Un gesto ecológico.|
+bio|adj|ecológico (alimentos)|comida|Des produits bio.|Productos ecológicos.|Invariable.
+apparemment|adv|aparentemente|adverbios|Apparemment, il est malade.|Al parecer está enfermo.|
+bref|adv|en resumen|adverbios|Bref, c'était génial.|En resumen, fue genial.|
+carrément|adv|directamente; totalmente|adverbios|C'est carrément nul.|Es directamente malísimo.|Coloquial.
+clairement|adv|claramente|adverbios|Explique-moi clairement.|Explícamelo claramente.|
+constamment|adv|constantemente|tiempo|Il se plaint constamment.|Se queja constantemente.|
+directement|adv|directamente|adverbios|Va directement à la gare.|Ve directamente a la estación.|
+effectivement|adv|efectivamente|adverbios|Effectivement, tu as raison.|Efectivamente, tienes razón.|
+entièrement|adv|enteramente|adverbios|Je suis entièrement d'accord.|Estoy totalmente de acuerdo.|
+exprès|adv|a propósito|adverbios|Il l'a fait exprès.|Lo hizo a propósito.|
+fortement|adv|fuertemente|adverbios|Je vous le recommande fortement.|Se lo recomiendo encarecidamente.|
+généralement|adv|generalmente|adverbios|Généralement, je dîne à vingt heures.|Generalmente ceno a las ocho.|
+largement|adv|ampliamente; de sobra|adverbios|On a largement le temps.|Tenemos tiempo de sobra.|
+naturellement|adv|naturalmente|adverbios|Naturellement, je viendrai.|Naturalmente, vendré.|
+néanmoins|adv|no obstante|adverbios|Néanmoins, il a réussi.|No obstante, lo consiguió.|
+notamment|adv|en particular|adverbios|Plusieurs pays, notamment la France.|Varios países, en particular Francia.|
+progressivement|adv|progresivamente|adverbios|La situation s'améliore progressivement.|La situación mejora progresivamente.|
+rarement|adv|raramente|tiempo|Il sort rarement.|Sale raramente.|
+réellement|adv|realmente|adverbios|C'est réellement important.|Es realmente importante.|
+régulièrement|adv|regularmente|tiempo|Je fais du sport régulièrement.|Hago deporte con regularidad.|
+soudainement|adv|de repente|tiempo|Il est parti soudainement.|Se fue de repente.|
+suffisamment|adv|suficientemente|cantidad|Tu as suffisamment dormi ?|¿Has dormido lo suficiente?|
+vraisemblablement|adv|probablemente|adverbios|Il est vraisemblablement parti.|Probablemente se ha ido.|

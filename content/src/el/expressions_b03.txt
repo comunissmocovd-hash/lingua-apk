@@ -1,0 +1,18 @@
+# tipo|texto|literal|significado|registro|ejemplo|traducción del ejemplo
+idiom|Κάνω τα στραβά μάτια|Hago los ojos torcidos|Hacer la vista gorda|neutral|Ο διευθυντής έκανε τα στραβά μάτια.|El director hizo la vista gorda.
+idiom|Έχω τον νου μου|Tengo mi mente|Estar atento; vigilar|neutral|Έχε τον νου σου στο παιδί.|Vigila al niño.
+idiom|Μου την έδωσε|Me la dio|Me sacó de quicio|coloquial|Μου την έδωσε με την καθυστέρηση.|Me sacó de quicio con el retraso.
+idiom|Τα έχω χαμένα|Las tengo perdidas|Estar desconcertado|coloquial|Τα έχω χαμένα με όλα αυτά.|Estoy desconcertado con todo esto.
+idiom|Βγάζω το ψωμί μου|Saco mi pan|Ganarse el pan|neutral|Βγάζει το ψωμί του με δυσκολία.|Se gana el pan con dificultad.
+idiom|Ρίχνω μια ματιά|Echo una mirada|Echar un vistazo|neutral|Ρίξε μια ματιά στο κείμενο.|Echa un vistazo al texto.
+idiom|Πιάνω κουβέντα|Cojo conversación|Entablar conversación|neutral|Πιάσαμε κουβέντα στο τρένο.|Entablamos conversación en el tren.
+idiom|Το ρίχνω έξω|Lo echo fuera|Irse de juerga|coloquial|Το Σάββατο το ρίξαμε έξω.|El sábado nos fuimos de juerga.
+proverb|Κάθε εμπόδιο για καλό.|Todo obstáculo es para bien.|No hay mal que por bien no venga|neutral|Έχασα το τρένο, αλλά κάθε εμπόδιο για καλό.|Perdí el tren, pero no hay mal que por bien no venga.
+proverb|Όποιος δεν θέλει να ζυμώσει, δέκα μέρες κοσκινίζει.|Quien no quiere amasar, diez días cierne.|Quien no quiere hacer algo, siempre encuentra excusas|neutral|Πάντα βρίσκει δικαιολογίες· όποιος δεν θέλει να ζυμώσει, δέκα μέρες κοσκινίζει.|Siempre encuentra excusas: quien no quiere, siempre halla pretextos.
+proverb|Η ισχύς εν τη ενώσει.|La fuerza está en la unión.|La unión hace la fuerza|formal|Ας δουλέψουμε μαζί· η ισχύς εν τη ενώσει.|Trabajemos juntos: la unión hace la fuerza.
+collocation|παίρνω μέρος|tomo parte|participar|neutral|Πήρα μέρος στον διαγωνισμό.|Participé en el concurso.
+collocation|δίνω σημασία|doy importancia|prestar atención; dar importancia|neutral|Μη δίνεις σημασία.|No le hagas caso.
+collocation|κάνω αίτηση|hago solicitud|presentar una solicitud|neutral|Έκανα αίτηση για υποτροφία.|Solicité una beca.
+collocation|βάζω τα γέλια|pongo las risas|echarse a reír|coloquial|Έβαλε τα γέλια.|Se echó a reír.
+slang|άραξε|—|tranquilo; relájate|juvenil|Άραξε, δεν τρέχει τίποτα.|Tranqui, no pasa nada.
+slang|ψιλά|—|calderilla (dinero suelto)|coloquial|Έχεις ψιλά;|¿Tienes suelto?

@@ -1,0 +1,17 @@
+# tipo|texto|literal|significado|registro|ejemplo|traducción del ejemplo
+idiom|Fermer les yeux sur quelque chose|Cerrar los ojos sobre algo|Hacer la vista gorda|neutral|Il ferme les yeux sur ses erreurs.|Hace la vista gorda con sus errores.
+idiom|Perdre la tête|Perder la cabeza|Perder la cabeza|neutral|Il a perdu la tête.|Ha perdido la cabeza.
+idiom|Avoir du pain sur la planche|Tener pan en la tabla|Tener mucho trabajo por delante|coloquial|J'ai du pain sur la planche cette semaine.|Tengo mucho trabajo esta semana.
+idiom|Mettre son grain de sel|Poner su grano de sal|Meter baza|coloquial|Il faut toujours qu'il mette son grain de sel.|Siempre tiene que meter baza.
+idiom|Prendre la mouche|Coger la mosca|Picarse; enfadarse por nada|coloquial|Il prend la mouche pour un rien.|Se pica por cualquier cosa.
+idiom|Tourner autour du pot|Dar vueltas alrededor de la olla|Andarse por las ramas|coloquial|Arrête de tourner autour du pot.|Deja de andarte por las ramas.
+idiom|Se serrer la ceinture|Apretarse el cinturón|Apretarse el cinturón|neutral|Ce mois-ci, on se serre la ceinture.|Este mes nos apretamos el cinturón.
+proverb|Qui ne risque rien n'a rien.|Quien no arriesga nada no tiene nada.|Quien no arriesga no gana|neutral|Vas-y : qui ne risque rien n'a rien.|Adelante: quien no arriesga no gana.
+proverb|Il n'y a pas de fumée sans feu.|No hay humo sin fuego.|Cuando el río suena, agua lleva|neutral|Tout le monde en parle ; il n'y a pas de fumée sans feu.|Todos hablan de ello; cuando el río suena, agua lleva.
+proverb|À chaque jour suffit sa peine.|A cada día le basta su pena.|Cada día tiene su afán|neutral|Ne t'inquiète pas pour demain : à chaque jour suffit sa peine.|No te preocupes por mañana: cada día tiene su afán.
+collocation|prendre conscience|tomar conciencia|darse cuenta|neutral|Il a pris conscience du problème.|Se dio cuenta del problema.
+collocation|tenir compte de|tener cuenta de|tener en cuenta|neutral|Il faut tenir compte de son avis.|Hay que tener en cuenta su opinión.
+collocation|mettre en place|poner en lugar|poner en marcha|neutral|Mettre en place un projet.|Poner en marcha un proyecto.
+collocation|faire face à|hacer cara a|hacer frente a|neutral|Faire face aux difficultés.|Hacer frente a las dificultades.
+slang|un pote|—|un colega|coloquial|Je sors avec mes potes.|Salgo con mis colegas.
+slang|c'est ouf|—|es una pasada (verlan de fou)|juvenil|Ce concert, c'est ouf !|¡Este concierto es una pasada!

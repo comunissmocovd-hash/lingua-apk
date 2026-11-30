@@ -1,0 +1,119 @@
+# Bloque 3 (c): adjetivos (B1-B2)
+abordable|adj|asequible|economia|Des prix abordables.|Precios asequibles.|
+absurde|adj|absurdo|abstracto|C'est absurde !|¡Es absurdo!|
+accessible|adj|accesible|abstracto|Un lieu accessible.|Un lugar accesible.|
+actif|adj|activo|personas|Une vie active.|Una vida activa.|
+adorable|adj|adorable|personas|Un bébé adorable.|Un bebé adorable.|
+agité|adj|agitado|emociones|Une nuit agitée.|Una noche agitada.|
+agressif|adj|agresivo|personas|Un chien agressif.|Un perro agresivo.|
+ambitieux|adj|ambicioso|personas|Un projet ambitieux.|Un proyecto ambicioso.|
+amical|adj|amistoso|personas|Un match amical.|Un partido amistoso.|
+anxieux|adj|ansioso|emociones|Il est anxieux.|Está ansioso.|
+appétissant|adj|apetitoso|comida|Un plat appétissant.|Un plato apetitoso.|
+arrogant|adj|arrogante|personas|Un homme arrogant.|Un hombre arrogante.|
+attentif|adj|atento|personas|Un élève attentif.|Un alumno atento.|
+attirant|adj|atractivo|personas|Une offre attirante.|Una oferta atractiva.|
+audacieux|adj|audaz|personas|Une décision audacieuse.|Una decisión audaz.|
+authentique|adj|auténtico|abstracto|Un produit authentique.|Un producto auténtico.|
+autoritaire|adj|autoritario|personas|Un père autoritaire.|Un padre autoritario.|
+bavard|adj|charlatán|personas|Il est très bavard.|Es muy charlatán.|
+bienveillant|adj|benévolo; amable|personas|Un regard bienveillant.|Una mirada amable.|
+bruyant|adj|ruidoso|ciudad|Un quartier bruyant.|Un barrio ruidoso.|
+charmant|adj|encantador|personas|Un village charmant.|Un pueblo encantador.|
+chaleureux|adj|caluroso; cálido|personas|Un accueil chaleureux.|Una acogida calurosa.|
+coloré|adj|colorido|colores|Une robe colorée.|Un vestido colorido.|
+compétent|adj|competente|trabajo|Un médecin compétent.|Un médico competente.|
+conscient|adj|consciente|abstracto|Je suis conscient du problème.|Soy consciente del problema.|
+considérable|adj|considerable|abstracto|Un effort considérable.|Un esfuerzo considerable.|
+constant|adj|constante|abstracto|Une douleur constante.|Un dolor constante.|
+convaincu|adj|convencido|abstracto|J'en suis convaincu.|Estoy convencido.|
+créatif|adj|creativo|trabajo|Un esprit créatif.|Una mente creativa.|
+cruel|adj|cruel|personas|Un destin cruel.|Un destino cruel.|
+décontracté|adj|relajado; informal|emociones|Une ambiance décontractée.|Un ambiente relajado.|
+délicat|adj|delicado|abstracto|Une question délicate.|Una cuestión delicada.|
+dépendant|adj|dependiente|salud|Il est dépendant du café.|Depende del café.|
+discret|adj|discreto|personas|Une personne discrète.|Una persona discreta.|
+disponible|adj|disponible|abstracto|Êtes-vous disponible demain ?|¿Está disponible mañana?|
+douteux|adj|dudoso|abstracto|Un résultat douteux.|Un resultado dudoso.|
+dynamique|adj|dinámico|personas|Une ville dynamique.|Una ciudad dinámica.|
+efficace|adj|eficaz|abstracto|Un médicament efficace.|Un medicamento eficaz.|
+égoïste|adj|egoísta|personas|Ne sois pas égoïste.|No seas egoísta.|
+élégant|adj|elegante|ropa|Une femme élégante.|Una mujer elegante.|
+émouvant|adj|conmovedor|emociones|Un film émouvant.|Una película conmovedora.|
+épuisé|adj|agotado|salud|Je suis épuisé.|Estoy agotado.|
+exceptionnel|adj|excepcional|adjetivos_comunes|Un talent exceptionnel.|Un talento excepcional.|
+excessif|adj|excesivo|cantidad|Un prix excessif.|Un precio excesivo.|
+exigeant|adj|exigente|personas|Un professeur exigeant.|Un profesor exigente.|
+extraordinaire|adj|extraordinario|adjetivos_comunes|Une histoire extraordinaire.|Una historia extraordinaria.|
+fabuleux|adj|fabuloso|adjetivos_comunes|Un voyage fabuleux.|Un viaje fabuloso.|
+familier|adj|familiar; coloquial|comunicacion|Un mot familier.|Una palabra coloquial.|
+fascinant|adj|fascinante|emociones|Un livre fascinant.|Un libro fascinante.|
+favorable|adj|favorable|abstracto|Un avis favorable.|Una opinión favorable.|
+fiable|adj|fiable|abstracto|Une source fiable.|Una fuente fiable.|
+fidèle|adj|fiel|personas|Un ami fidèle.|Un amigo fiel.|
+flexible|adj|flexible|trabajo|Des horaires flexibles.|Horarios flexibles.|
+fréquent|adj|frecuente|tiempo|Une erreur fréquente.|Un error frecuente.|
+furieux|adj|furioso|emociones|Il est furieux.|Está furioso.|
+généreux|adj|generoso|personas|Une personne généreuse.|Una persona generosa.|
+gourmand|adj|goloso|comida|Je suis gourmand.|Soy goloso.|
+habile|adj|hábil|personas|Des mains habiles.|Manos hábiles.|
+hostile|adj|hostil|sociedad|Un climat hostile.|Un clima hostil.|
+idéal|adj|ideal|abstracto|Le lieu idéal.|El lugar ideal.|
+illégal|adj|ilegal|sociedad|C'est illégal.|Es ilegal.|
+impatient|adj|impaciente|personas|Je suis impatient de te voir.|Estoy impaciente por verte.|
+impressionnant|adj|impresionante|adjetivos_comunes|Un paysage impressionnant.|Un paisaje impresionante.|
+incroyable|adj|increíble|adjetivos_comunes|C'est incroyable !|¡Es increíble!|
+indépendant|adj|independiente|sociedad|Un travailleur indépendant.|Un autónomo.|
+indispensable|adj|imprescindible|abstracto|Un outil indispensable.|Una herramienta imprescindible.|
+inquiétant|adj|inquietante|emociones|Une nouvelle inquiétante.|Una noticia inquietante.|
+intelligent|adj|inteligente|personas|Un enfant intelligent.|Un niño inteligente.|
+intense|adj|intenso|abstracto|Une chaleur intense.|Un calor intenso.|
+irrégulier|adj|irregular|abstracto|Un verbe irrégulier.|Un verbo irregular.|
+légal|adj|legal|sociedad|C'est tout à fait légal.|Es completamente legal.|
+libéral|adj|liberal|sociedad|Une profession libérale.|Una profesión liberal.|
+local|adj|local|lugares|Les produits locaux.|Los productos locales.|
+lumineux|adj|luminoso|casa|Un appartement lumineux.|Un piso luminoso.|
+majeur|adj|mayor (de edad); principal|abstracto|Un problème majeur.|Un problema importante.|
+mental|adj|mental|salud|La santé mentale.|La salud mental.|
+mineur|adj|menor|abstracto|Un détail mineur.|Un detalle menor.|
+modeste|adj|modesto|personas|Une famille modeste.|Una familia humilde.|
+naïf|adj|ingenuo|personas|Il est un peu naïf.|Es un poco ingenuo.|
+négatif|adj|negativo|abstracto|Un résultat négatif.|Un resultado negativo.|
+neutre|adj|neutral; neutro|abstracto|Un pays neutre.|Un país neutral.|
+officiel|adj|oficial|sociedad|La langue officielle.|La lengua oficial.|
+original|adj|original|abstracto|Une idée originale.|Una idea original.|
+paisible|adj|apacible|emociones|Un village paisible.|Un pueblo apacible.|
+passionnant|adj|apasionante|emociones|Un roman passionnant.|Una novela apasionante.|
+permanent|adj|permanente|tiempo|Un contrat permanent.|Un contrato indefinido.|
+pertinent|adj|pertinente|abstracto|Une question pertinente.|Una pregunta pertinente.|
+positif|adj|positivo|emociones|Une attitude positive.|Una actitud positiva.|
+précieux|adj|valioso; precioso|abstracto|Un temps précieux.|Un tiempo valioso.|
+prudent|adj|prudente|personas|Sois prudent sur la route.|Ten cuidado en la carretera.|
+raisonnable|adj|razonable|abstracto|Un prix raisonnable.|Un precio razonable.|
+rassurant|adj|tranquilizador|emociones|Une nouvelle rassurante.|Una noticia tranquilizadora.|
+réaliste|adj|realista|abstracto|Un objectif réaliste.|Un objetivo realista.|
+rentable|adj|rentable|economia|Une affaire rentable.|Un negocio rentable.|
+reconnaissant|adj|agradecido|emociones|Je te suis reconnaissant.|Te estoy agradecido.|
+respectueux|adj|respetuoso|personas|Un élève respectueux.|Un alumno respetuoso.|
+responsable|adj|responsable|trabajo|Il est responsable du projet.|Es responsable del proyecto.|
+rigoureux|adj|riguroso|abstracto|Un hiver rigoureux.|Un invierno riguroso.|
+romantique|adj|romántico|emociones|Un dîner romantique.|Una cena romántica.|
+rural|adj|rural|lugares|Une zone rurale.|Una zona rural.|
+sensible|adj|sensible|personas|Une peau sensible.|Una piel sensible.|Falso amigo parcial: «sensato» es sensé.
+sévère|adj|severo|personas|Un juge sévère.|Un juez severo.|
+significatif|adj|significativo|abstracto|Une différence significative.|Una diferencia significativa.|
+souple|adj|flexible; blando|abstracto|Des horaires souples.|Horarios flexibles.|
+spontané|adj|espontáneo|personas|Une réaction spontanée.|Una reacción espontánea.|
+stressant|adj|estresante|emociones|Un travail stressant.|Un trabajo estresante.|
+suffisant|adj|suficiente|cantidad|C'est suffisant.|Es suficiente.|
+surprenant|adj|sorprendente|emociones|Un résultat surprenant.|Un resultado sorprendente.|
+susceptible|adj|susceptible|personas|Il est très susceptible.|Es muy susceptible.|
+tendu|adj|tenso|emociones|Une ambiance tendue.|Un ambiente tenso.|
+têtu|adj|testarudo|personas|Il est têtu comme une mule.|Es terco como una mula.|
+tolérant|adj|tolerante|personas|Une société tolérante.|Una sociedad tolerante.|
+urbain|adj|urbano|ciudad|Les transports urbains.|El transporte urbano.|
+urgent|adj|urgente|tiempo|C'est urgent !|¡Es urgente!|
+valable|adj|válido|abstracto|Le billet est valable un an.|El billete es válido un año.|
+violent|adj|violento|sociedad|Un orage violent.|Una tormenta violenta.|
+visible|adj|visible|abstracto|Un changement visible.|Un cambio visible.|
+vulnérable|adj|vulnerable|personas|Les personnes vulnérables.|Las personas vulnerables.|

@@ -1,0 +1,110 @@
+# Bloque 3 (a): sustantivos abstractos y de sociedad (B1-B2)
+angoisse|noun|angustia|emociones|Il vit dans l'angoisse.|Vive angustiado.|
+anxiété|noun|ansiedad|emociones|L'anxiété l'empêche de dormir.|La ansiedad no le deja dormir.|
+bonté|noun|bondad|personas|Merci pour votre bonté.|Gracias por su bondad.|
+chagrin|noun|pena; disgusto|emociones|Elle a du chagrin.|Está apenada.|
+compassion|noun|compasión|emociones|Un geste de compassion.|Un gesto de compasión.|
+confusion|noun|confusión|abstracto|Il y a une confusion.|Hay una confusión.|
+crainte|noun|temor|emociones|Sans crainte.|Sin temor.|
+culpabilité|noun|culpabilidad|emociones|Un sentiment de culpabilité.|Un sentimiento de culpa.|
+déception|noun|decepción|emociones|Quelle déception !|¡Qué decepción!|
+dégoût|noun|asco|emociones|Il a fait une grimace de dégoût.|Hizo una mueca de asco.|
+désespoir|noun|desesperación|emociones|Il est au désespoir.|Está desesperado.|
+dignité|noun|dignidad|personas|Mourir dans la dignité.|Morir con dignidad.|
+égalité|noun|igualdad|sociedad|L'égalité entre les femmes et les hommes.|La igualdad entre mujeres y hombres.|
+égoïsme|noun|egoísmo|personas|C'est de l'égoïsme.|Es egoísmo.|
+enthousiasme|noun|entusiasmo|emociones|Avec enthousiasme.|Con entusiasmo.|
+fraternité|noun|fraternidad|sociedad|Liberté, égalité, fraternité.|Libertad, igualdad, fraternidad.|
+frustration|noun|frustración|emociones|Un sentiment de frustration.|Un sentimiento de frustración.|
+générosité|noun|generosidad|personas|Merci pour ta générosité.|Gracias por tu generosidad.|
+gratitude|noun|gratitud|emociones|Avec toute ma gratitude.|Con toda mi gratitud.|
+haine|noun|odio|emociones|La haine ne mène à rien.|El odio no lleva a nada.|h aspirada.
+humilité|noun|humildad|personas|Avec humilité.|Con humildad.|
+humour|noun|humor|emociones|Il a de l'humour.|Tiene sentido del humor.|
+inquiétude|noun|inquietud; preocupación|emociones|Pas d'inquiétude.|No te preocupes.|
+injustice|noun|injusticia|sociedad|C'est une injustice.|Es una injusticia.|
+lâcheté|noun|cobardía|personas|Un acte de lâcheté.|Un acto de cobardía.|
+loyauté|noun|lealtad|personas|Sa loyauté est totale.|Su lealtad es total.|
+méfiance|noun|desconfianza|emociones|Il me regarde avec méfiance.|Me mira con desconfianza.|
+mépris|noun|desprecio|emociones|Un regard de mépris.|Una mirada de desprecio.|
+nostalgie|noun|nostalgia|emociones|La nostalgie du pays.|La nostalgia del país.|
+optimisme|noun|optimismo|emociones|Un peu d'optimisme !|¡Un poco de optimismo!|
+orgueil|noun|orgullo (soberbia)|personas|Son orgueil l'empêche d'avouer.|Su orgullo le impide confesar.|
+panique|noun|pánico|emociones|Pas de panique !|¡Que no cunda el pánico!|
+paresse|noun|pereza|personas|La paresse est un défaut.|La pereza es un defecto.|
+pessimisme|noun|pesimismo|emociones|Trop de pessimisme.|Demasiado pesimismo.|
+regret|noun|arrepentimiento; pesar|emociones|Je n'ai aucun regret.|No me arrepiento de nada.|
+remords|noun|remordimiento|emociones|Il a des remords.|Tiene remordimientos.|
+sagesse|noun|sabiduría|personas|La sagesse vient avec l'âge.|La sabiduría llega con la edad.|
+sincérité|noun|sinceridad|personas|J'apprécie ta sincérité.|Aprecio tu sinceridad.|
+solidarité|noun|solidaridad|sociedad|Un élan de solidarité.|Un impulso de solidaridad.|
+solitude|noun|soledad|emociones|Il aime la solitude.|Le gusta la soledad.|
+soulagement|noun|alivio|emociones|Quel soulagement !|¡Qué alivio!|
+stress|noun|estrés|salud|Le stress du travail.|El estrés del trabajo.|
+tendresse|noun|ternura|emociones|Avec tendresse.|Con ternura.|
+tolérance|noun|tolerancia|sociedad|La tolérance est importante.|La tolerancia es importante.|
+vanité|noun|vanidad|personas|Par vanité.|Por vanidad.|
+abus|noun|abuso|sociedad|Un abus de pouvoir.|Un abuso de poder.|
+amélioration|noun|mejora|abstracto|Une nette amélioration.|Una clara mejora.|
+analyse|noun|análisis|educacion|Une analyse de sang.|Un análisis de sangre.|
+argument|noun|argumento|comunicacion|C'est un bon argument.|Es un buen argumento.|
+aspect|noun|aspecto|abstracto|Un aspect important.|Un aspecto importante.|
+attitude|noun|actitud|personas|Une attitude positive.|Una actitud positiva.|
+bilan|noun|balance|economia|Le bilan de l'année.|El balance del año.|
+caractère|noun|carácter|personas|Il a mauvais caractère.|Tiene mal carácter.|
+catastrophe|noun|catástrofe|naturaleza|Une catastrophe naturelle.|Una catástrofe natural.|
+changement|noun|cambio|abstracto|Un grand changement.|Un gran cambio.|
+comportement|noun|comportamiento|personas|Un comportement étrange.|Un comportamiento extraño.|
+concept|noun|concepto|abstracto|Un concept nouveau.|Un concepto nuevo.|
+conclusion|noun|conclusión|abstracto|En conclusion.|En conclusión.|
+conflit|noun|conflicto|sociedad|Un conflit armé.|Un conflicto armado.|
+conséquence|noun|consecuencia|abstracto|Les conséquences de la crise.|Las consecuencias de la crisis.|
+contexte|noun|contexto|abstracto|Dans ce contexte.|En este contexto.|
+contrainte|noun|restricción; obligación|abstracto|Les contraintes du travail.|Las obligaciones del trabajo.|
+critère|noun|criterio|abstracto|Les critères de sélection.|Los criterios de selección.|
+défi|noun|reto; desafío|abstracto|Un grand défi.|Un gran reto.|
+démocratie|noun|democracia|sociedad|La démocratie grecque.|La democracia griega.|
+développement|noun|desarrollo|economia|Le développement durable.|El desarrollo sostenible.|
+discrimination|noun|discriminación|sociedad|La lutte contre les discriminations.|La lucha contra la discriminación.|
+domaine|noun|ámbito; finca|abstracto|Dans ce domaine.|En este ámbito.|
+efficacité|noun|eficacia|abstracto|L'efficacité du traitement.|La eficacia del tratamiento.|
+élément|noun|elemento|abstracto|Un élément essentiel.|Un elemento esencial.|
+enjeu|noun|reto; lo que está en juego|abstracto|L'enjeu est important.|Hay mucho en juego.|
+équilibre|noun|equilibrio|abstracto|Trouver l'équilibre.|Encontrar el equilibrio.|
+évolution|noun|evolución|abstracto|L'évolution des prix.|La evolución de los precios.|
+facteur|noun|factor; cartero|abstracto|Le facteur est passé.|Ha pasado el cartero.|
+fonction|noun|función; cargo|trabajo|La fonction publique.|La función pública.|
+gestion|noun|gestión|trabajo|La gestion de l'entreprise.|La gestión de la empresa.|
+hypothèse|noun|hipótesis|abstracto|C'est une hypothèse.|Es una hipótesis.|
+identité|noun|identidad|sociedad|Une carte d'identité.|Un carné de identidad.|
+inégalité|noun|desigualdad|sociedad|Les inégalités sociales.|Las desigualdades sociales.|
+influence|noun|influencia|abstracto|Il a une mauvaise influence.|Tiene una mala influencia.|
+initiative|noun|iniciativa|abstracto|Prendre l'initiative.|Tomar la iniciativa.|
+lien|noun|vínculo; enlace|abstracto|Un lien familial.|Un vínculo familiar.|
+logique|noun|lógica|abstracto|C'est logique.|Es lógico.|
+majorité|noun|mayoría|sociedad|La majorité des gens.|La mayoría de la gente.|
+méthode|noun|método|educacion|Une bonne méthode.|Un buen método.|
+minorité|noun|minoría|sociedad|Une minorité religieuse.|Una minoría religiosa.|
+mode|noun|moda (f); modo (m)|ropa|C'est à la mode.|Está de moda.|la mode = moda; le mode = modo.
+motif|noun|motivo|abstracto|Pour quel motif ?|¿Por qué motivo?|
+niveau|noun|nivel|abstracto|Le niveau de vie.|El nivel de vida.|
+obstacle|noun|obstáculo|abstracto|Surmonter les obstacles.|Superar los obstáculos.|
+opinion|noun|opinión|comunicacion|L'opinion publique.|La opinión pública.|
+origine|noun|origen|abstracto|D'origine espagnole.|De origen español.|
+perspective|noun|perspectiva|abstracto|De nouvelles perspectives.|Nuevas perspectivas.|
+phénomène|noun|fenómeno|abstracto|Un phénomène rare.|Un fenómeno raro.|
+principe|noun|principio|abstracto|En principe, oui.|En principio, sí.|
+priorité|noun|prioridad|abstracto|La santé est une priorité.|La salud es una prioridad.|
+processus|noun|proceso|abstracto|Un processus long.|Un proceso largo.|
+qualité|noun|calidad; cualidad|abstracto|Un produit de qualité.|Un producto de calidad.|
+quantité|noun|cantidad|cantidad|Une grande quantité.|Una gran cantidad.|
+réforme|noun|reforma|sociedad|La réforme des retraites.|La reforma de las pensiones.|
+responsabilité|noun|responsabilidad|trabajo|C'est ta responsabilité.|Es tu responsabilidad.|
+rythme|noun|ritmo|abstracto|Le rythme de vie.|El ritmo de vida.|
+stratégie|noun|estrategia|trabajo|Une nouvelle stratégie.|Una nueva estrategia.|
+structure|noun|estructura|abstracto|La structure du texte.|La estructura del texto.|
+tendance|noun|tendencia|abstracto|Une tendance actuelle.|Una tendencia actual.|
+thème|noun|tema|abstracto|Le thème du livre.|El tema del libro.|
+tradition|noun|tradición|cultura|Une vieille tradition.|Una vieja tradición.|
+usage|noun|uso|abstracto|Mode d'usage.|Modo de empleo.|
+variété|noun|variedad|abstracto|Une grande variété.|Una gran variedad.|

@@ -1,0 +1,52 @@
+# Bloque 3 (j): verbos y adjetivos complementarios
+affronter|verb|afrontar|abstracto|Affronter ses peurs.|Afrontar sus miedos.|
+agrandir|verb|ampliar|casa|Agrandir la maison.|Ampliar la casa.|
+alléger|verb|aligerar|abstracto|Alléger le programme.|Aligerar el programa.|
+approuver|verb|aprobar (estar de acuerdo)|comunicacion|J'approuve ta décision.|Apruebo tu decisión.|
+bénir|verb|bendecir|cultura|Le prêtre bénit les enfants.|El sacerdote bendice a los niños.|
+bouillir|verb|hervir|comida|L'eau bout.|El agua hierve.|
+brancher|verb|enchufar|tecnologia|Branche le chargeur.|Enchufa el cargador.|
+chauffer|verb|calentar|casa|Chauffer la maison.|Calentar la casa.|
+clarifier|verb|aclarar|comunicacion|Clarifier la situation.|Aclarar la situación.|
+combattre|verb|combatir|sociedad|Combattre la pauvreté.|Combatir la pobreza.|
+commenter|verb|comentar|comunicacion|Commenter un texte.|Comentar un texto.|
+compliquer|verb|complicar|abstracto|Ne complique pas les choses.|No compliques las cosas.|
+concentrer|verb|concentrar|educacion|Je n'arrive pas à me concentrer.|No consigo concentrarme.|
+consentir|verb|consentir|comunicacion|Il a consenti à partir.|Consintió en irse.|
+convier|verb|invitar (formal)|comunicacion|Vous êtes convié à la réception.|Está invitado a la recepción.|
+craquer|verb|crujir; no poder más|emociones|J'ai craqué pour ce manteau.|Me encapriché de este abrigo.|
+déclencher|verb|desencadenar|abstracto|Déclencher une alarme.|Activar una alarma.|
+défaire|verb|deshacer|casa|Défaire sa valise.|Deshacer la maleta.|
+démontrer|verb|demostrar|educacion|Démontrer un théorème.|Demostrar un teorema.|
+dévoiler|verb|desvelar|comunicacion|Dévoiler un secret.|Desvelar un secreto.|
+élargir|verb|ensanchar; ampliar|abstracto|Élargir ses horizons.|Ampliar horizontes.|
+émettre|verb|emitir|medios|Émettre un signal.|Emitir una señal.|
+empirer|verb|empeorar|abstracto|La situation empire.|La situación empeora.|
+encaisser|verb|cobrar; encajar|economia|Encaisser un chèque.|Cobrar un cheque.|
+entreprendre|verb|emprender|trabajo|Entreprendre des études.|Emprender estudios.|
+épargner|verb|ahorrar; perdonar|economia|Épargner de l'argent.|Ahorrar dinero.|
+équiper|verb|equipar|trabajo|Équiper la cuisine.|Equipar la cocina.|
+explorer|verb|explorar|viajes|Explorer la région.|Explorar la región.|
+exposer|verb|exponer|cultura|Il expose ses tableaux.|Expone sus cuadros.|
+féliciter|verb|felicitar|comunicacion|Je te félicite !|¡Te felicito!|
+fréquenter|verb|frecuentar|personas|Il fréquente ce café.|Frecuenta este café.|
+guérir|verb|curar(se)|salud|Il est guéri.|Está curado.|
+héberger|verb|alojar|viajes|Il m'héberge chez lui.|Me aloja en su casa.|
+hériter|verb|heredar|familia|Il a hérité de la maison.|Heredó la casa.|
+inaugurer|verb|inaugurar|sociedad|Inaugurer un musée.|Inaugurar un museo.|
+intervenir|verb|intervenir|sociedad|La police est intervenue.|La policía intervino.|
+licencier|verb|despedir|trabajo|L'entreprise a licencié dix personnes.|La empresa despidió a diez personas.|
+localiser|verb|localizar|abstracto|Localiser un téléphone.|Localizar un teléfono.|
+maîtriser|verb|dominar|educacion|Il maîtrise trois langues.|Domina tres idiomas.|
+ménager|verb|cuidar; no forzar|salud|Ménage-toi.|No te fuerces.|
+nuire|verb|perjudicar|salud|Le tabac nuit à la santé.|El tabaco perjudica la salud.|
+perfectionner|verb|perfeccionar|educacion|Perfectionner son anglais.|Perfeccionar su inglés.|
+persévérer|verb|perseverar|abstracto|Il faut persévérer.|Hay que perseverar.|
+prolonger|verb|prolongar|tiempo|Prolonger son séjour.|Prolongar la estancia.|
+rattraper|verb|recuperar; alcanzar|abstracto|Rattraper le retard.|Recuperar el retraso.|
+renouveler|verb|renovar|abstracto|Renouveler son passeport.|Renovar el pasaporte.|
+sauvegarder|verb|guardar (archivo); proteger|tecnologia|Sauvegarder le fichier.|Guardar el archivo.|
+souligner|verb|subrayar|educacion|Soulignez les verbes.|Subrayen los verbos.|
+tarder|verb|tardar|tiempo|Il ne va pas tarder.|No tardará.|
+traduire|verb|traducir|comunicacion|Traduis cette phrase.|Traduce esta frase.|
+trahir|verb|traicionar|emociones|Il m'a trahi.|Me traicionó.|
