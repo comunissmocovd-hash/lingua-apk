@@ -1,0 +1,61 @@
+# Bloque 4 (g): verbos (III)
+αλλοιώνομαι|verb|||alterarse; estropearse|comida|Τα τρόφιμα αλλοιώνονται στη ζέστη.|Los alimentos se estropean con el calor.|
+αναβαθμίζω|verb|||mejorar; actualizar|tecnologia|Αναβάθμισαν το σύστημα.|Actualizaron el sistema.|
+ανακυκλώνω|verb|||reciclar|naturaleza|Ανακυκλώνουμε το γυαλί.|Reciclamos el vidrio.|
+αναρτώ|verb|||publicar (en internet); colgar|tecnologia|Ανάρτησε μια φωτογραφία.|Publicó una foto.|
+απειλούμαι|verb|DEP-oume|aor_pass=απειλήθηκα|estar amenazado|sociedad|Το είδος απειλείται με εξαφάνιση.|La especie está amenazada de extinción.|
+απολυμαίνω|verb|A|aor=απολύμανα;dep_stem=απολυμάν;noinfer=1|desinfectar|salud|Απολύμανε την πληγή.|Desinfecta la herida.|
+απομονώνω|verb|||aislar|salud|Απομόνωσαν τον ασθενή.|Aislaron al paciente.|
+αποτυπώνω|verb|||plasmar; reflejar|cultura|Η φωτογραφία αποτυπώνει τη στιγμή.|La foto plasma el momento.|
+βουλιάζω|verb|||hundirse|naturaleza|Το πλοίο βούλιαξε.|El barco se hundió.|
+διακινδυνεύω|verb|||arriesgar|abstracto|Διακινδυνεύει τη ζωή του.|Arriesga su vida.|
+διαμορφώνω|verb|||configurar; formar|abstracto|Η εμπειρία διαμορφώνει τον χαρακτήρα.|La experiencia forma el carácter.|
+διαπραγματεύομαι|verb|DEP|aor_pass=διαπραγματεύτηκα|negociar|economia|Διαπραγματεύεται τον μισθό του.|Negocia su sueldo.|
+διασώζω|verb|||rescatar; preservar|sociedad|Διασώθηκαν όλοι οι επιβάτες.|Todos los pasajeros fueron rescatados.|
+διοργανώνω|verb|||organizar|cultura|Διοργανώνουν ένα φεστιβάλ.|Organizan un festival.|
+εκκενώνω|verb|||evacuar|sociedad|Εκκένωσαν το χωριό.|Evacuaron el pueblo.|
+εκσυγχρονίζω|verb|||modernizar|tecnologia|Εκσυγχρόνισαν το νοσοκομείο.|Modernizaron el hospital.|
+ελέγχομαι|verb|||ser controlado|sociedad|Τα αποτελέσματα ελέγχονται.|Los resultados se comprueban.|
+ενθαρρύνομαι|verb|||animarse|emociones|Ενθαρρύνθηκε από τα σχόλια.|Se animó con los comentarios.|
+εξάγω|verb|A|aor=εξήγαγα;dep_stem=εξαγάγ;noinfer=1|exportar; extraer|economia|Η Ελλάδα εξάγει λάδι.|Grecia exporta aceite.|Aumento interno: εξήγαγα.
+εξερευνώ|verb|||explorar|viajes|Εξερευνήσαμε το νησί.|Exploramos la isla.|
+εξισώνω|verb|||igualar|abstracto|Εξισώνουν τους μισθούς.|Igualan los sueldos.|
+επιδεινώνω|verb|||empeorar; agravar|salud|Η κατάσταση επιδεινώθηκε.|La situación empeoró.|
+επιταχύνω|verb|A|aor=επιτάχυνα;dep_stem=επιταχύν;noinfer=1|acelerar|abstracto|Επιτάχυναν τις διαδικασίες.|Aceleraron los trámites.|
+ερωτεύομαι|verb|DEP|aor_pass=ερωτεύτηκα|enamorarse|emociones|Ερωτεύτηκε με την πρώτη ματιά.|Se enamoró a primera vista.|
+θαμπώνω|verb|||deslumbrar; empañar|emociones|Μας θάμπωσε η ομορφιά της.|Nos deslumbró su belleza.|
+θεραπεύομαι|verb|||curarse|salud|Θεραπεύτηκε πλήρως.|Se curó por completo.|
+καθαιρώ|verb|||destituir|sociedad|Καθαίρεσαν τον διευθυντή.|Destituyeron al director.|
+καθοδηγώ|verb|||guiar; orientar|educacion|Ο καθηγητής μάς καθοδηγεί.|El profesor nos orienta.|
+καλλωπίζω|verb|||embellecer|casa|Καλλώπισαν την πλατεία.|Embellecieron la plaza.|
+καταρρέω|verb|A|aor=κατέρρευσα;dep_stem=καταρρεύσ;noinfer=1|derrumbarse|sociedad|Το κτίριο κατέρρευσε.|El edificio se derrumbó.|
+κατασκηνώνω|verb|||acampar|tiempo_libre|Κατασκηνώσαμε δίπλα στη λίμνη.|Acampamos junto al lago.|
+κυβερνώ|verb|||gobernar|sociedad|Ποιος κυβερνά τη χώρα;|¿Quién gobierna el país?|
+λογοκρίνω|verb|A|aor=λογόκρινα;dep_stem=λογοκρίν;noinfer=1|censurar|sociedad|Λογόκριναν την ταινία.|Censuraron la película.|
+μαγνητοφωνώ|verb|||grabar (audio)|tecnologia|Μαγνητοφώνησε τη συνέντευξη.|Grabó la entrevista.|
+μεθώ|verb||aor=μέθυσα;dep_stem=μεθύσ|emborracharse|tiempo_libre|Μέθυσε στο πάρτι.|Se emborrachó en la fiesta.|
+μεταναστεύω|verb|||emigrar|sociedad|Πολλοί νέοι μεταναστεύουν.|Muchos jóvenes emigran.|
+μεταμφιέζομαι|verb|DEP|aor_pass=μεταμφιέστηκα|disfrazarse|cultura|Μεταμφιέστηκε σε πειρατή.|Se disfrazó de pirata.|
+ναυλώνω|verb|||fletar|transporte|Ναύλωσαν ένα σκάφος.|Fletaron un barco.|
+ξεκαθαρίζω|verb|||aclarar|comunicacion|Ας ξεκαθαρίσουμε κάτι.|Aclaremos algo.|
+ξεσπώ|verb|||estallar|emociones|Ξέσπασε σε κλάματα.|Rompió a llorar.|
+ορκίζομαι|verb|DEP|aor_pass=ορκίστηκα|jurar|comunicacion|Ορκίζομαι ότι δεν το ήξερα.|Juro que no lo sabía.|
+πανηγυρίζω|verb|||celebrar (con júbilo)|cultura|Οι οπαδοί πανηγύριζαν τη νίκη.|Los hinchas celebraban la victoria.|
+παρακινώ|verb|||incitar; animar|emociones|Με παρακίνησε να σπουδάσω.|Me animó a estudiar.|
+πλαστογραφώ|verb|||falsificar|sociedad|Πλαστογράφησε την υπογραφή.|Falsificó la firma.|
+πολεμώ|verb|||luchar; combatir|sociedad|Πολέμησαν για την ελευθερία.|Lucharon por la libertad.|
+προσλαμβάνω|verb|A|aor=προσέλαβα;dep_stem=προσλάβ;noinfer=1|contratar|trabajo|Η εταιρεία προσέλαβε δέκα άτομα.|La empresa contrató a diez personas.|Aumento interno: προσέλαβα.
+προσπερνώ|verb||aor=προσπέρασα;dep_stem=προσπεράσ|adelantar; pasar por alto|transporte|Προσπέρασε το φορτηγό.|Adelantó al camión.|
+ρισκάρω|verb|A|aor=ρίσκαρα;dep_stem=ρισκάρ;noinfer=1|arriesgar|abstracto|Ρίσκαρε τα πάντα.|Lo arriesgó todo.|
+σαμποτάρω|verb|A|aor=σαμποτάρισα;dep_stem=σαμποτάρ;noinfer=1|sabotear|sociedad|Σαμποτάρισαν τη συνάντηση.|Sabotearon la reunión.|
+σκηνοθετώ|verb|||dirigir (cine, teatro)|cultura|Σκηνοθέτησε μια ταινία.|Dirigió una película.|
+συλλογίζομαι|verb|DEP|aor_pass=συλλογίστηκα|reflexionar|abstracto|Συλλογίζομαι τι να κάνω.|Reflexiono sobre qué hacer.|
+συμπονώ|verb|||compadecer|emociones|Τον συμπονώ.|Lo compadezco.|
+συνεισφέρω|verb|A|aor=συνεισέφερα;dep_stem=συνεισφέρ;noinfer=1|contribuir|abstracto|Συνεισέφερε στη συλλογή.|Contribuyó a la colecta.|
+σφυρίζω|verb|||silbar; pitar|comunicacion|Ο διαιτητής σφύριξε.|El árbitro pitó.|
+ταλαιπωρώ|verb|||molestar; hacer sufrir|emociones|Συγγνώμη που σας ταλαιπώρησα.|Perdone las molestias.|
+τονίζω|verb|||subrayar; recalcar|comunicacion|Τόνισε τη σημασία της παιδείας.|Recalcó la importancia de la educación.|
+τροποποιώ|verb|||modificar|abstracto|Τροποποίησαν τον νόμο.|Modificaron la ley.|
+υποδεικνύω|verb|A|aor=υπέδειξα;dep_stem=υποδείξ;noinfer=1|indicar; señalar|comunicacion|Μας υπέδειξε τον δρόμο.|Nos indicó el camino.|Aumento interno: υπέδειξα.
+χρεώνω|verb|||cargar (en cuenta); cobrar|economia|Με χρέωσαν διπλά.|Me cobraron dos veces.|
+ψάλλω|verb|A|aor=έψαλα;dep_stem=ψάλ;noinfer=1|cantar (salmos)|cultura|Ο ψάλτης ψάλλει.|El chantre canta.|

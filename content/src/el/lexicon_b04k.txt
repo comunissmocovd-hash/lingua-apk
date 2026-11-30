@@ -1,0 +1,79 @@
+# Bloque 4 (k): derivados frecuentes (-ση, -μα, -ικός, -ίζω, -ώνω)
+αγαλλίαση|noun|||júbilo|emociones|Με αγαλλίαση.|Con júbilo.|
+ακύρωση|noun|||anulación; cancelación|viajes|Ακύρωση της κράτησης.|Cancelación de la reserva.|
+αναβάθμιση|noun|||mejora; actualización|tecnologia|Αναβάθμιση του λογισμικού.|Actualización del software.|
+αναβολή|noun|||aplazamiento|tiempo|Αναβολή της δίκης.|Aplazamiento del juicio.|
+ανάγνωσμα|noun|||lectura (texto)|cultura|Ένα ευχάριστο ανάγνωσμα.|Una lectura agradable.|
+ανακούφιση|noun|||alivio|emociones|Ένιωσα ανακούφιση.|Sentí alivio.|
+ανατίμηση|noun|||subida de precio|economia|Ανατιμήσεις στα τρόφιμα.|Subidas en los alimentos.|
+αντιγραφή|noun|||copia|educacion|Αντιγραφή στις εξετάσεις.|Copiar en los exámenes.|
+αντικατάσταση|noun|||sustitución|trabajo|Η αντικατάσταση του προπονητή.|La sustitución del entrenador.|
+αξιοποίηση|noun|||aprovechamiento|economia|Αξιοποίηση των πόρων.|Aprovechamiento de los recursos.|
+απογοήτευση|noun|||decepción|emociones|Μεγάλη απογοήτευση.|Gran decepción.|
+αποθήκευση|noun|||almacenamiento|tecnologia|Χώρος αποθήκευσης.|Espacio de almacenamiento.|
+αποκάλυψη|noun|||revelación|comunicacion|Μια συγκλονιστική αποκάλυψη.|Una revelación impactante.|
+απόσπασμα|noun|||fragmento; extracto|cultura|Ένα απόσπασμα του βιβλίου.|Un fragmento del libro.|
+αφύπνιση|noun|||despertar|abstracto|Κοινωνική αφύπνιση.|Despertar social.|
+βάπτισμα|noun|||bautismo|cultura|Βάπτισμα του πυρός.|Bautismo de fuego.|
+διόρθωση|noun|||corrección|educacion|Η διόρθωση των γραπτών.|La corrección de los exámenes.|
+εγγραφή|noun|||inscripción; matrícula|educacion|Η εγγραφή στο σχολείο.|La matriculación en la escuela.|
+εκκένωση|noun|||evacuación|sociedad|Εκκένωση του κτιρίου.|Evacuación del edificio.|
+εκτύπωση|noun|||impresión|tecnologia|Εκτύπωση εγγράφων.|Impresión de documentos.|
+ενίσχυση|noun|||refuerzo; ayuda|economia|Οικονομική ενίσχυση.|Ayuda económica.|
+εξασφάλιση|noun|||aseguramiento; garantía|abstracto|Εξασφάλιση της ποιότητας.|Garantía de calidad.|
+επανάληψη|noun|||repetición; repaso|educacion|Η επανάληψη είναι μητέρα της μάθησης.|La repetición es la madre del aprendizaje.|
+επιβεβαίωση|noun|||confirmación|comunicacion|Επιβεβαίωση κράτησης.|Confirmación de reserva.|
+επιβράβευση|noun|||recompensa|abstracto|Επιβράβευση της προσπάθειας.|Recompensa del esfuerzo.|
+επισήμανση|noun|||señalamiento; observación|comunicacion|Μια σημαντική επισήμανση.|Una observación importante.|
+επισκευή|noun|||reparación|casa|Η επισκευή κόστισε ακριβά.|La reparación salió cara.|
+ηχογράφηση|noun|||grabación|cultura|Ηχογράφηση του δίσκου.|Grabación del disco.|
+θεώρηση|noun|||visado; enfoque|viajes|Θεώρηση εισόδου.|Visado de entrada.|
+καθαριότητα|noun||sg=1|limpieza|casa|Υπηρεσία καθαριότητας.|Servicio de limpieza.|
+καταγραφή|noun|||registro|abstracto|Καταγραφή των ζημιών.|Registro de los daños.|
+κατανάλωση|noun|||consumo|economia|Κατανάλωση ρεύματος.|Consumo eléctrico.|
+κατάρτιση|noun|||formación; capacitación|educacion|Επαγγελματική κατάρτιση.|Formación profesional.|
+λύτρωση|noun|||liberación; redención|emociones|Ένιωσε λύτρωση.|Sintió liberación.|
+μάθηση|noun|||aprendizaje|educacion|Η διαδικασία της μάθησης.|El proceso de aprendizaje.|
+μετακόμιση|noun|||mudanza|casa|Η μετακόμιση ήταν κουραστική.|La mudanza fue agotadora.|
+παράλειψη|noun|||omisión|abstracto|Ήταν μια παράλειψη.|Fue un descuido.|
+πληρωμή|noun|||pago|economia|Τρόπος πληρωμής.|Forma de pago.|
+πρόβλεψη|noun|||previsión|abstracto|Πρόβλεψη του καιρού.|Previsión del tiempo.|
+προετοιμασία|noun|||preparación|educacion|Προετοιμασία για τις εξετάσεις.|Preparación para los exámenes.|
+πρόσληψη|noun|||contratación|trabajo|Νέες προσλήψεις.|Nuevas contrataciones.|
+σύνδεσμος|noun|||enlace; asociación; conjunción|tecnologia|Πάτησε τον σύνδεσμο.|Pulsa el enlace.|
+συνταξιοδότηση|noun|||jubilación|trabajo|Η ηλικία συνταξιοδότησης.|La edad de jubilación.|
+τροποποίηση|noun|||modificación|abstracto|Τροποποίηση του νόμου.|Modificación de la ley.|
+υπογραφή|noun|||firma|trabajo|Βάλτε την υπογραφή σας.|Ponga su firma.|
+φύτευση|noun|||plantación|naturaleza|Φύτευση δέντρων.|Plantación de árboles.|
+χρέωση|noun|||cargo; facturación|economia|Χρέωση της κάρτας.|Cargo en la tarjeta.|
+ψύξη|noun|||refrigeración|casa|Σύστημα ψύξης.|Sistema de refrigeración.|
+ακαδημαϊκός|adj|||académico|educacion|Ακαδημαϊκό έτος.|Año académico.|
+αναλυτικός|adj|||analítico; detallado|educacion|Αναλυτικό πρόγραμμα.|Programa detallado.|
+γεωγραφικός|adj|||geográfico|lugares|Γεωγραφική θέση.|Situación geográfica.|
+διοικητικός|adj|||administrativo|trabajo|Διοικητικό προσωπικό.|Personal administrativo.|
+διπλωματικός|adj|||diplomático|sociedad|Διπλωματική λύση.|Solución diplomática.|
+ενεργειακός|adj|||energético|naturaleza|Ενεργειακή κρίση.|Crisis energética.|
+κοινοτικός|adj|||comunitario|sociedad|Κοινοτικά κονδύλια.|Fondos comunitarios.|
+μαθηματικός|adj|||matemático|educacion|Μαθηματικός τύπος.|Fórmula matemática.|
+οικιακός|adj|||doméstico|casa|Οικιακές συσκευές.|Electrodomésticos.|
+πανελλαδικός|adj|||panhelénico; nacional|educacion|Πανελλαδικές εξετάσεις.|Selectividad (exámenes nacionales).|
+στρατηγικός|adj|||estratégico|trabajo|Στρατηγικός στόχος.|Objetivo estratégico.|
+τεχνικός|adj|||técnico|tecnologia|Τεχνική υποστήριξη.|Soporte técnico.|
+τραπεζικός|adj|||bancario|economia|Τραπεζικός λογαριασμός.|Cuenta bancaria.|
+υγειονομικός|adj|||sanitario|salud|Υγειονομική κρίση.|Crisis sanitaria.|
+φαρμακευτικός|adj|||farmacéutico|salud|Φαρμακευτική εταιρεία.|Empresa farmacéutica.|
+χειροποίητος|adj|||hecho a mano|compras|Χειροποίητα κοσμήματα.|Joyas artesanales.|
+βαθμολογώ|verb|||calificar; puntuar|educacion|Ο καθηγητής βαθμολόγησε τα γραπτά.|El profesor calificó los exámenes.|
+γυμνάζω|verb|||entrenar; ejercitar|deporte|Γυμνάζει τους μαθητές.|Entrena a los alumnos.|
+εκτυπώνω|verb|||imprimir|tecnologia|Εκτύπωσε το έγγραφο.|Imprime el documento.|
+επιβαρύνω|verb|A|aor=επιβάρυνα;dep_stem=επιβαρύν;noinfer=1|agravar; cargar|economia|Επιβάρυνε την κατάσταση.|Agravó la situación.|
+κατοχυρώνω|verb|||garantizar legalmente; patentar|sociedad|Κατοχύρωσε την εφεύρεση.|Patentó el invento.|
+λυτρώνω|verb|||liberar; redimir|emociones|Η αλήθεια λυτρώνει.|La verdad libera.|
+ξεφυλλίζω|verb|||hojear|cultura|Ξεφύλλισε το περιοδικό.|Hojeó la revista.|
+οπλίζω|verb|||armar|sociedad|Όπλισαν τον στρατό.|Armaron al ejército.|
+πιστοποιώ|verb|||certificar|educacion|Πιστοποίησε τις γνώσεις του.|Certificó sus conocimientos.|
+στερεώνω|verb|||fijar; sujetar|casa|Στερέωσε το ράφι.|Fija el estante.|
+συντομεύω|verb|||abreviar; acortar|comunicacion|Συντόμευσε το κείμενο.|Acorta el texto.|
+τακτοποιούμαι|verb|DEP-oume|aor_pass=τακτοποιήθηκα|instalarse; organizarse|casa|Τακτοποιήθηκε στο νέο σπίτι.|Se instaló en la casa nueva.|
+φορολογώ|verb|||gravar (impuestos)|economia|Φορολογούν τα ακίνητα.|Gravan los inmuebles.|
+χαρτογραφώ|verb|||cartografiar|lugares|Χαρτογράφησαν την περιοχή.|Cartografiaron la zona.|

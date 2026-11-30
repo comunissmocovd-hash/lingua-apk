@@ -1,0 +1,73 @@
+# Bloque 4 (l): vocabulario C1 variado
+αγωνιστής|noun|||luchador; militante|sociedad|Αγωνιστής της ελευθερίας.|Luchador por la libertad.|
+ακτιβιστής|noun|||activista|sociedad|Οι ακτιβιστές διαμαρτυρήθηκαν.|Los activistas protestaron.|
+αναρχικός|adj|||anarquista|sociedad|Αναρχικές ομάδες.|Grupos anarquistas.|
+αντάρτης|noun|||guerrillero|sociedad|Οι αντάρτες του βουνού.|Los guerrilleros de la montaña.|
+απεργός|noun|||huelguista|trabajo|Οι απεργοί συγκεντρώθηκαν.|Los huelguistas se concentraron.|
+δημαγωγός|noun|||demagogo|sociedad|Ένας επικίνδυνος δημαγωγός.|Un demagogo peligroso.|
+δικτάτορας|noun|||dictador|sociedad|Ο δικτάτορας ανατράπηκε.|El dictador fue derrocado.|
+δικτατορία|noun|||dictadura|sociedad|Η δικτατορία των συνταγματαρχών.|La dictadura de los coroneles.|
+εθνικισμός|noun|||nacionalismo|sociedad|Ο εθνικισμός στα Βαλκάνια.|El nacionalismo en los Balcanes.|
+εισβολή|noun|||invasión|sociedad|Η εισβολή στην Κύπρο.|La invasión de Chipre.|
+εμφύλιος|adj|||civil (guerra)|sociedad|Εμφύλιος πόλεμος.|Guerra civil.|
+εξορία|noun|||exilio|sociedad|Έζησε στην εξορία.|Vivió en el exilio.|
+κατοχή|noun|||ocupación|sociedad|Τα χρόνια της Κατοχής.|Los años de la Ocupación.|
+κομμουνισμός|noun|||comunismo|sociedad|Η πτώση του κομμουνισμού.|La caída del comunismo.|
+μοναρχία|noun|||monarquía|sociedad|Συνταγματική μοναρχία.|Monarquía constitucional.|
+ουδετερότητα|noun||sg=1|neutralidad|sociedad|Η ουδετερότητα της Ελβετίας.|La neutralidad de Suiza.|
+παράταξη|noun|||formación política; facción|sociedad|Πολιτική παράταξη.|Formación política.|
+πραξικόπημα|noun|||golpe de Estado|sociedad|Το πραξικόπημα του 1967.|El golpe de Estado de 1967.|
+προπαγάνδα|noun|||propaganda|sociedad|Πολιτική προπαγάνδα.|Propaganda política.|
+σοσιαλισμός|noun|||socialismo|sociedad|Ο δημοκρατικός σοσιαλισμός.|El socialismo democrático.|
+στρατηγός|noun|||general|sociedad|Ο στρατηγός διέταξε επίθεση.|El general ordenó el ataque.|
+συμμαχία|noun|||alianza|sociedad|Στρατιωτική συμμαχία.|Alianza militar.|
+σύμμαχος|noun|||aliado|sociedad|Οι σύμμαχοι νίκησαν.|Los aliados vencieron.|
+τύραννος|noun|||tirano|sociedad|Ο τύραννος της πόλης.|El tirano de la ciudad.|
+υπουργικός|adj|||ministerial|sociedad|Υπουργικό συμβούλιο.|Consejo de ministros.|
+φασισμός|noun|||fascismo|sociedad|Ο αγώνας κατά του φασισμού.|La lucha contra el fascismo.|
+ψηφοδέλτιο|noun|||papeleta|sociedad|Ρίξε το ψηφοδέλτιο στην κάλπη.|Echa la papeleta en la urna.|
+κάλπη|noun|||urna (electoral)|sociedad|Οι κάλπες έκλεισαν.|Las urnas cerraron.|
+αλφαβητισμός|noun||sg=1|alfabetización|educacion|Ο αλφαβητισμός του πληθυσμού.|La alfabetización de la población.|
+αναλφαβητισμός|noun||sg=1|analfabetismo|educacion|Η καταπολέμηση του αναλφαβητισμού.|La lucha contra el analfabetismo.|
+βιβλιογραφία|noun|||bibliografía|educacion|Η βιβλιογραφία της εργασίας.|La bibliografía del trabajo.|
+διατριβή|noun|||tesis|educacion|Διδακτορική διατριβή.|Tesis doctoral.|
+μεταπτυχιακός|adj|||de posgrado|educacion|Μεταπτυχιακός φοιτητής.|Estudiante de posgrado.|
+παράγραφος|noun|||párrafo|educacion|Η πρώτη παράγραφος.|El primer párrafo.|Femenino en -ος.
+περίληψη|noun|||resumen|educacion|Γράψε μια περίληψη.|Escribe un resumen.|
+φιλόλογος|noun|||filólogo; profesor de lengua|educacion|Η φιλόλογος του σχολείου.|La profesora de lengua del colegio.|
+φροντιστήριο|noun|||academia (de refuerzo)|educacion|Πάει φροντιστήριο αγγλικών.|Va a una academia de inglés.|
+αγκινάρα|noun|||alcachofa|comida|Αγκινάρες με αρακά.|Alcachofas con guisantes.|
+αμύγδαλο|noun|||almendra|comida|Γλυκό με αμύγδαλα.|Dulce con almendras.|
+βερίκοκο|noun|||albaricoque|comida|Μαρμελάδα βερίκοκο.|Mermelada de albaricoque.|
+γαρύφαλλο|noun|||clavel; clavo (especia)|naturaleza|Ένα κόκκινο γαρύφαλλο.|Un clavel rojo.|
+δαμάσκηνο|noun|||ciruela|comida|Ξερά δαμάσκηνα.|Ciruelas pasas.|
+δυόσμος|noun|||hierbabuena|comida|Τσάι με δυόσμο.|Té con hierbabuena.|
+θυμάρι|noun|||tomillo|comida|Μέλι από θυμάρι.|Miel de tomillo.|
+κάστανο|noun|||castaña|comida|Ψητά κάστανα.|Castañas asadas.|
+κουνουπίδι|noun|||coliflor|comida|Κουνουπίδι βραστό.|Coliflor hervida.|
+μανταρίνι|noun|||mandarina|comida|Ένα ζουμερό μανταρίνι.|Una mandarina jugosa.|
+μπρόκολο|noun|||brócoli|comida|Μπρόκολο στον ατμό.|Brócoli al vapor.|
+πατζάρι|noun|||remolacha|comida|Σαλάτα με πατζάρια.|Ensalada de remolacha.|
+σουσάμι|noun|||sésamo|comida|Κουλούρι με σουσάμι.|Rosca de sésamo.|
+φιστίκι|noun|||pistacho; cacahuete|comida|Ένα σακουλάκι φιστίκια.|Una bolsita de pistachos.|
+φουντούκι|noun|||avellana|comida|Σοκολάτα με φουντούκια.|Chocolate con avellanas.|
+χαλβάς|noun|||halva|comida|Χαλβάς τη Σαρακοστή.|Halva en Cuaresma.|
+αστακός|noun|||langosta|comida|Μακαρονάδα με αστακό.|Pasta con langosta.|
+μπακαλιάρος|noun|||bacalao|comida|Μπακαλιάρος σκορδαλιά.|Bacalao con alioli.|
+τσιπούρα|noun|||dorada (pescado)|comida|Τσιπούρα στα κάρβουνα.|Dorada a la brasa.|
+μοσχάρι|noun|||ternera|comida|Μοσχάρι κοκκινιστό.|Ternera en salsa de tomate.|
+αρνί|noun|||cordero|comida|Αρνί στη σούβλα.|Cordero al espetón.|
+κατσίκι|noun|||cabrito|comida|Κατσίκι στον φούρνο.|Cabrito al horno.|
+χοιρινό|noun|||cerdo (carne)|comida|Χοιρινό με σέλινο.|Cerdo con apio.|
+κοτόσουπα|noun|||sopa de pollo|comida|Κοτόσουπα αυγολέμονο.|Sopa de pollo con huevo y limón.|
+αυγολέμονο|noun|||salsa de huevo y limón|comida|Σούπα αυγολέμονο.|Sopa avgolémono.|
+ντολμάς|noun|||hoja de parra rellena|comida|Ντολμάδες με ρύζι.|Hojas de parra rellenas de arroz.|Plural ντολμάδες.
+κεφτές|noun|||albóndiga|comida|Κεφτέδες με πατάτες.|Albóndigas con patatas.|Plural κεφτέδες.
+γιουβέτσι|noun|||guiso de carne con pasta|comida|Γιουβέτσι με μοσχάρι.|Yuvetsi de ternera.|
+μελιτζανοσαλάτα|noun|||ensalada de berenjena|comida|Μελιτζανοσαλάτα με ψωμί.|Ensalada de berenjena con pan.|
+ταραμοσαλάτα|noun|||taramosalata|comida|Ταραμοσαλάτα την Καθαρά Δευτέρα.|Taramosalata el Lunes Limpio.|
+σκορδαλιά|noun|||alioli griego|comida|Μπακαλιάρος με σκορδαλιά.|Bacalao con skordaliá.|
+λουκουμάς|noun|||buñuelo con miel|comida|Λουκουμάδες με μέλι.|Buñuelos con miel.|Plural λουκουμάδες.
+γαλακτομπούρεκο|noun|||pastel de crema y hojaldre|comida|Ένα κομμάτι γαλακτομπούρεκο.|Un trozo de galaktobúreko.|
+μπακλαβάς|noun|||baklava|comida|Μπακλαβάς με καρύδια.|Baklava de nueces.|Plural μπακλαβάδες.
+ρυζόγαλο|noun|||arroz con leche|comida|Ρυζόγαλο με κανέλα.|Arroz con leche con canela.|

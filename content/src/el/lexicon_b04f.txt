@@ -1,0 +1,61 @@
+# Bloque 4 (f): sustantivos y adjetivos C1 (cultura, lengua, pensamiento)
+αισθητικός|adj|||estético|cultura|Αισθητική αξία.|Valor estético.|
+αλληγορία|noun|||alegoría|cultura|Η αλληγορία του σπηλαίου.|La alegoría de la caverna.|
+αναγέννηση|noun|||renacimiento|cultura|Η ιταλική Αναγέννηση.|El Renacimiento italiano.|
+αρχαιότητα|noun|||Antigüedad|cultura|Από την αρχαιότητα.|Desde la Antigüedad.|
+βυζαντινός|adj|||bizantino|cultura|Βυζαντινή μουσική.|Música bizantina.|
+γλωσσολογία|noun|||lingüística|educacion|Σπουδάζει γλωσσολογία.|Estudia lingüística.|
+γραμματική|noun|||gramática|educacion|Η γραμματική της νέας ελληνικής.|La gramática del griego moderno.|
+διάλεκτος|noun|||dialecto|comunicacion|Η κρητική διάλεκτος.|El dialecto cretense.|Femenino en -ος.
+δοκίμιο|noun|||ensayo|cultura|Ένα φιλοσοφικό δοκίμιο.|Un ensayo filosófico.|
+δράμα|noun|||drama|cultura|Αρχαίο δράμα.|Drama antiguo.|
+έμπνευση|noun|||inspiración|cultura|Πηγή έμπνευσης.|Fuente de inspiración.|
+επιγραφή|noun|||inscripción|cultura|Μια αρχαία επιγραφή.|Una inscripción antigua.|
+ερμηνεία|noun|||interpretación|cultura|Μια νέα ερμηνεία.|Una nueva interpretación.|
+ηθογραφία|noun|||costumbrismo|cultura|Η ελληνική ηθογραφία.|El costumbrismo griego.|
+κωμωδία|noun|||comedia|cultura|Οι κωμωδίες του Αριστοφάνη.|Las comedias de Aristófanes.|
+τραγωδία|noun|||tragedia|cultura|Αρχαία τραγωδία.|Tragedia antigua.|
+λογοτεχνικός|adj|||literario|cultura|Λογοτεχνικό βραβείο.|Premio literario.|
+μουσικολογία|noun|||musicología|cultura|Καθηγητής μουσικολογίας.|Profesor de musicología.|
+μυθολογία|noun|||mitología|cultura|Η ελληνική μυθολογία.|La mitología griega.|
+ορθογραφία|noun|||ortografía|educacion|Λάθη ορθογραφίας.|Faltas de ortografía.|
+παροιμία|noun|||refrán|cultura|Μια παλιά παροιμία.|Un viejo refrán.|
+ποιητικός|adj|||poético|cultura|Ποιητική γλώσσα.|Lenguaje poético.|
+προφορά|noun|||pronunciación; acento|comunicacion|Έχει καλή προφορά.|Tiene buena pronunciación.|
+ρήμα|noun|||verbo|educacion|Ανώμαλα ρήματα.|Verbos irregulares.|
+ουσιαστικό|noun|||sustantivo|educacion|Το ουσιαστικό και το επίθετο.|El sustantivo y el adjetivo.|
+επίθετο|noun|||adjetivo; apellido|educacion|Ποιο είναι το επίθετό σας;|¿Cuál es su apellido?|
+επίρρημα|noun|||adverbio|educacion|Τα επιρρήματα σε -α.|Los adverbios en -α.|
+συλλαβή|noun|||sílaba|educacion|Ο τόνος πέφτει στην τελευταία συλλαβή.|El acento cae en la última sílaba.|
+τόνος|noun|||acento; tono; tonelada|educacion|Πού μπαίνει ο τόνος;|¿Dónde va el acento?|
+λογοπαίγνιο|noun|||juego de palabras|comunicacion|Ένα έξυπνο λογοπαίγνιο.|Un ingenioso juego de palabras.|
+ειρωνεία|noun|||ironía|comunicacion|Το είπε με ειρωνεία.|Lo dijo con ironía.|
+σάτιρα|noun|||sátira|cultura|Πολιτική σάτιρα.|Sátira política.|
+χιουμοριστικός|adj|||humorístico|emociones|Ένα χιουμοριστικό βιβλίο.|Un libro humorístico.|
+συγγραφικός|adj|||de escritor; autoral|cultura|Συγγραφικό ύφος.|Estilo autoral.|
+ύφος|noun|||estilo|cultura|Το ύφος του συγγραφέα.|El estilo del autor.|
+αφηρημένος|adj|||abstracto; distraído|abstracto|Αφηρημένη τέχνη.|Arte abstracto.|
+αισθητήριο|noun|||olfato (intuición)|personas|Έχει επιχειρηματικό αισθητήριο.|Tiene olfato para los negocios.|
+διαίσθηση|noun|||intuición|emociones|Εμπιστεύομαι τη διαίσθησή μου.|Confío en mi intuición.|
+διαλλακτικός|adj|||conciliador|personas|Μια διαλλακτική στάση.|Una actitud conciliadora.|
+δογματικός|adj|||dogmático|personas|Δογματικές απόψεις.|Opiniones dogmáticas.|
+ενθουσιώδης|adj|||entusiasta|emociones|Ενθουσιώδες κοινό.|Público entusiasta.|Adjetivo en -ης.
+επιφυλακτικός|adj|||cauteloso; reservado|personas|Είναι επιφυλακτικός.|Es cauteloso.|
+ευσυνείδητος|adj|||concienzudo|personas|Ένας ευσυνείδητος υπάλληλος.|Un empleado concienzudo.|
+θετικιστής|noun|||positivista|educacion|Οι θετικιστές φιλόσοφοι.|Los filósofos positivistas.|
+ιδεαλιστής|noun|||idealista|personas|Είναι ιδεαλιστής.|Es un idealista.|
+κυνικός|adj|||cínico|personas|Μια κυνική απάντηση.|Una respuesta cínica.|
+μελαγχολικός|adj|||melancólico|emociones|Μελαγχολική μουσική.|Música melancólica.|
+ορθολογικός|adj|||racional|abstracto|Ορθολογική σκέψη.|Pensamiento racional.|
+ουτοπικός|adj|||utópico|abstracto|Ένα ουτοπικό σχέδιο.|Un plan utópico.|
+πραγματιστής|noun|||pragmático|personas|Είναι πραγματιστής.|Es un pragmático.|
+ρεαλιστής|noun|||realista|personas|Είμαι ρεαλιστής.|Soy realista.|
+σαρκαστικός|adj|||sarcástico|comunicacion|Ένα σαρκαστικό σχόλιο.|Un comentario sarcástico.|
+σχολαστικός|adj|||meticuloso; pedante|personas|Είναι σχολαστικός στη δουλειά του.|Es meticuloso en su trabajo.|
+φιλοσοφικός|adj|||filosófico|educacion|Ένα φιλοσοφικό ερώτημα.|Una pregunta filosófica.|
+ψυχολογικός|adj|||psicológico|salud|Ψυχολογική υποστήριξη.|Apoyo psicológico.|
+συναισθηματικός|adj|||emocional|emociones|Συναισθηματική νοημοσύνη.|Inteligencia emocional.|
+νοημοσύνη|noun||sg=1|inteligencia|personas|Τεχνητή νοημοσύνη.|Inteligencia artificial.|
+ύπαρξη|noun|||existencia|abstracto|Η ύπαρξη του Θεού.|La existencia de Dios.|
+φθόνος|noun|||envidia|emociones|Από φθόνο.|Por envidia.|
+χρησιμοθηρία|noun||sg=1|utilitarismo; interés|personas|Τον κινεί η χρησιμοθηρία.|Lo mueve el interés.|

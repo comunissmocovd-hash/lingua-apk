@@ -1,0 +1,69 @@
+# Bloque 4 (j): sustantivos variados (II)
+αγκίστρι|noun|||anzuelo|naturaleza|Έπιασε ψάρι με αγκίστρι.|Pescó con anzuelo.|
+άγκυρα|noun|||ancla|transporte|Το πλοίο έριξε άγκυρα.|El barco echó el ancla.|
+ακροατήριο|noun|||auditorio; público|cultura|Το ακροατήριο χειροκρότησε.|El público aplaudió.|
+ακτοφυλακή|noun|||guardacostas (cuerpo)|sociedad|Η ακτοφυλακή περιπολεί.|Los guardacostas patrullan.|
+αλυσίδα|noun|||cadena|abstracto|Μια αλυσίδα καταστημάτων.|Una cadena de tiendas.|
+αμάξωμα|noun|||carrocería|transporte|Το αμάξωμα του αυτοκινήτου.|La carrocería del coche.|
+αμοιβή|noun|||remuneración; honorarios|trabajo|Η αμοιβή του δικηγόρου.|Los honorarios del abogado.|
+ανάσα|noun|||aliento; respiro|cuerpo|Πάρε μια βαθιά ανάσα.|Respira hondo.|
+απόφοιτος|noun|||graduado|educacion|Απόφοιτος του Πολυτεχνείου.|Graduado de la Politécnica.|
+αρμός|noun|||junta; articulación|cuerpo|Πόνος στους αρμούς.|Dolor en las articulaciones.|
+αυλαία|noun|||telón|cultura|Έπεσε η αυλαία.|Cayó el telón.|
+βαλβίδα|noun|||válvula|tecnologia|Η βαλβίδα ασφαλείας.|La válvula de seguridad.|
+βαρόμετρο|noun|||barómetro|tiempo|Το βαρόμετρο πέφτει.|El barómetro baja.|
+βεράντα|noun|||terraza; veranda|casa|Καθόμαστε στη βεράντα.|Estamos sentados en la terraza.|
+βλέφαρο|noun|||párpado|cuerpo|Κλείσε τα βλέφαρα.|Cierra los párpados.|
+γιλέκο|noun|||chaleco|ropa|Ένα δερμάτινο γιλέκο.|Un chaleco de cuero.|
+γραμματοκιβώτιο|noun|||buzón|comunicacion|Ρίξε το γράμμα στο γραμματοκιβώτιο.|Echa la carta en el buzón.|
+γροθιά|noun|||puño; puñetazo|cuerpo|Χτύπησε το τραπέζι με τη γροθιά.|Golpeó la mesa con el puño.|
+δαχτυλικός|adj|||digital (de los dedos)|cuerpo|Δαχτυλικά αποτυπώματα.|Huellas dactilares.|
+διάδρομος|noun|||pasillo; pista|casa|Στο τέλος του διαδρόμου.|Al final del pasillo.|
+διαφημιστής|noun|||publicista|trabajo|Δουλεύει ως διαφημιστής.|Trabaja de publicista.|
+δοχείο|noun|||recipiente|casa|Ένα δοχείο για το νερό.|Un recipiente para el agua.|
+δυναμίτης|noun|||dinamita|sociedad|Ανατίναξαν τον βράχο με δυναμίτη.|Volaron la roca con dinamita.|
+εκκρεμότητα|noun|||asunto pendiente|trabajo|Έχω πολλές εκκρεμότητες.|Tengo muchos asuntos pendientes.|
+ελατήριο|noun|||muelle; resorte|tecnologia|Το ελατήριο έσπασε.|El muelle se rompió.|
+ενυδρείο|noun|||acuario|naturaleza|Ψάρια στο ενυδρείο.|Peces en el acuario.|
+εξάτμιση|noun|||tubo de escape; evaporación|transporte|Καπνός από την εξάτμιση.|Humo del tubo de escape.|
+εργαλειοθήκη|noun|||caja de herramientas|trabajo|Φέρε την εργαλειοθήκη.|Trae la caja de herramientas.|
+ζυγαριά|noun|||báscula; balanza|casa|Ανέβα στη ζυγαριά.|Súbete a la báscula.|
+θήκη|noun|||funda; estuche|casa|Η θήκη των γυαλιών.|La funda de las gafas.|
+ιατρική|noun|||medicina (ciencia)|salud|Σπουδάζει ιατρική.|Estudia medicina.|
+καλώδιο|noun|||cable|tecnologia|Το καλώδιο του φορτιστή.|El cable del cargador.|
+καπάκι|noun|||tapa|casa|Κλείσε το καπάκι.|Cierra la tapa.|
+καρότσι|noun|||carrito|compras|Ένα καρότσι του σούπερ μάρκετ.|Un carrito del supermercado.|
+κερασιά|noun|||cerezo|naturaleza|Η κερασιά άνθισε.|El cerezo floreció.|
+κλειδαρότρυπα|noun|||ojo de la cerradura|casa|Κοίταξε από την κλειδαρότρυπα.|Miró por el ojo de la cerradura.|
+κορδόνι|noun|||cordón|ropa|Δέσε τα κορδόνια σου.|Átate los cordones.|
+κουκούτσι|noun|||hueso (de fruta); pepita|comida|Το κουκούτσι του ροδάκινου.|El hueso del melocotón.|
+κρίνος|noun|||lirio; azucena|naturaleza|Ένας λευκός κρίνος.|Un lirio blanco.|
+λαβή|noun|||mango; asa|casa|Η λαβή του μαχαιριού.|El mango del cuchillo.|
+λεκές|noun|||mancha|ropa|Ένας λεκές στο πουκάμισο.|Una mancha en la camisa.|Plural λεκέδες.
+λεμονιά|noun|||limonero|naturaleza|Μια λεμονιά στην αυλή.|Un limonero en el patio.|
+μαξιλαροθήκη|noun|||funda de almohada|casa|Άλλαξε τη μαξιλαροθήκη.|Cambia la funda de la almohada.|
+μασχάλη|noun|||axila|cuerpo|Βάλε το θερμόμετρο στη μασχάλη.|Ponte el termómetro en la axila.|
+μηχανισμός|noun|||mecanismo|tecnologia|Ο μηχανισμός του ρολογιού.|El mecanismo del reloj.|
+μουστάκι|noun|||bigote|cuerpo|Έχει μουστάκι.|Tiene bigote.|
+ξυράφι|noun|||navaja de afeitar|casa|Ένα κοφτερό ξυράφι.|Una navaja afilada.|
+οδόστρωμα|noun|||firme (de la carretera)|transporte|Βρεγμένο οδόστρωμα.|Firme mojado.|
+πάγκος|noun|||banco; mostrador|casa|Ο πάγκος της κουζίνας.|La encimera de la cocina.|
+περιστέρι|noun|||paloma|naturaleza|Περιστέρια στην πλατεία.|Palomas en la plaza.|
+πηρούνι|noun|||tenedor|casa|Μαχαίρι και πηρούνι.|Cuchillo y tenedor.|
+πινέλο|noun|||pincel; brocha|cultura|Ο ζωγράφος με το πινέλο.|El pintor con el pincel.|
+πλεκτό|noun|||prenda de punto|ropa|Ένα ζεστό πλεκτό.|Una prenda de punto calentita.|
+πολυέλαιος|noun|||lámpara de araña|casa|Ένας κρυστάλλινος πολυέλαιος.|Una lámpara de araña de cristal.|
+ποτιστήρι|noun|||regadera|naturaleza|Γέμισε το ποτιστήρι.|Llena la regadera.|
+σαλιγκάρι|noun|||caracol|naturaleza|Ένα σαλιγκάρι στον κήπο.|Un caracol en el jardín.|
+σεντούκι|noun|||baúl|casa|Ένα παλιό σεντούκι.|Un baúl viejo.|
+σκουλήκι|noun|||gusano|naturaleza|Ένα σκουλήκι στο μήλο.|Un gusano en la manzana.|
+σταγόνα|noun|||gota|naturaleza|Μια σταγόνα βροχής.|Una gota de lluvia.|
+στεφάνι|noun|||corona (de flores)|cultura|Το στεφάνι της Πρωτομαγιάς.|La corona del Primero de Mayo.|
+συρματόπλεγμα|noun|||alambrada|sociedad|Ένα ψηλό συρματόπλεγμα.|Una alambrada alta.|
+ταψί|noun|||bandeja de horno|casa|Βάλε το φαγητό στο ταψί.|Pon la comida en la bandeja.|
+υπόστεγο|noun|||cobertizo; hangar|casa|Τα εργαλεία στο υπόστεγο.|Las herramientas en el cobertizo.|
+φανέλα|noun|||camiseta|ropa|Μια βαμβακερή φανέλα.|Una camiseta de algodón.|
+φτερό|noun|||ala; pluma|naturaleza|Τα φτερά του πουλιού.|Las alas del pájaro.|
+χαλίκι|noun|||guijarro|naturaleza|Μια παραλία με χαλίκια.|Una playa de guijarros.|
+χαρτόκουτο|noun|||caja de cartón|casa|Βάλε τα βιβλία σε χαρτόκουτα.|Mete los libros en cajas de cartón.|
+χερούλι|noun|||asa; picaporte|casa|Το χερούλι της πόρτας.|El picaporte de la puerta.|

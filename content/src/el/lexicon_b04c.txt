@@ -1,0 +1,65 @@
+# Bloque 4 (c): adjetivos B2-C1
+αδιαμφισβήτητος|adj|||indiscutible|abstracto|Ένα αδιαμφισβήτητο γεγονός.|Un hecho indiscutible.|
+αδιανόητος|adj|||inconcebible|abstracto|Είναι αδιανόητο!|¡Es inconcebible!|
+ακραίος|adj|||extremo|sociedad|Ακραίες απόψεις.|Opiniones extremas.|
+αλαζονικός|adj|||arrogante|personas|Ένας αλαζονικός άνθρωπος.|Una persona arrogante.|
+αμερόληπτος|adj|||imparcial|sociedad|Ένας αμερόληπτος δικαστής.|Un juez imparcial.|
+αμφιλεγόμενος|adj|||controvertido|sociedad|Ένα αμφιλεγόμενο θέμα.|Un tema controvertido.|
+ανεκτικός|adj|||tolerante|personas|Είναι πολύ ανεκτικός.|Es muy tolerante.|
+ανέφικτος|adj|||irrealizable|abstracto|Ένας ανέφικτος στόχος.|Un objetivo inalcanzable.|
+ανθεκτικός|adj|||resistente|abstracto|Ανθεκτικό υλικό.|Material resistente.|
+αντικειμενικός|adj|||objetivo|abstracto|Μια αντικειμενική κρίση.|Un juicio objetivo.|
+υποκειμενικός|adj|||subjetivo|abstracto|Είναι υποκειμενική άποψη.|Es una opinión subjetiva.|
+αξιοθαύμαστος|adj|||admirable|personas|Μια αξιοθαύμαστη προσπάθεια.|Un esfuerzo admirable.|
+αξιόλογος|adj|||notable; valioso|abstracto|Ένα αξιόλογο έργο.|Una obra notable.|
+απαράδεκτος|adj|||inaceptable|abstracto|Αυτό είναι απαράδεκτο!|¡Esto es inaceptable!|
+απρόβλεπτος|adj|||imprevisible|abstracto|Ο καιρός είναι απρόβλεπτος.|El tiempo es imprevisible.|
+απτός|adj|||tangible|abstracto|Απτά αποτελέσματα.|Resultados tangibles.|
+αυθαίρετος|adj|||arbitrario|sociedad|Μια αυθαίρετη απόφαση.|Una decisión arbitraria.|
+βαθμιαίος|adj|||gradual|abstracto|Βαθμιαία βελτίωση.|Mejora gradual.|
+γνήσιος|adj|||genuino; auténtico|abstracto|Γνήσιο δέρμα.|Piel auténtica.|
+δεσμευτικός|adj|||vinculante|sociedad|Η απόφαση είναι δεσμευτική.|La decisión es vinculante.|
+διαφανής|adj|||transparente|abstracto|Διαφανείς διαδικασίες.|Procedimientos transparentes.|Adjetivo en -ής.
+διεισδυτικός|adj|||penetrante; perspicaz|personas|Ένα διεισδυτικό βλέμμα.|Una mirada penetrante.|
+δυσανάλογος|adj|||desproporcionado|abstracto|Μια δυσανάλογη αντίδραση.|Una reacción desproporcionada.|
+εγκάρδιος|adj|||cordial|personas|Εγκάρδιοι χαιρετισμοί.|Saludos cordiales.|
+εκκεντρικός|adj|||excéntrico|personas|Ένας εκκεντρικός καλλιτέχνης.|Un artista excéntrico.|
+εμπεριστατωμένος|adj|||detallado; fundamentado|educacion|Μια εμπεριστατωμένη μελέτη.|Un estudio detallado.|
+ενδεχόμενος|adj|||posible; eventual|abstracto|Ενδεχόμενοι κίνδυνοι.|Posibles riesgos.|
+εξωφρενικός|adj|||indignante; escandaloso|emociones|Εξωφρενικές τιμές.|Precios escandalosos.|
+επίκαιρος|adj|||de actualidad; oportuno|medios|Ένα επίκαιρο θέμα.|Un tema de actualidad.|
+επιρρεπής|adj|||propenso|personas|Επιρρεπής στις ασθένειες.|Propenso a las enfermedades.|Adjetivo en -ής.
+εύγλωττος|adj|||elocuente|comunicacion|Ένας εύγλωττος ομιλητής.|Un orador elocuente.|
+ευάλωτος|adj|||vulnerable|sociedad|Ευάλωτες ομάδες.|Grupos vulnerables.|
+ευφυής|adj|||inteligente|personas|Ένας ευφυής μαθητής.|Un alumno inteligente.|Adjetivo en -ής.
+ηθικός|adj|||moral; ético|abstracto|Ηθικό δίλημμα.|Dilema moral.|
+ιδιόρρυθμος|adj|||peculiar|personas|Ένας ιδιόρρυθμος γείτονας.|Un vecino peculiar.|
+ισορροπημένος|adj|||equilibrado|abstracto|Ισορροπημένη διατροφή.|Dieta equilibrada.|
+καινοτόμος|adj|||innovador|tecnologia|Μια καινοτόμος ιδέα.|Una idea innovadora.|
+καίριος|adj|||crucial|abstracto|Ένα καίριο ζήτημα.|Una cuestión crucial.|
+καταλυτικός|adj|||decisivo; catalizador|abstracto|Καταλυτικός ρόλος.|Papel decisivo.|
+κρίσιμος|adj|||crítico; decisivo|abstracto|Μια κρίσιμη στιγμή.|Un momento crítico.|
+λεπτομερής|adj|||detallado|abstracto|Λεπτομερής περιγραφή.|Descripción detallada.|Adjetivo en -ής.
+μεθοδικός|adj|||metódico|personas|Ένας μεθοδικός ερευνητής.|Un investigador metódico.|
+μετριοπαθής|adj|||moderado|personas|Μετριοπαθείς απόψεις.|Opiniones moderadas.|Adjetivo en -ής.
+νευραλγικός|adj|||neurálgico|abstracto|Νευραλγικό σημείο.|Punto neurálgico.|
+ξεπερασμένος|adj|||anticuado; superado|abstracto|Ξεπερασμένες ιδέες.|Ideas anticuadas.|
+οξύς|adj|||agudo|salud|Οξύς πόνος.|Dolor agudo.|
+παρατεταμένος|adj|||prolongado|tiempo|Παρατεταμένη ξηρασία.|Sequía prolongada.|
+πειθαρχημένος|adj|||disciplinado|personas|Ένας πειθαρχημένος μαθητής.|Un alumno disciplinado.|
+περιορισμένος|adj|||limitado|abstracto|Περιορισμένος χρόνος.|Tiempo limitado.|
+πλασματικός|adj|||ficticio|abstracto|Πλασματικοί αριθμοί.|Cifras ficticias.|
+πολυσύνθετος|adj|||complejo|abstracto|Ένα πολυσύνθετο πρόβλημα.|Un problema complejo.|
+πρόσκαιρος|adj|||pasajero; efímero|tiempo|Μια πρόσκαιρη χαρά.|Una alegría pasajera.|
+πρωτοποριακός|adj|||pionero; vanguardista|cultura|Μια πρωτοποριακή μέθοδος.|Un método pionero.|
+σκόπιμος|adj|||intencionado; conveniente|abstracto|Δεν είναι σκόπιμο.|No es conveniente.|
+στοιχειώδης|adj|||elemental|abstracto|Στοιχειώδεις γνώσεις.|Conocimientos elementales.|Adjetivo en -ης.
+συγκρατημένος|adj|||comedido; contenido|personas|Συγκρατημένη αισιοδοξία.|Optimismo moderado.|
+συναφής|adj|||relacionado; afín|abstracto|Συναφή θέματα.|Temas relacionados.|Adjetivo en -ής.
+συστηματικός|adj|||sistemático|abstracto|Συστηματική δουλειά.|Trabajo sistemático.|
+τεκμηριωμένος|adj|||documentado; fundamentado|educacion|Τεκμηριωμένη άποψη.|Opinión fundamentada.|
+τυπικός|adj|||formal; típico|abstracto|Τυπική διαδικασία.|Procedimiento formal.|
+υπερβολικός|adj|||exagerado; excesivo|comunicacion|Υπερβολική ζέστη.|Calor excesivo.|
+φιλικός|adj|||amistoso|personas|Φιλικός αγώνας.|Partido amistoso.|
+χαοτικός|adj|||caótico|abstracto|Χαοτική κυκλοφορία.|Tráfico caótico.|
+ψευδής|adj|||falso|abstracto|Ψευδείς ειδήσεις.|Noticias falsas.|Adjetivo en -ής.

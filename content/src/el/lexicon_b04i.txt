@@ -1,0 +1,75 @@
+# Bloque 4 (i): adjetivos y adverbios (B2-C1)
+αβέβαιος|adj|||incierto|abstracto|Το μέλλον είναι αβέβαιο.|El futuro es incierto.|
+αγενής|adj|||grosero; descortés|personas|Μια αγενής απάντηση.|Una respuesta grosera.|Adjetivo en -ής.
+αγνός|adj|||puro|abstracto|Αγνό παρθένο ελαιόλαδο.|Aceite de oliva virgen puro.|
+αδέξιος|adj|||torpe|personas|Είμαι αδέξιος στη μαγειρική.|Soy torpe en la cocina.|
+αδιάκριτος|adj|||indiscreto|personas|Μια αδιάκριτη ερώτηση.|Una pregunta indiscreta.|
+ακατανόητος|adj|||incomprensible|comunicacion|Ένα ακατανόητο κείμενο.|Un texto incomprensible.|
+ακούραστος|adj|||incansable|personas|Μια ακούραστη εργάτρια.|Una trabajadora incansable.|
+ακριβοδίκαιος|adj|||ecuánime|sociedad|Μια ακριβοδίκαιη λύση.|Una solución ecuánime.|
+αλάνθαστος|adj|||infalible|abstracto|Κανείς δεν είναι αλάνθαστος.|Nadie es infalible.|
+αμελής|adj|||negligente|personas|Ένας αμελής μαθητής.|Un alumno descuidado.|Adjetivo en -ής.
+αμοιβαίος|adj|||mutuo|personas|Αμοιβαίος σεβασμός.|Respeto mutuo.|
+ανάλαφρος|adj|||ligero; desenfadado|emociones|Μια ανάλαφρη κουβέντα.|Una charla desenfadada.|
+ανυπόμονος|adj|||impaciente|personas|Είμαι ανυπόμονος να σε δω.|Estoy impaciente por verte.|
+απαιτητικός|adj|||exigente|personas|Ένας απαιτητικός πελάτης.|Un cliente exigente.|
+απερίσκεπτος|adj|||imprudente|personas|Μια απερίσκεπτη κίνηση.|Un movimiento imprudente.|
+αποφασιστικός|adj|||decidido; decisivo|personas|Αποφασιστικός ρόλος.|Papel decisivo.|
+αρμόδιος|adj|||competente; responsable|trabajo|Η αρμόδια υπηρεσία.|El servicio competente.|
+αυθόρμητος|adj|||espontáneo|personas|Ένα αυθόρμητο παιδί.|Un niño espontáneo.|
+αφελής|adj|||ingenuo|personas|Μην είσαι αφελής.|No seas ingenuo.|Adjetivo en -ής.
+αχάριστος|adj|||desagradecido|personas|Ένας αχάριστος άνθρωπος.|Una persona desagradecida.|
+βάναυσος|adj|||brutal|sociedad|Βάναυση συμπεριφορά.|Comportamiento brutal.|
+βιαστικός|adj|||apresurado|tiempo|Μια βιαστική απόφαση.|Una decisión precipitada.|
+γελοίος|adj|||ridículo|emociones|Μια γελοία δικαιολογία.|Una excusa ridícula.|
+διάχυτος|adj|||difuso; generalizado|abstracto|Διάχυτη ανησυχία.|Inquietud generalizada.|
+δύσπιστος|adj|||desconfiado|personas|Είναι δύσπιστος με τους ξένους.|Desconfía de los extraños.|
+εκνευριστικός|adj|||irritante|emociones|Ένας εκνευριστικός ήχος.|Un sonido irritante.|
+ελαφρόμυαλος|adj|||frívolo; atolondrado|personas|Μην είσαι ελαφρόμυαλος.|No seas atolondrado.|
+εμπιστευτικός|adj|||confidencial|comunicacion|Εμπιστευτικές πληροφορίες.|Información confidencial.|
+εξαρτημένος|adj|||dependiente|salud|Εξαρτημένος από το κάπνισμα.|Dependiente del tabaco.|
+επιβλητικός|adj|||imponente|adjetivos_comunes|Ένα επιβλητικό κτίριο.|Un edificio imponente.|
+ευχάριστος|adj|||agradable|emociones|Μια ευχάριστη έκπληξη.|Una sorpresa agradable.|
+ηλίθιος|adj|||estúpido|personas|Τι ηλίθια ιδέα!|¡Qué idea tan estúpida!|
+θεαματικός|adj|||espectacular|adjetivos_comunes|Μια θεαματική νίκη.|Una victoria espectacular.|
+θρασύς|adj|||descarado|personas|Ένα θρασύ παιδί.|Un niño descarado.|
+ιδιοφυής|adj|||genial (ingenio)|personas|Μια ιδιοφυής λύση.|Una solución genial.|Adjetivo en -ής.
+καθοριστικός|adj|||determinante|abstracto|Καθοριστικός παράγοντας.|Factor determinante.|
+κακόκεφος|adj|||de mal humor|emociones|Σήμερα είναι κακόκεφος.|Hoy está de mal humor.|
+καταθλιπτικός|adj|||deprimente|emociones|Ένας καταθλιπτικός καιρός.|Un tiempo deprimente.|
+κοπιαστικός|adj|||fatigoso|trabajo|Μια κοπιαστική δουλειά.|Un trabajo fatigoso.|
+μεγαλόψυχος|adj|||magnánimo|personas|Ένας μεγαλόψυχος ηγέτης.|Un líder magnánimo.|
+μεροληπτικός|adj|||parcial; tendencioso|sociedad|Μεροληπτική κάλυψη.|Cobertura parcial.|
+μοιραίος|adj|||fatal|abstracto|Ένα μοιραίο λάθος.|Un error fatal.|
+ξεροκέφαλος|adj|||cabezota|personas|Είσαι ξεροκέφαλος!|¡Eres un cabezota!|
+οξυδερκής|adj|||perspicaz|personas|Ένας οξυδερκής παρατηρητής.|Un observador perspicaz.|Adjetivo en -ής.
+παθιασμένος|adj|||apasionado|emociones|Ένας παθιασμένος ομιλητής.|Un orador apasionado.|
+παράδοξος|adj|||paradójico|abstracto|Είναι παράδοξο.|Es paradójico.|
+πεισματάρικος|adj|||terco|personas|Ένα πεισματάρικο παιδί.|Un niño terco.|
+περιττός|adj|||superfluo; innecesario|abstracto|Περιττά έξοδα.|Gastos innecesarios.|
+ραγδαίος|adj|||vertiginoso; torrencial|abstracto|Ραγδαίες εξελίξεις.|Acontecimientos vertiginosos.|
+σεμνός|adj|||modesto; recatado|personas|Μια σεμνή κοπέλα.|Una chica modesta.|
+στοργικός|adj|||cariñoso|familia|Μια στοργική μητέρα.|Una madre cariñosa.|
+συνεσταλμένος|adj|||tímido; reservado|personas|Ένα συνεσταλμένο παιδί.|Un niño tímido.|
+ταπεινός|adj|||humilde|personas|Ένας ταπεινός άνθρωπος.|Una persona humilde.|
+τολμηρός|adj|||audaz|personas|Μια τολμηρή απόφαση.|Una decisión audaz.|
+υπάκουος|adj|||obediente|personas|Ένα υπάκουο σκυλί.|Un perro obediente.|
+υπερήφανος|adj|||orgulloso|emociones|Υπερήφανος για τη χώρα του.|Orgulloso de su país.|
+φιλάργυρος|adj|||avaro|personas|Ένας φιλάργυρος γέρος.|Un viejo avaro.|
+αδιάκοπα|adv|indecl||sin cesar|tiempo|Βρέχει αδιάκοπα.|Llueve sin cesar.|
+ανεπίσημα|adv|indecl||extraoficialmente|adverbios|Ανεπίσημα, το ξέρουμε ήδη.|Extraoficialmente, ya lo sabemos.|
+αντικειμενικά|adv|indecl||objetivamente|adverbios|Αντικειμενικά μιλώντας.|Hablando objetivamente.|
+απότομα|adv|indecl||bruscamente|adverbios|Σταμάτησε απότομα.|Se paró bruscamente.|
+βαθμιαία|adv|indecl||gradualmente|tiempo|Βαθμιαία βελτιώνεται.|Mejora gradualmente.|
+γενικότερα|adv|indecl||en general; más ampliamente|adverbios|Και γενικότερα, στην κοινωνία.|Y, en general, en la sociedad.|
+εκουσίως|adv|indecl||voluntariamente|adverbios|Παραιτήθηκε εκουσίως.|Dimitió voluntariamente.|
+ενδεχομένως|adv|indecl||posiblemente|adverbios|Ενδεχομένως θα αργήσω.|Posiblemente llegue tarde.|
+εξαιρετικά|adv|indecl||extremadamente|adverbios|Εξαιρετικά δύσκολο.|Extremadamente difícil.|
+επιπόλαια|adv|indecl||a la ligera|adverbios|Μην το παίρνεις επιπόλαια.|No te lo tomes a la ligera.|
+οριστικά|adv|indecl||definitivamente|adverbios|Έφυγε οριστικά.|Se fue definitivamente.|
+πλήρως|adv|indecl||plenamente|adverbios|Συμφωνώ πλήρως.|Estoy plenamente de acuerdo.|
+προοδευτικά|adv|indecl||progresivamente|tiempo|Προοδευτικά βελτιώνεται.|Mejora progresivamente.|
+σκόπιμα|adv|indecl||a propósito|adverbios|Το έκανε σκόπιμα.|Lo hizo a propósito.|
+σποραδικά|adv|indecl||esporádicamente|tiempo|Βρέχει σποραδικά.|Llueve de forma esporádica.|
+ταυτόχρονα|adv|indecl||simultáneamente|tiempo|Μιλούσαν ταυτόχρονα.|Hablaban a la vez.|
+υποτίθεται|adv|indecl||supuestamente|adverbios|Υποτίθεται ότι θα ερχόταν.|Supuestamente iba a venir.|

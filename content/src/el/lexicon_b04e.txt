@@ -1,0 +1,56 @@
+# Bloque 4 (e): verbos y sustantivos de uso culto y coloquial
+αγκαλιά|noun|||abrazo; regazo|emociones|Το μωρό στην αγκαλιά της.|El bebé en su regazo.|
+ακρογιάλι|noun|||orilla del mar|naturaleza|Περπατήσαμε στο ακρογιάλι.|Paseamos por la orilla.|
+ανέμελος|adj|||despreocupado|emociones|Ανέμελα καλοκαίρια.|Veranos despreocupados.|
+ανεμοστρόβιλος|noun|||tornado|tiempo|Ένας ανεμοστρόβιλος χτύπησε το νησί.|Un tornado azotó la isla.|
+ανταμοιβή|noun|||recompensa|abstracto|Μια δίκαιη ανταμοιβή.|Una recompensa justa.|
+αποχαιρετισμός|noun|||despedida|comunicacion|Ένας συγκινητικός αποχαιρετισμός.|Una despedida emotiva.|
+αρχοντικό|noun|||mansión|casa|Ένα παλιό αρχοντικό.|Una vieja mansión.|
+βουνοπλαγιά|noun|||ladera|naturaleza|Χωριό στη βουνοπλαγιά.|Pueblo en la ladera.|
+γαλήνη|noun||sg=1|serenidad; calma|emociones|Η γαλήνη της θάλασσας.|La calma del mar.|
+γέλιο|noun|||risa|emociones|Ένα δυνατό γέλιο.|Una risa fuerte.|
+γκρίνια|noun||sg=1|queja continua; refunfuño|emociones|Σταμάτα τη γκρίνια!|¡Deja de refunfuñar!|
+γκρινιάζω|verb|||refunfuñar; quejarse|emociones|Γκρινιάζει για όλα.|Se queja de todo.|
+δειλία|noun|||cobardía|personas|Ήταν δειλία.|Fue cobardía.|
+δειλός|adj|||cobarde|personas|Μην είσαι δειλός.|No seas cobarde.|
+δροσίζω|verb|||refrescar|tiempo|Το αεράκι μάς δρόσισε.|La brisa nos refrescó.|
+ελπιδοφόρος|adj|||esperanzador|emociones|Ελπιδοφόρα νέα.|Noticias esperanzadoras.|
+ενθύμιο|noun|||recuerdo (objeto)|emociones|Ένα ενθύμιο από τη γιαγιά.|Un recuerdo de la abuela.|
+ζεστασιά|noun|||calidez; calor|emociones|Η ζεστασιά του σπιτιού.|La calidez del hogar.|
+θλίψη|noun|||tristeza; aflicción|emociones|Βαθιά θλίψη.|Profunda tristeza.|
+καημός|noun|||pena; anhelo|emociones|Ο καημός της ξενιτιάς.|La pena del exilio.|
+καλντερίμι|noun|||calle empedrada|ciudad|Τα καλντερίμια του χωριού.|Las calles empedradas del pueblo.|
+κέφι|noun|||buen humor; ganas|emociones|Δεν έχω κέφι σήμερα.|Hoy no estoy de humor.|
+κεφάτος|adj|||alegre; de buen humor|emociones|Είσαι κεφάτος σήμερα!|¡Hoy estás de buen humor!|
+κουτσομπολιό|noun|||cotilleo|comunicacion|Μη δίνεις σημασία στο κουτσομπολιό.|No hagas caso de los cotilleos.|
+κουτσομπολεύω|verb|||cotillear|comunicacion|Κουτσομπολεύουν τους γείτονες.|Cotillean sobre los vecinos.|
+λαχτάρα|noun|||anhelo; susto|emociones|Με λαχτάρα περιμένω.|Espero con ansia.|
+λαχταρώ|verb|||anhelar|emociones|Λαχταρώ να σε δω.|Anhelo verte.|
+λεβέντης|noun|||hombre gallardo|personas|Είναι λεβέντης.|Es todo un hombre.|
+λιακάδα|noun|||sol (tiempo soleado)|tiempo|Βγήκε λιακάδα.|Salió el sol.|
+μαγκιά|noun|||chulería; mérito|personas|Ήταν μαγκιά αυτό που έκανες.|Lo que hiciste tuvo mérito.|Coloquial.
+μπελάς|noun|||lío; problema|abstracto|Μπήκα σε μπελάδες.|Me metí en líos.|Plural μπελάδες.
+νάζι|noun|||coquetería; mimos|emociones|Κάνει νάζια.|Se hace la remolona.|
+νοικοκύρης|noun|||amo de casa; ordenado|casa|Είναι πολύ νοικοκύρης.|Es muy ordenado.|
+ξεγνοιασιά|noun|||despreocupación|emociones|Η ξεγνοιασιά του καλοκαιριού.|La despreocupación del verano.|
+ξενύχτι|noun|||trasnoche|tiempo_libre|Μετά το ξενύχτι, κοιμήθηκα όλη μέρα.|Tras trasnochar, dormí todo el día.|
+ουρανοξύστης|noun|||rascacielos|ciudad|Οι ουρανοξύστες της Νέας Υόρκης.|Los rascacielos de Nueva York.|
+παρηγοριά|noun|||consuelo|emociones|Μικρή παρηγοριά.|Un pequeño consuelo.|
+πείσμα|noun|||terquedad|personas|Από πείσμα.|Por terquedad.|
+περηφάνια|noun|||orgullo|emociones|Με περηφάνια.|Con orgullo.|
+πλήξη|noun|||aburrimiento|emociones|Πέθαινα από πλήξη.|Me moría de aburrimiento.|
+ρεμβάζω|verb|||soñar despierto|emociones|Ρεμβάζει κοιτάζοντας τη θάλασσα.|Sueña despierto mirando al mar.|
+σιγανός|adj|||suave; lento|adjetivos_comunes|Σιγανή φωνή.|Voz baja.|
+σκανταλιά|noun|||travesura|familia|Τα παιδιά έκαναν σκανταλιές.|Los niños hicieron travesuras.|
+σοκάκι|noun|||callejuela|ciudad|Ένα στενό σοκάκι.|Una callejuela estrecha.|
+στεναχώρια|noun|||disgusto|emociones|Έχει στεναχώριες.|Tiene disgustos.|
+συμπόσιο|noun|||simposio; banquete|cultura|Το Συμπόσιο του Πλάτωνα.|El Banquete de Platón.|
+τζάμι|noun|||cristal (de ventana)|casa|Έσπασε το τζάμι.|Se rompió el cristal.|
+τσακωμός|noun|||pelea|emociones|Ένας τσακωμός για το τίποτα.|Una pelea por nada.|
+φασαρία|noun|||jaleo; ruido|ciudad|Τι φασαρία είναι αυτή;|¿Qué jaleo es este?|
+φιλότιμο|noun|||filotimo (sentido del honor)|cultura|Το ελληνικό φιλότιμο.|El filotimo griego.|Concepto cultural: honor, generosidad y deber.
+χαζεύω|verb|||mirar embobado; perder el tiempo|tiempo_libre|Χαζεύω τις βιτρίνες.|Miro escaparates.|
+χουζούρι|noun|||remoloneo en la cama|casa|Κυριακάτικο χουζούρι.|Remoloneo de domingo.|
+ψιχάλα|noun|||llovizna|tiempo|Πέφτει ψιχάλα.|Cae una llovizna.|
+ψυχραιμία|noun||sg=1|sangre fría; calma|emociones|Ψυχραιμία, παιδιά!|¡Calma, chicos!|
+ψύχραιμος|adj|||sereno|emociones|Μείνε ψύχραιμος.|Mantén la calma.|

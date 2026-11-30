@@ -1,0 +1,83 @@
+# Bloque 4 (d): sustantivos especializados (derecho, medicina, ciencia, medio ambiente)
+αγωγή|noun|||demanda (judicial); educación|sociedad|Κατέθεσε αγωγή.|Presentó una demanda.|
+ακροαματικότητα|noun|||audiencia (radio)|medios|Υψηλή ακροαματικότητα.|Alta audiencia.|
+τηλεθέαση|noun|||audiencia (TV)|medios|Η εκπομπή έχει μεγάλη τηλεθέαση.|El programa tiene mucha audiencia.|
+αλγόριθμος|noun|||algoritmo|tecnologia|Ο αλγόριθμος της μηχανής αναζήτησης.|El algoritmo del buscador.|
+αναλογικός|adj|||proporcional; analógico|abstracto|Αναλογικό εκλογικό σύστημα.|Sistema electoral proporcional.|
+ανοσία|noun|||inmunidad|salud|Ανοσία στον ιό.|Inmunidad al virus.|
+αρτηρία|noun|||arteria|salud|Μια κεντρική αρτηρία της πόλης.|Una arteria principal de la ciudad.|
+αστρονομία|noun|||astronomía|educacion|Μου αρέσει η αστρονομία.|Me gusta la astronomía.|
+βιοποικιλότητα|noun||sg=1|biodiversidad|naturaleza|Η προστασία της βιοποικιλότητας.|La protección de la biodiversidad.|
+γενετική|noun|||genética|educacion|Η σύγχρονη γενετική.|La genética moderna.|
+γονίδιο|noun|||gen|salud|Ένα σπάνιο γονίδιο.|Un gen raro.|
+δασμός|noun|||arancel|economia|Νέοι δασμοί στις εισαγωγές.|Nuevos aranceles a las importaciones.|
+διαθήκη|noun|||testamento|familia|Άφησε διαθήκη.|Dejó testamento.|
+δικόγραφο|noun|||escrito judicial|sociedad|Κατέθεσε το δικόγραφο.|Presentó el escrito.|
+ενορία|noun|||parroquia|cultura|Η ενορία του χωριού.|La parroquia del pueblo.|
+ηλεκτρονική|noun|||electrónica|tecnologia|Σπουδάζει ηλεκτρονική.|Estudia electrónica.|
+θερμοκήπιο|noun|||invernadero|naturaleza|Το φαινόμενο του θερμοκηπίου.|El efecto invernadero.|
+ιατροδικαστής|noun|||médico forense|sociedad|Ο ιατροδικαστής εξέτασε το πτώμα.|El forense examinó el cadáver.|
+καρδιολόγος|noun|||cardiólogo|salud|Ραντεβού με τον καρδιολόγο.|Cita con el cardiólogo.|
+κατάθεση|noun|||depósito; declaración (testigo)|economia|Κατάθεση στην τράπεζα.|Depósito en el banco.|
+κλίνη|noun|||cama (hospitalaria)|salud|Νοσοκομειακές κλίνες.|Camas hospitalarias.|
+μεταμόσχευση|noun|||trasplante|salud|Μεταμόσχευση καρδιάς.|Trasplante de corazón.|
+μικροοργανισμός|noun|||microorganismo|salud|Οι μικροοργανισμοί του εντέρου.|Los microorganismos del intestino.|
+μόριο|noun|||molécula; partícula|educacion|Ένα μόριο νερού.|Una molécula de agua.|
+νευρολόγος|noun|||neurólogo|salud|Πήγε σε νευρολόγο.|Fue a un neurólogo.|
+νόσος|noun|||enfermedad|salud|Χρόνια νόσος.|Enfermedad crónica.|Femenino en -ος.
+οικοσύστημα|noun|||ecosistema|naturaleza|Ένα εύθραυστο οικοσύστημα.|Un ecosistema frágil.|
+ορυκτό|noun|||mineral|naturaleza|Ορυκτά καύσιμα.|Combustibles fósiles.|
+παιδίατρος|noun|||pediatra|salud|Ο παιδίατρος εξέτασε το μωρό.|El pediatra examinó al bebé.|
+πατέντα|noun|||patente|economia|Κατοχύρωσε πατέντα.|Registró una patente.|
+πιστωτής|noun|||acreedor|economia|Οι πιστωτές της χώρας.|Los acreedores del país.|
+οφειλέτης|noun|||deudor|economia|Ο οφειλέτης δεν πλήρωσε.|El deudor no pagó.|
+ποινικός|adj|||penal|sociedad|Ποινικός κώδικας.|Código penal.|
+πρόληψη|noun|||prevención; prejuicio|salud|Η πρόληψη είναι καλύτερη από τη θεραπεία.|Más vale prevenir que curar.|
+πυρήνας|noun|||núcleo|educacion|Ο πυρήνας του ατόμου.|El núcleo del átomo.|
+ρύπανση|noun|||contaminación|naturaleza|Η ρύπανση των θαλασσών.|La contaminación de los mares.|
+σεισμολόγος|noun|||sismólogo|naturaleza|Οι σεισμολόγοι παρακολουθούν.|Los sismólogos vigilan.|
+συνήγορος|noun|||defensor; abogado|sociedad|Ο Συνήγορος του Πολίτη.|El Defensor del Pueblo.|
+συνταγματικός|adj|||constitucional|sociedad|Συνταγματικό δικαίωμα.|Derecho constitucional.|
+ταμιευτήριο|noun|||caja de ahorros|economia|Λογαριασμός ταμιευτηρίου.|Cuenta de ahorro.|
+τεκμήριο|noun|||prueba; indicio|sociedad|Τεκμήριο αθωότητας.|Presunción de inocencia.|
+υδρογόνο|noun|||hidrógeno|naturaleza|Ενέργεια από υδρογόνο.|Energía de hidrógeno.|
+οξυγόνο|noun|||oxígeno|naturaleza|Χρειάζεται οξυγόνο.|Necesita oxígeno.|
+φορέας|noun|||organismo; portador|sociedad|Δημόσιος φορέας.|Organismo público.|
+χειρουργείο|noun|||quirófano|salud|Ο ασθενής είναι στο χειρουργείο.|El paciente está en el quirófano.|
+χημεία|noun|||química|educacion|Μάθημα χημείας.|Clase de química.|
+φυσική|noun|||física|educacion|Ο νόμος της φυσικής.|La ley de la física.|
+βιολογία|noun|||biología|educacion|Σπουδάζει βιολογία.|Estudia biología.|
+φιλοσοφία|noun|||filosofía|educacion|Η αρχαία ελληνική φιλοσοφία.|La filosofía griega antigua.|
+οικονομολόγος|noun|||economista|economia|Οι οικονομολόγοι προβλέπουν ύφεση.|Los economistas prevén una recesión.|
+ύφεση|noun|||recesión|economia|Η οικονομία είναι σε ύφεση.|La economía está en recesión.|
+χρεοκοπία|noun|||bancarrota|economia|Η εταιρεία κήρυξε χρεοκοπία.|La empresa se declaró en quiebra.|
+λιτότητα|noun||sg=1|austeridad|economia|Μέτρα λιτότητας.|Medidas de austeridad.|
+μνημόνιο|noun|||memorándum (de rescate)|economia|Τα χρόνια των μνημονίων.|Los años de los memorandos.|
+εξαγωγή|noun|||exportación|economia|Οι εξαγωγές αυξήθηκαν.|Las exportaciones aumentaron.|
+καταναλωτισμός|noun|||consumismo|sociedad|Ο καταναλωτισμός της εποχής μας.|El consumismo de nuestra época.|
+ιδιωτικοποίηση|noun|||privatización|economia|Η ιδιωτικοποίηση του λιμανιού.|La privatización del puerto.|
+μετοχικός|adj|||accionarial|economia|Μετοχικό κεφάλαιο.|Capital social.|
+κεφάλαιο|noun|||capital; capítulo|economia|Το πρώτο κεφάλαιο του βιβλίου.|El primer capítulo del libro.|
+πόρος|noun|||recurso|economia|Φυσικοί πόροι.|Recursos naturales.|
+αγρότισσα|noun|||agricultora|trabajo|Μια νέα αγρότισσα.|Una joven agricultora.|
+αλιεία|noun|||pesca (sector)|economia|Η αλιεία στο Αιγαίο.|La pesca en el Egeo.|
+ναυτιλία|noun|||navegación; marina mercante|economia|Η ελληνική ναυτιλία.|La marina mercante griega.|
+εφοπλιστής|noun|||armador|economia|Ένας πλούσιος εφοπλιστής.|Un armador rico.|
+λιμενικός|noun|||guardacostas (agente)|sociedad|Οι λιμενικοί έσωσαν τους ναυαγούς.|Los guardacostas rescataron a los náufragos.|
+ναυάγιο|noun|||naufragio|transporte|Το ναυάγιο του Τιτανικού.|El naufragio del Titanic.|
+ναυαγός|noun|||náufrago|transporte|Διάσωσαν τους ναυαγούς.|Rescataron a los náufragos.|
+διάσωση|noun|||rescate|sociedad|Ομάδα διάσωσης.|Equipo de rescate.|
+πυροσβεστική|noun|||cuerpo de bomberos|sociedad|Κάλεσαν την πυροσβεστική.|Llamaron a los bomberos.|
+δασοπυρόσβεση|noun|||extinción de incendios forestales|naturaleza|Αεροπλάνα δασοπυρόσβεσης.|Aviones antiincendios.|
+αναδάσωση|noun|||reforestación|naturaleza|Πρόγραμμα αναδάσωσης.|Programa de reforestación.|
+εξαφάνιση|noun|||desaparición; extinción|naturaleza|Είδη υπό εξαφάνιση.|Especies en peligro de extinción.|
+βιότοπος|noun|||biotopo|naturaleza|Ένας προστατευόμενος βιότοπος.|Un biotopo protegido.|
+κάρβουνο|noun|||carbón|naturaleza|Ψήνουμε στα κάρβουνα.|Asamos a la brasa.|
+πετρέλαιο|noun|||petróleo; gasóleo|economia|Η τιμή του πετρελαίου.|El precio del petróleo.|
+ανανεώσιμος|adj|||renovable|naturaleza|Ανανεώσιμες πηγές ενέργειας.|Fuentes de energía renovables.|
+αιολικός|adj|||eólico|naturaleza|Αιολικό πάρκο.|Parque eólico.|
+μεταφορικός|adj|||de transporte; figurado|transporte|Μεταφορική εταιρεία.|Empresa de transporte.|
+αεροπορικός|adj|||aéreo|transporte|Αεροπορική εταιρεία.|Compañía aérea.|
+ναυτικός|adj|||naval; marítimo|transporte|Ναυτική βάση.|Base naval.|
+σιδηροδρομικός|adj|||ferroviario|transporte|Σιδηροδρομικός σταθμός.|Estación de tren.|
+οδικός|adj|||vial; de carretera|transporte|Οδικό δίκτυο.|Red de carreteras.|

@@ -1,0 +1,60 @@
+# Bloque 4 (h): sustantivos variados (I)
+αμμουδιά|noun|||arenal; playa de arena|naturaleza|Μια μακριά αμμουδιά.|Una larga playa de arena.|
+αμφιθέατρο|noun|||anfiteatro|cultura|Το αρχαίο αμφιθέατρο.|El anfiteatro antiguo.|
+ανάκριση|noun|||interrogatorio|sociedad|Η ανάκριση κράτησε ώρες.|El interrogatorio duró horas.|
+αναπληρωτής|noun|||suplente|trabajo|Ο αναπληρωτής καθηγητής.|El profesor suplente.|
+αναπτήρας|noun|||mechero|casa|Έχεις αναπτήρα;|¿Tienes mechero?|
+ανεμόμυλος|noun|||molino de viento|naturaleza|Οι ανεμόμυλοι της Μυκόνου.|Los molinos de Míkonos.|
+αποικία|noun|||colonia|sociedad|Αρχαία αποικία.|Colonia antigua.|
+αστροφυσική|noun|||astrofísica|educacion|Σπουδάζει αστροφυσική.|Estudia astrofísica.|
+βιτρίνα|noun|||escaparate|compras|Κοιτάζω τις βιτρίνες.|Miro los escaparates.|
+γεωργός|noun|||agricultor|trabajo|Οι γεωργοί διαμαρτύρονται.|Los agricultores protestan.|
+γλύπτης|noun|||escultor|cultura|Ο γλύπτης δουλεύει το μάρμαρο.|El escultor trabaja el mármol.|
+γωνιά|noun|||rincón|casa|Μια ήσυχη γωνιά.|Un rincón tranquilo.|
+δασάρχης|noun|||guarda forestal jefe|naturaleza|Ο δασάρχης της περιοχής.|El jefe forestal de la zona.|
+δεξίωση|noun|||recepción (fiesta)|cultura|Μια επίσημη δεξίωση.|Una recepción oficial.|
+δημόσιο|noun|||sector público; Estado|trabajo|Δουλεύει στο Δημόσιο.|Trabaja en el sector público.|
+διακοσμητής|noun|||decorador|casa|Ένας διακοσμητής εσωτερικών χώρων.|Un decorador de interiores.|
+δικηγορικός|adj|||de abogados|sociedad|Δικηγορικό γραφείο.|Bufete de abogados.|
+δίοδος|noun|||paso; vía|transporte|Ασφαλής δίοδος.|Paso seguro.|Femenino en -ος.
+εικαστικός|adj|||plástico (artes)|cultura|Εικαστικές τέχνες.|Artes plásticas.|
+εκδοτικός|adj|||editorial|cultura|Εκδοτικός οίκος.|Editorial.|
+ελαιοτριβείο|noun|||almazara|naturaleza|Πάμε τις ελιές στο ελαιοτριβείο.|Llevamos las aceitunas a la almazara.|
+εμπορευματοκιβώτιο|noun|||contenedor (de carga)|transporte|Ένα πλοίο με εμπορευματοκιβώτια.|Un barco con contenedores.|
+εργολάβος|noun|||contratista|trabajo|Ο εργολάβος έχτισε την πολυκατοικία.|El contratista construyó el bloque.|
+ευρωβουλευτής|noun|||eurodiputado|sociedad|Οι ευρωβουλευτές ψήφισαν.|Los eurodiputados votaron.|
+ζαχαροκάλαμο|noun|||caña de azúcar|naturaleza|Φυτεία με ζαχαροκάλαμο.|Plantación de caña de azúcar.|
+ηλιοθεραπεία|noun|||baño de sol|viajes|Κάνουμε ηλιοθεραπεία.|Tomamos el sol.|
+θεατρικός|adj|||teatral|cultura|Θεατρικό έργο.|Obra de teatro.|
+θέρος|noun|||verano; siega|tiempo|Το θέρος είναι ζεστό.|El estío es caluroso.|Culto; coloquial καλοκαίρι.
+κατάλογος|noun|||lista; catálogo; carta (menú)|comida|Τον κατάλογο, παρακαλώ.|La carta, por favor.|
+κατηγορία|noun|||categoría; acusación|abstracto|Σε ποια κατηγορία ανήκει;|¿A qué categoría pertenece?|
+κερδοσκοπία|noun|||especulación|economia|Κερδοσκοπία στα ακίνητα.|Especulación inmobiliaria.|
+κηπουρός|noun|||jardinero|casa|Ο κηπουρός κλαδεύει τα δέντρα.|El jardinero poda los árboles.|
+κοινοπραξία|noun|||consorcio|economia|Μια διεθνής κοινοπραξία.|Un consorcio internacional.|
+κοινωνιολόγος|noun|||sociólogo|educacion|Οι κοινωνιολόγοι μελετούν τη νεολαία.|Los sociólogos estudian a la juventud.|
+κρατούμενος|noun|||detenido; preso|sociedad|Οι κρατούμενοι της φυλακής.|Los presos de la cárcel.|
+λαογράφος|noun|||folclorista|cultura|Ένας γνωστός λαογράφος.|Un folclorista conocido.|
+μαρίνα|noun|||puerto deportivo|viajes|Τα σκάφη στη μαρίνα.|Los barcos en el puerto deportivo.|
+μεσίτης|noun|||agente inmobiliario|casa|Ο μεσίτης μάς έδειξε το σπίτι.|El agente nos enseñó la casa.|
+μετεωρολόγος|noun|||meteorólogo|tiempo|Ο μετεωρολόγος προβλέπει βροχές.|El meteorólogo prevé lluvias.|
+νοσηλεία|noun|||hospitalización|salud|Χρειάστηκε νοσηλεία.|Necesitó hospitalización.|
+οικόπεδο|noun|||solar; parcela|casa|Αγόρασαν ένα οικόπεδο.|Compraron un solar.|
+πανεπιστημιακός|adj|||universitario|educacion|Πανεπιστημιακός καθηγητής.|Profesor universitario.|
+παρκαδόρος|noun|||aparcacoches|transporte|Δώσε τα κλειδιά στον παρκαδόρο.|Dale las llaves al aparcacoches.|
+περιοδεία|noun|||gira|cultura|Η ορχήστρα είναι σε περιοδεία.|La orquesta está de gira.|
+πρεσβευτής|noun|||embajador|sociedad|Ο πρεσβευτής της Ισπανίας.|El embajador de España.|
+προξενείο|noun|||consulado|sociedad|Πήγα στο προξενείο.|Fui al consulado.|
+πρόξενος|noun|||cónsul|sociedad|Ο πρόξενος μας βοήθησε.|El cónsul nos ayudó.|
+σκεύος|noun|||utensilio|casa|Σκεύη κουζίνας.|Utensilios de cocina.|
+σπήλαιο|noun|||cueva; caverna|naturaleza|Επισκεφτήκαμε ένα σπήλαιο.|Visitamos una cueva.|
+στρατόπεδο|noun|||campamento militar|sociedad|Το στρατόπεδο των στρατιωτών.|El campamento de los soldados.|
+σύμβουλος|noun|||asesor|trabajo|Οικονομικός σύμβουλος.|Asesor financiero.|
+ταξίαρχος|noun|||general de brigada|sociedad|Ο ταξίαρχος επιθεώρησε τη μονάδα.|El general de brigada inspeccionó la unidad.|
+τελετή|noun|||ceremonia|cultura|Η τελετή έναρξης.|La ceremonia de inauguración.|
+τουρίστρια|noun|||turista (mujer)|viajes|Μια Ισπανίδα τουρίστρια.|Una turista española.|
+φαροφύλακας|noun|||farero|transporte|Ο φαροφύλακας του νησιού.|El farero de la isla.|
+φάρος|noun|||faro|transporte|Ο φάρος φωτίζει το λιμάνι.|El faro ilumina el puerto.|
+φυλακισμένος|noun|||preso|sociedad|Ένας φυλακισμένος δραπέτευσε.|Un preso se fugó.|
+χαρτοπαίκτης|noun|||jugador de cartas|tiempo_libre|Ένας μανιώδης χαρτοπαίκτης.|Un jugador empedernido.|
+χρηματιστής|noun|||corredor de bolsa|economia|Δουλεύει ως χρηματιστής.|Trabaja de corredor de bolsa.|

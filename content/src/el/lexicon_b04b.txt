@@ -1,0 +1,74 @@
+# Bloque 4 (b): verbos B2-C1
+αγανακτώ|verb|||indignarse|emociones|Αγανάκτησε με την απόφαση.|Se indignó con la decisión.|
+αδρανώ|verb|||permanecer inactivo|abstracto|Η κυβέρνηση αδρανεί.|El gobierno permanece inactivo.|
+αιτιολογώ|verb|||justificar; motivar|comunicacion|Αιτιολόγησε την απάντησή σου.|Justifica tu respuesta.|
+ακυρώνω|verb|||anular; cancelar|viajes|Ακύρωσαν την πτήση.|Cancelaron el vuelo.|
+αναδεικνύω|verb|A|aor=ανέδειξα;dep_stem=αναδείξ;noinfer=1|destacar; poner de relieve|abstracto|Η έρευνα ανέδειξε το πρόβλημα.|La investigación puso de relieve el problema.|Aumento interno: ανέδειξα.
+αναδιαρθρώνω|verb|||reestructurar|economia|Αναδιάρθρωσαν την εταιρεία.|Reestructuraron la empresa.|
+αναθεωρώ|verb|||revisar|abstracto|Πρέπει να αναθεωρήσουμε τα σχέδιά μας.|Debemos revisar nuestros planes.|
+αναπληρώνω|verb|||sustituir; recuperar|trabajo|Θα αναπληρώσουμε το χαμένο μάθημα.|Recuperaremos la clase perdida.|
+αναστατώνω|verb|||trastornar; alterar|emociones|Τα νέα τον αναστάτωσαν.|Las noticias lo alteraron.|
+ανατέλλω|verb||noinfer=1;noaor=1;impf=ανέτελλα|salir (el sol)|naturaleza|Ο ήλιος ανατέλλει στην ανατολή.|El sol sale por el este.|
+ανέχομαι|verb|DEP|aor_pass=ανέχτηκα|tolerar|emociones|Δεν ανέχομαι την αδικία.|No tolero la injusticia.|
+αντανακλώ|verb|||reflejar|abstracto|Η απόφαση αντανακλά τη θέληση του λαού.|La decisión refleja la voluntad del pueblo.|
+αντιστέκομαι|verb|DEP|aor_pass=αντιστάθηκα|resistir(se)|sociedad|Αντιστάθηκαν στην κατοχή.|Resistieron a la ocupación.|
+απειλώ|verb|||amenazar|sociedad|Τον απείλησαν.|Lo amenazaron.|
+απεικονίζω|verb|||representar; plasmar|cultura|Ο πίνακας απεικονίζει μια μάχη.|El cuadro representa una batalla.|
+αποδοκιμάζω|verb|||desaprobar; abuchear|comunicacion|Το κοινό αποδοκίμασε τον ομιλητή.|El público abucheó al orador.|
+αποσαφηνίζω|verb|||aclarar|comunicacion|Θα ήθελα να αποσαφηνίσω κάτι.|Quisiera aclarar algo.|
+αποτρέπω|verb|A|aor=απέτρεψα;dep_stem=αποτρέψ;noinfer=1|evitar; disuadir|abstracto|Απέτρεψαν την καταστροφή.|Evitaron la catástrofe.|Aumento interno: απέτρεψα.
+αποχωρίζομαι|verb|DEP|aor_pass=αποχωρίστηκα|separarse de|emociones|Δεν θέλω να σε αποχωριστώ.|No quiero separarme de ti.|
+αφομοιώνω|verb|||asimilar|educacion|Αφομοίωσε γρήγορα τη γλώσσα.|Asimiló rápido la lengua.|
+βασίζομαι|verb|||basarse; contar con|abstracto|Βασίζομαι σε σένα.|Cuento contigo.|
+γοητεύω|verb|||fascinar; seducir|emociones|Με γοήτευσε η Αθήνα.|Atenas me fascinó.|
+δεσμεύω|verb||aor=δέσμευσα;dep_stem=δεσμεύσ|comprometer; bloquear|economia|Δέσμευσαν τον λογαριασμό του.|Le bloquearon la cuenta.|
+διαδίδω|verb|A|aor=διέδωσα;dep_stem=διαδώσ;noinfer=1|difundir|comunicacion|Διέδωσε τη φήμη.|Difundió el rumor.|Aumento interno: διέδωσα.
+διακρίνω|verb|A|aor=διέκρινα;dep_stem=διακρίν;noinfer=1|distinguir|abstracto|Δεν διακρίνω τη διαφορά.|No distingo la diferencia.|Aumento interno: διέκρινα.
+διαπιστώνω|verb|||constatar|abstracto|Διαπίστωσα ένα λάθος.|Constaté un error.|
+διασφαλίζω|verb|||garantizar|abstracto|Πρέπει να διασφαλίσουμε την ποιότητα.|Debemos garantizar la calidad.|
+διευκρινίζω|verb|||aclarar; precisar|comunicacion|Μπορείτε να διευκρινίσετε;|¿Puede aclararlo?|
+διστάζω|verb|||dudar; vacilar|emociones|Μη διστάσεις να με πάρεις τηλέφωνο.|No dudes en llamarme.|
+εκθέτω|verb|A|aor=εξέθεσα;dep_stem=εκθέσ;noinfer=1|exponer|cultura|Εξέθεσε τους πίνακές του.|Expuso sus cuadros.|Aumento interno: εξέθεσα.
+εκτελώ|verb|||ejecutar; realizar|trabajo|Εκτελεί τις εντολές.|Ejecuta las órdenes.|
+εκφωνώ|verb|||pronunciar (un discurso)|comunicacion|Εκφώνησε λόγο.|Pronunció un discurso.|
+εμβαθύνω|verb|A|aor=εμβάθυνα;dep_stem=εμβαθύν;noinfer=1|profundizar|educacion|Ας εμβαθύνουμε στο θέμα.|Profundicemos en el tema.|
+εμμένω|verb|A|aor=ενέμεινα;dep_stem=εμμείν;noinfer=1|persistir; mantenerse en|comunicacion|Εμμένει στην άποψή του.|Se mantiene en su opinión.|
+ενισχύω|verb||aor=ενίσχυσα;dep_stem=ενισχύσ|reforzar|abstracto|Ενίσχυσαν την ασφάλεια.|Reforzaron la seguridad.|
+εξαντλώ|verb|||agotar|abstracto|Εξάντλησε όλες τις δυνατότητες.|Agotó todas las posibilidades.|
+εξομολογούμαι|verb|DEP-oume|aor_pass=εξομολογήθηκα|confesar(se)|cultura|Εξομολογήθηκε τα συναισθήματά του.|Confesó sus sentimientos.|
+επικρίνω|verb|A|aor=επέκρινα;dep_stem=επικρίν;noinfer=1|criticar|comunicacion|Επέκριναν την κυβέρνηση.|Criticaron al gobierno.|Aumento interno: επέκρινα.
+επικυρώνω|verb|||ratificar|sociedad|Η Βουλή επικύρωσε τη συμφωνία.|El Parlamento ratificó el acuerdo.|
+επινοώ|verb|||idear; inventar|abstracto|Επινόησε μια νέα μέθοδο.|Ideó un nuevo método.|
+επισπεύδω|verb|||acelerar; adelantar|tiempo|Επίσπευσαν τις εκλογές.|Adelantaron las elecciones.|
+ευνοώ|verb|||favorecer|abstracto|Ο καιρός ευνοεί τη βόλτα.|El tiempo favorece el paseo.|
+ζυγίζω|verb|||pesar|compras|Ζύγισε τις ντομάτες.|Pesa los tomates.|
+ηγούμαι|verb|DEP-oume|aor_pass=ηγήθηκα|liderar; encabezar|sociedad|Ηγείται της αντιπολίτευσης.|Lidera la oposición.|Rige genitivo.
+καινοτομώ|verb|||innovar|tecnologia|Η εταιρεία καινοτομεί.|La empresa innova.|
+καταβάλλω|verb|A|aor=κατέβαλα;dep_stem=καταβάλ;noinfer=1|pagar; hacer (esfuerzo)|economia|Κατέβαλε μεγάλη προσπάθεια.|Hizo un gran esfuerzo.|Aumento interno: κατέβαλα.
+καταγράφω|verb|A|aor=κατέγραψα;dep_stem=καταγράψ;noinfer=1|registrar|abstracto|Κατέγραψαν τα στοιχεία.|Registraron los datos.|Aumento interno: κατέγραψα.
+καταδικάζω|verb|||condenar|sociedad|Τον καταδίκασαν σε φυλάκιση.|Lo condenaron a prisión.|
+καταπιέζω|verb||aor=καταπίεσα;dep_stem=καταπιέσ|oprimir|sociedad|Ο δικτάτορας καταπίεζε τον λαό.|El dictador oprimía al pueblo.|
+καταπολεμώ|verb|||combatir|sociedad|Καταπολεμούμε τη φτώχεια.|Combatimos la pobreza.|
+καταστρατηγώ|verb|||vulnerar; burlar (la ley)|sociedad|Καταστρατήγησαν τον νόμο.|Burlaron la ley.|
+κατέχω|verb||noinfer=1;noaor=1|poseer; ocupar|economia|Κατέχει μεγάλη περιουσία.|Posee una gran fortuna.|
+κινητοποιώ|verb|||movilizar|sociedad|Κινητοποίησαν χιλιάδες ανθρώπους.|Movilizaron a miles de personas.|
+νομιμοποιώ|verb|||legalizar; legitimar|sociedad|Νομιμοποίησαν το κτίριο.|Legalizaron el edificio.|
+ξεσηκώνω|verb|||sublevar; levantar|sociedad|Ξεσήκωσε όλη τη γειτονιά.|Alborotó a todo el barrio.|
+ομολογώ|verb|||confesar; admitir|comunicacion|Ομολογώ ότι φοβήθηκα.|Confieso que tuve miedo.|
+παραμελώ|verb|||descuidar|abstracto|Μην παραμελείς την υγεία σου.|No descuides tu salud.|
+περιθάλπω|verb|||atender; cuidar|salud|Οι γιατροί περιθάλπουν τους τραυματίες.|Los médicos atienden a los heridos.|
+πραγματεύομαι|verb|DEP|aor_pass=πραγματεύτηκα|tratar (un tema)|educacion|Το βιβλίο πραγματεύεται τη μετανάστευση.|El libro trata sobre la inmigración.|
+προβάλλω|verb|A|aor=πρόβαλα;dep_stem=προβάλ;noinfer=1|proyectar; alegar|cultura|Πρόβαλαν την ταινία.|Proyectaron la película.|
+προϋποθέτω|verb|A|aor=προϋπέθεσα;dep_stem=προϋποθέσ;noinfer=1|presuponer|abstracto|Αυτό προϋποθέτει συνεργασία.|Esto presupone cooperación.|
+πυροδοτώ|verb|||desencadenar|abstracto|Η δήλωση πυροδότησε αντιδράσεις.|La declaración desencadenó reacciones.|
+σκιαγραφώ|verb|||esbozar|comunicacion|Σκιαγράφησε το σχέδιο.|Esbozó el plan.|
+στερούμαι|verb|DEP-oume|aor_pass=στερήθηκα|carecer; privarse|abstracto|Στερείται βασικών αγαθών.|Carece de bienes básicos.|
+συμβιβάζομαι|verb|||conformarse; transigir|comunicacion|Δεν συμβιβάζομαι με λιγότερα.|No me conformo con menos.|
+συνειδητοποιώ|verb|||darse cuenta|abstracto|Συνειδητοποίησα το λάθος μου.|Me di cuenta de mi error.|
+συνηγορώ|verb|||abogar|comunicacion|Συνηγορώ υπέρ της πρότασης.|Abogo por la propuesta.|
+υπερισχύω|verb||aor=υπερίσχυσα;dep_stem=υπερισχύσ|prevalecer|abstracto|Η λογική υπερίσχυσε.|La lógica prevaleció.|
+υποβαθμίζω|verb|||degradar; minimizar|abstracto|Μην υποβαθμίζεις το πρόβλημα.|No minimices el problema.|
+υποτιμώ|verb|||subestimar|abstracto|Μην τον υποτιμάς.|No lo subestimes.|
+χειραγωγώ|verb|||manipular|sociedad|Χειραγωγούν την κοινή γνώμη.|Manipulan la opinión pública.|
+χειρίζομαι|verb|DEP|aor_pass=χειρίστηκα|manejar|trabajo|Χειρίζεται το θέμα με προσοχή.|Maneja el asunto con cuidado.|
+ψηφίζομαι|verb|||ser votado; aprobarse|sociedad|Ο νόμος ψηφίστηκε.|La ley fue aprobada.|
