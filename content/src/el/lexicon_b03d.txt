@@ -1,0 +1,103 @@
+# Bloque 3 (d): sustantivos concretos (I)
+ακτινογραφία|noun|||radiografía|salud|Χρειάζεσαι ακτινογραφία.|Necesitas una radiografía.|
+αλοιφή|noun|||pomada|salud|Βάλε αλοιφή στο κάψιμο.|Ponte pomada en la quemadura.|
+αναισθησία|noun|||anestesia|salud|Γενική αναισθησία.|Anestesia general.|
+αντιβίωση|noun|||antibiótico (tratamiento)|salud|Ο γιατρός μου έδωσε αντιβίωση.|El médico me recetó antibiótico.|
+γιατρικό|noun|||remedio|salud|Ένα παλιό γιατρικό της γιαγιάς.|Un viejo remedio de la abuela.|
+διαβήτης|noun|||diabetes|salud|Έχει διαβήτη.|Tiene diabetes.|
+διάγνωση|noun|||diagnóstico|salud|Η διάγνωση ήταν σωστή.|El diagnóstico fue correcto.|
+εμβόλιο|noun|||vacuna|salud|Έκανα το εμβόλιο της γρίπης.|Me puse la vacuna de la gripe.|
+επίδεσμος|noun|||venda|salud|Ένας επίδεσμος στο χέρι.|Una venda en la mano.|
+θερμόμετρο|noun|||termómetro|salud|Βάλε το θερμόμετρο.|Ponte el termómetro.|
+ίωση|noun|||virosis|salud|Έχει μια ίωση.|Tiene una virosis.|
+καρκίνος|noun|||cáncer|salud|Η μάχη κατά του καρκίνου.|La lucha contra el cáncer.|
+κάταγμα|noun|||fractura|salud|Κάταγμα στο πόδι.|Fractura en la pierna.|
+ναυτία|noun|||náuseas; mareo|salud|Νιώθω ναυτία στο πλοίο.|Me mareo en el barco.|
+πονόδοντος|noun|||dolor de muelas|salud|Έχω πονόδοντο.|Tengo dolor de muelas.|
+σιρόπι|noun|||jarabe; almíbar|salud,comida|Σιρόπι για τον βήχα.|Jarabe para la tos.|
+στρες|noun|indecl||estrés|salud|Έχω πολύ στρες.|Tengo mucho estrés.|
+τραύμα|noun|||herida; trauma|salud|Ένα βαθύ τραύμα.|Una herida profunda.|
+χειρουργός|noun|||cirujano|salud|Ο χειρουργός χειρούργησε τον ασθενή.|El cirujano operó al paciente.|
+ψυχοθεραπεία|noun|||psicoterapia|salud|Κάνει ψυχοθεραπεία.|Hace psicoterapia.|
+αμάξι|noun|||coche (coloq.)|transporte|Πάρε το αμάξι.|Coge el coche.|Coloquial de αυτοκίνητο.
+φορτηγό|noun|||camión|transporte|Ένα μεγάλο φορτηγό.|Un gran camión.|
+τρόλεϊ|noun|indecl||trolebús|transporte|Παίρνω το τρόλεϊ.|Cojo el trolebús.|
+τραμ|noun|indecl||tranvía|transporte|Το τραμ πάει στη θάλασσα.|El tranvía va al mar.|
+ελικόπτερο|noun|||helicóptero|transporte|Ένα ελικόπτερο πετάει πάνω από την πόλη.|Un helicóptero sobrevuela la ciudad.|
+λάστιχο|noun|||neumático; goma|transporte|Έσκασε το λάστιχο.|Se pinchó la rueda.|
+τιμόνι|noun|||volante; timón|transporte|Κράτα το τιμόνι.|Sujeta el volante.|
+φρένο|noun|||freno|transporte|Πάτα φρένο!|¡Frena!|
+δίπλωμα|noun|||carné (de conducir); diploma|transporte|Πήρα δίπλωμα οδήγησης.|Me saqué el carné de conducir.|
+πρόστιμο|noun|||multa|transporte|Πλήρωσα πρόστιμο για παράνομη στάθμευση.|Pagué una multa por aparcar mal.|
+μποτιλιάρισμα|noun|||atasco|transporte|Μεγάλο μποτιλιάρισμα στην εθνική οδό.|Gran atasco en la autopista.|
+ναύλος|noun|||flete; precio del billete|transporte|Ο ναύλος για την Κρήτη.|El precio del billete a Creta.|
+κατάστρωμα|noun|||cubierta (de barco)|transporte|Καθίσαμε στο κατάστρωμα.|Nos sentamos en cubierta.|
+καμπίνα|noun|||camarote; cabina|transporte|Κλείσαμε καμπίνα στο πλοίο.|Reservamos camarote en el barco.|
+αποβάθρα|noun|||muelle; andén|transporte|Το τρένο φεύγει από την αποβάθρα δύο.|El tren sale del andén dos.|
+βαγόνι|noun|||vagón|transporte|Το τελευταίο βαγόνι.|El último vagón.|
+δρομολόγιο|noun|||trayecto; horario|transporte|Τα δρομολόγια των πλοίων.|Los horarios de los barcos.|
+σταθμάρχης|noun|||jefe de estación|transporte|Ρώτησε τον σταθμάρχη.|Pregunta al jefe de estación.|
+αεροσυνοδός|noun|||auxiliar de vuelo|transporte|Η αεροσυνοδός μας έφερε νερό.|La azafata nos trajo agua.|
+πύλη|noun|||puerta (de embarque); portal|viajes|Η πτήση αναχωρεί από την πύλη πέντε.|El vuelo sale por la puerta cinco.|
+βίζα|noun|||visado|viajes|Χρειάζομαι βίζα;|¿Necesito visado?|
+ενοικίαση|noun|||alquiler|viajes|Ενοικίαση αυτοκινήτων.|Alquiler de coches.|
+πανσιόν|noun|indecl||pensión (alojamiento)|viajes|Μείναμε σε μια μικρή πανσιόν.|Nos alojamos en una pequeña pensión.|
+κάμπινγκ|noun|indecl||camping|viajes|Κοιμηθήκαμε σε κάμπινγκ.|Dormimos en un camping.|
+σακίδιο|noun|||mochila|viajes|Ένα βαρύ σακίδιο.|Una mochila pesada.|
+αναμνηστικό|noun|||recuerdo (souvenir)|viajes|Αγόρασα αναμνηστικά.|Compré recuerdos.|
+γραμματόσημο|noun|||sello (postal)|comunicacion|Ένα γραμματόσημο για την Ισπανία.|Un sello para España.|
+φάκελος|noun|||sobre; carpeta|comunicacion|Βάλε το γράμμα στον φάκελο.|Mete la carta en el sobre.|
+δέμα|noun|||paquete|comunicacion|Παρέλαβα ένα δέμα.|Recibí un paquete.|
+ταχυδρόμος|noun|||cartero|comunicacion|Ο ταχυδρόμος έφερε γράμματα.|El cartero trajo cartas.|
+συνδρομή|noun|||suscripción|medios|Συνδρομή σε περιοδικό.|Suscripción a una revista.|
+δημοσκόπηση|noun|||encuesta (de opinión)|sociedad|Σύμφωνα με τη δημοσκόπηση.|Según la encuesta.|
+εκφωνητής|noun|||locutor|medios|Ο εκφωνητής των ειδήσεων.|El locutor de las noticias.|
+ηθοποιία|noun|||interpretación (oficio de actor)|cultura|Σπουδάζει ηθοποιία.|Estudia interpretación.|
+σκηνοθέτης|noun|||director (de cine o teatro)|cultura|Ένας διάσημος σκηνοθέτης.|Un director famoso.|
+πρεμιέρα|noun|||estreno|cultura|Η πρεμιέρα της ταινίας.|El estreno de la película.|
+πρωταγωνιστής|noun|||protagonista|cultura|Ο πρωταγωνιστής της σειράς.|El protagonista de la serie.|
+υπότιτλος|noun|||subtítulo|medios|Οι υπότιτλοι είναι στα αγγλικά.|Los subtítulos están en inglés.|
+ντοκιμαντέρ|noun|indecl||documental|medios|Ένα ντοκιμαντέρ για τη φύση.|Un documental sobre la naturaleza.|
+κόμικ|noun|indecl||cómic|cultura|Διαβάζει κόμικ.|Lee cómics.|
+συγγραφή|noun|||escritura; redacción|cultura|Η συγγραφή ενός βιβλίου.|La escritura de un libro.|
+εκδότης|noun|||editor|cultura|Ο εκδότης του βιβλίου.|El editor del libro.|
+βιβλιοθηκάριος|noun|||bibliotecario|cultura|Ρώτα τον βιβλιοθηκάριο.|Pregunta al bibliotecario.|
+αρχαιολόγος|noun|||arqueólogo|cultura|Οι αρχαιολόγοι ανακάλυψαν έναν τάφο.|Los arqueólogos descubrieron una tumba.|
+ανασκαφή|noun|||excavación|cultura|Ανασκαφές στη Βεργίνα.|Excavaciones en Vergina.|
+μοναστήρι|noun|||monasterio|cultura|Τα μοναστήρια των Μετεώρων.|Los monasterios de Meteora.|
+παπάς|noun|||cura (sacerdote)|cultura|Ο παπάς του χωριού.|El cura del pueblo.|Plural παπάδες.
+λαμπάδα|noun|||cirio (de Pascua)|cultura|Η λαμπάδα του Πάσχα.|El cirio de Pascua.|
+τσουρέκι|noun|||brioche de Pascua (tsoureki)|comida,cultura|Τσουρέκι με τον καφέ.|Tsoureki con el café.|
+κουλούρι|noun|||rosquilla de sésamo|comida|Ένα κουλούρι Θεσσαλονίκης.|Una rosca de Salónica.|
+μπουγάτσα|noun|||bugatsa (hojaldre relleno)|comida|Μπουγάτσα με κρέμα.|Bugatsa de crema.|
+τυρόπιτα|noun|||empanada de queso|comida|Μια ζεστή τυρόπιτα.|Una empanada de queso caliente.|
+σπανακόπιτα|noun|||empanada de espinacas|comida|Η γιαγιά φτιάχνει σπανακόπιτα.|La abuela hace empanada de espinacas.|
+χωριάτικη|noun|||ensalada griega|comida|Μια χωριάτικη σαλάτα.|Una ensalada griega.|
+ψητό|noun|||asado|comida|Ψητό στον φούρνο.|Asado al horno.|
+κιμάς|noun|||carne picada|comida|Μακαρόνια με κιμά.|Espaguetis con carne picada.|
+μπιφτέκι|noun|||hamburguesa (filete ruso)|comida|Μπιφτέκια στη σχάρα.|Hamburguesas a la parrilla.|
+χταπόδι|noun|||pulpo|comida|Χταπόδι στα κάρβουνα.|Pulpo a la brasa.|
+καλαμάρι|noun|||calamar|comida|Τηγανητά καλαμάρια.|Calamares fritos.|
+γαρίδα|noun|||gamba|comida|Γαρίδες σαγανάκι.|Gambas saganaki.|
+σαρδέλα|noun|||sardina|comida|Ψητές σαρδέλες.|Sardinas asadas.|
+μύδι|noun|||mejillón|comida|Μύδια αχνιστά.|Mejillones al vapor.|
+σπανάκι|noun|||espinaca|comida|Σαλάτα με σπανάκι.|Ensalada de espinacas.|
+μπάμια|noun|||quingombó (okra)|comida|Μπάμιες με κοτόπουλο.|Okra con pollo.|
+αρακάς|noun|||guisante|comida|Αρακάς με καρότα.|Guisantes con zanahoria.|
+ρεβίθι|noun|||garbanzo|comida|Σούπα με ρεβίθια.|Sopa de garbanzos.|
+σέλινο|noun|||apio|comida|Ψάρι με σέλινο.|Pescado con apio.|
+μαϊντανός|noun|||perejil|comida|Ψιλοκομμένος μαϊντανός.|Perejil picado.|
+ρίγανη|noun||sg=1|orégano|comida|Βάλε λίγη ρίγανη στη σαλάτα.|Pon un poco de orégano en la ensalada.|
+κανέλα|noun|||canela|comida|Ρυζόγαλο με κανέλα.|Arroz con leche con canela.|
+μουστάρδα|noun|||mostaza|comida|Λουκάνικο με μουστάρδα.|Salchicha con mostaza.|
+κέτσαπ|noun|indecl||kétchup|comida|Πατάτες με κέτσαπ.|Patatas con kétchup.|
+μαγιονέζα|noun|||mayonesa|comida|Σάντουιτς με μαγιονέζα.|Sándwich con mayonesa.|
+αναψυκτήριο|noun|||kiosco de refrescos; cafetería|comida|Ένα αναψυκτήριο στην παραλία.|Un chiringuito en la playa.|
+ουζερί|noun|indecl||ouzería (taberna de ouzo)|comida,cultura|Πάμε σε ένα ουζερί.|Vamos a una ouzería.|
+ψαροταβέρνα|noun|||taberna de pescado|comida|Φάγαμε σε μια ψαροταβέρνα.|Comimos en una taberna de pescado.|
+σερβιτόρα|noun|||camarera|comida,trabajo|Η σερβιτόρα έφερε τον λογαριασμό.|La camarera trajo la cuenta.|
+πιατέλα|noun|||fuente (bandeja)|comida|Μια πιατέλα με θαλασσινά.|Una fuente de marisco.|
+κανάτα|noun|||jarra|comida|Μια κανάτα κρασί.|Una jarra de vino.|
+μπολ|noun|indecl||cuenco|comida|Ένα μπολ με φρούτα.|Un cuenco de fruta.|
+σχάρα|noun|||parrilla|comida|Ψάρια στη σχάρα.|Pescado a la parrilla.|
+καλαμπόκι|noun|||maíz|comida|Ψητό καλαμπόκι.|Maíz asado.|

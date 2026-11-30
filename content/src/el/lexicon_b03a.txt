@@ -1,0 +1,156 @@
+# Bloque 3 (a): sustantivos (nivel B1-B2)
+αγωνία|noun|||angustia; ansiedad|emociones|Περιμέναμε με αγωνία τα αποτελέσματα.|Esperábamos con angustia los resultados.|
+αδυναμία|noun|||debilidad; incapacidad|abstracto|Η σοκολάτα είναι η αδυναμία μου.|El chocolate es mi debilidad.|
+αθωότητα|noun|||inocencia|abstracto|Η αθωότητα των παιδιών.|La inocencia de los niños.|
+αισιοδοξία|noun|||optimismo|emociones|Κοιτάζω το μέλλον με αισιοδοξία.|Miro al futuro con optimismo.|
+απαισιοδοξία|noun|||pesimismo|emociones|Η απαισιοδοξία δεν βοηθάει.|El pesimismo no ayuda.|
+ακρίβεια|noun|||precisión; carestía|economia|Η ακρίβεια στα σούπερ μάρκετ.|La carestía en los supermercados.|
+αλληλεγγύη|noun||sg=1|solidaridad|sociedad|Χρειαζόμαστε αλληλεγγύη.|Necesitamos solidaridad.|
+ανάμνηση|noun|||recuerdo|emociones|Έχω ωραίες αναμνήσεις από εκείνο το καλοκαίρι.|Tengo bonitos recuerdos de aquel verano.|
+αναπηρία|noun|||discapacidad|salud|Άτομα με αναπηρία.|Personas con discapacidad.|
+ανεξαρτησία|noun|||independencia|sociedad|Η ημέρα της ανεξαρτησίας.|El día de la independencia.|
+ανταγωνισμός|noun|||competencia (rivalidad)|economia|Ο ανταγωνισμός είναι μεγάλος.|La competencia es grande.|
+αντίθεση|noun|||contraste; oposición|abstracto|Σε αντίθεση με τον αδερφό του, είναι ήσυχος.|A diferencia de su hermano, es tranquilo.|
+απάτη|noun|||estafa; fraude|sociedad|Ήταν μια απάτη.|Fue una estafa.|
+απειλή|noun|||amenaza|sociedad|Μια σοβαρή απειλή.|Una amenaza seria.|
+απόπειρα|noun|||intento; tentativa|sociedad|Απόπειρα κλοπής.|Intento de robo.|
+αποτυχία|noun|||fracaso|abstracto|Η αποτυχία είναι μέρος της ζωής.|El fracaso forma parte de la vida.|
+αρμοδιότητα|noun|||competencia (atribución)|trabajo|Αυτό δεν είναι στις αρμοδιότητές μου.|Esto no es de mi competencia.|
+ασφάλιση|noun|||seguro|economia|Ασφάλιση αυτοκινήτου.|Seguro del coche.|
+αφετηρία|noun|||punto de partida|abstracto|Η πλατεία είναι η αφετηρία της πορείας.|La plaza es el punto de partida de la marcha.|
+βεβαιότητα|noun|||certeza|abstracto|Το λέω με βεβαιότητα.|Lo digo con certeza.|
+βελτίωση|noun|||mejora|abstracto|Υπάρχει μεγάλη βελτίωση.|Hay una gran mejora.|
+γνωριμία|noun|||conocido; trato|personas|Χάρηκα για τη γνωριμία.|Encantado de conocerle.|
+δέσμευση|noun|||compromiso|abstracto|Είναι μια σοβαρή δέσμευση.|Es un compromiso serio.|
+διαμαρτυρία|noun|||protesta|sociedad|Διαμαρτυρία έξω από τη Βουλή.|Protesta frente al Parlamento.|
+διαφάνεια|noun|||transparencia|sociedad|Ζητάμε διαφάνεια.|Pedimos transparencia.|
+διαφωνία|noun|||desacuerdo|comunicacion|Είχαμε μια διαφωνία.|Tuvimos un desacuerdo.|
+διάκριση|noun|||discriminación; distinción|sociedad|Χωρίς διακρίσεις.|Sin discriminaciones.|
+διευκόλυνση|noun|||facilidad; facilitación|abstracto|Διευκολύνσεις πληρωμής.|Facilidades de pago.|
+δικαιολογία|noun|||excusa; justificación|comunicacion|Μη βρίσκεις δικαιολογίες.|No pongas excusas.|
+εγωισμός|noun|||egoísmo|personas|Ο εγωισμός του είναι μεγάλος.|Su egoísmo es grande.|
+εκδήλωση|noun|||acto; evento|cultura|Μια πολιτιστική εκδήλωση.|Un acto cultural.|
+εκδρομή|noun|||excursión|tiempo_libre|Πήγαμε εκδρομή στους Δελφούς.|Fuimos de excursión a Delfos.|
+εκπαιδευτικός|noun|||docente|educacion|Οι εκπαιδευτικοί απεργούν.|Los docentes están en huelga.|
+εκτίμηση|noun|||estima; estimación|emociones|Έχω μεγάλη εκτίμηση για σένα.|Te tengo mucha estima.|
+ελάττωμα|noun|||defecto|personas|Όλοι έχουμε ελαττώματα.|Todos tenemos defectos.|
+ενθουσιασμός|noun|||entusiasmo|emociones|Μιλάει με ενθουσιασμό.|Habla con entusiasmo.|
+ενόχληση|noun|||molestia|emociones|Συγγνώμη για την ενόχληση.|Perdone la molestia.|
+εξήγηση|noun|||explicación|comunicacion|Δεν υπάρχει εξήγηση.|No hay explicación.|
+εξοχή|noun|||campo (fuera de la ciudad)|naturaleza|Περάσαμε το Σαββατοκύριακο στην εξοχή.|Pasamos el fin de semana en el campo.|
+εξυπηρέτηση|noun|||servicio; atención (al cliente)|compras|Η εξυπηρέτηση ήταν άψογη.|La atención fue impecable.|
+επανάσταση|noun|||revolución|sociedad|Η Ελληνική Επανάσταση του 1821.|La Revolución griega de 1821.|
+επιβάτης|noun|||pasajero|transporte|Οι επιβάτες κατέβηκαν.|Los pasajeros se bajaron.|
+επίδομα|noun|||subsidio; prestación|economia|Επίδομα ανεργίας.|Prestación por desempleo.|
+επιθυμία|noun|||deseo|emociones|Η μεγαλύτερη επιθυμία μου.|Mi mayor deseo.|
+επιμονή|noun|||insistencia; perseverancia|personas|Με επιμονή τα κατάφερε.|Con perseverancia lo consiguió.|
+επιστήμονας|noun|||científico|educacion|Ένας διάσημος επιστήμονας.|Un científico famoso.|
+εργοστάσιο|noun|||fábrica|trabajo|Δουλεύει σε εργοστάσιο.|Trabaja en una fábrica.|
+ερείπιο|noun|||ruina|cultura|Τα ερείπια του ναού.|Las ruinas del templo.|
+ερημιά|noun|||soledad; lugar desierto|naturaleza|Ένα σπίτι στην ερημιά.|Una casa en medio de la nada.|
+ευγένεια|noun|||cortesía; amabilidad|personas|Με μεγάλη ευγένεια.|Con mucha amabilidad.|
+ευημερία|noun|||prosperidad|economia|Ειρήνη και ευημερία.|Paz y prosperidad.|
+ζήλια|noun|||celos; envidia|emociones|Πέθαινε από ζήλια.|Se moría de celos.|
+ζωντάνια|noun|||vitalidad|personas|Η πόλη έχει ζωντάνια.|La ciudad tiene vida.|
+ηθική|noun|||ética; moral|abstracto|Θέμα ηθικής.|Cuestión de ética.|
+θαύμα|noun|||milagro; maravilla|cultura|Είναι θαύμα που σώθηκε.|Es un milagro que se salvara.|
+θέληση|noun|||voluntad|abstracto|Με λίγη θέληση όλα γίνονται.|Con un poco de voluntad todo se puede.|
+θησαυρός|noun|||tesoro|cultura|Βρήκαν έναν θησαυρό.|Encontraron un tesoro.|
+θρησκεία|noun|||religión|cultura|Η ελευθερία της θρησκείας.|La libertad religiosa.|
+ιδιοκτήτης|noun|||propietario|casa|Ο ιδιοκτήτης του διαμερίσματος.|El dueño del piso.|
+ιδιοκτησία|noun|||propiedad|economia|Ιδιωτική ιδιοκτησία.|Propiedad privada.|
+ισορροπία|noun|||equilibrio|abstracto|Έχασε την ισορροπία του.|Perdió el equilibrio.|
+ισότητα|noun|||igualdad|sociedad|Ισότητα των φύλων.|Igualdad de género.|
+καινοτομία|noun|||innovación|tecnologia|Η καινοτομία είναι το κλειδί.|La innovación es la clave.|
+καλοσύνη|noun|||bondad|personas|Ευχαριστώ για την καλοσύνη σου.|Gracias por tu amabilidad.|
+καταγωγή|noun|||origen; ascendencia|personas|Είναι ελληνικής καταγωγής.|Es de origen griego.|
+κατανόηση|noun|||comprensión|comunicacion|Ευχαριστώ για την κατανόηση.|Gracias por su comprensión.|
+κατάθλιψη|noun|||depresión|salud|Πάσχει από κατάθλιψη.|Sufre depresión.|
+καταναλωτής|noun|||consumidor|economia|Τα δικαιώματα των καταναλωτών.|Los derechos de los consumidores.|
+κατοικία|noun|||vivienda; residencia|casa|Τόπος κατοικίας.|Lugar de residencia.|
+κάτοικος|noun|||habitante|sociedad|Οι κάτοικοι του χωριού.|Los habitantes del pueblo.|
+κληρονομιά|noun|||herencia; patrimonio|cultura|Πολιτιστική κληρονομιά.|Patrimonio cultural.|
+κοινωνιολογία|noun|||sociología|educacion|Σπουδάζει κοινωνιολογία.|Estudia sociología.|
+κουλτούρα|noun|||cultura|cultura|Η κουλτούρα του καφέ.|La cultura del café.|
+κουράγιο|noun|||ánimo; valor|emociones|Κουράγιο!|¡Ánimo!|
+λεπτομέρεια|noun|||detalle|abstracto|Πρόσεξε τις λεπτομέρειες.|Fíjate en los detalles.|
+λογική|noun|||lógica; sentido común|abstracto|Δεν έχει λογική.|No tiene lógica.|
+λύπη|noun|||pena; tristeza|emociones|Με λύπη σας ανακοινώνουμε…|Lamentamos comunicarles…|
+μαθητεία|noun|||aprendizaje; formación práctica|educacion|Ένα πρόγραμμα μαθητείας.|Un programa de formación práctica.|
+μειονότητα|noun|||minoría|sociedad|Οι μειονότητες της χώρας.|Las minorías del país.|
+μεταρρύθμιση|noun|||reforma|sociedad|Μια εκπαιδευτική μεταρρύθμιση.|Una reforma educativa.|
+μετανάστευση|noun|||emigración; inmigración|sociedad|Η μετανάστευση στην Ευρώπη.|La inmigración en Europa.|
+μισθωτός|noun|||asalariado|trabajo|Οι μισθωτοί πληρώνουν φόρους.|Los asalariados pagan impuestos.|
+μοναξιά|noun|||soledad|emociones|Φοβάται τη μοναξιά.|Teme la soledad.|
+μόρφωση|noun|||formación; educación|educacion|Έχει υψηλή μόρφωση.|Tiene una formación alta.|
+νοσταλγία|noun|||nostalgia|emociones|Νοσταλγία για την πατρίδα.|Nostalgia de la patria.|
+νοοτροπία|noun|||mentalidad|personas|Πρέπει να αλλάξει η νοοτροπία.|Tiene que cambiar la mentalidad.|
+ξενιτιά|noun|||tierra extranjera; emigración|sociedad|Έζησε χρόνια στην ξενιτιά.|Vivió años en el extranjero.|
+οικογενειάρχης|noun|||padre de familia|familia|Είναι οικογενειάρχης με τρία παιδιά.|Es padre de familia con tres hijos.|
+ομοιότητα|noun|||semejanza|abstracto|Υπάρχει μεγάλη ομοιότητα.|Hay un gran parecido.|
+οπτική|noun|||perspectiva; óptica|abstracto|Από άλλη οπτική.|Desde otra perspectiva.|
+οργή|noun|||ira; cólera|emociones|Η οργή του λαού.|La ira del pueblo.|
+παιδικότητα|noun|||infantilismo; inocencia infantil|personas|Η παιδικότητά της είναι γοητευτική.|Su aire infantil es encantador.|
+πανδημία|noun|||pandemia|salud|Η πανδημία άλλαξε τη ζωή μας.|La pandemia cambió nuestra vida.|
+παρεξήγηση|noun|||malentendido|comunicacion|Ήταν μια παρεξήγηση.|Fue un malentendido.|
+πατρίδα|noun|||patria|sociedad|Η πατρίδα μου είναι η Ισπανία.|Mi patria es España.|
+πεποίθηση|noun|||convicción|abstracto|Είναι πεποίθησή μου.|Es mi convicción.|
+περιουσία|noun|||patrimonio; bienes|economia|Άφησε όλη την περιουσία του στα παιδιά.|Dejó todos sus bienes a sus hijos.|
+περιπέτεια|noun|||aventura|tiempo_libre|Ήταν μια μεγάλη περιπέτεια.|Fue una gran aventura.|
+πλειοψηφία|noun|||mayoría|sociedad|Η πλειοψηφία ψήφισε ναι.|La mayoría votó sí.|
+πολυτέλεια|noun|||lujo|economia|Ένα ξενοδοχείο πολυτελείας.|Un hotel de lujo.|
+προβληματισμός|noun|||reflexión; inquietud|abstracto|Η απόφαση προκάλεσε προβληματισμό.|La decisión causó inquietud.|
+προκατάληψη|noun|||prejuicio|sociedad|Πρέπει να ξεπεράσουμε τις προκαταλήψεις.|Debemos superar los prejuicios.|
+προσωπικότητα|noun|||personalidad|personas|Έχει δυνατή προσωπικότητα.|Tiene una personalidad fuerte.|
+προτεραιότητα|noun|||prioridad|abstracto|Η υγεία είναι προτεραιότητα.|La salud es una prioridad.|
+ρατσισμός|noun|||racismo|sociedad|Όχι στον ρατσισμό!|¡No al racismo!|
+σεβασμός|noun|||respeto|emociones|Με σεβασμό.|Con respeto.|
+σιγουριά|noun|||seguridad; certeza|emociones|Μου δίνει σιγουριά.|Me da seguridad.|
+σκοπιμότητα|noun|||conveniencia; finalidad|abstracto|Αμφισβητώ τη σκοπιμότητα του έργου.|Cuestiono la conveniencia del proyecto.|
+στατιστική|noun|||estadística|numeros|Σύμφωνα με τη στατιστική.|Según la estadística.|
+συγκίνηση|noun|||emoción|emociones|Έκλαψε από συγκίνηση.|Lloró de emoción.|
+σύγκρουση|noun|||choque; conflicto|sociedad|Σύγκρουση δύο αυτοκινήτων.|Choque de dos coches.|
+συμπάθεια|noun|||simpatía|emociones|Νιώθω συμπάθεια γι' αυτόν.|Siento simpatía por él.|
+συμπόνια|noun|||compasión|emociones|Δείχνει συμπόνια στους άλλους.|Muestra compasión por los demás.|
+σύμπτωμα|noun|||síntoma|salud|Τα συμπτώματα της γρίπης.|Los síntomas de la gripe.|
+συνείδηση|noun|||conciencia|abstracto|Έχω ήσυχη τη συνείδησή μου.|Tengo la conciencia tranquila.|
+συνταξιούχος|noun|||jubilado; pensionista|personas|Ο παππούς είναι συνταξιούχος.|El abuelo está jubilado.|
+σχολιασμός|noun|||comentario (acción)|comunicacion|Σχολιασμός κειμένου.|Comentario de texto.|
+ταπεινότητα|noun|||humildad|personas|Με ταπεινότητα.|Con humildad.|
+ταυτότητα|noun|||identidad; DNI|sociedad|Δείξτε μου την ταυτότητά σας.|Enséñeme su carné de identidad.|
+τεμπελιά|noun|||pereza|personas|Η τεμπελιά είναι κακή συνήθεια.|La pereza es un mal hábito.|
+τρομοκρατία|noun|||terrorismo|sociedad|Ο αγώνας κατά της τρομοκρατίας.|La lucha contra el terrorismo.|
+τύψη|noun|||remordimiento|emociones|Έχω τύψεις.|Tengo remordimientos.|Suele usarse en plural.
+υγιεινή|noun|||higiene|salud|Κανόνες υγιεινής.|Normas de higiene.|
+υπερηφάνεια|noun|||orgullo|emociones|Το λέω με υπερηφάνεια.|Lo digo con orgullo.|
+υποχρέωση|noun|||obligación|abstracto|Έχω πολλές υποχρεώσεις.|Tengo muchas obligaciones.|
+φιλία|noun|||amistad|personas|Μια μεγάλη φιλία.|Una gran amistad.|
+φιλοδοξία|noun|||ambición|personas|Έχει μεγάλες φιλοδοξίες.|Tiene grandes ambiciones.|
+φιλοξενία|noun|||hospitalidad|cultura|Η ελληνική φιλοξενία.|La hospitalidad griega.|
+φτώχεια|noun|||pobreza|sociedad|Ζουν στη φτώχεια.|Viven en la pobreza.|
+φυλή|noun|||raza; tribu|sociedad|Ανθρώπινη φυλή.|Raza humana.|
+φύλο|noun|||sexo; género|sociedad|Χωρίς διάκριση φύλου.|Sin distinción de sexo.|No confundir con φύλλο «hoja».
+χαλάρωση|noun|||relajación|salud|Ασκήσεις χαλάρωσης.|Ejercicios de relajación.|
+χρησιμότητα|noun|||utilidad|abstracto|Η χρησιμότητα του λεξικού.|La utilidad del diccionario.|
+ψυχολογία|noun|||psicología|educacion|Σπουδάζει ψυχολογία.|Estudia psicología.|
+ψυχίατρος|noun|||psiquiatra|salud|Πήγε σε ψυχίατρο.|Fue a un psiquiatra.|
+ωριμότητα|noun|||madurez|personas|Δείχνει ωριμότητα.|Muestra madurez.|
+αγρός|noun|||campo (de cultivo)|naturaleza|Οι αγροί είναι πράσινοι.|Los campos están verdes.|
+αμπέλι|noun|||viñedo|naturaleza|Μαζεύουμε σταφύλια στο αμπέλι.|Recogemos uvas en el viñedo.|
+ελαιώνας|noun|||olivar|naturaleza|Ένας μεγάλος ελαιώνας.|Un gran olivar.|
+περιβόλι|noun|||huerto|naturaleza|Ο παππούς έχει περιβόλι.|El abuelo tiene un huerto.|
+βοσκός|noun|||pastor|naturaleza|Ο βοσκός με τα πρόβατα.|El pastor con las ovejas.|
+κοπάδι|noun|||rebaño|naturaleza|Ένα κοπάδι πρόβατα.|Un rebaño de ovejas.|
+σοδειά|noun|||cosecha|naturaleza|Καλή σοδειά φέτος.|Buena cosecha este año.|
+λιβάδι|noun|||prado|naturaleza|Οι αγελάδες στο λιβάδι.|Las vacas en el prado.|
+πηγάδι|noun|||pozo|naturaleza|Νερό από το πηγάδι.|Agua del pozo.|
+καταρράκτης|noun|||cascada|naturaleza|Ένας ψηλός καταρράκτης.|Una cascada alta.|
+χερσόνησος|noun|||península|lugares|Η Ιβηρική χερσόνησος.|La península ibérica.|Femenino en -ος.
+ήπειρος|noun|||continente|lugares|Η Ευρώπη είναι ήπειρος.|Europa es un continente.|Femenino en -ος. Con mayúscula: el Epiro.
+ωκεανός|noun|||océano|naturaleza|Ο Ατλαντικός ωκεανός.|El océano Atlántico.|
+κλίμα|noun|||clima|tiempo|Το μεσογειακό κλίμα.|El clima mediterráneo.|
+ξηρασία|noun|||sequía|naturaleza|Η ξηρασία κατέστρεψε τη σοδειά.|La sequía destruyó la cosecha.|
+πλημμύρα|noun|||inundación|naturaleza|Πλημμύρες στη Θεσσαλία.|Inundaciones en Tesalia.|
+μόλυνση|noun|||contaminación; infección|naturaleza,salud|Η μόλυνση του αέρα.|La contaminación del aire.|
+ανακύκλωση|noun|||reciclaje|naturaleza|Ο μπλε κάδος είναι για ανακύκλωση.|El contenedor azul es para reciclar.|
+κάδος|noun|||contenedor; cubo|casa|Πέτα το στον κάδο.|Tíralo al contenedor.|

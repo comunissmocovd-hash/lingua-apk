@@ -1,0 +1,85 @@
+# Bloque 3 (e): sustantivos concretos (II): casa, trabajo, sociedad, tecnología
+βρύση|noun|||grifo; fuente|casa|Η βρύση στάζει.|El grifo gotea.|
+μπανιέρα|noun|||bañera|casa|Γέμισε την μπανιέρα.|Llena la bañera.|
+ντουζιέρα|noun|||plato de ducha|casa|Μια καινούργια ντουζιέρα.|Un plato de ducha nuevo.|
+οδοντόκρεμα|noun|||pasta de dientes|casa|Τελείωσε η οδοντόκρεμα.|Se acabó la pasta de dientes.|
+σαμπουάν|noun|indecl||champú|casa|Σαμπουάν για ξηρά μαλλιά.|Champú para cabello seco.|
+χτένα|noun|||peine|casa|Πού είναι η χτένα μου;|¿Dónde está mi peine?|
+ψαλίδι|noun|||tijeras|casa|Δώσε μου το ψαλίδι.|Dame las tijeras.|
+σκούπα|noun|||escoba; aspiradora|casa|Πάρε τη σκούπα.|Coge la escoba.|
+σφουγγαρίστρα|noun|||fregona|casa|Καθάρισε το πάτωμα με τη σφουγγαρίστρα.|Friega el suelo con la fregona.|
+απορρυπαντικό|noun|||detergente|casa|Απορρυπαντικό πιάτων.|Lavavajillas (detergente).|
+μπουγάδα|noun|||colada|casa|Κάνω μπουγάδα.|Pongo la lavadora.|
+πάτωμα|noun|||suelo|casa|Το πάτωμα είναι βρεγμένο.|El suelo está mojado.|
+ταβάνι|noun|||techo|casa|Μια λάμπα στο ταβάνι.|Una lámpara en el techo.|
+κεραμίδι|noun|||teja|casa|Ένα σπασμένο κεραμίδι.|Una teja rota.|
+καμινάδα|noun|||chimenea (conducto)|casa|Καπνός από την καμινάδα.|Humo de la chimenea.|
+τζάκι|noun|||chimenea (hogar)|casa|Ανάψαμε το τζάκι.|Encendimos la chimenea.|
+παντζούρι|noun|||contraventana|casa|Κλείσε τα παντζούρια.|Cierra las contraventanas.|
+κάγκελο|noun|||barandilla; reja|casa|Κρατήσου από το κάγκελο.|Agárrate a la barandilla.|
+αποθήκη|noun|||trastero; almacén|casa|Τα παλιά έπιπλα είναι στην αποθήκη.|Los muebles viejos están en el trastero.|
+πολυκατοικία|noun|||bloque de pisos|casa|Μένω σε μια πολυκατοικία.|Vivo en un bloque de pisos.|
+μονοκατοικία|noun|||casa unifamiliar|casa|Μια μονοκατοικία με κήπο.|Una casa con jardín.|
+ενοίκιο|noun|||alquiler (precio)|casa,economia|Το ενοίκιο είναι ακριβό.|El alquiler es caro.|
+νοικοκυριό|noun|||hogar; tareas domésticas|casa|Τα έξοδα του νοικοκυριού.|Los gastos del hogar.|
+κομοδίνο|noun|||mesilla de noche|casa|Το ξυπνητήρι είναι στο κομοδίνο.|El despertador está en la mesilla.|
+ξυπνητήρι|noun|||despertador|casa|Δεν άκουσα το ξυπνητήρι.|No oí el despertador.|
+στρώμα|noun|||colchón|casa|Ένα καινούργιο στρώμα.|Un colchón nuevo.|
+φωτιστικό|noun|||lámpara|casa|Ένα μοντέρνο φωτιστικό.|Una lámpara moderna.|
+εργαλείο|noun|||herramienta|trabajo|Ένα κουτί με εργαλεία.|Una caja de herramientas.|
+σφυρί|noun|||martillo|trabajo|Δώσε μου το σφυρί.|Dame el martillo.|
+καρφί|noun|||clavo|trabajo|Ένα καρφί στον τοίχο.|Un clavo en la pared.|
+βίδα|noun|||tornillo|trabajo|Σφίξε τη βίδα.|Aprieta el tornillo.|
+κατσαβίδι|noun|||destornillador|trabajo|Χρειάζομαι ένα κατσαβίδι.|Necesito un destornillador.|
+μπογιά|noun|||pintura (material)|casa|Ένα κουτί μπογιά.|Un bote de pintura.|
+θυρωρός|noun|||portero|casa|Ο θυρωρός της πολυκατοικίας.|El portero del edificio.|
+εργοδότης|noun|||empleador|trabajo|Ο εργοδότης πληρώνει τις εισφορές.|El empleador paga las cotizaciones.|
+εργαζόμενος|noun|||trabajador|trabajo|Οι εργαζόμενοι ζητούν αύξηση.|Los trabajadores piden un aumento.|
+ωράριο|noun|||horario|trabajo|Ωράριο λειτουργίας.|Horario de apertura.|
+υπερωρία|noun|||hora extra|trabajo|Δουλεύω υπερωρίες.|Hago horas extra.|
+αίτηση|noun|||solicitud|trabajo|Έκανα αίτηση για τη θέση.|Presenté una solicitud para el puesto.|
+βιογραφικό|noun|||currículum|trabajo|Στείλε το βιογραφικό σου.|Envía tu currículum.|
+προαγωγή|noun|||ascenso|trabajo|Πήρε προαγωγή.|Le ascendieron.|
+απόλυση|noun|||despido|trabajo|Φοβάται την απόλυση.|Teme el despido.|
+συνδικάτο|noun|||sindicato|trabajo|Το συνδικάτο κήρυξε απεργία.|El sindicato convocó una huelga.|
+σύμβαση|noun|||contrato; convenio|trabajo|Σύμβαση εργασίας.|Contrato de trabajo.|
+εισφορά|noun|||cotización; aportación|economia|Ασφαλιστικές εισφορές.|Cotizaciones a la seguridad social.|
+προϋπολογισμός|noun|||presupuesto|economia|Ο κρατικός προϋπολογισμός.|El presupuesto del Estado.|
+δαπάνη|noun|||gasto|economia|Δημόσιες δαπάνες.|Gasto público.|
+έσοδο|noun|||ingreso|economia|Τα έσοδα της εταιρείας.|Los ingresos de la empresa.|
+επένδυση|noun|||inversión|economia|Μια καλή επένδυση.|Una buena inversión.|
+μετοχή|noun|||acción (bolsa)|economia|Αγόρασε μετοχές.|Compró acciones.|
+χρηματιστήριο|noun|||bolsa (de valores)|economia|Το χρηματιστήριο έπεσε.|La bolsa cayó.|
+πληθωρισμός|noun|||inflación|economia|Ο πληθωρισμός αυξάνεται.|La inflación sube.|
+οφειλή|noun|||deuda|economia|Πλήρωσε τις οφειλές του.|Pagó sus deudas.|
+τιμολόγιο|noun|||factura|economia|Ζητήστε τιμολόγιο.|Pida factura.|
+συνάλλαγμα|noun|||divisas; cambio de moneda|economia|Ανταλλακτήριο συναλλάγματος.|Oficina de cambio.|
+πιστωτική|noun|||tarjeta de crédito|economia|Πληρώνω με πιστωτική.|Pago con tarjeta de crédito.|Adjetivo sustantivado (πιστωτική κάρτα).
+κάρτα|noun|||tarjeta|economia|Μπορώ να πληρώσω με κάρτα;|¿Puedo pagar con tarjeta?|
+πορτοφόλι|noun|||cartera|compras|Έχασα το πορτοφόλι μου.|Perdí la cartera.|
+κοινοβούλιο|noun|||parlamento|sociedad|Το ευρωπαϊκό κοινοβούλιο.|El Parlamento Europeo.|
+Βουλή|noun|||Parlamento (griego)|sociedad|Η Βουλή ψήφισε τον νόμο.|El Parlamento aprobó la ley.|
+κυβερνήτης|noun|||gobernador; comandante|sociedad|Ο κυβερνήτης του αεροσκάφους.|El comandante del avión.|
+ψηφοφορία|noun|||votación|sociedad|Η ψηφοφορία έγινε χθες.|La votación fue ayer.|
+ψήφος|noun|||voto|sociedad|Κάθε ψήφος μετράει.|Cada voto cuenta.|Femenino en -ος: η ψήφος.
+υποψηφιότητα|noun|||candidatura|sociedad|Ανακοίνωσε την υποψηφιότητά του.|Anunció su candidatura.|
+αντιπολίτευση|noun|||oposición (política)|sociedad|Η αντιπολίτευση διαφωνεί.|La oposición no está de acuerdo.|
+διαδήλωση|noun|||manifestación|sociedad|Μεγάλη διαδήλωση στο κέντρο.|Gran manifestación en el centro.|
+νομοσχέδιο|noun|||proyecto de ley|sociedad|Το νομοσχέδιο ψηφίστηκε.|El proyecto de ley fue aprobado.|
+κατηγορούμενος|noun|||acusado|sociedad|Ο κατηγορούμενος αρνήθηκε τις κατηγορίες.|El acusado negó los cargos.|
+μάρτυρας|noun|||testigo; mártir|sociedad|Ήταν μάρτυρας του ατυχήματος.|Fue testigo del accidente.|
+ποινή|noun|||pena; condena|sociedad|Ποινή φυλάκισης.|Pena de cárcel.|
+κλέφτης|noun|||ladrón|sociedad|Έπιασαν τον κλέφτη.|Atraparon al ladrón.|
+κλοπή|noun|||robo|sociedad|Κλοπή αυτοκινήτου.|Robo de coche.|
+απαγωγή|noun|||secuestro|sociedad|Μια απαγωγή στην Αθήνα.|Un secuestro en Atenas.|
+θητεία|noun|||servicio militar; mandato|sociedad|Η στρατιωτική θητεία.|El servicio militar.|
+πρόσφυγας|noun|||refugiado|sociedad|Πρόσφυγες από τη Συρία.|Refugiados de Siria.|
+άσυλο|noun|||asilo|sociedad|Ζήτησε άσυλο.|Pidió asilo.|
+εθελοντής|noun|||voluntario|sociedad|Εθελοντές βοηθούν στη φωτιά.|Voluntarios ayudan en el incendio.|
+φιλανθρωπία|noun|||beneficencia|sociedad|Δίνει χρήματα για φιλανθρωπία.|Da dinero a la beneficencia.|
+συνθηματικό|noun|||contraseña|tecnologia|Άλλαξε το συνθηματικό σου.|Cambia tu contraseña.|
+σύνδεση|noun|||conexión|tecnologia|Η σύνδεση είναι αργή.|La conexión es lenta.|
+ιός|noun|||virus|salud,tecnologia|Ο υπολογιστής έχει ιό.|El ordenador tiene un virus.|
+εκτυπωτής|noun|||impresora|tecnologia|Ο εκτυπωτής δεν έχει χαρτί.|La impresora no tiene papel.|
+ηχείο|noun|||altavoz|tecnologia|Ένα ασύρματο ηχείο.|Un altavoz inalámbrico.|
+ρομπότ|noun|indecl||robot|tecnologia|Ένα ρομπότ κουζίνας.|Un robot de cocina.|

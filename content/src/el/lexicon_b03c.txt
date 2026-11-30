@@ -1,0 +1,95 @@
+# Bloque 3 (c): adjetivos y adverbios (nivel B1-B2)
+αδιάφορος|adj|||indiferente|emociones|Μου είναι αδιάφορο.|Me es indiferente.|
+αθώος|adj|||inocente|sociedad|Ο κατηγορούμενος είναι αθώος.|El acusado es inocente.|
+αισιόδοξος|adj|||optimista|emociones|Είμαι αισιόδοξος για το μέλλον.|Soy optimista respecto al futuro.|
+απαισιόδοξος|adj|||pesimista|emociones|Μην είσαι τόσο απαισιόδοξος.|No seas tan pesimista.|
+ακατάλληλος|adj|||inadecuado|abstracto|Ακατάλληλο για ανηλίκους.|No apto para menores.|
+αμήχανος|adj|||incómodo; violento (situación)|emociones|Ένιωσα αμήχανα.|Me sentí incómodo.|
+ανίκανος|adj|||incapaz|personas|Είναι ανίκανος να πει ψέματα.|Es incapaz de mentir.|
+ανώνυμος|adj|||anónimo|sociedad|Ένα ανώνυμο γράμμα.|Una carta anónima.|
+απίθανος|adj|||improbable; increíble|abstracto|Είναι απίθανο να έρθει.|Es improbable que venga.|
+απλόχερος|adj|||generoso; espléndido|personas|Είναι πολύ απλόχερος με τους φίλους του.|Es muy generoso con sus amigos.|
+αποτελεσματικός|adj|||eficaz|abstracto|Μια αποτελεσματική λύση.|Una solución eficaz.|
+αρχαιολογικός|adj|||arqueológico|cultura|Αρχαιολογικός χώρος.|Yacimiento arqueológico.|
+αυστηρός|adj|||estricto; severo|personas|Ο δάσκαλος είναι αυστηρός.|El profesor es estricto.|
+αυτόματος|adj|||automático|tecnologia|Αυτόματη μετάφραση.|Traducción automática.|
+βίαιος|adj|||violento|sociedad|Μια βίαιη επίθεση.|Un ataque violento.|
+γενναιόδωρος|adj|||generoso|personas|Μια γενναιόδωρη προσφορά.|Una oferta generosa.|
+γοητευτικός|adj|||encantador|personas|Ένας γοητευτικός άνθρωπος.|Una persona encantadora.|
+διακριτικός|adj|||discreto|personas|Είναι διακριτική και ευγενική.|Es discreta y amable.|
+διαρκής|adj|||permanente; continuo|tiempo|Διαρκής εκπαίδευση.|Formación permanente.|Adjetivo en -ής.
+διεφθαρμένος|adj|||corrupto|sociedad|Ένας διεφθαρμένος πολιτικός.|Un político corrupto.|
+δυσάρεστος|adj|||desagradable|emociones|Μια δυσάρεστη έκπληξη.|Una sorpresa desagradable.|
+δύστροπος|adj|||de trato difícil|personas|Ένας δύστροπος γείτονας.|Un vecino de trato difícil.|
+εγωιστής|noun|||egoísta|personas|Μην είσαι εγωιστής.|No seas egoísta.|
+εθελοντικός|adj|||voluntario (adj.)|sociedad|Εθελοντική εργασία.|Trabajo voluntario.|
+ειρηνικός|adj|||pacífico|sociedad|Μια ειρηνική διαδήλωση.|Una manifestación pacífica.|
+ελαστικός|adj|||flexible; elástico|trabajo|Ελαστικό ωράριο.|Horario flexible.|
+ενεργός|adj|||activo|sociedad|Ενεργός πολίτης.|Ciudadano activo.|
+ενήλικος|adj|||adulto; mayor de edad|personas|Ενήλικοι άνθρωποι.|Personas adultas.|
+ενθουσιασμένος|adj|||entusiasmado|emociones|Είμαι ενθουσιασμένος με το ταξίδι.|Estoy entusiasmado con el viaje.|
+ενοχλητικός|adj|||molesto; pesado|emociones|Ένας ενοχλητικός θόρυβος.|Un ruido molesto.|
+εντυπωσιακός|adj|||impresionante|adjetivos_comunes|Μια εντυπωσιακή θέα.|Una vista impresionante.|
+εξαντλημένος|adj|||agotado|salud|Είμαι εξαντλημένος.|Estoy agotado.|
+επίμονος|adj|||insistente; perseverante|personas|Είναι πολύ επίμονος.|Es muy insistente.|
+επιπόλαιος|adj|||superficial; frívolo|personas|Μια επιπόλαιη απόφαση.|Una decisión precipitada.|
+επιτρεπτός|adj|||permitido|sociedad|Δεν είναι επιτρεπτό.|No está permitido.|
+ευαίσθητος|adj|||sensible|personas|Είναι πολύ ευαίσθητη.|Es muy sensible.|
+ευέλικτος|adj|||flexible; ágil|abstracto|Ένα ευέλικτο πρόγραμμα.|Un programa flexible.|
+εύθυμος|adj|||alegre; jovial|emociones|Μια εύθυμη παρέα.|Un grupo alegre.|
+ευτυχής|adj|||feliz; afortunado|emociones|Ευτυχής κατάληξη.|Final feliz.|Adjetivo en -ής, culto.
+θανατηφόρος|adj|||mortal (que mata)|salud|Ένα θανατηφόρο ατύχημα.|Un accidente mortal.|
+ικανοποιημένος|adj|||satisfecho|emociones|Είμαι ικανοποιημένος με τη δουλειά.|Estoy satisfecho con el trabajo.|
+καθημερινός|adj|||diario; cotidiano|tiempo|Η καθημερινή ζωή.|La vida cotidiana.|
+καλλιτεχνικός|adj|||artístico|cultura|Καλλιτεχνική δημιουργία.|Creación artística.|
+κατάμαυρος|adj|||negrísimo|colores|Κατάμαυρα μαλλιά.|Pelo negrísimo.|
+κατανοητός|adj|||comprensible|comunicacion|Είναι κατανοητό.|Es comprensible.|
+κενός|adj|||vacío|abstracto|Μια κενή θέση.|Una plaza vacante.|
+κερδοφόρος|adj|||rentable|economia|Μια κερδοφόρα επιχείρηση.|Un negocio rentable.|
+κουραστικός|adj|||cansado (que cansa)|salud|Μια κουραστική μέρα.|Un día agotador.|
+λεπτεπίλεπτος|adj|||delicado; fino|adjetivos_comunes|Λεπτεπίλεπτη δουλειά.|Un trabajo delicado.|
+λιπαρός|adj|||graso|comida|Λιπαρές τροφές.|Alimentos grasos.|
+μεγαλειώδης|adj|||grandioso|adjetivos_comunes|Ένα μεγαλειώδες θέαμα.|Un espectáculo grandioso.|Adjetivo en -ης.
+μεταχειρισμένος|adj|||usado; de segunda mano|compras|Μεταχειρισμένο αυτοκίνητο.|Coche de segunda mano.|
+μοναχικός|adj|||solitario|personas|Ζει μια μοναχική ζωή.|Lleva una vida solitaria.|
+μυστηριώδης|adj|||misterioso|abstracto|Ένας μυστηριώδης άντρας.|Un hombre misterioso.|Adjetivo en -ης.
+ξεχωριστός|adj|||especial; aparte|adjetivos_comunes|Μια ξεχωριστή μέρα.|Un día especial.|
+οικολογικός|adj|||ecológico|naturaleza|Οικολογική γεωργία.|Agricultura ecológica.|
+ομαδικός|adj|||de grupo; colectivo|deporte|Ομαδικό άθλημα.|Deporte de equipo.|
+παράλογος|adj|||absurdo|abstracto|Είναι παράλογο!|¡Es absurdo!|
+πειστικός|adj|||convincente|comunicacion|Ένα πειστικό επιχείρημα.|Un argumento convincente.|
+πολιτισμένος|adj|||civilizado|sociedad|Μια πολιτισμένη συζήτηση.|Una conversación civilizada.|
+πολύτιμος|adj|||valioso; precioso|abstracto|Πολύτιμες πληροφορίες.|Información valiosa.|
+πρόθυμος|adj|||dispuesto|personas|Είναι πρόθυμος να βοηθήσει.|Está dispuesto a ayudar.|
+προσεκτικός|adj|||cuidadoso; atento|personas|Να είσαι προσεκτικός.|Ten cuidado.|
+σιωπηλός|adj|||silencioso; callado|personas|Έμεινε σιωπηλός.|Se quedó callado.|
+συγκινητικός|adj|||conmovedor|emociones|Μια συγκινητική ιστορία.|Una historia conmovedora.|
+συμπαθητικός|adj|||simpático|personas|Είναι πολύ συμπαθητικός.|Es muy simpático.|
+συνεπής|adj|||coherente; puntual|personas|Είναι πάντα συνεπής στα ραντεβού του.|Siempre es puntual en sus citas.|Adjetivo en -ής.
+ταλαντούχος|adj|||talentoso|personas|Ένας ταλαντούχος μουσικός.|Un músico con talento.|
+υποψήφιος|adj|||candidato|sociedad|Ο υποψήφιος δήμαρχος.|El candidato a alcalde.|
+φιλόξενος|adj|||hospitalario|cultura|Οι Έλληνες είναι φιλόξενοι.|Los griegos son hospitalarios.|
+φιλόδοξος|adj|||ambicioso|personas|Ένας φιλόδοξος νέος.|Un joven ambicioso.|
+φοβισμένος|adj|||asustado|emociones|Το παιδί ήταν φοβισμένο.|El niño estaba asustado.|
+ψεύτικος|adj|||falso|abstracto|Ψεύτικα λεφτά.|Dinero falso.|
+ψυχρός|adj|||frío (carácter)|personas|Είναι ψυχρός άνθρωπος.|Es una persona fría.|
+ωφέλιμος|adj|||provechoso; beneficioso|salud|Ωφέλιμα βακτήρια.|Bacterias beneficiosas.|
+ανάλογα|adv|indecl||según; dependiendo de|adverbios|Ανάλογα με τον καιρό.|Según el tiempo.|
+αντίθετα|adv|indecl||al contrario|adverbios|Αντίθετα, μου άρεσε πολύ.|Al contrario, me gustó mucho.|
+αποκλειστικά|adv|indecl||exclusivamente|adverbios|Αποκλειστικά για μέλη.|Exclusivamente para socios.|
+βασικά|adv|indecl||básicamente; en realidad|adverbios|Βασικά, δεν θέλω να πάω.|En realidad, no quiero ir.|
+διαρκώς|adv|indecl||continuamente|tiempo|Διαρκώς παραπονιέται.|Se queja continuamente.|
+ελεύθερα|adv|indecl||libremente|adverbios|Μίλα ελεύθερα.|Habla con libertad.|
+εν τω μεταξύ|adv|indecl||mientras tanto|tiempo|Εν τω μεταξύ, άρχισε να βρέχει.|Mientras tanto, empezó a llover.|Locución culta, muy usada.
+επιτόπου|adv|indecl||en el acto; en el lugar|adverbios|Πέθανε επιτόπου.|Murió en el acto.|
+κατευθείαν|adv|indecl||directamente|adverbios|Πήγε κατευθείαν σπίτι.|Fue directamente a casa.|
+οπουδήποτε|adv|indecl||en cualquier lugar|lugares|Μπορείς να κάτσεις οπουδήποτε.|Puedes sentarte donde quieras.|
+οποτεδήποτε|adv|indecl||en cualquier momento|tiempo|Έλα οποτεδήποτε θέλεις.|Ven cuando quieras.|
+περιστασιακά|adv|indecl||ocasionalmente|tiempo|Δουλεύει περιστασιακά.|Trabaja ocasionalmente.|
+προσωρινά|adv|indecl||temporalmente|tiempo|Το μαγαζί είναι προσωρινά κλειστό.|La tienda está cerrada temporalmente.|
+σταδιακά|adv|indecl||gradualmente|tiempo|Ο καιρός βελτιώνεται σταδιακά.|El tiempo mejora gradualmente.|
+συγκεκριμένα|adv|indecl||concretamente|adverbios|Τι εννοείς συγκεκριμένα;|¿Qué quieres decir concretamente?|
+συνεχώς|adv|indecl||continuamente|tiempo|Το τηλέφωνο χτυπάει συνεχώς.|El teléfono suena sin parar.|
+τυχαία|adv|indecl||por casualidad|adverbios|Τον συνάντησα τυχαία.|Me lo encontré por casualidad.|
+φανερά|adv|indecl||claramente; a la vista|adverbios|Ήταν φανερά κουρασμένος.|Estaba claramente cansado.|
+ως εκ τούτου|adv|indecl||por consiguiente|adverbios|Ως εκ τούτου, η συνάντηση ακυρώνεται.|Por consiguiente, la reunión se cancela.|Formal.

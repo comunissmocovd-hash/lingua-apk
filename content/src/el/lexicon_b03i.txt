@@ -1,0 +1,27 @@
+# Bloque 3 (i): verbos y adjetivos de uso frecuente (B1-B2)
+αγχώνομαι|verb|||agobiarse; estresarse|emociones|Μην αγχώνεσαι!|¡No te agobies!|
+ανανεώνω|verb|||renovar|verbos_comunes|Ανανέωσα το διαβατήριο.|Renové el pasaporte.|
+αποκλείω|verb|A|aor=απέκλεισα;dep_stem=αποκλείσ;noinfer=1|excluir; descartar|abstracto|Δεν το αποκλείω.|No lo descarto.|Aumento interno: απέκλεισα.
+γεύομαι|verb|DEP|aor_pass=γεύτηκα|saborear; probar|comida|Γεύτηκα την κρητική κουζίνα.|Probé la cocina cretense.|
+διαλύω|verb|A|aor=διέλυσα;dep_stem=διαλύσ;aor_pass=διαλύθηκα;noinfer=1|disolver|abstracto|Η αστυνομία διέλυσε το πλήθος.|La policía disolvió a la multitud.|
+διαχειρίζομαι|verb|DEP|aor_pass=διαχειρίστηκα|gestionar|trabajo|Διαχειρίζεται την επιχείρηση.|Gestiona el negocio.|
+εξυπηρετώ|verb|||atender; servir|compras|Πώς μπορώ να σας εξυπηρετήσω;|¿En qué puedo ayudarle?|
+επεκτείνω|verb|A|aor=επέκτεινα;dep_stem=επεκτείν;noinfer=1|ampliar|abstracto|Επέκτειναν το μαγαζί.|Ampliaron la tienda.|
+επιλύω|verb|A|aor=επέλυσα;dep_stem=επιλύσ;noinfer=1|resolver|abstracto|Επέλυσαν τη διαφορά τους.|Resolvieron su diferencia.|
+καλωσορίζω|verb|||dar la bienvenida|comunicacion|Σας καλωσορίζουμε στην Αθήνα.|Les damos la bienvenida a Atenas.|
+καταθέτω|verb|A|aor=κατέθεσα;dep_stem=καταθέσ;noinfer=1|depositar; presentar|economia|Κατέθεσα χρήματα στην τράπεζα.|Ingresé dinero en el banco.|Aumento interno: κατέθεσα.
+κουβεντιάζω|verb|||charlar|comunicacion|Κουβεντιάσαμε ώρες.|Charlamos durante horas.|
+ξεναγώ|verb|||guiar (en una visita)|viajes|Μας ξενάγησε στο μουσείο.|Nos guió por el museo.|
+ξεχνιέμαι|verb|DEP-ieme|aor_pass=ξεχάστηκα|distraerse; olvidarse del tiempo|emociones|Ξεχάστηκα και άργησα.|Me despisté y llegué tarde.|
+πλημμυρίζω|verb|||inundar|naturaleza|Ο δρόμος πλημμύρισε.|La calle se inundó.|
+ποδηλατώ|verb|||ir en bicicleta|deporte|Ποδηλατώ κάθε πρωί.|Voy en bici cada mañana.|
+προγραμματίζω|verb|||planificar; programar|trabajo|Προγραμμάτισα τις διακοπές μου.|Planifiqué mis vacaciones.|
+σερβίρω|verb|A|aor=σέρβιρα;dep_stem=σερβίρ;noinfer=1|servir (comida)|comida|Σέρβιρε τη σούπα.|Sirve la sopa.|
+συνδυάζω|verb|||combinar|abstracto|Συνδυάζει δουλειά και σπουδές.|Combina trabajo y estudios.|
+συντηρώ|verb|||mantener; conservar|economia|Συντηρεί όλη την οικογένεια.|Mantiene a toda la familia.|
+τελειοποιώ|verb|||perfeccionar|abstracto|Θέλω να τελειοποιήσω τα ελληνικά μου.|Quiero perfeccionar mi griego.|
+τιμώ|verb|||honrar|cultura|Τιμούμε τους ήρωες.|Honramos a los héroes.|
+υποδέχομαι|verb|DEP|aor_pass=υποδέχτηκα|recibir (a alguien)|personas|Μας υποδέχτηκαν στο αεροδρόμιο.|Nos recibieron en el aeropuerto.|
+φωτίζω|verb|||iluminar|casa|Ο ήλιος φωτίζει το δωμάτιο.|El sol ilumina la habitación.|
+χρησιμεύω|verb|||servir (para algo)|abstracto|Σε τι χρησιμεύει αυτό;|¿Para qué sirve esto?|
+ψωνίζω|verb|||hacer la compra; comprar|compras|Ψωνίζω στη λαϊκή.|Compro en el mercadillo.|

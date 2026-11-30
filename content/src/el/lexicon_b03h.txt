@@ -1,0 +1,111 @@
+# Bloque 3 (h): vocabulario variado (B1-B2)
+αλλεργικός|adj|||alérgico|salud|Είμαι αλλεργικός στη γύρη.|Soy alérgico al polen.|
+αναμονή|noun|||espera|tiempo|Αίθουσα αναμονής.|Sala de espera.|
+ανάπαυση|noun|||descanso|salud|Χρειάζεται ανάπαυση.|Necesita descanso.|
+ανατομία|noun|||anatomía|salud|Μάθημα ανατομίας.|Clase de anatomía.|
+ανθοπωλείο|noun|||floristería|ciudad|Αγόρασα λουλούδια από το ανθοπωλείο.|Compré flores en la floristería.|
+απορία|noun|||duda (pregunta)|educacion|Έχετε απορίες;|¿Tienen dudas?|
+αρχάριος|adj|||principiante|educacion|Τμήμα για αρχάριους.|Grupo para principiantes.|
+αριθμομηχανή|noun|||calculadora|educacion|Χρησιμοποίησε την αριθμομηχανή.|Usa la calculadora.|
+αρωματικός|adj|||aromático|comida|Αρωματικά φυτά.|Plantas aromáticas.|
+άρωμα|noun|||perfume; aroma|cuerpo|Τι ωραίο άρωμα!|¡Qué perfume tan bonito!|
+αστράγαλος|noun|||tobillo|cuerpo|Με πονάει ο αστράγαλος.|Me duele el tobillo.|
+αστραπή|noun|||relámpago|tiempo|Είδα μια αστραπή.|Vi un relámpago.|
+βροντή|noun|||trueno|tiempo|Άκουσα βροντές.|Oí truenos.|
+βαμβάκι|noun|||algodón|ropa|Ένα πουκάμισο από βαμβάκι.|Una camisa de algodón.|
+βαρκάδα|noun|||paseo en barca|tiempo_libre|Πήγαμε βαρκάδα.|Fuimos a dar un paseo en barca.|
+βελτιωμένος|adj|||mejorado|abstracto|Μια βελτιωμένη έκδοση.|Una versión mejorada.|
+βιβλιοπώλης|noun|||librero|cultura|Ο βιβλιοπώλης μού πρότεινε ένα βιβλίο.|El librero me recomendó un libro.|
+βουνίσιος|adj|||montañés|naturaleza|Βουνίσιος αέρας.|Aire de montaña.|
+γαλακτοκομικός|adj|||lácteo|comida|Γαλακτοκομικά προϊόντα.|Productos lácteos.|
+γεωγραφία|noun|||geografía|educacion|Μάθημα γεωγραφίας.|Clase de geografía.|
+γεωργία|noun||sg=1|agricultura|naturaleza|Η γεωργία είναι σημαντική στην Κρήτη.|La agricultura es importante en Creta.|
+γιατρειά|noun|||remedio; cura|salud|Δεν έχει γιατρειά.|No tiene remedio.|
+γραφικός|adj|||pintoresco|lugares|Ένα γραφικό χωριό.|Un pueblo pintoresco.|
+γυαλί|noun|||vidrio; cristal|casa|Ένα μπουκάλι από γυαλί.|Una botella de vidrio.|
+γύρη|noun|||polen|naturaleza|Αλλεργία στη γύρη.|Alergia al polen.|
+δερμάτινος|adj|||de cuero|ropa|Δερμάτινη τσάντα.|Bolso de cuero.|
+διακόσμηση|noun|||decoración|casa|Η διακόσμηση του σπιτιού.|La decoración de la casa.|
+διαμάντι|noun|||diamante|ropa|Ένα δαχτυλίδι με διαμάντι.|Un anillo con un diamante.|
+διασκέδαση|noun|||diversión|tiempo_libre|Καλή διασκέδαση!|¡Que os divirtáis!|
+διατροφή|noun|||alimentación; dieta|salud|Υγιεινή διατροφή.|Alimentación sana.|
+δίαιτα|noun|||dieta|salud|Κάνω δίαιτα.|Estoy a dieta.|
+δροσιά|noun|||frescor; rocío|tiempo|Η δροσιά του βραδιού.|El fresco de la noche.|
+εβδομαδιαίος|adj|||semanal|tiempo|Εβδομαδιαίο πρόγραμμα.|Programa semanal.|
+ειδοποίηση|noun|||aviso; notificación|tecnologia|Πήρα μια ειδοποίηση στο κινητό.|Recibí una notificación en el móvil.|
+εισόδημα|noun|||ingresos; renta|economia|Χαμηλό εισόδημα.|Ingresos bajos.|
+εμπόριο|noun|||comercio|economia|Το εμπόριο με την Ευρώπη.|El comercio con Europa.|
+ενδυμασία|noun|||vestimenta|ropa|Παραδοσιακή ενδυμασία.|Traje tradicional.|
+εξοπλισμός|noun|||equipamiento|trabajo|Ο εξοπλισμός του γραφείου.|El equipamiento de la oficina.|
+επαρχία|noun|||provincia; campo|lugares|Ζει στην επαρχία.|Vive en provincias.|
+εργασιακός|adj|||laboral|trabajo|Εργασιακά δικαιώματα.|Derechos laborales.|
+εστία|noun|||hogar; foco; residencia (estudiantes)|casa|Φοιτητική εστία.|Residencia de estudiantes.|
+ζαχαροπλάστης|noun|||pastelero|comida|Ο ζαχαροπλάστης έφτιαξε την τούρτα.|El pastelero hizo la tarta.|
+ηλεκτρισμός|noun|||electricidad|tecnologia|Ο λογαριασμός του ηλεκτρισμού.|La factura de la electricidad.|
+ηλιακός|adj|||solar|naturaleza|Ηλιακή ενέργεια.|Energía solar.|
+θερινός|adj|||de verano|tiempo|Θερινό σινεμά.|Cine de verano.|
+χειμερινός|adj|||de invierno|tiempo|Χειμερινές διακοπές.|Vacaciones de invierno.|
+ιδρώτας|noun|||sudor|cuerpo|Έσταζε ιδρώτα.|Chorreaba sudor.|
+ιστιοπλοΐα|noun|||vela (deporte)|deporte|Κάνει ιστιοπλοΐα.|Practica vela.|
+καθημερινότητα|noun|||rutina diaria|tiempo|Η καθημερινότητα με κουράζει.|La rutina me cansa.|
+καθυστέρηση|noun|||retraso|transporte|Η πτήση έχει καθυστέρηση.|El vuelo lleva retraso.|
+κάψιμο|noun|IRR||quemadura|salud|Κάψιμο από τον ήλιο.|Quemadura solar.|
+καραβάνι|noun|||caravana|viajes|Ταξιδεύουν με καραβάνι.|Viajan en caravana.|
+κιμωλία|noun|||tiza|educacion|Ο δάσκαλος γράφει με κιμωλία.|El profesor escribe con tiza.|
+κόσμημα|noun|||joya|ropa|Ένα ακριβό κόσμημα.|Una joya cara.|
+κουβέντα|noun|||charla; conversación|comunicacion|Πιάσαμε κουβέντα.|Nos pusimos a charlar.|
+κρασοπότηρο|noun|||copa de vino|comida|Δύο κρασοπότηρα.|Dos copas de vino.|
+κρουαζιέρα|noun|||crucero|viajes|Κρουαζιέρα στα νησιά.|Crucero por las islas.|
+κτηνοτροφία|noun|||ganadería|naturaleza|Ζουν από την κτηνοτροφία.|Viven de la ganadería.|
+κυριακάτικος|adj|||dominical|tiempo|Το κυριακάτικο τραπέζι.|La comida del domingo.|
+λαογραφία|noun|||folclore|cultura|Μουσείο λαογραφίας.|Museo de folclore.|
+λεμονάδα|noun|||limonada|comida|Μια δροσερή λεμονάδα.|Una limonada fresca.|
+λογοτέχνης|noun|||literato; escritor|cultura|Ένας μεγάλος λογοτέχνης.|Un gran escritor.|
+μαγαζάτορας|noun|||tendero|compras|Ο μαγαζάτορας άνοιξε νωρίς.|El tendero abrió temprano.|
+μάλλινος|adj|||de lana|ropa|Μάλλινη κουβέρτα.|Manta de lana.|
+μαλλί|noun|||lana; pelo|ropa|Πουλόβερ από μαλλί.|Jersey de lana.|
+μάρμαρο|noun|||mármol|cultura|Ένα άγαλμα από μάρμαρο.|Una estatua de mármol.|
+μεσογειακός|adj|||mediterráneo|lugares|Μεσογειακή διατροφή.|Dieta mediterránea.|
+μέταλλο|noun|||metal|naturaleza|Μια πόρτα από μέταλλο.|Una puerta de metal.|
+μηνιαίος|adj|||mensual|tiempo|Μηνιαία κάρτα.|Abono mensual.|
+μικρόβιο|noun|||microbio|salud|Πλύνε τα χέρια σου από τα μικρόβια.|Lávate las manos por los microbios.|
+μοτοσικλέτα|noun|||motocicleta|transporte|Οδηγεί μοτοσικλέτα.|Conduce una moto.|
+μπαχαρικό|noun|||especia|comida|Τα μπαχαρικά της ανατολής.|Las especias de oriente.|
+νυφικό|noun|||vestido de novia|ropa|Ένα λευκό νυφικό.|Un vestido de novia blanco.|
+ξενοδόχος|noun|||hotelero|viajes|Ο ξενοδόχος μάς καλωσόρισε.|El hotelero nos dio la bienvenida.|
+ξύδι|noun|||vinagre|comida|Λάδι και ξύδι.|Aceite y vinagre.|
+ορειβασία|noun|||montañismo|deporte|Του αρέσει η ορειβασία.|Le gusta el montañismo.|
+οροφή|noun|||techo|casa|Ψηλή οροφή.|Techo alto.|
+ουρά|noun|||cola|compras|Περιμένουμε στην ουρά.|Esperamos en la cola.|
+πάγος|noun|||hielo|tiempo|Ένα ποτήρι νερό με πάγο.|Un vaso de agua con hielo.|
+παγωμένος|adj|||helado; congelado|comida|Παγωμένος καφές.|Café helado.|
+παζάρι|noun|||mercadillo; regateo|compras|Ψωνίσαμε στο παζάρι.|Compramos en el mercadillo.|
+πεζοπόρος|noun|||senderista|deporte|Οι πεζοπόροι ανέβηκαν στο βουνό.|Los senderistas subieron la montaña.|
+περιβαλλοντικός|adj|||medioambiental|naturaleza|Περιβαλλοντικά προβλήματα.|Problemas medioambientales.|
+περίπατος|noun|||paseo|tiempo_libre|Ένας περίπατος στο δάσος.|Un paseo por el bosque.|
+πλαστικός|adj|||plástico (adj.)|naturaleza|Πλαστικές σακούλες.|Bolsas de plástico.|
+πλύσιμο|noun|IRR||lavado|casa|Πλύσιμο στους 30 βαθμούς.|Lavado a 30 grados.|
+πολυκατάστημα|noun|||grandes almacenes|compras|Ψωνίσαμε στο πολυκατάστημα.|Compramos en los grandes almacenes.|
+πορσελάνη|noun|||porcelana|casa|Πιάτα από πορσελάνη.|Platos de porcelana.|
+προάστιο|noun|||barrio residencial; suburbio|ciudad|Μένουν σε ένα προάστιο της Αθήνας.|Viven en las afueras de Atenas.|
+πρωινός|adj|||matinal|tiempo|Πρωινή γυμναστική.|Gimnasia matinal.|
+ρεπό|noun|indecl||día libre|trabajo|Αύριο έχω ρεπό.|Mañana tengo el día libre.|
+σιδηρόδρομος|noun|||ferrocarril|transporte|Ο σιδηρόδρομος Αθήνας-Θεσσαλονίκης.|El ferrocarril Atenas-Salónica.|
+σκιάχτρο|noun|||espantapájaros|naturaleza|Ένα σκιάχτρο στο χωράφι.|Un espantapájaros en el campo.|
+χωράφι|noun|||campo (de cultivo)|naturaleza|Δουλεύει στο χωράφι.|Trabaja en el campo.|
+στάβλος|noun|||establo|naturaleza|Τα άλογα είναι στον στάβλο.|Los caballos están en el establo.|
+στολή|noun|||uniforme|ropa|Στολή αστυνομικού.|Uniforme de policía.|
+συνεργείο|noun|||taller (de coches); equipo|transporte|Το αυτοκίνητο είναι στο συνεργείο.|El coche está en el taller.|
+σφουγγάρι|noun|||esponja|casa|Ένα σφουγγάρι για τα πιάτα.|Una esponja para los platos.|
+ταξιδιωτικός|adj|||de viaje; turístico|viajes|Ταξιδιωτικό γραφείο.|Agencia de viajes.|
+τηλεκοντρόλ|noun|indecl||mando a distancia|tecnologia|Πού είναι το τηλεκοντρόλ;|¿Dónde está el mando?|
+τουρισμός|noun|||turismo|viajes|Ο τουρισμός στην Ελλάδα.|El turismo en Grecia.|
+ύφασμα|noun|||tela|ropa|Ένα ακριβό ύφασμα.|Una tela cara.|
+φερμουάρ|noun|indecl||cremallera|ropa|Χάλασε το φερμουάρ.|Se rompió la cremallera.|
+φουσκωτός|adj|||hinchable|tiempo_libre|Μια φουσκωτή βάρκα.|Una barca hinchable.|
+φραγκοστάφυλο|noun|||grosella|comida|Μαρμελάδα φραγκοστάφυλο.|Mermelada de grosella.|
+χαλαρός|adj|||relajado; flojo|emociones|Ένα χαλαρό Σαββατοκύριακο.|Un fin de semana relajado.|
+χαρτοφύλακας|noun|||cartera (de documentos)|trabajo|Ο χαρτοφύλακας του υπουργού.|La cartera del ministro.|
+χιονοθύελλα|noun|||ventisca|tiempo|Χιονοθύελλα στη βόρεια Ελλάδα.|Ventisca en el norte de Grecia.|
+χιονοδρομικό|noun|||estación de esquí|deporte|Το χιονοδρομικό του Παρνασσού.|La estación de esquí del Parnaso.|
+ψώνισμα|noun|||compra (acción)|compras|Το ψώνισμα της εβδομάδας.|La compra de la semana.|

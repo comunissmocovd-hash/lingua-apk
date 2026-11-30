@@ -1,0 +1,97 @@
+# Bloque 3 (j): vocabulario B2 (sociedad, ciencia, debate)
+αίτημα|noun|||reivindicación; petición|sociedad|Τα αιτήματα των εργαζομένων.|Las reivindicaciones de los trabajadores.|
+ανάκαμψη|noun|||recuperación (económica)|economia|Η οικονομία δείχνει σημάδια ανάκαμψης.|La economía muestra signos de recuperación.|
+ανακάλυψη|noun|||descubrimiento|educacion|Μια σημαντική ανακάλυψη.|Un descubrimiento importante.|
+αναλογία|noun|||proporción; analogía|numeros|Σε αναλογία ένα προς δύο.|En proporción de uno a dos.|
+ανεπάρκεια|noun|||insuficiencia; carencia|abstracto|Ανεπάρκεια προσωπικού.|Falta de personal.|
+ανισότητα|noun|||desigualdad|sociedad|Οι κοινωνικές ανισότητες.|Las desigualdades sociales.|
+αντίκτυπος|noun|||repercusión; impacto|abstracto|Ο αντίκτυπος της κρίσης.|El impacto de la crisis.|
+απασχόληση|noun|||empleo; ocupación|trabajo|Η απασχόληση αυξήθηκε.|El empleo aumentó.|
+αποζημίωση|noun|||indemnización|economia|Πήρε αποζημίωση.|Recibió una indemnización.|
+απόδοση|noun|||rendimiento; traducción|trabajo|Η απόδοση των μαθητών.|El rendimiento de los alumnos.|
+αυτονομία|noun|||autonomía|sociedad|Η αυτονομία των πανεπιστημίων.|La autonomía de las universidades.|
+βιωσιμότητα|noun|||sostenibilidad|naturaleza|Η βιωσιμότητα του πλανήτη.|La sostenibilidad del planeta.|
+γνωμάτευση|noun|||dictamen; informe pericial|salud|Ιατρική γνωμάτευση.|Informe médico.|
+δείκτης|noun|||índice; indicador; aguja|numeros|Ο δείκτης τιμών.|El índice de precios.|
+δημογραφικός|adj|||demográfico|sociedad|Το δημογραφικό πρόβλημα.|El problema demográfico.|
+διάσταση|noun|||dimensión|abstracto|Το πρόβλημα πήρε μεγάλες διαστάσεις.|El problema adquirió grandes dimensiones.|
+διαφθορά|noun|||corrupción|sociedad|Η μάχη κατά της διαφθοράς.|La lucha contra la corrupción.|
+διεκδίκηση|noun|||reivindicación|sociedad|Διεκδίκηση δικαιωμάτων.|Reivindicación de derechos.|
+δυσπιστία|noun|||desconfianza|emociones|Τον κοιτάζει με δυσπιστία.|Lo mira con desconfianza.|
+εγκληματικότητα|noun|||delincuencia|sociedad|Η εγκληματικότητα μειώθηκε.|La delincuencia disminuyó.|
+εκλογικός|adj|||electoral|sociedad|Εκλογική περιφέρεια.|Circunscripción electoral.|
+εκπομπή|noun|||programa (de radio o TV); emisión|medios|Μια εκπομπή για το περιβάλλον.|Un programa sobre el medio ambiente.|
+εμπιστοσύνη|noun||sg=1|confianza|emociones|Έχω εμπιστοσύνη σε σένα.|Confío en ti.|
+ενδεχόμενο|noun|||posibilidad; eventualidad|abstracto|Δεν αποκλείεται το ενδεχόμενο.|No se descarta la posibilidad.|
+ενσωμάτωση|noun|||integración|sociedad|Η ενσωμάτωση των μεταναστών.|La integración de los inmigrantes.|
+εξάρτηση|noun|||dependencia; adicción|salud|Εξάρτηση από το κινητό.|Dependencia del móvil.|
+εξέγερση|noun|||levantamiento; revuelta|sociedad|Η εξέγερση του Πολυτεχνείου.|La revuelta de la Politécnica.|
+επιβάρυνση|noun|||carga; recargo|economia|Χωρίς επιπλέον επιβάρυνση.|Sin recargo adicional.|
+επιδημία|noun|||epidemia|salud|Επιδημία γρίπης.|Epidemia de gripe.|
+επίπτωση|noun|||consecuencia; repercusión|abstracto|Οι επιπτώσεις της ξηρασίας.|Las consecuencias de la sequía.|
+επιχειρηματικότητα|noun|||emprendimiento|economia|Στηρίζουμε τη νεανική επιχειρηματικότητα.|Apoyamos el emprendimiento joven.|
+ζήτηση|noun|||demanda|economia|Προσφορά και ζήτηση.|Oferta y demanda.|
+θεσμός|noun|||institución|sociedad|Οι δημοκρατικοί θεσμοί.|Las instituciones democráticas.|
+ιδεολογία|noun|||ideología|sociedad|Πολιτική ιδεολογία.|Ideología política.|
+ισοτιμία|noun|||paridad; tipo de cambio|economia|Η ισοτιμία ευρώ-δολαρίου.|El tipo de cambio euro-dólar.|
+κατάχρηση|noun|||abuso|sociedad|Κατάχρηση εξουσίας.|Abuso de poder.|
+κινητοποίηση|noun|||movilización|sociedad|Κινητοποίηση των αγροτών.|Movilización de los agricultores.|
+κλιματικός|adj|||climático|naturaleza|Κλιματική αλλαγή.|Cambio climático.|
+λειψυδρία|noun|||escasez de agua|naturaleza|Τα νησιά αντιμετωπίζουν λειψυδρία.|Las islas sufren escasez de agua.|
+μέθοδος|noun|||método|educacion|Μια νέα μέθοδος διδασκαλίας.|Un nuevo método de enseñanza.|Femenino en -ος.
+μελλοντικός|adj|||futuro (adj.)|tiempo|Μελλοντικά σχέδια.|Planes futuros.|
+μεταβολή|noun|||cambio; variación|abstracto|Μεταβολή της θερμοκρασίας.|Variación de la temperatura.|
+μετάβαση|noun|||transición; desplazamiento|abstracto|Η μετάβαση στη δημοκρατία.|La transición a la democracia.|
+νομοθεσία|noun|||legislación|sociedad|Η ευρωπαϊκή νομοθεσία.|La legislación europea.|
+ουσιαστικός|adj|||sustancial; esencial|abstracto|Μια ουσιαστική αλλαγή.|Un cambio sustancial.|
+παγκοσμιοποίηση|noun|||globalización|economia|Η παγκοσμιοποίηση της οικονομίας.|La globalización de la economía.|
+παράγοντας|noun|||factor|abstracto|Ένας σημαντικός παράγοντας.|Un factor importante.|
+παραγωγικότητα|noun|||productividad|economia|Αύξηση της παραγωγικότητας.|Aumento de la productividad.|
+πλεόνασμα|noun|||superávit|economia|Πρωτογενές πλεόνασμα.|Superávit primario.|
+έλλειμμα|noun|||déficit|economia|Το δημοσιονομικό έλλειμμα.|El déficit público.|
+πολιτογράφηση|noun|||naturalización (ciudadanía)|sociedad|Αίτηση πολιτογράφησης.|Solicitud de nacionalidad.|
+προοπτική|noun|||perspectiva|abstracto|Υπάρχουν καλές προοπτικές.|Hay buenas perspectivas.|
+προσέγγιση|noun|||enfoque; aproximación|abstracto|Μια νέα προσέγγιση του θέματος.|Un nuevo enfoque del tema.|
+πρωτοβουλία|noun|||iniciativa|abstracto|Πήρε την πρωτοβουλία.|Tomó la iniciativa.|
+ρύθμιση|noun|||regulación; ajuste|abstracto|Νέα ρύθμιση για τα ενοίκια.|Nueva regulación de los alquileres.|
+σύγκριση|noun|||comparación|abstracto|Σε σύγκριση με πέρσι.|En comparación con el año pasado.|
+συμβιβασμός|noun|||compromiso; acuerdo|comunicacion|Βρήκαν έναν συμβιβασμό.|Llegaron a un acuerdo.|
+συμπέρασμα|noun|||conclusión|abstracto|Βγάλαμε συμπεράσματα.|Sacamos conclusiones.|
+συνεισφορά|noun|||contribución|abstracto|Η συνεισφορά του ήταν πολύτιμη.|Su contribución fue valiosa.|
+τεχνογνωσία|noun|||conocimientos técnicos|trabajo|Χρειάζεται τεχνογνωσία.|Hacen falta conocimientos técnicos.|
+υποδομή|noun|||infraestructura|sociedad|Οι υποδομές της χώρας.|Las infraestructuras del país.|
+υποστηρικτής|noun|||partidario; defensor|sociedad|Υποστηρικτής της ιδέας.|Partidario de la idea.|
+φορολογία|noun|||fiscalidad; impuestos|economia|Η φορολογία είναι υψηλή.|Los impuestos son altos.|
+χρηματοδότηση|noun|||financiación|economia|Ευρωπαϊκή χρηματοδότηση.|Financiación europea.|
+δεξιότητα|noun|||habilidad; destreza|trabajo|Επικοινωνιακές δεξιότητες.|Habilidades comunicativas.|
+αξιολόγηση|noun|||evaluación|educacion|Η αξιολόγηση των εκπαιδευτικών.|La evaluación de los docentes.|
+αξιόπιστος|adj|||fiable|abstracto|Μια αξιόπιστη πηγή.|Una fuente fiable.|
+αναγκαίος|adj|||necesario|abstracto|Είναι αναγκαίο να βιαστούμε.|Es necesario darse prisa.|
+αμφίβολος|adj|||dudoso|abstracto|Το αποτέλεσμα είναι αμφίβολο.|El resultado es dudoso.|
+ανεπιθύμητος|adj|||indeseado|abstracto|Ανεπιθύμητα μηνύματα.|Mensajes no deseados.|
+αποδεκτός|adj|||aceptable|abstracto|Η πρόταση είναι αποδεκτή.|La propuesta es aceptable.|
+βιώσιμος|adj|||sostenible|naturaleza|Βιώσιμη ανάπτυξη.|Desarrollo sostenible.|
+τομέας|noun|IRR||sector|economia|Ο ιδιωτικός τομέας.|El sector privado.|
+επαρκής|adj|||suficiente|abstracto|Επαρκής χρόνος.|Tiempo suficiente.|Adjetivo en -ής.
+ευρύτερος|adj|||más amplio|abstracto|Η ευρύτερη περιοχή.|La zona más amplia.|
+ισότιμος|adj|||igual; equivalente|sociedad|Ισότιμοι πολίτες.|Ciudadanos iguales.|
+μακροπρόθεσμος|adj|||a largo plazo|tiempo|Μακροπρόθεσμα σχέδια.|Planes a largo plazo.|
+βραχυπρόθεσμος|adj|||a corto plazo|tiempo|Βραχυπρόθεσμη λύση.|Solución a corto plazo.|
+πολυπολιτισμικός|adj|||multicultural|sociedad|Μια πολυπολιτισμική κοινωνία.|Una sociedad multicultural.|
+προσιτός|adj|||asequible|economia|Προσιτές τιμές.|Precios asequibles.|
+ρεαλιστικός|adj|||realista|abstracto|Ένας ρεαλιστικός στόχος.|Un objetivo realista.|
+συλλογικός|adj|||colectivo|sociedad|Συλλογική προσπάθεια.|Esfuerzo colectivo.|
+φορολογικός|adj|||fiscal|economia|Φορολογική δήλωση.|Declaración de la renta.|
+χρόνιος|adj|||crónico|salud|Χρόνια ασθένεια.|Enfermedad crónica.|
+αναλύω|verb|A|aor=ανέλυσα;dep_stem=αναλύσ;aor_pass=αναλύθηκα;noinfer=1|analizar|educacion|Ανέλυσε τα δεδομένα.|Analizó los datos.|Aumento interno: ανέλυσα.
+αξιολογώ|verb|||evaluar|educacion|Ο καθηγητής αξιολογεί τους μαθητές.|El profesor evalúa a los alumnos.|
+διεκδικώ|verb|||reivindicar; reclamar|sociedad|Διεκδικούν καλύτερους μισθούς.|Reclaman mejores salarios.|
+επηρεάζομαι|verb|||dejarse influir|abstracto|Επηρεάζεται εύκολα.|Se deja influir fácilmente.|
+ερευνώ|verb|||investigar|educacion|Η αστυνομία ερευνά την υπόθεση.|La policía investiga el caso.|
+εφαρμόζομαι|verb|||aplicarse|abstracto|Ο νόμος εφαρμόζεται σε όλους.|La ley se aplica a todos.|
+θεσπίζω|verb|||establecer (por ley)|sociedad|Θέσπισαν νέο νόμο.|Promulgaron una nueva ley.|
+μειώνομαι|verb|DEP|aor_pass=μειώθηκα|disminuir (intr.)|economia|Η ανεργία μειώθηκε.|El paro disminuyó.|
+στηρίζομαι|verb|||apoyarse; basarse|abstracto|Στηρίζομαι στους φίλους μου.|Me apoyo en mis amigos.|
+συμβάλλω|verb|A|aor=συνέβαλα;dep_stem=συμβάλ;noinfer=1|contribuir|abstracto|Συνέβαλε στην επιτυχία.|Contribuyó al éxito.|Aumento interno: συνέβαλα.
+υλοποιώ|verb|||llevar a cabo|trabajo|Υλοποιήσαμε το σχέδιο.|Llevamos a cabo el plan.|
+χαρακτηρίζομαι|verb|||caracterizarse|abstracto|Χαρακτηρίζεται από ειλικρίνεια.|Se caracteriza por su sinceridad.|

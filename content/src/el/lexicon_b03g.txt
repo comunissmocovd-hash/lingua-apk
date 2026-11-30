@@ -1,0 +1,88 @@
+# Bloque 3 (g): sustantivos y adjetivos variados
+αγρόκτημα|noun|||finca; granja|naturaleza|Ζουν σε ένα αγρόκτημα.|Viven en una granja.|
+αέριο|noun|||gas|naturaleza|Φυσικό αέριο.|Gas natural.|
+αισθητική|noun|||estética|cultura|Η αισθητική του κτιρίου.|La estética del edificio.|
+αλφάβητο|noun|||alfabeto|educacion|Το ελληνικό αλφάβητο έχει 24 γράμματα.|El alfabeto griego tiene 24 letras.|
+ανεμιστήρας|noun|||ventilador|casa|Άνοιξε τον ανεμιστήρα.|Enciende el ventilador.|
+κατηφόρα|noun|||cuesta abajo|lugares|Στην κατηφόρα πρόσεχε τα φρένα.|En la bajada cuidado con los frenos.|
+αποτύπωμα|noun|||huella|sociedad|Δαχτυλικά αποτυπώματα.|Huellas dactilares.|
+αρχηγείο|noun|||cuartel general|sociedad|Το αρχηγείο της αστυνομίας.|La jefatura de policía.|
+ασανσέρ|noun|indecl||ascensor|casa|Πάρε το ασανσέρ.|Coge el ascensor.|
+αστεροσκοπείο|noun|||observatorio|educacion|Το αστεροσκοπείο Αθηνών.|El observatorio de Atenas.|
+βάζο|noun|||jarrón; tarro|casa|Ένα βάζο με λουλούδια.|Un jarrón con flores.|
+βιβλιάριο|noun|||cartilla; libreta|economia|Βιβλιάριο υγείας.|Cartilla sanitaria.|
+βουνοκορφή|noun|||cumbre|naturaleza|Χιόνι στις βουνοκορφές.|Nieve en las cumbres.|
+γιορτινός|adj|||festivo|cultura|Γιορτινή ατμόσφαιρα.|Ambiente festivo.|
+γραφειοκρατία|noun|||burocracia|sociedad|Η γραφειοκρατία είναι απίστευτη.|La burocracia es increíble.|
+δάκρυ|noun|IRR||lágrima|emociones|Δάκρυα χαράς.|Lágrimas de alegría.|
+διάλογος|noun|||diálogo|comunicacion|Ένας ειλικρινής διάλογος.|Un diálogo sincero.|
+διάλεξη|noun|||conferencia (charla)|educacion|Μια διάλεξη για την αρχαία Ελλάδα.|Una conferencia sobre la antigua Grecia.|
+διπλωμάτης|noun|||diplomático|sociedad|Ο πατέρας του είναι διπλωμάτης.|Su padre es diplomático.|
+ειδικότητα|noun|||especialidad|trabajo|Ποια είναι η ειδικότητά σας;|¿Cuál es su especialidad?|
+έμπορος|noun|||comerciante|economia|Ένας έμπορος υφασμάτων.|Un comerciante de telas.|
+εξοχικό|noun|||casa de campo/de veraneo|casa|Έχουμε ένα εξοχικό στο νησί.|Tenemos una casa de veraneo en la isla.|
+επάρκεια|noun|||suficiencia; competencia|educacion|Πιστοποιητικό επάρκειας.|Certificado de competencia.|
+επιχείρημα|noun|||argumento|comunicacion|Ένα καλό επιχείρημα.|Un buen argumento.|
+ερευνητής|noun|||investigador|educacion|Ερευνητής στο πανεπιστήμιο.|Investigador en la universidad.|
+ζάρι|noun|||dado|tiempo_libre|Ρίξε το ζάρι.|Tira el dado.|
+ηλιοβασίλεμα|noun|||puesta de sol|naturaleza|Το ηλιοβασίλεμα στην Οία.|La puesta de sol en Oia.|
+ανατολή|noun|||amanecer; este|naturaleza|Η ανατολή του ήλιου.|La salida del sol.|
+θέρετρο|noun|||centro turístico|viajes|Ένα χειμερινό θέρετρο.|Una estación de esquí.|
+ιατρείο|noun|||consulta (médica)|salud|Το ιατρείο ανοίγει στις εννιά.|La consulta abre a las nueve.|
+καλάθι|noun|||cesta; canasta|casa|Ένα καλάθι με φρούτα.|Una cesta de fruta.|
+κερί|noun|||vela; cera|casa|Ανάψαμε κεριά.|Encendimos velas.|
+κλωστή|noun|||hilo|casa|Βελόνα και κλωστή.|Aguja e hilo.|
+βελόνα|noun|||aguja|casa|Μια βελόνα για ράψιμο.|Una aguja de coser.|
+κορνίζα|noun|||marco (de cuadro)|casa|Μια φωτογραφία σε κορνίζα.|Una foto enmarcada.|
+κουκούλα|noun|||capucha|ropa|Σήκωσε την κουκούλα.|Ponte la capucha.|
+κράνος|noun|||casco|transporte|Φόρα κράνος στο μηχανάκι.|Ponte casco en la moto.|
+λαβύρινθος|noun|||laberinto|cultura|Ο λαβύρινθος του Μινώταυρου.|El laberinto del Minotauro.|
+λεξιλόγιο|noun|||vocabulario|educacion|Πλούσιο λεξιλόγιο.|Vocabulario rico.|
+λύκειο|noun|||instituto (bachillerato)|educacion|Πηγαίνει στο λύκειο.|Va al instituto.|
+γυμνάσιο|noun|||instituto (ESO)|educacion|Τελείωσε το γυμνάσιο.|Terminó la secundaria.|
+νηπιαγωγείο|noun|||parvulario|educacion|Το παιδί πάει νηπιαγωγείο.|El niño va al parvulario.|
+μεταπτυχιακό|noun|||máster|educacion|Κάνει μεταπτυχιακό στο Λονδίνο.|Hace un máster en Londres.|
+διδακτορικό|noun|||doctorado|educacion|Τελείωσε το διδακτορικό του.|Terminó su doctorado.|
+σύλλογος|noun|||asociación; club|sociedad|Ένας πολιτιστικός σύλλογος.|Una asociación cultural.|
+σχολάρχης|noun|||director de escuela|educacion|Ο σχολάρχης μίλησε στους γονείς.|El director habló con los padres.|
+ταξιτζής|noun|||taxista|transporte|Ο ταξιτζής ήξερε τον δρόμο.|El taxista sabía el camino.|Plural ταξιτζήδες.
+μανάβης|noun|||frutero|compras|Αγόρασα ντομάτες από τον μανάβη.|Compré tomates en la frutería.|
+χασάπης|noun|||carnicero|compras|Ο χασάπης της γειτονιάς.|El carnicero del barrio.|
+φούρναρης|noun|||panadero|compras|Ο φούρναρης ξυπνάει νωρίς.|El panadero se levanta temprano.|
+κουρέας|noun|||barbero|ciudad|Πάω στον κουρέα.|Voy al barbero.|
+ράφτης|noun|||sastre|ropa|Ο ράφτης έφτιαξε το κοστούμι.|El sastre hizo el traje.|
+νοσηλευτής|noun|||enfermero|salud|Ο νοσηλευτής μέτρησε την πίεση.|El enfermero tomó la tensión.|
+νοσηλεύτρια|noun|||enfermera|salud|Η νοσηλεύτρια είναι πολύ ευγενική.|La enfermera es muy amable.|
+δασκάλα|noun|||maestra|educacion|Η δασκάλα των παιδιών.|La maestra de los niños.|
+καθηγήτρια|noun|||profesora|educacion|Η καθηγήτρια των αγγλικών.|La profesora de inglés.|
+μαθήτρια|noun|||alumna|educacion|Είναι καλή μαθήτρια.|Es buena alumna.|
+φοιτήτρια|noun|||estudiante (universitaria)|educacion|Η φοιτήτρια από την Ισπανία.|La estudiante española.|
+Ισπανίδα|noun|||española|personas|Είμαι Ισπανίδα.|Soy española.|
+Ελληνίδα|noun|||griega|personas|Η γυναίκα του είναι Ελληνίδα.|Su mujer es griega.|
+Ευρώπη|noun||sg=1|Europa|lugares|Ταξιδεύω στην Ευρώπη.|Viajo por Europa.|
+Μαδρίτη|noun||sg=1|Madrid|lugares|Μένω στη Μαδρίτη.|Vivo en Madrid.|
+Θεσσαλονίκη|noun||sg=1|Salónica|lugares|Η Θεσσαλονίκη είναι η δεύτερη πόλη.|Salónica es la segunda ciudad.|
+Κρήτη|noun||sg=1|Creta|lugares|Οι διακοπές μας στην Κρήτη.|Nuestras vacaciones en Creta.|
+Γαλλία|noun||sg=1|Francia|lugares|Η Γαλλία είναι μεγάλη χώρα.|Francia es un país grande.|
+Ρωσία|noun||sg=1|Rusia|lugares|Η Ρωσία είναι πολύ μεγάλη.|Rusia es muy grande.|
+Γερμανία|noun||sg=1|Alemania|lugares|Δουλεύει στη Γερμανία.|Trabaja en Alemania.|
+Ιταλία|noun||sg=1|Italia|lugares|Ταξιδέψαμε στην Ιταλία.|Viajamos a Italia.|
+Αμερική|noun||sg=1|América|lugares|Ο θείος μου ζει στην Αμερική.|Mi tío vive en América.|
+Λονδίνο|noun||sg=1|Londres|lugares|Πετάμε για Λονδίνο.|Volamos a Londres.|
+Παρίσι|noun|||París|lugares|Το Παρίσι είναι όμορφο.|París es bonito.|
+Μάρτιος|noun||sg=1|marzo|tiempo|Τον Μάρτιο.|En marzo.|
+Φεβρουάριος|noun||sg=1|febrero|tiempo|Τον Φεβρουάριο κάνει κρύο.|En febrero hace frío.|
+Απρίλιος|noun||sg=1|abril|tiempo|Τον Απρίλιο.|En abril.|
+Ιούνιος|noun||sg=1|junio|tiempo|Τον Ιούνιο.|En junio.|
+Ιούλιος|noun||sg=1|julio|tiempo|Τον Ιούλιο.|En julio.|
+Σεπτέμβριος|noun||sg=1|septiembre|tiempo|Τον Σεπτέμβριο.|En septiembre.|
+Οκτώβριος|noun||sg=1|octubre|tiempo|Τον Οκτώβριο.|En octubre.|
+Νοέμβριος|noun||sg=1|noviembre|tiempo|Τον Νοέμβριο.|En noviembre.|
+Δεκέμβριος|noun||sg=1|diciembre|tiempo|Τον Δεκέμβριο.|En diciembre.|
+ποδοσφαιριστής|noun|||futbolista|deporte|Ένας διάσημος ποδοσφαιριστής.|Un futbolista famoso.|
+τερματοφύλακας|noun|||portero (deporte)|deporte|Ο τερματοφύλακας έπιασε την μπάλα.|El portero paró el balón.|
+προπόνηση|noun|||entrenamiento|deporte|Έχω προπόνηση στις έξι.|Tengo entrenamiento a las seis.|
+ισοπαλία|noun|||empate|deporte|Ο αγώνας έληξε ισοπαλία.|El partido terminó en empate.|
+ήττα|noun|||derrota|deporte|Μια βαριά ήττα.|Una dura derrota.|
+βαθμολογία|noun|||clasificación; puntuación|deporte|Πρώτη στη βαθμολογία.|Primera en la clasificación.|
+σκοράρω|verb|A|aor=σκόραρα;dep_stem=σκοράρ;noinfer=1|marcar (gol)|deporte|Σκόραρε στο τελευταίο λεπτό.|Marcó en el último minuto.|

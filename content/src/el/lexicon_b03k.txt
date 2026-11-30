@@ -1,0 +1,47 @@
+# Bloque 3 (k): adverbios y nexos (B1-B2)
+αμοιβαία|adv|indecl||mutuamente|adverbios|Συμφωνήσαμε αμοιβαία.|Lo acordamos mutuamente.|
+αναμφίβολα|adv|indecl||indudablemente|adverbios|Είναι αναμφίβολα ο καλύτερος.|Es indudablemente el mejor.|
+ανεξάρτητα|adv|indecl||independientemente|adverbios|Ανεξάρτητα από το αποτέλεσμα.|Independientemente del resultado.|
+αποτελεσματικά|adv|indecl||eficazmente|adverbios|Δουλεύει αποτελεσματικά.|Trabaja con eficacia.|
+αυτόματα|adv|indecl||automáticamente|adverbios|Η πόρτα κλείνει αυτόματα.|La puerta se cierra automáticamente.|
+γρηγορότερα|adv|indecl||más rápido|adverbios|Τελείωσε γρηγορότερα από μένα.|Terminó más rápido que yo.|
+διαφορετικά|adv|indecl||de otro modo; si no|adverbios|Βιάσου, διαφορετικά θα χάσεις το τρένο.|Date prisa, si no perderás el tren.|
+ελάχιστα|adv|indecl||muy poco|cantidad|Κοιμήθηκα ελάχιστα.|Dormí muy poco.|
+εντωμεταξύ|adv|indecl||mientras tanto|tiempo|Εντωμεταξύ, ετοίμασε το τραπέζι.|Mientras tanto, pon la mesa.|
+επίσημα|adv|indecl||oficialmente|adverbios|Ανακοινώθηκε επίσημα.|Se anunció oficialmente.|
+ευχάριστα|adv|indecl||agradablemente|adverbios|Περάσαμε ευχάριστα.|Lo pasamos bien.|
+ήρεμα|adv|indecl||tranquilamente|adverbios|Μίλα ήρεμα.|Habla con calma.|
+θεωρητικά|adv|indecl||teóricamente|adverbios|Θεωρητικά είναι εύκολο.|Teóricamente es fácil.|
+ιδανικά|adv|indecl||idealmente|adverbios|Ιδανικά, θα τελειώσουμε αύριο.|Idealmente, terminaremos mañana.|
+καθαρά|adv|indecl||claramente; limpiamente|adverbios|Μίλα καθαρά.|Habla claro.|
+κανονικά|adv|indecl||normalmente; en principio|adverbios|Κανονικά θα έπρεπε να είναι εδώ.|En principio debería estar aquí.|
+λογικά|adv|indecl||lógicamente|adverbios|Λογικά θα έρθει αύριο.|Lógicamente vendrá mañana.|
+μεμιάς|adv|indecl||de golpe; de una vez|adverbios|Το ήπιε μεμιάς.|Se lo bebió de un trago.|
+μόνιμα|adv|indecl||permanentemente|tiempo|Μένει μόνιμα στην Αθήνα.|Vive permanentemente en Atenas.|
+ξεκάθαρα|adv|indecl||claramente|adverbios|Το είπε ξεκάθαρα.|Lo dijo claramente.|
+ουσιαστικά|adv|indecl||en esencia; prácticamente|adverbios|Ουσιαστικά δεν άλλαξε τίποτα.|En esencia no cambió nada.|
+παράλληλα|adv|indecl||paralelamente; a la vez|adverbios|Δουλεύει και παράλληλα σπουδάζει.|Trabaja y a la vez estudia.|
+πιθανότατα|adv|indecl||muy probablemente|adverbios|Πιθανότατα θα αργήσει.|Muy probablemente llegará tarde.|
+πρακτικά|adv|indecl||en la práctica|adverbios|Πρακτικά είναι αδύνατο.|En la práctica es imposible.|
+προηγουμένως|adv|indecl||previamente|tiempo|Όπως είπαμε προηγουμένως.|Como dijimos previamente.|
+προσωπικά|adv|indecl||personalmente|adverbios|Προσωπικά, δεν συμφωνώ.|Personalmente, no estoy de acuerdo.|
+ριζικά|adv|indecl||radicalmente|adverbios|Η ζωή του άλλαξε ριζικά.|Su vida cambió radicalmente.|
+σημαντικά|adv|indecl||considerablemente|adverbios|Οι τιμές αυξήθηκαν σημαντικά.|Los precios subieron considerablemente.|
+σοβαρά|adv|indecl||en serio; gravemente|adverbios|Μιλάς σοβαρά;|¿Lo dices en serio?|
+συχνότερα|adv|indecl||más a menudo|tiempo|Έλα συχνότερα.|Ven más a menudo.|
+τελευταία|adv|indecl||últimamente|tiempo|Τελευταία δουλεύω πολύ.|Últimamente trabajo mucho.|
+φυσιολογικά|adv|indecl||normalmente|adverbios|Αναπνέει φυσιολογικά.|Respira con normalidad.|
+χωριστά|adv|indecl||por separado|adverbios|Πληρώνουμε χωριστά.|Pagamos por separado.|
+ως εξής|adv|indecl||como sigue|adverbios|Το πρόγραμμα είναι ως εξής.|El programa es el siguiente.|
+παρόλο που|conj|indecl||aunque|gramatical|Παρόλο που βρέχει, θα βγούμε.|Aunque llueva, saldremos.|
+εφόσον|conj|indecl||siempre que; puesto que|gramatical|Εφόσον συμφωνείς, ξεκινάμε.|Puesto que estás de acuerdo, empezamos.|
+μολονότι|conj|indecl||aunque|gramatical|Μολονότι ήταν κουρασμένος, συνέχισε.|Aunque estaba cansado, siguió.|
+ενόσω|conj|indecl||mientras|gramatical|Ενόσω έλειπες, ήρθε ένα γράμμα.|Mientras estabas fuera, llegó una carta.|
+προκειμένου|conj|indecl||con el fin de|gramatical|Προκειμένου να πετύχεις, πρέπει να διαβάσεις.|Para aprobar, tienes que estudiar.|Προκειμένου να + subjuntivo.
+εκτός αν|conj|indecl||a menos que|gramatical|Θα έρθω, εκτός αν βρέξει.|Vendré, a menos que llueva.|
+σύμφωνα με|prep|indecl||según|gramatical|Σύμφωνα με τον νόμο.|Según la ley.|
+όσον αφορά|prep|indecl||en cuanto a|gramatical|Όσον αφορά την τιμή, είναι λογική.|En cuanto al precio, es razonable.|
+αντί για|prep|indecl||en vez de|gramatical|Πάρε τσάι αντί για καφέ.|Toma té en vez de café.|
+εξαιτίας|prep|indecl||a causa de|gramatical|Εξαιτίας της βροχής.|A causa de la lluvia.|Rige genitivo.
+βάσει|prep|indecl||en base a|gramatical|Βάσει των στοιχείων.|En base a los datos.|Rige genitivo.
+κατόπιν|prep|indecl||tras; previa|gramatical|Κατόπιν ραντεβού.|Con cita previa.|
