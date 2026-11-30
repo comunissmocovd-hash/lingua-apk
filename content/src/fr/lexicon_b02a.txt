@@ -1,0 +1,205 @@
+# Bloque 2 (a): sustantivos abstractos y de sociedad
+dieu|noun|dios|cultura|Mon Dieu, quelle surprise !|¡Dios mío, qué sorpresa!|Con mayúscula para el Dios monoteísta.
+maman|noun|mamá|familia|Maman, j'ai faim !|¡Mamá, tengo hambre!|
+mec|noun|tío; chaval (coloq.)|personas|C'est un mec sympa.|Es un tío majo.|Coloquial.
+face|noun|cara; frente|abstracto|La maison est en face de l'école.|La casa está enfrente de la escuela.|en face de = enfrente de.
+genre|noun|tipo; género|abstracto|C'est pas mon genre.|No es mi tipo.|Coloquial: muletilla «en plan».
+gars|noun|chico; tío (coloq.)|personas|Salut les gars !|¡Hola, chicos!|Se pronuncia [ɡa].
+espèce|noun|especie; tipo|naturaleza|Une espèce protégée.|Una especie protegida.|
+impression|noun|impresión|emociones|J'ai l'impression qu'il ment.|Tengo la impresión de que miente.|
+capitaine|noun|capitán|trabajo|Le capitaine du bateau.|El capitán del barco.|
+gueule|noun|boca (de animal); jeta (vulg.)|cuerpo|Ferme ta gueule !|¡Cierra el pico!|Vulgar referido a personas.
+propos|noun|propósito; palabras|comunicacion|À propos, tu viens ce soir ?|Por cierto, ¿vienes esta noche?|à propos = por cierto; à propos de = a propósito de.
+garde|noun|guardia; custodia|sociedad|Le médecin de garde.|El médico de guardia.|
+seigneur|noun|señor (feudal); Señor|cultura|Le seigneur du château.|El señor del castillo.|
+camp|noun|campamento; bando|sociedad|Un camp de vacances.|Un campamento de verano.|
+chéri|noun|cariño; querido|emociones|Bonne nuit, mon chéri.|Buenas noches, cariño.|
+marche|noun|marcha; escalón|abstracto|Attention à la marche !|¡Cuidado con el escalón!|
+cri|noun|grito|comunicacion|J'ai entendu un cri.|Oí un grito.|
+front|noun|frente|cuerpo|Il a de la fièvre, son front est chaud.|Tiene fiebre, tiene la frente caliente.|
+prince|noun|príncipe|sociedad|Le Petit Prince.|El principito.|
+passage|noun|paso; pasaje|ciudad|Un passage piéton.|Un paso de peatones.|
+courant|noun|corriente|naturaleza|Il y a du courant dans la rivière.|Hay corriente en el río.|être au courant = estar al tanto.
+bête|noun|bicho; animal|naturaleza|Une petite bête.|Un bichito.|También adjetivo: tonto.
+présence|noun|presencia|abstracto|Merci de votre présence.|Gracias por su presencia.|
+camarade|noun|compañero|personas|Un camarade de classe.|Un compañero de clase.|
+poste|noun|puesto; aparato; correos (f)|trabajo|Un poste de directeur.|Un puesto de director.|le poste = puesto; la poste = correos.
+preuve|noun|prueba|sociedad|Tu as des preuves ?|¿Tienes pruebas?|
+hasard|noun|azar; casualidad|abstracto|Par hasard.|Por casualidad.|
+gosse|noun|crío; chaval (coloq.)|familia|Les gosses jouent dehors.|Los críos juegan fuera.|Coloquial.
+compagnie|noun|compañía|trabajo|Une compagnie aérienne.|Una compañía aérea.|
+objet|noun|objeto|abstracto|Un objet perdu.|Un objeto perdido.|
+colère|noun|ira; enfado|emociones|Il est en colère.|Está enfadado.|être en colère = estar enfadado.
+feuille|noun|hoja|naturaleza|Une feuille de papier.|Una hoja de papel.|
+occasion|noun|ocasión; oportunidad|abstracto|C'est une bonne occasion.|Es una buena oportunidad.|d'occasion = de segunda mano.
+entrée|noun|entrada|casa|L'entrée est gratuite.|La entrada es gratuita.|
+rôle|noun|papel; función|cultura|Il joue le rôle principal.|Interpreta el papel principal.|
+espoir|noun|esperanza|emociones|Il y a encore de l'espoir.|Todavía hay esperanza.|
+beauté|noun|belleza|abstracto|La beauté de la nature.|La belleza de la naturaleza.|
+mesure|noun|medida|abstracto|Sur mesure.|A medida.|au fur et à mesure = a medida que.
+fil|noun|hilo; cable|casa|Un fil électrique.|Un cable eléctrico.|
+art|noun|arte|cultura|L'art moderne.|El arte moderno.|
+champ|noun|campo|naturaleza|Un champ de blé.|Un campo de trigo.|
+désir|noun|deseo|emociones|Un désir de liberté.|Un deseo de libertad.|
+agent|noun|agente|trabajo|Un agent de police.|Un agente de policía.|
+action|noun|acción|abstracto|Un film d'action.|Una película de acción.|
+joue|noun|mejilla|cuerpo|Il l'a embrassée sur la joue.|La besó en la mejilla.|
+moitié|noun|mitad|cantidad|La moitié du gâteau.|La mitad del pastel.|
+herbe|noun|hierba|naturaleza|Les enfants jouent dans l'herbe.|Los niños juegan en la hierba.|
+victime|noun|víctima|sociedad|Les victimes de l'accident.|Las víctimas del accidente.|Siempre femenino.
+avance|noun|adelanto; avance|tiempo|Je suis en avance.|Llego pronto.|en avance = con antelación.
+fer|noun|hierro|naturaleza|Une porte en fer.|Una puerta de hierro.|fer à repasser = plancha.
+dollar|noun|dólar|economia|Ça coûte dix dollars.|Cuesta diez dólares.|
+colonel|noun|coronel|sociedad|Le colonel donne des ordres.|El coronel da órdenes.|
+bande|noun|banda; grupo; cinta|personas|Une bande d'amis.|Un grupo de amigos.|bande dessinée = cómic.
+malheur|noun|desgracia|emociones|Quel malheur !|¡Qué desgracia!|
+tas|noun|montón|cantidad|Un tas de livres.|Un montón de libros.|un tas de = un montón de (coloq.).
+diable|noun|diablo|cultura|Il a le diable au corps.|Tiene el diablo en el cuerpo.|
+arrière|noun|parte trasera|lugares|À l'arrière de la voiture.|En la parte de atrás del coche.|en arrière = hacia atrás.
+rendez-vous|noun|cita|tiempo|J'ai rendez-vous chez le médecin.|Tengo cita con el médico.|Invariable.
+centre|noun|centro|ciudad|Le centre-ville.|El centro de la ciudad.|
+courage|noun|valor; ánimo|emociones|Bon courage !|¡Ánimo!|
+toit|noun|tejado|casa|Le chat est sur le toit.|El gato está en el tejado.|
+salon|noun|salón; feria|casa|On regarde la télé au salon.|Vemos la tele en el salón.|
+trace|noun|huella; rastro|abstracto|Il n'y a aucune trace.|No hay ningún rastro.|
+note|noun|nota|educacion|J'ai eu une bonne note.|Saqué buena nota.|
+soin|noun|cuidado|salud|Prends soin de toi.|Cuídate.|
+tableau|noun|cuadro; pizarra; tabla|cultura|Un tableau de Monet.|Un cuadro de Monet.|
+foule|noun|multitud|ciudad|Il y a une foule énorme.|Hay una multitud enorme.|
+projet|noun|proyecto|trabajo|Quels sont tes projets ?|¿Qué planes tienes?|
+but|noun|objetivo; gol|abstracto|Quel est le but de ce voyage ?|¿Cuál es el objetivo de este viaje?|En fútbol: gol.
+condition|noun|condición|abstracto|À condition que tu viennes.|Con la condición de que vengas.|
+société|noun|sociedad; empresa|sociedad|Il travaille dans une société.|Trabaja en una empresa.|
+combat|noun|combate; lucha|sociedad|Le combat contre la pauvreté.|La lucha contra la pobreza.|
+enfance|noun|infancia|personas|Des souvenirs d'enfance.|Recuerdos de infancia.|
+réalité|noun|realidad|abstracto|En réalité, il a peur.|En realidad, tiene miedo.|
+étoile|noun|estrella|naturaleza|Le ciel est plein d'étoiles.|El cielo está lleno de estrellas.|
+danger|noun|peligro|abstracto|Attention, danger !|¡Atención, peligro!|
+fric|noun|pasta (dinero, coloq.)|economia|J'ai plus de fric.|No me queda pasta.|Coloquial.
+contact|noun|contacto|comunicacion|On reste en contact.|Seguimos en contacto.|
+ferme|noun|granja|naturaleza|Une ferme à la campagne.|Una granja en el campo.|También adjetivo: firme.
+pitié|noun|piedad; lástima|emociones|Il me fait pitié.|Me da lástima.|
+officier|noun|oficial (militar)|sociedad|Un officier de l'armée.|Un oficial del ejército.|
+œuvre|noun|obra|cultura|Une œuvre d'art.|Una obra de arte.|
+paquet|noun|paquete|comunicacion|J'ai reçu un paquet.|He recibido un paquete.|
+parti|noun|partido (político)|sociedad|Un parti politique.|Un partido político.|
+couloir|noun|pasillo|casa|Au bout du couloir.|Al final del pasillo.|
+mission|noun|misión|trabajo|Une mission difficile.|Una misión difícil.|
+ennui|noun|aburrimiento; problema|emociones|J'ai des ennuis.|Tengo problemas.|
+importance|noun|importancia|abstracto|Ça n'a pas d'importance.|No tiene importancia.|
+télé|noun|tele|medios|Qu'est-ce qu'il y a à la télé ?|¿Qué echan en la tele?|Coloquial de télévision.
+espace|noun|espacio|abstracto|Il n'y a pas assez d'espace.|No hay suficiente espacio.|
+opération|noun|operación|salud|L'opération s'est bien passée.|La operación salió bien.|
+recherche|noun|investigación; búsqueda|educacion|Il fait de la recherche.|Se dedica a la investigación.|
+gamin|noun|crío; chaval|familia|Un gamin de dix ans.|Un crío de diez años.|Coloquial.
+poitrine|noun|pecho|cuerpo|J'ai mal à la poitrine.|Me duele el pecho.|
+expérience|noun|experiencia; experimento|trabajo|Il a beaucoup d'expérience.|Tiene mucha experiencia.|
+vol|noun|vuelo; robo|viajes|Le vol est en retard.|El vuelo va con retraso.|Homónimo: robo.
+foi|noun|fe|cultura|Il a la foi.|Tiene fe.|
+enfer|noun|infierno|cultura|C'est l'enfer !|¡Es un infierno!|
+règle|noun|regla; norma|abstracto|Les règles du jeu.|Las reglas del juego.|
+héros|noun|héroe|cultura|Le héros du film.|El protagonista de la película.|h aspirada: le héros.
+spectacle|noun|espectáculo|cultura|Le spectacle commence à vingt heures.|El espectáculo empieza a las ocho.|
+bar|noun|bar|tiempo_libre|On se retrouve au bar.|Quedamos en el bar.|
+lune|noun|luna|naturaleza|La lune est pleine.|Hay luna llena.|
+relation|noun|relación|personas|Une bonne relation.|Una buena relación.|
+terrain|noun|terreno; campo (de deporte)|naturaleza,deporte|Un terrain de foot.|Un campo de fútbol.|
+souffle|noun|aliento; soplo|cuerpo|Je suis à bout de souffle.|Estoy sin aliento.|
+conscience|noun|conciencia|abstracto|J'ai mauvaise conscience.|Tengo mala conciencia.|
+voie|noun|vía; carril|transporte|Le train part de la voie trois.|El tren sale de la vía tres.|
+maladie|noun|enfermedad|salud|Une maladie grave.|Una enfermedad grave.|
+décision|noun|decisión|abstracto|C'est une décision difficile.|Es una decisión difícil.|
+position|noun|posición|abstracto|Quelle est votre position ?|¿Cuál es su postura?|
+système|noun|sistema|abstracto|Le système scolaire.|El sistema escolar.|
+adresse|noun|dirección; habilidad|comunicacion|Quelle est ton adresse ?|¿Cuál es tu dirección?|
+poids|noun|peso|cuerpo|Il a perdu du poids.|Ha perdido peso.|
+sortie|noun|salida|lugares|Où est la sortie ?|¿Dónde está la salida?|
+tort|noun|culpa; error|abstracto|Tu as tort.|No tienes razón.|avoir tort = no tener razón.
+arrivée|noun|llegada|viajes|L'heure d'arrivée.|La hora de llegada.|
+ministre|noun|ministro|sociedad|Le Premier ministre.|El primer ministro.|
+existence|noun|existencia|abstracto|Une existence tranquille.|Una existencia tranquila.|
+volonté|noun|voluntad|abstracto|Il a de la volonté.|Tiene fuerza de voluntad.|
+sable|noun|arena|naturaleza|Le sable est chaud.|La arena está caliente.|
+passion|noun|pasión|emociones|La musique est sa passion.|La música es su pasión.|
+fauteuil|noun|sillón|casa|Il dort dans le fauteuil.|Duerme en el sillón.|
+pote|noun|colega (coloq.)|personas|Je sors avec mes potes.|Salgo con mis colegas.|Coloquial.
+membre|noun|miembro|sociedad|Un membre de la famille.|Un miembro de la familia.|
+témoin|noun|testigo|sociedad|Il était témoin de l'accident.|Fue testigo del accidente.|
+figure|noun|figura; cara|cuerpo|Une figure connue.|Un personaje conocido.|
+destin|noun|destino|abstracto|C'est le destin.|Es el destino.|
+meurtre|noun|asesinato|sociedad|La police enquête sur le meurtre.|La policía investiga el asesinato.|
+intention|noun|intención|abstracto|J'ai l'intention de partir.|Tengo la intención de irme.|
+patte|noun|pata|naturaleza|Le chien a mal à la patte.|Al perro le duele la pata.|
+taille|noun|talla; estatura|ropa|Quelle est votre taille ?|¿Qué talla tiene?|
+risque|noun|riesgo|abstracto|C'est un risque.|Es un riesgo.|
+personnage|noun|personaje|cultura|Le personnage principal.|El personaje principal.|
+nombre|noun|número; cantidad|numeros|Un grand nombre de personnes.|Un gran número de personas.|
+château|noun|castillo|cultura|Les châteaux de la Loire.|Los castillos del Loira.|
+gorge|noun|garganta|cuerpo|J'ai mal à la gorge.|Me duele la garganta.|
+rencontre|noun|encuentro|personas|Une belle rencontre.|Un encuentro bonito.|
+horreur|noun|horror|emociones|Quelle horreur !|¡Qué horror!|
+poil|noun|pelo (de animal o corporal)|cuerpo|Le chat perd ses poils.|El gato suelta pelo.|à poil = en pelotas (coloq.).
+aventure|noun|aventura|tiempo_libre|Un film d'aventure.|Una película de aventuras.|
+somme|noun|suma; cantidad|economia|Une grosse somme d'argent.|Una gran cantidad de dinero.|
+amitié|noun|amistad|personas|Une longue amitié.|Una larga amistad.|
+acte|noun|acto|abstracto|Un acte de courage.|Un acto de valentía.|
+mine|noun|cara; aspecto; mina|cuerpo|Tu as bonne mine.|Tienes buena cara.|
+jeunesse|noun|juventud|personas|Dans ma jeunesse.|En mi juventud.|
+couple|noun|pareja|personas|Un jeune couple.|Una pareja joven.|
+trait|noun|rasgo; trazo|abstracto|Un trait de caractère.|Un rasgo de carácter.|
+événement|noun|acontecimiento|abstracto|Un événement important.|Un acontecimiento importante.|
+folie|noun|locura|emociones|C'est de la folie !|¡Es una locura!|
+idiot|noun|idiota|personas|Arrête de faire l'idiot.|Deja de hacer el tonto.|
+titre|noun|título|cultura|Le titre du livre.|El título del libro.|
+époux|noun|esposo|familia|Les époux sont heureux.|Los esposos son felices.|
+ange|noun|ángel|cultura|Elle est belle comme un ange.|Es bella como un ángel.|
+juge|noun|juez|sociedad|Le juge a pris sa décision.|El juez tomó su decisión.|
+secours|noun|socorro; auxilio|salud|Au secours !|¡Socorro!|
+souci|noun|preocupación; problema|emociones|Pas de souci !|¡Sin problema!|
+connaissance|noun|conocimiento; conocido|educacion|Enchanté de faire votre connaissance.|Encantado de conocerle.|
+banque|noun|banco|economia|Je vais à la banque.|Voy al banco.|
+camion|noun|camión|transporte|Un gros camion.|Un camión grande.|
+autorité|noun|autoridad|sociedad|Les autorités locales.|Las autoridades locales.|
+bataille|noun|batalla|sociedad|La bataille de Waterloo.|La batalla de Waterloo.|
+port|noun|puerto|viajes|Le port de Marseille.|El puerto de Marsella.|
+chasse|noun|caza|naturaleza|La saison de la chasse.|La temporada de caza.|
+caisse|noun|caja (registradora); cajón|compras|Payez à la caisse.|Paguen en caja.|
+costume|noun|traje|ropa|Un costume noir.|Un traje negro.|
+étude|noun|estudio|educacion|Il fait des études de droit.|Estudia Derecho.|
+nuage|noun|nube|tiempo|Le ciel est couvert de nuages.|El cielo está cubierto de nubes.|
+solution|noun|solución|abstracto|Il y a toujours une solution.|Siempre hay una solución.|
+commandant|noun|comandante|sociedad|Le commandant de bord.|El comandante.|
+sexe|noun|sexo|cuerpo|Le sexe de l'enfant.|El sexo del niño.|
+demande|noun|petición; solicitud|comunicacion|Une demande d'emploi.|Una solicitud de empleo.|
+fusil|noun|fusil; escopeta|sociedad|Un fusil de chasse.|Una escopeta de caza.|
+sort|noun|suerte; destino; hechizo|abstracto|Le sort en est jeté.|La suerte está echada.|
+base|noun|base|abstracto|À la base, c'était une bonne idée.|En principio, era una buena idea.|
+branche|noun|rama|naturaleza|Un oiseau sur une branche.|Un pájaro en una rama.|
+rideau|noun|cortina; telón|casa|Ferme les rideaux.|Cierra las cortinas.|
+défense|noun|defensa|sociedad|La défense de l'environnement.|La defensa del medio ambiente.|
+directeur|noun|director|trabajo|Le directeur de l'école.|El director de la escuela.|
+saint|noun|santo|cultura|La Saint-Jean.|San Juan.|
+poussière|noun|polvo|casa|Il y a de la poussière partout.|Hay polvo por todas partes.|
+compagnon|noun|compañero|personas|Un compagnon de voyage.|Un compañero de viaje.|
+cadavre|noun|cadáver|sociedad|La police a trouvé un cadavre.|La policía encontró un cadáver.|
+vache|noun|vaca|naturaleza|Les vaches sont dans le pré.|Las vacas están en el prado.|
+croix|noun|cruz|cultura|La Croix-Rouge.|La Cruz Roja.|
+différence|noun|diferencia|abstracto|Quelle est la différence ?|¿Cuál es la diferencia?|
+quart|noun|cuarto|numeros|Il est trois heures et quart.|Son las tres y cuarto.|
+crise|noun|crisis|economia|Une crise économique.|Una crisis económica.|
+information|noun|información|medios|J'ai besoin d'informations.|Necesito información.|
+queue|noun|cola|compras|Il y a la queue.|Hay cola.|faire la queue = hacer cola.
+veste|noun|chaqueta|ropa|Mets ta veste.|Ponte la chaqueta.|
+absence|noun|ausencia|abstracto|Pendant mon absence.|Durante mi ausencia.|
+miracle|noun|milagro|cultura|C'est un miracle !|¡Es un milagro!|
+immeuble|noun|edificio (de viviendas)|ciudad|J'habite dans un immeuble.|Vivo en un edificio de pisos.|
+flamme|noun|llama|naturaleza|La flamme de la bougie.|La llama de la vela.|
+respect|noun|respeto|emociones|Un peu de respect !|¡Un poco de respeto!|
+roman|noun|novela|cultura|Je lis un roman.|Leo una novela.|
+trottoir|noun|acera|ciudad|Marche sur le trottoir.|Camina por la acera.|
+victoire|noun|victoria|deporte|Une belle victoire.|Una bonita victoria.|
+vitesse|noun|velocidad|transporte|Il roule à toute vitesse.|Va a toda velocidad.|
+violence|noun|violencia|sociedad|Non à la violence.|No a la violencia.|
+résultat|noun|resultado|abstracto|Les résultats de l'examen.|Los resultados del examen.|
+valeur|noun|valor|abstracto|Cette bague a beaucoup de valeur.|Este anillo tiene mucho valor.|
+hauteur|noun|altura|numeros|La hauteur de la tour.|La altura de la torre.|

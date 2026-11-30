@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "lang": "ru",
- "generated_at": "2026-11-30T17:41:54+00:00",
+ "generated_at": "2026-11-30T17:50:17+00:00",
  "sources": [
   {
    "id": "claude",
@@ -351755,6 +351755,512 @@
     "es": "¡Guay! Vamos juntos."
    },
    "translit": "klëvo",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:27",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Счастли́вого пути́!",
+   "literal_es": "¡Feliz camino!",
+   "meaning_es": "¡Buen viaje!",
+   "register": "neutral",
+   "example": {
+    "text": "До свида́ния и счастли́вого пути́!",
+    "es": "¡Adiós y buen viaje!"
+   },
+   "translit": "sčastlívogo putí!",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:28",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Будь здоро́в!",
+   "literal_es": "¡Estate sano!",
+   "meaning_es": "¡Jesús! (estornudo); ¡salud!",
+   "register": "neutral",
+   "example": {
+    "text": "Апчхи́! — Будь здоро́в!",
+    "es": "¡Achís! — ¡Jesús!"
+   },
+   "translit": "budʹ zdoróv!",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:29",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "С днём рожде́ния!",
+   "literal_es": "¡Con el día de nacimiento!",
+   "meaning_es": "¡Feliz cumpleaños!",
+   "register": "neutral",
+   "example": {
+    "text": "С днём рожде́ния, дорога́я!",
+    "es": "¡Feliz cumpleaños, querida!"
+   },
+   "translit": "s dnëm roždéniâ!",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:30",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "С Но́вым го́дом!",
+   "literal_es": "¡Con el Año Nuevo!",
+   "meaning_es": "¡Feliz Año Nuevo!",
+   "register": "neutral",
+   "example": {
+    "text": "С Но́вым го́дом и с но́вым сча́стьем!",
+    "es": "¡Feliz Año Nuevo y mucha felicidad!"
+   },
+   "translit": "s nóvym gódom!",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:31",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Всё равно́",
+   "literal_es": "Todo igual",
+   "meaning_es": "Da igual",
+   "register": "neutral",
+   "example": {
+    "text": "Мне всё равно́, куда́ идти́.",
+    "es": "Me da igual adónde ir."
+   },
+   "translit": "vsë ravnó",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:32",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Так себе́",
+   "literal_es": "Así para sí",
+   "meaning_es": "Regular; así así",
+   "register": "coloquial",
+   "example": {
+    "text": "Как де́ла? — Так себе́.",
+    "es": "¿Qué tal? — Regular."
+   },
+   "translit": "tak sebé",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:33",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Ни за что!",
+   "literal_es": "¡Por nada!",
+   "meaning_es": "¡Ni hablar!",
+   "register": "coloquial",
+   "example": {
+    "text": "Ты пойдёшь туда́? — Ни за что!",
+    "es": "¿Vas a ir allí? — ¡Ni hablar!"
+   },
+   "translit": "ni za čto!",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:34",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Де́лать из му́хи слона́",
+   "literal_es": "Hacer de una mosca un elefante",
+   "meaning_es": "Hacer una montaña de un grano de arena",
+   "register": "neutral",
+   "example": {
+    "text": "Не де́лай из му́хи слона́.",
+    "es": "No hagas una montaña de un grano de arena."
+   },
+   "translit": "délatʹ iz múhi sloná",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:35",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Води́ть за нос",
+   "literal_es": "Llevar por la nariz",
+   "meaning_es": "Tomar el pelo; engañar",
+   "register": "coloquial",
+   "example": {
+    "text": "Он во́дит тебя́ за нос.",
+    "es": "Te está tomando el pelo."
+   },
+   "translit": "vodítʹ za nos",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:36",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Как с гу́ся вода́",
+   "literal_es": "Como el agua del ganso",
+   "meaning_es": "Le resbala todo",
+   "register": "coloquial",
+   "example": {
+    "text": "Ему́ всё как с гу́ся вода́.",
+    "es": "Todo le resbala."
+   },
+   "translit": "kak s gúsâ vodá",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:37",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Рабо́тать спустя́ рукава́",
+   "literal_es": "Trabajar con las mangas bajadas",
+   "meaning_es": "Trabajar de mala gana, chapuceramente",
+   "register": "coloquial",
+   "example": {
+    "text": "Он рабо́тает спустя́ рукава́.",
+    "es": "Trabaja de cualquier manera."
+   },
+   "translit": "rabótatʹ spustấ rukavá",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:38",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Ни ры́ба ни мя́со",
+   "literal_es": "Ni pescado ni carne",
+   "meaning_es": "Ni chicha ni limonada",
+   "register": "coloquial",
+   "example": {
+    "text": "Э́тот фильм ни ры́ба ни мя́со.",
+    "es": "Esta película no es ni chicha ni limonada."
+   },
+   "translit": "ni rýba ni mấso",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:proverb:39",
+   "lang": "ru",
+   "kind": "proverb",
+   "text": "Друзья́ познаю́тся в беде́.",
+   "literal_es": "Los amigos se conocen en la desgracia.",
+   "meaning_es": "En la necesidad se conoce al amigo",
+   "register": "neutral",
+   "example": {
+    "text": "Он мне помо́г: друзья́ познаю́тся в беде́.",
+    "es": "Me ayudó: en la necesidad se conoce al amigo."
+   },
+   "translit": "druzʹấ poznaû́tsâ v bedé.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:proverb:40",
+   "lang": "ru",
+   "kind": "proverb",
+   "text": "Век живи́ — век учи́сь.",
+   "literal_es": "Vive un siglo, aprende un siglo.",
+   "meaning_es": "Nunca te acostarás sin saber una cosa más",
+   "register": "neutral",
+   "example": {
+    "text": "Я и не знал! Век живи́ — век учи́сь.",
+    "es": "¡No lo sabía! Siempre se aprende algo nuevo."
+   },
+   "translit": "vek živí — vek učísʹ.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:proverb:41",
+   "lang": "ru",
+   "kind": "proverb",
+   "text": "Повторе́ние — мать уче́ния.",
+   "literal_es": "La repetición es la madre del aprendizaje.",
+   "meaning_es": "La práctica hace al maestro",
+   "register": "neutral",
+   "example": {
+    "text": "Повторя́й сло́ва: повторе́ние — мать уче́ния.",
+    "es": "Repasa las palabras: la práctica hace al maestro."
+   },
+   "translit": "povtorénie — matʹ učéniâ.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:proverb:42",
+   "lang": "ru",
+   "kind": "proverb",
+   "text": "Москва́ не сра́зу стро́илась.",
+   "literal_es": "Moscú no se construyó de golpe.",
+   "meaning_es": "No se ganó Zamora en una hora",
+   "register": "neutral",
+   "example": {
+    "text": "Не спеши́, Москва́ не сра́зу стро́илась.",
+    "es": "No te precipites, las cosas llevan su tiempo."
+   },
+   "translit": "moskvá ne srázu stróilasʹ.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:collocation:43",
+   "lang": "ru",
+   "kind": "collocation",
+   "text": "сдава́ть экза́мен",
+   "literal_es": "entregar examen",
+   "meaning_es": "presentarse a un examen",
+   "register": "neutral",
+   "example": {
+    "text": "За́втра я сдаю́ экза́мен.",
+    "es": "Mañana me examino."
+   },
+   "translit": "sdavátʹ èkzámen",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:collocation:44",
+   "lang": "ru",
+   "kind": "collocation",
+   "text": "обраща́ть внима́ние",
+   "literal_es": "dirigir atención",
+   "meaning_es": "prestar atención",
+   "register": "neutral",
+   "example": {
+    "text": "Обрати́ внима́ние на э́ту дета́ль.",
+    "es": "Fíjate en este detalle."
+   },
+   "translit": "obraŝátʹ vnimánie",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:collocation:45",
+   "lang": "ru",
+   "kind": "collocation",
+   "text": "име́ть значе́ние",
+   "literal_es": "tener significado",
+   "meaning_es": "importar; tener importancia",
+   "register": "neutral",
+   "example": {
+    "text": "Э́то не име́ет значе́ния.",
+    "es": "Eso no importa."
+   },
+   "translit": "imétʹ značénie",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:collocation:46",
+   "lang": "ru",
+   "kind": "collocation",
+   "text": "брать такси́",
+   "literal_es": "coger taxi",
+   "meaning_es": "coger un taxi",
+   "register": "neutral",
+   "example": {
+    "text": "Дава́й возьмём такси́.",
+    "es": "Cojamos un taxi."
+   },
+   "translit": "bratʹ taksí",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:slang:47",
+   "lang": "ru",
+   "kind": "slang",
+   "text": "кру́то",
+   "literal_es": "—",
+   "meaning_es": "¡genial!; ¡qué pasada!",
+   "register": "juvenil",
+   "example": {
+    "text": "Кру́то! Мне нра́вится.",
+    "es": "¡Qué pasada! Me gusta."
+   },
+   "translit": "krúto",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:slang:48",
+   "lang": "ru",
+   "kind": "slang",
+   "text": "прико́льно",
+   "literal_es": "—",
+   "meaning_es": "gracioso; chulo",
+   "register": "juvenil",
+   "example": {
+    "text": "Э́то о́чень прико́льно.",
+    "es": "Esto es muy chulo."
+   },
+   "translit": "prikólʹno",
    "provenance": {
     "status": "ai_draft",
     "sources": [

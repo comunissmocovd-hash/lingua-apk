@@ -1,0 +1,111 @@
+# Bloque 2 (f): complementos
+mademoiselle|noun|señorita|personas|Bonjour, mademoiselle.|Buenos días, señorita.|
+troupe|noun|tropa; compañía (teatro)|sociedad|Une troupe de théâtre.|Una compañía de teatro.|
+lieutenant|noun|teniente|sociedad|Le lieutenant arrive.|Llega el teniente.|
+salaud|noun|cabrón (vulg.)|personas|Quel salaud !|¡Qué cabrón!|Vulgar.
+connerie|noun|tontería (vulg.)|comunicacion|Arrête de dire des conneries.|Deja de decir tonterías.|Vulgar.
+toile|noun|tela; lienzo|cultura|Une toile de Picasso.|Un lienzo de Picasso.|
+gloire|noun|gloria|abstracto|La gloire et la fortune.|La gloria y la fortuna.|
+fortune|noun|fortuna|economia|Il a fait fortune.|Hizo fortuna.|
+justice|noun|justicia|sociedad|La justice est lente.|La justicia es lenta.|
+manif|noun|manifestación (coloq.)|sociedad|Il y a une manif demain.|Mañana hay mani.|Coloquial de manifestation.
+manifestation|noun|manifestación|sociedad|Une grande manifestation.|Una gran manifestación.|
+usine|noun|fábrica|trabajo|Il travaille à l'usine.|Trabaja en la fábrica.|
+outil|noun|herramienta|trabajo|Une boîte à outils.|Una caja de herramientas.|
+marteau|noun|martillo|trabajo|Passe-moi le marteau.|Pásame el martillo.|
+clou|noun|clavo|trabajo|Un clou dans le mur.|Un clavo en la pared.|
+échelle|noun|escalera (de mano); escala|casa|Monte sur l'échelle.|Súbete a la escalera.|
+bougie|noun|vela|casa|Allume une bougie.|Enciende una vela.|
+allumette|noun|cerilla|casa|Une boîte d'allumettes.|Una caja de cerillas.|
+savon|noun|jabón|casa|Lave-toi les mains avec du savon.|Lávate las manos con jabón.|
+serviette|noun|toalla; servilleta; cartera|casa|Une serviette de bain.|Una toalla de baño.|
+brosse|noun|cepillo|casa|Une brosse à dents.|Un cepillo de dientes.|
+peigne|noun|peine|casa|Où est mon peigne ?|¿Dónde está mi peine?|
+ciseaux|noun|tijeras|casa|Passe-moi les ciseaux.|Pásame las tijeras.|Plural.
+lessive|noun|colada; detergente|casa|Je fais la lessive.|Hago la colada.|
+vaisselle|noun|vajilla; platos (fregar)|casa|Qui fait la vaisselle ?|¿Quién friega los platos?|
+ménage|noun|limpieza (de la casa)|casa|Je fais le ménage le samedi.|Limpio la casa los sábados.|
+loyer|noun|alquiler (precio)|casa,economia|Le loyer est cher.|El alquiler es caro.|
+propriétaire|noun|propietario|casa|Le propriétaire de l'appartement.|El propietario del piso.|
+locataire|noun|inquilino|casa|Les locataires paient le loyer.|Los inquilinos pagan el alquiler.|
+déménagement|noun|mudanza|casa|Le déménagement est prévu samedi.|La mudanza está prevista el sábado.|
+déménager|verb|mudarse|casa|On déménage à Lyon.|Nos mudamos a Lyon.|
+nettoyer|verb|limpiar|casa|Je nettoie la cuisine.|Limpio la cocina.|
+repasser|verb|planchar; volver a pasar|casa|Je repasse mes chemises.|Plancho mis camisas.|
+cuire|verb|cocer; cocinar|comida|Laisse cuire dix minutes.|Deja cocer diez minutos.|
+goûter|verb|probar; merendar|comida|Goûte cette soupe.|Prueba esta sopa.|
+verser|verb|verter; echar|comida|Verse le lait.|Echa la leche.|
+mélanger|verb|mezclar|comida|Mélangez bien.|Mezclen bien.|
+griller|verb|asar a la parrilla; tostar|comida|Du pain grillé.|Pan tostado.|
+réchauffer|verb|recalentar|comida|Réchauffe la soupe.|Calienta la sopa.|
+geler|verb|helar|tiempo|Il gèle cette nuit.|Esta noche hiela.|
+neiger|verb|nevar|tiempo|Il neige.|Nieva.|
+sécher|verb|secar|casa|Le linge sèche au soleil.|La ropa se seca al sol.|
+mouiller|verb|mojar|tiempo|Je me suis mouillé.|Me he mojado.|
+bronzer|verb|broncearse|viajes|On bronze à la plage.|Nos bronceamos en la playa.|
+camper|verb|acampar|tiempo_libre|On campe au bord du lac.|Acampamos a orillas del lago.|
+skier|verb|esquiar|deporte|On skie en février.|Esquiamos en febrero.|
+patiner|verb|patinar|deporte|Les enfants patinent sur la glace.|Los niños patinan sobre el hielo.|
+applaudir|verb|aplaudir|cultura|Le public applaudit.|El público aplaude.|
+célébrer|verb|celebrar|cultura|On célèbre leur anniversaire.|Celebramos su aniversario.|
+fêter|verb|celebrar; festejar|cultura|On fête Noël en famille.|Celebramos la Navidad en familia.|
+Noël|noun|Navidad|cultura|Joyeux Noël !|¡Feliz Navidad!|
+Pâques|noun|Pascua|cultura|Les vacances de Pâques.|Las vacaciones de Semana Santa.|
+sapin|noun|abeto|naturaleza,cultura|Un sapin de Noël.|Un árbol de Navidad.|
+bouquet|noun|ramo|naturaleza|Un bouquet de fleurs.|Un ramo de flores.|
+pré|noun|prado|naturaleza|Les vaches sont dans le pré.|Las vacas están en el prado.|
+étang|noun|estanque|naturaleza|Des canards sur l'étang.|Patos en el estanque.|
+océan|noun|océano|naturaleza|L'océan Atlantique.|El océano Atlántico.|
+désert|noun|desierto|naturaleza|Le désert du Sahara.|El desierto del Sáhara.|
+volcan|noun|volcán|naturaleza|Un volcan actif.|Un volcán activo.|
+planète|noun|planeta|naturaleza|La planète Terre.|El planeta Tierra.|
+bibliothèque|noun|biblioteca|educacion|Je travaille à la bibliothèque.|Trabajo en la biblioteca.|
+stade|noun|estadio|deporte|Le stade est plein.|El estadio está lleno.|
+piscine|noun|piscina|deporte|On va à la piscine.|Vamos a la piscina.|
+gymnase|noun|gimnasio|deporte|Le cours a lieu au gymnase.|La clase es en el gimnasio.|
+cathédrale|noun|catedral|cultura|La cathédrale Notre-Dame.|La catedral de Notre-Dame.|
+palais|noun|palacio|cultura|Le palais de Versailles.|El palacio de Versalles.|
+monument|noun|monumento|cultura|Les monuments de Paris.|Los monumentos de París.|
+fontaine|noun|fuente|ciudad|La fontaine sur la place.|La fuente de la plaza.|
+banc|noun|banco (asiento)|ciudad|Asseyons-nous sur ce banc.|Sentémonos en este banco.|
+horaire|noun|horario|transporte|Les horaires des trains.|Los horarios de los trenes.|
+quai|noun|andén; muelle|transporte|Le train part du quai numéro deux.|El tren sale del andén dos.|
+wagon|noun|vagón|transporte|Le wagon-restaurant.|El vagón restaurante.|
+correspondance|noun|transbordo; correspondencia|transporte|J'ai une correspondance à Lyon.|Tengo un transbordo en Lyon.|
+embarquement|noun|embarque|viajes|L'embarquement est à quelle heure ?|¿A qué hora es el embarque?|
+atterrir|verb|aterrizar|viajes|L'avion a atterri.|El avión aterrizó.|
+décoller|verb|despegar|viajes|L'avion décolle à midi.|El avión despega a mediodía.|
+réserver|verb|reservar|viajes|J'ai réservé une table.|He reservado una mesa.|
+annuler|verb|cancelar|viajes|Le vol est annulé.|El vuelo está cancelado.|
+patience|noun|paciencia|emociones|Un peu de patience !|¡Un poco de paciencia!|
+politesse|noun|cortesía|personas|Par politesse.|Por cortesía.|
+objectif|noun|objetivo|abstracto|Quel est ton objectif ?|¿Cuál es tu objetivo?|
+attentivement|adv|atentamente|adverbios|Écoutez attentivement.|Escuchen atentamente.|
+prudemment|adv|con prudencia|adverbios|Conduis prudemment.|Conduce con prudencia.|
+facilement|adv|fácilmente|adverbios|Il a gagné facilement.|Ganó fácilmente.|
+rapidement|adv|rápidamente|adverbios|Il faut agir rapidement.|Hay que actuar rápidamente.|
+récemment|adv|recientemente|tiempo|Je l'ai vu récemment.|Lo vi hace poco.|
+actuellement|adv|actualmente|tiempo|Il travaille actuellement à Paris.|Actualmente trabaja en París.|
+totalement|adv|totalmente|adverbios|Je suis totalement d'accord.|Estoy totalmente de acuerdo.|
+environ|adv|aproximadamente|cantidad|Environ cent personnes.|Unas cien personas.|
+quand même|adv|aun así; de todos modos|adverbios|Il pleut, mais on sort quand même.|Llueve, pero salimos igualmente.|
+tout à fait|adv|totalmente; exactamente|adverbios|Tout à fait !|¡Exactamente!|
+tout de suite|adv|en seguida|tiempo|J'arrive tout de suite.|Voy en seguida.|
+plus tard|adv|más tarde|tiempo|On en parle plus tard.|Lo hablamos más tarde.|
+au moins|adv|al menos|cantidad|Il y a au moins dix personnes.|Hay al menos diez personas.|
+avant-hier|adv|anteayer|tiempo|Je l'ai vu avant-hier.|Lo vi anteayer.|
+après-demain|adv|pasado mañana|tiempo|On part après-demain.|Nos vamos pasado mañana.|
+aucunement|adv|en absoluto|adverbios|Je ne suis aucunement responsable.|No soy responsable en absoluto.|
+dix-sept|num|diecisiete|numeros|Il a dix-sept ans.|Tiene diecisiete años.|
+dix-huit|num|dieciocho|numeros|Dix-huit euros.|Dieciocho euros.|
+dix-neuf|num|diecinueve|numeros|Le dix-neuf mars.|El diecinueve de marzo.|
+soixante-dix|num|setenta|numeros|Soixante-dix ans.|Setenta años.|En Bélgica y Suiza: septante.
+quatre-vingt-dix|num|noventa|numeros|Quatre-vingt-dix minutes.|Noventa minutos.|En Bélgica y Suiza: nonante.
+troisième|adj|tercero|numeros|Le troisième étage.|El tercer piso.|
+dernièrement|adv|últimamente|tiempo|Dernièrement, je dors mal.|Últimamente duermo mal.|
+nulle part|adv|en ninguna parte|lugares|Je ne le trouve nulle part.|No lo encuentro por ninguna parte.|
+quelque part|adv|en alguna parte|lugares|Je l'ai vu quelque part.|Lo he visto en alguna parte.|
+quelquefois|adv|a veces|tiempo|Quelquefois, je vais au cinéma.|A veces voy al cine.|
+chacune|pron|cada una|gramatical|Chacune a son rôle.|Cada una tiene su papel.|
+quiconque|pron|cualquiera que|gramatical|Quiconque entre doit payer.|Cualquiera que entre debe pagar.|Formal.
+divers|adj|diverso|cantidad|Divers problèmes.|Diversos problemas.|

@@ -1,0 +1,23 @@
+# tipo|texto|literal|significado|registro|ejemplo|traducción del ejemplo
+idiom|Счастливого пути!|¡Feliz camino!|¡Buen viaje!|neutral|До свидания и счастливого пути!|¡Adiós y buen viaje!
+idiom|Будь здоров!|¡Estate sano!|¡Jesús! (estornudo); ¡salud!|neutral|Апчхи! — Будь здоров!|¡Achís! — ¡Jesús!
+idiom|С днём рождения!|¡Con el día de nacimiento!|¡Feliz cumpleaños!|neutral|С днём рождения, дорогая!|¡Feliz cumpleaños, querida!
+idiom|С Новым годом!|¡Con el Año Nuevo!|¡Feliz Año Nuevo!|neutral|С Новым годом и с новым счастьем!|¡Feliz Año Nuevo y mucha felicidad!
+idiom|Всё равно|Todo igual|Da igual|neutral|Мне всё равно, куда идти.|Me da igual adónde ir.
+idiom|Так себе|Así para sí|Regular; así así|coloquial|Как дела? — Так себе.|¿Qué tal? — Regular.
+idiom|Ни за что!|¡Por nada!|¡Ni hablar!|coloquial|Ты пойдёшь туда? — Ни за что!|¿Vas a ir allí? — ¡Ni hablar!
+idiom|Делать из мухи слона|Hacer de una mosca un elefante|Hacer una montaña de un grano de arena|neutral|Не делай из мухи слона.|No hagas una montaña de un grano de arena.
+idiom|Водить за нос|Llevar por la nariz|Tomar el pelo; engañar|coloquial|Он водит тебя за нос.|Te está tomando el pelo.
+idiom|Как с гуся вода|Como el agua del ganso|Le resbala todo|coloquial|Ему всё как с гуся вода.|Todo le resbala.
+idiom|Работать спустя рукава|Trabajar con las mangas bajadas|Trabajar de mala gana, chapuceramente|coloquial|Он работает спустя рукава.|Trabaja de cualquier manera.
+idiom|Ни рыба ни мясо|Ni pescado ni carne|Ni chicha ni limonada|coloquial|Этот фильм ни рыба ни мясо.|Esta película no es ni chicha ni limonada.
+proverb|Друзья познаются в беде.|Los amigos se conocen en la desgracia.|En la necesidad se conoce al amigo|neutral|Он мне помог: друзья познаются в беде.|Me ayudó: en la necesidad se conoce al amigo.
+proverb|Век живи — век учись.|Vive un siglo, aprende un siglo.|Nunca te acostarás sin saber una cosa más|neutral|Я и не знал! Век живи — век учись.|¡No lo sabía! Siempre se aprende algo nuevo.
+proverb|Повторение — мать учения.|La repetición es la madre del aprendizaje.|La práctica hace al maestro|neutral|Повторяй слова: повторение — мать учения.|Repasa las palabras: la práctica hace al maestro.
+proverb|Москва не сразу строилась.|Moscú no se construyó de golpe.|No se ganó Zamora en una hora|neutral|Не спеши, Москва не сразу строилась.|No te precipites, las cosas llevan su tiempo.
+collocation|сдавать экзамен|entregar examen|presentarse a un examen|neutral|Завтра я сдаю экзамен.|Mañana me examino.
+collocation|обращать внимание|dirigir atención|prestar atención|neutral|Обрати внимание на эту деталь.|Fíjate en este detalle.
+collocation|иметь значение|tener significado|importar; tener importancia|neutral|Это не имеет значения.|Eso no importa.
+collocation|брать такси|coger taxi|coger un taxi|neutral|Давай возьмём такси.|Cojamos un taxi.
+slang|круто|—|¡genial!; ¡qué pasada!|juvenil|Круто! Мне нравится.|¡Qué pasada! Me gusta.
+slang|прикольно|—|gracioso; chulo|juvenil|Это очень прикольно.|Esto es muy chulo.

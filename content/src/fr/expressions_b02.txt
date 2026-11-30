@@ -1,0 +1,24 @@
+# tipo|texto|literal|significado|registro|ejemplo|traducción del ejemplo
+idiom|Bonne chance !|¡Buena suerte!|¡Suerte!|neutral|Bonne chance pour ton examen !|¡Suerte en el examen!
+idiom|Bon courage !|¡Buen ánimo!|¡Ánimo!|neutral|Tu as beaucoup de travail ? Bon courage !|¿Tienes mucho trabajo? ¡Ánimo!
+idiom|Bonne année !|¡Buen año!|¡Feliz año nuevo!|neutral|Bonne année et bonne santé !|¡Feliz año y mucha salud!
+idiom|À tes souhaits !|¡A tus deseos!|¡Jesús! (estornudo)|neutral|Atchoum ! — À tes souhaits !|¡Achís! — ¡Jesús!
+idiom|Ça ne fait rien.|Eso no hace nada.|No pasa nada|neutral|Pardon ! — Ça ne fait rien.|¡Perdón! — No pasa nada.
+idiom|Tant pis !|¡Tanto peor!|¡Qué le vamos a hacer!|neutral|Il n'y a plus de place ? Tant pis !|¿No quedan sitios? ¡Qué le vamos a hacer!
+idiom|Avoir la pêche|Tener el melocotón|Estar en plena forma|coloquial|Ce matin, j'ai la pêche !|¡Esta mañana estoy a tope!
+idiom|Avoir le moral à zéro|Tener la moral a cero|Estar por los suelos|coloquial|Depuis son départ, j'ai le moral à zéro.|Desde que se fue, estoy por los suelos.
+idiom|Casser les pieds|Romper los pies|Dar la lata|coloquial|Tu me casses les pieds !|¡Me estás dando la lata!
+idiom|Donner sa langue au chat|Dar la lengua al gato|Rendirse (en una adivinanza)|coloquial|Je ne sais pas, je donne ma langue au chat.|No lo sé, me rindo.
+idiom|Raconter des salades|Contar ensaladas|Contar trolas|coloquial|Arrête de raconter des salades !|¡Deja de contar trolas!
+idiom|Être dans les nuages|Estar en las nubes|Estar distraído|neutral|Tu es encore dans les nuages.|Otra vez estás en las nubes.
+proverb|Loin des yeux, loin du cœur.|Lejos de los ojos, lejos del corazón.|Ojos que no ven, corazón que no siente|neutral|Ils ne s'écrivent plus : loin des yeux, loin du cœur.|Ya no se escriben: ojos que no ven, corazón que no siente.
+proverb|Après la pluie, le beau temps.|Después de la lluvia, el buen tiempo.|Después de la tormenta llega la calma|neutral|Courage, après la pluie, le beau temps.|Ánimo, después de la tormenta llega la calma.
+proverb|Vouloir, c'est pouvoir.|Querer es poder.|Querer es poder|neutral|Tu vas y arriver : vouloir, c'est pouvoir.|Lo vas a conseguir: querer es poder.
+proverb|Tout est bien qui finit bien.|Todo está bien si acaba bien.|Bien está lo que bien acaba|neutral|On a eu peur, mais tout est bien qui finit bien.|Pasamos miedo, pero bien está lo que bien acaba.
+collocation|passer un examen|pasar un examen|presentarse a un examen|neutral|Demain, je passe un examen.|Mañana me examino.
+collocation|faire la grasse matinée|hacer la mañana grasa|quedarse en la cama hasta tarde|coloquial|Dimanche, je fais la grasse matinée.|El domingo me quedo en la cama hasta tarde.
+collocation|prendre rendez-vous|tomar cita|pedir cita|neutral|J'ai pris rendez-vous chez le dentiste.|He pedido cita con el dentista.
+collocation|faire les courses|hacer las carreras|hacer la compra|neutral|Je fais les courses le samedi.|Hago la compra los sábados.
+slang|bosser|—|currar; trabajar|coloquial|Je bosse demain.|Mañana curro.
+slang|un boulot|—|un curro|coloquial|Il a trouvé un boulot.|Ha encontrado curro.
+slang|la bagnole|—|el coche (buga)|coloquial|Ma bagnole est en panne.|Mi coche está averiado.

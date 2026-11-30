@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "lang": "el",
- "generated_at": "2026-11-30T15:58:01+00:00",
+ "generated_at": "2026-11-30T17:50:30+00:00",
  "sources": [
   {
    "id": "claude",
@@ -170620,7 +170620,7 @@
      "text": "Πάω στο σούπερ μάρκετ.",
      "es": "Voy al supermercado.",
      "translit": "páo sto soúper márket.",
-     "highlight": "μάρκετ",
+     "highlight": "σούπερ",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -489005,6 +489005,558 @@
     "es": "¿Qué dices, tío?"
    },
    "translit": "fíle",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:29",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Καλή τύχη!",
+   "literal_es": "¡Buena suerte!",
+   "meaning_es": "¡Suerte!",
+   "register": "neutral",
+   "example": {
+    "text": "Καλή τύχη στις εξετάσεις!",
+    "es": "¡Suerte en los exámenes!"
+   },
+   "translit": "kalí týchi!",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:30",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Καλή επιτυχία!",
+   "literal_es": "¡Buen éxito!",
+   "meaning_es": "¡Mucho éxito!",
+   "register": "neutral",
+   "example": {
+    "text": "Καλή επιτυχία στη νέα δουλειά!",
+    "es": "¡Mucho éxito en el nuevo trabajo!"
+   },
+   "translit": "kalí epitychía!",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:31",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Καλή χρονιά!",
+   "literal_es": "¡Buen año!",
+   "meaning_es": "¡Feliz año nuevo!",
+   "register": "neutral",
+   "example": {
+    "text": "Καλή χρονιά σε όλους!",
+    "es": "¡Feliz año a todos!"
+   },
+   "translit": "kalí chroniá!",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:32",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Καλό μήνα!",
+   "literal_es": "¡Buen mes!",
+   "meaning_es": "¡Feliz mes! (saludo del primer día del mes)",
+   "register": "neutral",
+   "example": {
+    "text": "Καλημέρα και καλό μήνα!",
+    "es": "¡Buenos días y feliz mes!"
+   },
+   "translit": "kaló mína!",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:33",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Με γεια!",
+   "literal_es": "¡Con salud!",
+   "meaning_es": "¡Que lo disfrutes! (al estrenar algo)",
+   "register": "neutral",
+   "example": {
+    "text": "Ωραίο φόρεμα, με γεια!",
+    "es": "Bonito vestido, ¡que lo disfrutes!"
+   },
+   "translit": "me geia!",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:34",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Καλή ξεκούραση!",
+   "literal_es": "¡Buen descanso!",
+   "meaning_es": "¡Que descanses!",
+   "register": "neutral",
+   "example": {
+    "text": "Τα λέμε αύριο, καλή ξεκούραση!",
+    "es": "Hasta mañana, ¡que descanses!"
+   },
+   "translit": "kalí xekoúrasi!",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:35",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Δεν βαριέσαι!",
+   "literal_es": "¡No te aburras!",
+   "meaning_es": "¡Déjalo, da igual!",
+   "register": "coloquial",
+   "example": {
+    "text": "Δεν βαριέσαι, θα το κάνω αύριο.",
+    "es": "Bah, da igual, lo haré mañana."
+   },
+   "translit": "den variésai!",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:36",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Άφησέ το!",
+   "literal_es": "¡Déjalo!",
+   "meaning_es": "¡Déjalo!; ¡olvídalo!",
+   "register": "coloquial",
+   "example": {
+    "text": "Άφησέ το, θα το κάνω εγώ.",
+    "es": "Déjalo, lo hago yo."
+   },
+   "translit": "afisé to!",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:37",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Πάει καλά;",
+   "literal_es": "¿Va bien?",
+   "meaning_es": "¿Estás bien de la cabeza? (incredulidad)",
+   "register": "coloquial",
+   "example": {
+    "text": "Πας καλά; Θα βγεις με τέτοιο κρύο;",
+    "es": "¿Estás bien? ¿Vas a salir con este frío?"
+   },
+   "translit": "páei kalá;",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:38",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Κόβω δρόμο",
+   "literal_es": "Corto camino",
+   "meaning_es": "Atajar",
+   "register": "neutral",
+   "example": {
+    "text": "Αν κόψουμε δρόμο από εδώ, θα φτάσουμε νωρίτερα.",
+    "es": "Si atajamos por aquí, llegaremos antes."
+   },
+   "translit": "kóvo drómo",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:39",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Παίρνω τα βουνά",
+   "literal_es": "Cojo los montes",
+   "meaning_es": "Desesperarse; salir huyendo",
+   "register": "coloquial",
+   "example": {
+    "text": "Με τόση φασαρία θα πάρω τα βουνά!",
+    "es": "¡Con tanto jaleo me voy a volver loco!"
+   },
+   "translit": "paírno ta vouná",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:40",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Τα βρήκαμε",
+   "literal_es": "Las encontramos",
+   "meaning_es": "Nos pusimos de acuerdo; hicimos las paces",
+   "register": "coloquial",
+   "example": {
+    "text": "Μαλώσαμε, αλλά τελικά τα βρήκαμε.",
+    "es": "Discutimos, pero al final nos entendimos."
+   },
+   "translit": "ta vríkame",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:41",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Είναι στον κόσμο του",
+   "literal_es": "Está en su mundo",
+   "meaning_es": "Está en las nubes",
+   "register": "coloquial",
+   "example": {
+    "text": "Μην του μιλάς, είναι στον κόσμο του.",
+    "es": "No le hables, está en las nubes."
+   },
+   "translit": "eínai ston kósmo tou",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:42",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Βάζω τα δυνατά μου",
+   "literal_es": "Pongo mis fuerzas",
+   "meaning_es": "Hacer todo lo posible",
+   "register": "neutral",
+   "example": {
+    "text": "Θα βάλω τα δυνατά μου.",
+    "es": "Haré todo lo posible."
+   },
+   "translit": "vázo ta dynatá mou",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:proverb:43",
+   "lang": "el",
+   "kind": "proverb",
+   "text": "Η υγεία είναι το παν.",
+   "literal_es": "La salud es el todo.",
+   "meaning_es": "Lo más importante es la salud",
+   "register": "neutral",
+   "example": {
+    "text": "Μην ανησυχείς για τα λεφτά, η υγεία είναι το παν.",
+    "es": "No te preocupes por el dinero, la salud es lo más importante."
+   },
+   "translit": "i ygeía eínai to pan.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:proverb:44",
+   "lang": "el",
+   "kind": "proverb",
+   "text": "Ο καλός ο καπετάνιος στη φουρτούνα φαίνεται.",
+   "literal_es": "El buen capitán se ve en la tempestad.",
+   "meaning_es": "En los momentos difíciles se ve quién vale",
+   "register": "neutral",
+   "example": {
+    "text": "Τώρα θα δούμε: ο καλός ο καπετάνιος στη φουρτούνα φαίνεται.",
+    "es": "Ahora veremos quién vale de verdad."
+   },
+   "translit": "o kalós o kapetánios sti fourtoúna faínetai.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:proverb:45",
+   "lang": "el",
+   "kind": "proverb",
+   "text": "Η γλώσσα κόκαλα δεν έχει και κόκαλα τσακίζει.",
+   "literal_es": "La lengua no tiene huesos y rompe huesos.",
+   "meaning_es": "Las palabras hieren",
+   "register": "neutral",
+   "example": {
+    "text": "Πρόσεχε τι λες: η γλώσσα κόκαλα δεν έχει και κόκαλα τσακίζει.",
+    "es": "Cuidado con lo que dices: las palabras hieren."
+   },
+   "translit": "i glóssa kókala den échei kai kókala tsakízei.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:collocation:46",
+   "lang": "el",
+   "kind": "collocation",
+   "text": "κάνω βόλτα",
+   "literal_es": "hago paseo",
+   "meaning_es": "dar un paseo",
+   "register": "neutral",
+   "example": {
+    "text": "Πάμε να κάνουμε μια βόλτα.",
+    "es": "Vamos a dar un paseo."
+   },
+   "translit": "káno vólta",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:collocation:47",
+   "lang": "el",
+   "kind": "collocation",
+   "text": "παίρνω απόφαση",
+   "literal_es": "tomo decisión",
+   "meaning_es": "tomar una decisión",
+   "register": "neutral",
+   "example": {
+    "text": "Πήρα την απόφαση να φύγω.",
+    "es": "Tomé la decisión de irme."
+   },
+   "translit": "paírno apófasi",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:collocation:48",
+   "lang": "el",
+   "kind": "collocation",
+   "text": "κάνω παρέα",
+   "literal_es": "hago compañía",
+   "meaning_es": "ir con; hacer compañía",
+   "register": "neutral",
+   "example": {
+    "text": "Κάνουμε παρέα από το σχολείο.",
+    "es": "Somos amigos desde el colegio."
+   },
+   "translit": "káno paréa",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:collocation:49",
+   "lang": "el",
+   "kind": "collocation",
+   "text": "δίνω εξετάσεις",
+   "literal_es": "doy exámenes",
+   "meaning_es": "presentarse a un examen",
+   "register": "neutral",
+   "example": {
+    "text": "Δίνω εξετάσεις τον Ιούνιο.",
+    "es": "Me examino en junio."
+   },
+   "translit": "díno exetáseis",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:collocation:50",
+   "lang": "el",
+   "kind": "collocation",
+   "text": "βγάζω λεφτά",
+   "literal_es": "saco dinero",
+   "meaning_es": "ganar dinero",
+   "register": "coloquial",
+   "example": {
+    "text": "Βγάζει πολλά λεφτά.",
+    "es": "Gana mucho dinero."
+   },
+   "translit": "vgázo leftá",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:slang:51",
+   "lang": "el",
+   "kind": "slang",
+   "text": "τέλειο",
+   "literal_es": "perfecto",
+   "meaning_es": "¡genial!",
+   "register": "juvenil",
+   "example": {
+    "text": "Τέλειο! Πάμε!",
+    "es": "¡Genial! ¡Vamos!"
+   },
+   "translit": "téleio",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:slang:52",
+   "lang": "el",
+   "kind": "slang",
+   "text": "μάγκας",
+   "literal_es": "—",
+   "meaning_es": "tío listo; tipo con estilo",
+   "register": "coloquial",
+   "example": {
+    "text": "Είναι μάγκας ο φίλος σου.",
+    "es": "Tu amigo es un tío con estilo."
+   },
+   "translit": "mágkas",
    "provenance": {
     "status": "ai_draft",
     "sources": [

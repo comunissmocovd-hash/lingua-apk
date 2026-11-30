@@ -1,0 +1,158 @@
+# Bloque 2 (c): adjetivos, adverbios y palabras gramaticales
+nu|adj|desnudo|cuerpo|Il marche pieds nus.|Camina descalzo.|
+pur|adj|puro|adjetivos_comunes|De l'eau pure.|Agua pura.|
+second|adj|segundo|numeros|Une seconde chance.|Una segunda oportunidad.|Se pronuncia [səɡɔ̃].
+militaire|adj|militar|sociedad|Le service militaire.|El servicio militar.|
+américain|adj|estadounidense; americano|lugares|Un film américain.|Una película estadounidense.|
+fier|adj|orgulloso|emociones|Je suis fier de toi.|Estoy orgulloso de ti.|
+général|adj|general|abstracto|En général, je me lève tôt.|En general, me levanto temprano.|
+présent|adj|presente|tiempo|Tout le monde est présent.|Todos están presentes.|
+national|adj|nacional|sociedad|La fête nationale.|La fiesta nacional.|
+allemand|adj|alemán|lugares|Une voiture allemande.|Un coche alemán.|
+immense|adj|inmenso|adjetivos_comunes|Une maison immense.|Una casa inmensa.|
+large|adj|ancho|adjetivos_comunes|Une rue large.|Una calle ancha.|Falso amigo: «largo» se dice long.
+exact|adj|exacto|adjetivos_comunes|C'est exact.|Es exacto.|
+immobile|adj|inmóvil|adjetivos_comunes|Il reste immobile.|Se queda inmóvil.|
+rare|adj|raro; escaso|adjetivos_comunes|C'est très rare.|Es muy raro.|
+merveilleux|adj|maravilloso|adjetivos_comunes|Une journée merveilleuse.|Un día maravilloso.|
+rose|adj|rosa|colores|Une robe rose.|Un vestido rosa.|
+vif|adj|vivo; intenso|adjetivos_comunes|Des couleurs vives.|Colores vivos.|
+magnifique|adj|magnífico|adjetivos_comunes|Un paysage magnifique.|Un paisaje magnífico.|
+unique|adj|único|adjetivos_comunes|C'est une occasion unique.|Es una ocasión única.|
+naturel|adj|natural|naturaleza|Un produit naturel.|Un producto natural.|
+spécial|adj|especial|adjetivos_comunes|Un menu spécial.|Un menú especial.|
+excellent|adj|excelente|adjetivos_comunes|Un excellent repas.|Una comida excelente.|
+politique|adj|político|sociedad|Un parti politique.|Un partido político.|
+ridicule|adj|ridículo|emociones|C'est ridicule !|¡Es ridículo!|
+nombreux|adj|numeroso|cantidad|De nombreux touristes.|Numerosos turistas.|
+sacré|adj|sagrado; menudo (coloq.)|cultura|Un lieu sacré.|Un lugar sagrado.|Antepuesto y coloquial: menudo (un sacré problème).
+commun|adj|común|abstracto|Nous avons des amis communs.|Tenemos amigos en común.|
+épais|adj|grueso; espeso|adjetivos_comunes|Un brouillard épais.|Una niebla espesa.|
+curieux|adj|curioso|personas|Il est très curieux.|Es muy curioso.|
+pâle|adj|pálido|cuerpo|Tu es tout pâle.|Estás muy pálido.|
+stupide|adj|estúpido|personas|Quelle question stupide !|¡Qué pregunta tan estúpida!|
+blond|adj|rubio|cuerpo|Elle a les cheveux blonds.|Tiene el pelo rubio.|
+personnel|adj|personal|personas|C'est une question personnelle.|Es una pregunta personal.|
+privé|adj|privado|sociedad|Une école privée.|Un colegio privado.|
+social|adj|social|sociedad|Les réseaux sociaux.|Las redes sociales.|
+économique|adj|económico|economia|La situation économique.|La situación económica.|
+culturel|adj|cultural|cultura|Un centre culturel.|Un centro cultural.|
+international|adj|internacional|sociedad|Un aéroport international.|Un aeropuerto internacional.|
+européen|adj|europeo|lugares|L'Union européenne.|La Unión Europea.|
+italien|adj|italiano|lugares|La cuisine italienne.|La cocina italiana.|
+russe|adj|ruso|lugares|La langue russe.|La lengua rusa.|
+grec|adj|griego|lugares|La salade grecque.|La ensalada griega.|Femenino grecque.
+chinois|adj|chino|lugares|Un restaurant chinois.|Un restaurante chino.|
+étroit|adj|estrecho|adjetivos_comunes|Un couloir étroit.|Un pasillo estrecho.|
+mou|adj|blando|adjetivos_comunes|Un matelas mou.|Un colchón blando.|Femenino molle; ante vocal mol.
+amer|adj|amargo|comida|Le café est amer.|El café está amargo.|
+salé|adj|salado|comida|C'est trop salé.|Está demasiado salado.|
+sucré|adj|dulce; azucarado|comida|Le thé est sucré.|El té lleva azúcar.|
+épicé|adj|picante|comida|Un plat épicé.|Un plato picante.|
+cru|adj|crudo|comida|Du poisson cru.|Pescado crudo.|
+mûr|adj|maduro|comida|Les tomates sont mûres.|Los tomates están maduros.|
+mouillé|adj|mojado|tiempo|Mes chaussures sont mouillées.|Mis zapatos están mojados.|
+humide|adj|húmedo|tiempo|Le climat est humide.|El clima es húmedo.|
+brillant|adj|brillante|adjetivos_comunes|Un élève brillant.|Un alumno brillante.|
+foncé|adj|oscuro (color)|colores|Bleu foncé.|Azul oscuro.|
+violet|adj|violeta; morado|colores|Une fleur violette.|Una flor morada.|
+marron|adj|marrón|colores|Des yeux marron.|Ojos marrones.|Invariable.
+roux|adj|pelirrojo|cuerpo|Une fille rousse.|Una chica pelirroja.|
+brun|adj|moreno (pelo); castaño|cuerpo|Il a les cheveux bruns.|Tiene el pelo castaño oscuro.|
+maigre|adj|flaco|cuerpo|Il est trop maigre.|Está demasiado flaco.|
+mignon|adj|mono; lindo|personas|Quel bébé mignon !|¡Qué bebé tan mono!|
+timide|adj|tímido|personas|Il est un peu timide.|Es un poco tímido.|
+paresseux|adj|perezoso|personas|Ne sois pas paresseux.|No seas perezoso.|
+honnête|adj|honrado|personas|C'est un homme honnête.|Es un hombre honrado.|
+courageux|adj|valiente|personas|Tu es très courageux.|Eres muy valiente.|
+jaloux|adj|celoso|emociones|Il est jaloux de son frère.|Tiene celos de su hermano.|
+nerveux|adj|nervioso|emociones|Je suis nerveux avant l'examen.|Estoy nervioso antes del examen.|
+inquiet|adj|preocupado; inquieto|emociones|Je suis inquiet pour toi.|Estoy preocupado por ti.|Femenino inquiète.
+surpris|adj|sorprendido|emociones|J'ai été surpris.|Me sorprendí.|
+déçu|adj|decepcionado|emociones|Je suis déçu.|Estoy decepcionado.|
+ravi|adj|encantado|emociones|Je suis ravi de vous voir.|Encantado de verle.|
+satisfait|adj|satisfecho|emociones|Vous êtes satisfait ?|¿Está satisfecho?|
+étonné|adj|asombrado|emociones|Il avait l'air étonné.|Parecía asombrado.|
+énervé|adj|irritado; nervioso|emociones|Elle est énervée.|Está irritada.|
+pressé|adj|con prisa|tiempo|Je suis pressé.|Tengo prisa.|
+marié|adj|casado|familia|Il est marié.|Está casado.|
+célibataire|adj|soltero|familia|Elle est célibataire.|Está soltera.|
+divorcé|adj|divorciado|familia|Ses parents sont divorcés.|Sus padres están divorciados.|
+aveugle|adj|ciego|salud|Un chien pour aveugles.|Un perro para ciegos.|
+sourd|adj|sordo|salud|Il est un peu sourd.|Está un poco sordo.|
+gratuit|adj|gratuito|compras|L'entrée est gratuite.|La entrada es gratuita.|
+pratique|adj|práctico|adjetivos_comunes|C'est très pratique.|Es muy práctico.|
+confortable|adj|cómodo|casa|Un canapé confortable.|Un sofá cómodo.|
+agréable|adj|agradable|adjetivos_comunes|Une soirée agréable.|Una velada agradable.|
+désagréable|adj|desagradable|adjetivos_comunes|Une odeur désagréable.|Un olor desagradable.|
+compliqué|adj|complicado|abstracto|C'est compliqué.|Es complicado.|
+précis|adj|preciso|abstracto|Une réponse précise.|Una respuesta precisa.|
+complet|adj|completo; lleno|adjetivos_comunes|L'hôtel est complet.|El hotel está completo.|
+obligatoire|adj|obligatorio|sociedad|La ceinture est obligatoire.|El cinturón es obligatorio.|
+probable|adj|probable|abstracto|C'est peu probable.|Es poco probable.|
+actuel|adj|actual|tiempo|La situation actuelle.|La situación actual.|Falso amigo parcial: no significa «real».
+récent|adj|reciente|tiempo|Une photo récente.|Una foto reciente.|
+précédent|adj|anterior|tiempo|La semaine précédente.|La semana anterior.|
+quotidien|adj|cotidiano|tiempo|La vie quotidienne.|La vida cotidiana.|
+régulier|adj|regular|tiempo|Un vol régulier.|Un vuelo regular.|
+principal|adj|principal|adjetivos_comunes|La rue principale.|La calle principal.|
+essentiel|adj|esencial|abstracto|C'est l'essentiel.|Es lo esencial.|
+fragile|adj|frágil|adjetivos_comunes|Attention, c'est fragile.|Cuidado, es frágil.|
+solide|adj|sólido|adjetivos_comunes|Une table solide.|Una mesa sólida.|
+autant|adv|tanto|cantidad|Je n'ai jamais autant ri.|Nunca me he reído tanto.|
+aussitôt|adv|en seguida|tiempo|Il est parti aussitôt.|Se fue en seguida.|
+moindre|adj|menor|cantidad|Je n'en ai pas la moindre idée.|No tengo ni la menor idea.|
+dessus|adv|encima|lugares|Mets-le dessus.|Ponlo encima.|
+justement|adv|precisamente|adverbios|C'est justement ce que je voulais dire.|Es precisamente lo que quería decir.|
+guère|adv|apenas; casi no|adverbios|Il ne mange guère.|Apenas come.|Va con ne: ne… guère.
+désormais|adv|en adelante|tiempo|Désormais, je viendrai à l'heure.|De ahora en adelante, llegaré puntual.|
+davantage|adv|más|cantidad|Je voudrais en savoir davantage.|Quisiera saber más.|
+autrefois|adv|antaño|tiempo|Autrefois, ici il y avait une ferme.|Antes aquí había una granja.|
+parfaitement|adv|perfectamente|adverbios|Je comprends parfaitement.|Lo entiendo perfectamente.|
+évidemment|adv|evidentemente; claro|adverbios|Évidemment, il est en retard.|Evidentemente, llega tarde.|
+brusquement|adv|bruscamente; de repente|adverbios|Il s'est levé brusquement.|Se levantó de golpe.|
+dedans|adv|dentro|lugares|Il fait froid dedans.|Dentro hace frío.|
+certainement|adv|ciertamente; seguramente|adverbios|Il viendra certainement.|Seguramente vendrá.|
+là-haut|adv|allí arriba|lugares|Regarde là-haut !|¡Mira allí arriba!|
+probablement|adv|probablemente|adverbios|Il va probablement pleuvoir.|Probablemente va a llover.|
+lors|adv|entonces; durante (lors de)|tiempo|Lors de mon voyage.|Durante mi viaje.|lors de = durante, con ocasión de.
+finalement|adv|finalmente; al final|tiempo|Finalement, on est restés.|Al final nos quedamos.|
+également|adv|también; igualmente|adverbios|Il parle également russe.|También habla ruso.|
+autrement|adv|de otro modo|adverbios|Je ne peux pas faire autrement.|No puedo hacerlo de otra manera.|
+deuxième|adj|segundo|numeros|Le deuxième étage.|El segundo piso.|
+immédiatement|adv|inmediatamente|tiempo|Viens immédiatement !|¡Ven inmediatamente!|
+durant|prep|durante|gramatical|Durant l'été.|Durante el verano.|
+hors|prep|fuera de|gramatical|Hors de question !|¡Ni hablar!|
+auprès|prep|junto a; ante|gramatical|Il vit auprès de sa mère.|Vive junto a su madre.|auprès de.
+dès|prep|desde|tiempo|Dès demain.|A partir de mañana.|
+grâce|prep|gracias (a)|gramatical|Grâce à toi, j'ai réussi.|Gracias a ti, lo conseguí.|grâce à.
+sinon|conj|si no; de lo contrario|gramatical|Dépêche-toi, sinon on va rater le train.|Date prisa, si no perderemos el tren.|
+or|conj|ahora bien; pues bien|gramatical|Or, il n'était pas là.|Ahora bien, no estaba allí.|Homónimo: or = oro.
+soit|conj|o sea; ya sea|gramatical|Soit tu viens, soit tu restes.|O vienes o te quedas.|
+ceci|pron|esto|gramatical|Ceci est un cadeau.|Esto es un regalo.|
+celui-ci|pron|este|gramatical|Je préfère celui-ci.|Prefiero este.|
+celui-là|pron|ese; aquel|gramatical|Pas celui-là, l'autre.|Ese no, el otro.|
+laquelle|pron|la cual; cuál|gramatical|Laquelle tu préfères ?|¿Cuál prefieres?|
+lui-même|pron|él mismo|gramatical|Il l'a fait lui-même.|Lo hizo él mismo.|
+moi-même|pron|yo mismo|gramatical|Je l'ai fait moi-même.|Lo hice yo mismo.|
+elle-même|pron|ella misma|gramatical|Elle l'a dit elle-même.|Lo dijo ella misma.|
+soi|pron|sí (mismo)|gramatical|Chacun pour soi.|Cada uno a lo suyo.|
+oh|interj|¡oh!|comunicacion|Oh, c'est beau !|¡Oh, qué bonito!|
+ah|interj|¡ah!|comunicacion|Ah, te voilà !|¡Ah, aquí estás!|
+eh|interj|¡eh!|comunicacion|Eh, attends-moi !|¡Eh, espérame!|
+hein|interj|¿eh?; ¿no?|comunicacion|C'est bien, hein ?|Está bien, ¿eh?|Coloquial.
+hé|interj|¡eh!|comunicacion|Hé, toi !|¡Eh, tú!|
+tiens|interj|¡toma!; ¡anda!|comunicacion|Tiens, c'est pour toi.|Toma, es para ti.|Imperativo de tenir lexicalizado.
+allô|interj|¿diga?; ¿sí? (al teléfono)|comunicacion|Allô, qui est à l'appareil ?|¿Diga? ¿Quién es?|
+euh|interj|eh… (duda)|comunicacion|Euh, je ne sais pas.|Eh… no sé.|
+ouais|interj|sí (coloq.)|comunicacion|Ouais, d'accord.|Sí, vale.|Coloquial.
+quinze|num|quince|numeros|Quinze jours.|Quince días.|Quinze jours = dos semanas.
+trente|num|treinta|numeros|Il a trente ans.|Tiene treinta años.|
+quarante|num|cuarenta|numeros|Quarante minutes.|Cuarenta minutos.|
+cinquante|num|cincuenta|numeros|Cinquante euros.|Cincuenta euros.|
+soixante|num|sesenta|numeros|Soixante secondes.|Sesenta segundos.|
+douze|num|doce|numeros|Douze œufs.|Doce huevos.|
+onze|num|once|numeros|Onze heures.|Las once.|
+treize|num|trece|numeros|Le treize mai.|El trece de mayo.|
+quatorze|num|catorce|numeros|Quatorze juillet.|Catorce de julio.|
+seize|num|dieciséis|numeros|Seize ans.|Dieciséis años.|

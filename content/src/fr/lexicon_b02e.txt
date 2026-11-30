@@ -1,0 +1,129 @@
+# Bloque 2 (e): profesiones, familia, educación, cultura, tecnología, economía
+crayon|noun|lápiz|educacion|Écris au crayon.|Escribe a lápiz.|
+gomme|noun|goma de borrar|educacion|Tu me prêtes ta gomme ?|¿Me prestas la goma?|
+récréation|noun|recreo|educacion|Les enfants jouent pendant la récréation.|Los niños juegan durante el recreo.|Coloquial: récré.
+exercice|noun|ejercicio|educacion|Faites l'exercice trois.|Hagan el ejercicio tres.|
+diplôme|noun|título; diploma|educacion|Il a obtenu son diplôme.|Obtuvo su título.|
+bourse|noun|beca; bolsa (valores)|educacion,economia|Elle a une bourse d'études.|Tiene una beca de estudios.|
+faculté|noun|facultad|educacion|La faculté de médecine.|La facultad de medicina.|
+manuel|noun|manual; libro de texto|educacion|Le manuel de français.|El libro de francés.|
+mathématiques|noun|matemáticas|educacion|J'aime les mathématiques.|Me gustan las matemáticas.|Coloquial: les maths.
+physique|noun|física|educacion|Un cours de physique.|Una clase de física.|
+chimie|noun|química|educacion|Un examen de chimie.|Un examen de química.|
+géographie|noun|geografía|educacion|La géographie de la France.|La geografía de Francia.|
+employé|noun|empleado|trabajo|Un employé de banque.|Un empleado de banca.|
+ouvrier|noun|obrero|trabajo|Les ouvriers de l'usine.|Los obreros de la fábrica.|
+agriculteur|noun|agricultor|trabajo|Un agriculteur cultive la terre.|Un agricultor cultiva la tierra.|
+pêcheur|noun|pescador|trabajo|Les pêcheurs rentrent au port.|Los pescadores vuelven al puerto.|
+pilote|noun|piloto|transporte,trabajo|Le pilote de l'avion.|El piloto del avión.|
+caissier|noun|cajero|compras,trabajo|La caissière du supermarché.|La cajera del supermercado.|
+comptable|noun|contable|trabajo|Le comptable vérifie les comptes.|El contable revisa las cuentas.|
+architecte|noun|arquitecto|trabajo|Un architecte célèbre.|Un arquitecto famoso.|
+pompier|noun|bombero|trabajo|Les pompiers ont éteint le feu.|Los bomberos apagaron el fuego.|
+poète|noun|poeta|cultura|Baudelaire est un grand poète.|Baudelaire es un gran poeta.|
+photographe|noun|fotógrafo|trabajo|Un photographe de mode.|Un fotógrafo de moda.|
+plombier|noun|fontanero|trabajo,casa|Il faut appeler un plombier.|Hay que llamar a un fontanero.|
+électricien|noun|electricista|trabajo,casa|L'électricien répare la lumière.|El electricista arregla la luz.|
+secrétaire|noun|secretario|trabajo|La secrétaire répond au téléphone.|La secretaria contesta al teléfono.|
+dentiste|noun|dentista|salud,trabajo|J'ai rendez-vous chez le dentiste.|Tengo cita con el dentista.|
+vétérinaire|noun|veterinario|salud,trabajo|On emmène le chien chez le vétérinaire.|Llevamos al perro al veterinario.|
+pharmacien|noun|farmacéutico|salud,trabajo|Demande au pharmacien.|Pregunta al farmacéutico.|
+informaticien|noun|informático|tecnologia,trabajo|Il est informaticien.|Es informático.|
+journaliste|noun|periodista|medios,trabajo|Une journaliste célèbre.|Una periodista famosa.|
+traducteur|noun|traductor|comunicacion,trabajo|Un traducteur professionnel.|Un traductor profesional.|
+chanteur|noun|cantante|cultura|Un chanteur français.|Un cantante francés.|
+musicien|noun|músico|cultura|Un musicien de rue.|Un músico callejero.|
+grève|noun|huelga|trabajo|Les trains sont en grève.|Los trenes están en huelga.|
+chômage|noun|paro; desempleo|economia|Il est au chômage.|Está en paro.|
+retraite|noun|jubilación|economia|Mon grand-père est à la retraite.|Mi abuelo está jubilado.|
+retraité|noun|jubilado|personas|Les retraités voyagent beaucoup.|Los jubilados viajan mucho.|
+congrès|noun|congreso|trabajo|Un congrès médical.|Un congreso médico.|
+entretien|noun|entrevista; mantenimiento|trabajo|J'ai un entretien d'embauche.|Tengo una entrevista de trabajo.|
+fiancé|noun|prometido|familia|Je te présente mon fiancé.|Te presento a mi prometido.|
+divorce|noun|divorcio|familia|Ils ont demandé le divorce.|Pidieron el divorcio.|
+petit-fils|noun|nieto|familia|Il joue avec son petit-fils.|Juega con su nieto.|
+petite-fille|noun|nieta|familia|Sa petite-fille a cinq ans.|Su nieta tiene cinco años.|
+neveu|noun|sobrino|familia|Mon neveu habite à Lyon.|Mi sobrino vive en Lyon.|
+nièce|noun|sobrina|familia|Ma nièce est étudiante.|Mi sobrina es estudiante.|
+beau-père|noun|suegro; padrastro|familia|Mon beau-père est très gentil.|Mi suegro es muy amable.|
+belle-mère|noun|suegra; madrastra|familia|Ma belle-mère cuisine bien.|Mi suegra cocina bien.|
+jumeau|noun|gemelo|familia|Ce sont des jumeaux.|Son gemelos.|
+adolescent|noun|adolescente|personas|Un adolescent de quinze ans.|Un adolescente de quince años.|
+adulte|noun|adulto|personas|Un billet adulte.|Un billete de adulto.|
+vieillard|noun|anciano|personas|Un vieillard assis sur un banc.|Un anciano sentado en un banco.|
+veuve|noun|viuda|familia|Elle est veuve depuis dix ans.|Es viuda desde hace diez años.|
+orphelin|noun|huérfano|familia|Un enfant orphelin.|Un niño huérfano.|
+vieillesse|noun|vejez|personas|Une vieillesse heureuse.|Una vejez feliz.|
+enterrement|noun|entierro|cultura|L'enterrement aura lieu demain.|El entierro será mañana.|
+coutume|noun|costumbre|cultura|C'est une vieille coutume.|Es una vieja costumbre.|
+poésie|noun|poesía|cultura|J'aime la poésie.|Me gusta la poesía.|
+poème|noun|poema|cultura|Un poème de Victor Hugo.|Un poema de Victor Hugo.|
+conte|noun|cuento|cultura|Un conte de fées.|Un cuento de hadas.|
+peinture|noun|pintura|cultura|La peinture impressionniste.|La pintura impresionista.|
+sculpture|noun|escultura|cultura|Une sculpture de Rodin.|Una escultura de Rodin.|
+statue|noun|estatua|cultura|La statue de la Liberté.|La estatua de la Libertad.|
+orchestre|noun|orquesta|cultura|L'orchestre joue du Mozart.|La orquesta toca a Mozart.|
+guitare|noun|guitarra|cultura|Il joue de la guitare.|Toca la guitarra.|
+piano|noun|piano|cultura|Elle joue du piano.|Toca el piano.|
+opéra|noun|ópera|cultura|L'opéra de Paris.|La Ópera de París.|
+spectateur|noun|espectador|cultura|Les spectateurs applaudissent.|Los espectadores aplauden.|
+publicité|noun|publicidad; anuncio|medios|Il y a trop de publicité.|Hay demasiada publicidad.|Coloquial: pub.
+clavier|noun|teclado|tecnologia|Un clavier français.|Un teclado francés.|
+fichier|noun|archivo|tecnologia|Ouvre le fichier.|Abre el archivo.|
+application|noun|aplicación|tecnologia|Télécharge cette application.|Descarga esta aplicación.|
+chargeur|noun|cargador|tecnologia|Tu as un chargeur ?|¿Tienes cargador?|
+batterie|noun|batería|tecnologia|Ma batterie est à plat.|Me he quedado sin batería.|
+logiciel|noun|programa; software|tecnologia|Un logiciel gratuit.|Un programa gratuito.|
+réseau|noun|red|tecnologia|Il n'y a pas de réseau.|No hay cobertura.|
+site|noun|sitio (web)|tecnologia|Le site de l'université.|La web de la universidad.|
+impôt|noun|impuesto|economia|Payer ses impôts.|Pagar los impuestos.|
+crédit|noun|crédito|economia|Acheter à crédit.|Comprar a crédito.|
+portefeuille|noun|cartera|compras|J'ai perdu mon portefeuille.|He perdido la cartera.|
+porte-monnaie|noun|monedero|compras|Un porte-monnaie rouge.|Un monedero rojo.|
+bénéfice|noun|beneficio|economia|L'entreprise fait des bénéfices.|La empresa tiene beneficios.|
+dépense|noun|gasto|economia|Les dépenses du mois.|Los gastos del mes.|
+revenu|noun|ingreso; renta|economia|Un revenu moyen.|Un ingreso medio.|
+dégât|noun|daño|abstracto|L'orage a fait des dégâts.|La tormenta causó daños.|
+basket|noun|baloncesto|deporte|Il joue au basket.|Juega al baloncesto.|
+tennis|noun|tenis|deporte|On joue au tennis ?|¿Jugamos al tenis?|
+natation|noun|natación|deporte|La natation est bonne pour le dos.|La natación es buena para la espalda.|
+médaille|noun|medalla|deporte|Une médaille d'or.|Una medalla de oro.|
+compétition|noun|competición|deporte|Une compétition internationale.|Una competición internacional.|
+échecs|noun|ajedrez|tiempo_libre|On joue aux échecs ?|¿Jugamos al ajedrez?|Plural.
+loisir|noun|ocio; afición|tiempo_libre|Quels sont tes loisirs ?|¿Cuáles son tus aficiones?|
+randonnée|noun|senderismo; excursión|tiempo_libre|On fait une randonnée en montagne.|Hacemos una excursión por la montaña.|
+tente|noun|tienda de campaña|tiempo_libre|On dort sous la tente.|Dormimos en la tienda.|
+jouet|noun|juguete|familia|Des jouets pour enfants.|Juguetes para niños.|
+poupée|noun|muñeca|familia|Elle joue à la poupée.|Juega con muñecas.|
+moto|noun|moto|transporte|Il roule à moto.|Va en moto.|
+tramway|noun|tranvía|transporte|Le tramway passe toutes les cinq minutes.|El tranvía pasa cada cinco minutos.|
+passager|noun|pasajero|transporte|Les passagers montent à bord.|Los pasajeros suben a bordo.|
+embouteillage|noun|atasco|transporte|Il y a un embouteillage.|Hay un atasco.|
+essence|noun|gasolina; esencia|transporte|Je dois mettre de l'essence.|Tengo que echar gasolina.|
+permis|noun|permiso; carné|transporte|Tu as ton permis de conduire ?|¿Tienes el carné de conducir?|
+fumée|noun|humo|naturaleza|Il y a de la fumée.|Hay humo.|
+boue|noun|barro|naturaleza|Mes chaussures sont pleines de boue.|Mis zapatos están llenos de barro.|
+difficulté|noun|dificultad|abstracto|J'ai des difficultés en maths.|Tengo dificultades en matemáticas.|
+avantage|noun|ventaja|abstracto|Les avantages et les inconvénients.|Las ventajas y los inconvenientes.|
+inconvénient|noun|inconveniente|abstracto|Le seul inconvénient, c'est le prix.|El único inconveniente es el precio.|
+jalousie|noun|celos; envidia|emociones|Il est malade de jalousie.|Se muere de celos.|
+fierté|noun|orgullo|emociones|Avec fierté.|Con orgullo.|
+tristesse|noun|tristeza|emociones|Une grande tristesse.|Una gran tristeza.|
+étonnement|noun|asombro|emociones|À mon grand étonnement.|Para mi gran asombro.|
+plainte|noun|queja; denuncia|comunicacion|Porter plainte.|Poner una denuncia.|
+invitation|noun|invitación|comunicacion|Merci pour l'invitation.|Gracias por la invitación.|
+félicitations|noun|felicitaciones; enhorabuena|comunicacion|Félicitations !|¡Enhorabuena!|Plural.
+excuse|noun|excusa; disculpa|comunicacion|Je te présente mes excuses.|Te pido disculpas.|
+explication|noun|explicación|comunicacion|Une explication claire.|Una explicación clara.|
+dispute|noun|pelea; discusión|emociones|Une dispute entre amis.|Una pelea entre amigos.|
+voleur|noun|ladrón|sociedad|La police a arrêté le voleur.|La policía detuvo al ladrón.|
+punition|noun|castigo|sociedad|Une punition sévère.|Un castigo severo.|
+tribunal|noun|tribunal|sociedad|L'affaire est devant le tribunal.|El caso está en los tribunales.|
+élection|noun|elección|sociedad|Les élections présidentielles.|Las elecciones presidenciales.|
+citoyen|noun|ciudadano|sociedad|Un citoyen français.|Un ciudadano francés.|
+population|noun|población|sociedad|La population de la ville.|La población de la ciudad.|
+pauvreté|noun|pobreza|sociedad|La lutte contre la pauvreté.|La lucha contra la pobreza.|
+environnement|noun|medio ambiente|naturaleza|Protéger l'environnement.|Proteger el medio ambiente.|
+climat|noun|clima|tiempo|Un climat doux.|Un clima suave.|
+pollution|noun|contaminación|naturaleza|La pollution de l'air.|La contaminación del aire.|
+énergie|noun|energía|naturaleza|L'énergie solaire.|La energía solar.|

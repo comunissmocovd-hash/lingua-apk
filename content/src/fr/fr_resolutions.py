@@ -26,3 +26,27 @@ RESOLUTIONS = {
     "vouloir": {"Verbiste «veuille»": "Imperativo de cortesía normativo: veuille, veuillons, veuillez (veuillez patienter). Veux/voulez existen pero son raros.",
                 "Verbiste «veuillons»": "Ídem.", "Verbiste «veuillez»": "Ídem."},
 }
+RESOLUTIONS.update({
+    "fier": {"_ipa": "/fjɛʁ/", "_ipa_why": "Adjetivo fier /fjɛʁ/ (Lexique); la entrada /fje/ de ipa-dict corresponde al verbo se fier."},
+    "mou": {"_add": [(["ADJ", "FEM", "SG"], "molle", "mɔl"), (["ADJ", "FEM", "PL"], "molles", "mɔl")],
+            "_add_why": "Lexique asigna «molle» a un lema propio; femenino de mou (forma mol ante vocal)."},
+    "beige": {"_accept": "Adjetivo de color con una sola forma para ambos géneros (beige/beiges)."},
+    "enceinte": {"_accept": "Adjetivo que solo se usa en femenino."},
+    "celui-là": {"_accept": "Pronombre compuesto; solo Lexique da la pronunciación /səlɥila/."},
+    "ouais": {"_accept": "Interjección coloquial; IPA /wɛ/ de ipa-dict."},
+    "sandale": {"_accept": "IPA /sɑ̃dal/ de ipa-dict; Lexique sin entrada fonética para el lema."},
+    "mathématiques": {"_accept": "Plural de uso (les mathématiques); Lexique lo lematiza en singular."},
+    "fiancé": {"_ipa": "/fjɑ̃se/ ~ /fijɑ̃se/", "_ipa_why": "Ambas pronunciaciones son correctas (sinéresis/diéresis)."},
+    "belle-mère": {"_accept": "Compuesto; Lexique no lo etiqueta como unidad. IPA de ipa-dict."},
+    "veuve": {"_accept": "Lexique lo agrupa bajo el lema veuf."},
+    "échecs": {"_accept": "Plural de uso (les échecs = el ajedrez)."},
+    "félicitations": {"_accept": "Plural de uso; Lexique lo lematiza en singular."},
+})
+RESOLUTIONS.update({
+    "mademoiselle": {"_accept": "Solo Lexique da la pronunciación /madəmwazɛl/."},
+    "ciseaux": {"_accept": "Plural de uso (les ciseaux); Lexique lo lematiza en singular."},
+    "Noël": {"_accept": "Nombre propio de fiesta; IPA /nɔɛl/ de ipa-dict."},
+    "Pâques": {"_accept": "Nombre propio de fiesta; IPA /pɑk/ de ipa-dict."},
+    **{k: {"_accept": "Locución adverbial; ninguna fuente la registra como unidad."} for k in
+       ("quand même", "tout à fait", "tout de suite", "plus tard", "au moins", "nulle part", "quelque part")},
+})

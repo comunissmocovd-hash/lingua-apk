@@ -1,0 +1,25 @@
+# tipo|texto|literal|significado|registro|ejemplo|traducción del ejemplo
+idiom|Καλή τύχη!|¡Buena suerte!|¡Suerte!|neutral|Καλή τύχη στις εξετάσεις!|¡Suerte en los exámenes!
+idiom|Καλή επιτυχία!|¡Buen éxito!|¡Mucho éxito!|neutral|Καλή επιτυχία στη νέα δουλειά!|¡Mucho éxito en el nuevo trabajo!
+idiom|Καλή χρονιά!|¡Buen año!|¡Feliz año nuevo!|neutral|Καλή χρονιά σε όλους!|¡Feliz año a todos!
+idiom|Καλό μήνα!|¡Buen mes!|¡Feliz mes! (saludo del primer día del mes)|neutral|Καλημέρα και καλό μήνα!|¡Buenos días y feliz mes!
+idiom|Με γεια!|¡Con salud!|¡Que lo disfrutes! (al estrenar algo)|neutral|Ωραίο φόρεμα, με γεια!|Bonito vestido, ¡que lo disfrutes!
+idiom|Καλή ξεκούραση!|¡Buen descanso!|¡Que descanses!|neutral|Τα λέμε αύριο, καλή ξεκούραση!|Hasta mañana, ¡que descanses!
+idiom|Δεν βαριέσαι!|¡No te aburras!|¡Déjalo, da igual!|coloquial|Δεν βαριέσαι, θα το κάνω αύριο.|Bah, da igual, lo haré mañana.
+idiom|Άφησέ το!|¡Déjalo!|¡Déjalo!; ¡olvídalo!|coloquial|Άφησέ το, θα το κάνω εγώ.|Déjalo, lo hago yo.
+idiom|Πάει καλά;|¿Va bien?|¿Estás bien de la cabeza? (incredulidad)|coloquial|Πας καλά; Θα βγεις με τέτοιο κρύο;|¿Estás bien? ¿Vas a salir con este frío?
+idiom|Κόβω δρόμο|Corto camino|Atajar|neutral|Αν κόψουμε δρόμο από εδώ, θα φτάσουμε νωρίτερα.|Si atajamos por aquí, llegaremos antes.
+idiom|Παίρνω τα βουνά|Cojo los montes|Desesperarse; salir huyendo|coloquial|Με τόση φασαρία θα πάρω τα βουνά!|¡Con tanto jaleo me voy a volver loco!
+idiom|Τα βρήκαμε|Las encontramos|Nos pusimos de acuerdo; hicimos las paces|coloquial|Μαλώσαμε, αλλά τελικά τα βρήκαμε.|Discutimos, pero al final nos entendimos.
+idiom|Είναι στον κόσμο του|Está en su mundo|Está en las nubes|coloquial|Μην του μιλάς, είναι στον κόσμο του.|No le hables, está en las nubes.
+idiom|Βάζω τα δυνατά μου|Pongo mis fuerzas|Hacer todo lo posible|neutral|Θα βάλω τα δυνατά μου.|Haré todo lo posible.
+proverb|Η υγεία είναι το παν.|La salud es el todo.|Lo más importante es la salud|neutral|Μην ανησυχείς για τα λεφτά, η υγεία είναι το παν.|No te preocupes por el dinero, la salud es lo más importante.
+proverb|Ο καλός ο καπετάνιος στη φουρτούνα φαίνεται.|El buen capitán se ve en la tempestad.|En los momentos difíciles se ve quién vale|neutral|Τώρα θα δούμε: ο καλός ο καπετάνιος στη φουρτούνα φαίνεται.|Ahora veremos quién vale de verdad.
+proverb|Η γλώσσα κόκαλα δεν έχει και κόκαλα τσακίζει.|La lengua no tiene huesos y rompe huesos.|Las palabras hieren|neutral|Πρόσεχε τι λες: η γλώσσα κόκαλα δεν έχει και κόκαλα τσακίζει.|Cuidado con lo que dices: las palabras hieren.
+collocation|κάνω βόλτα|hago paseo|dar un paseo|neutral|Πάμε να κάνουμε μια βόλτα.|Vamos a dar un paseo.
+collocation|παίρνω απόφαση|tomo decisión|tomar una decisión|neutral|Πήρα την απόφαση να φύγω.|Tomé la decisión de irme.
+collocation|κάνω παρέα|hago compañía|ir con; hacer compañía|neutral|Κάνουμε παρέα από το σχολείο.|Somos amigos desde el colegio.
+collocation|δίνω εξετάσεις|doy exámenes|presentarse a un examen|neutral|Δίνω εξετάσεις τον Ιούνιο.|Me examino en junio.
+collocation|βγάζω λεφτά|saco dinero|ganar dinero|coloquial|Βγάζει πολλά λεφτά.|Gana mucho dinero.
+slang|τέλειο|perfecto|¡genial!|juvenil|Τέλειο! Πάμε!|¡Genial! ¡Vamos!
+slang|μάγκας|—|tío listo; tipo con estilo|coloquial|Είναι μάγκας ο φίλος σου.|Tu amigo es un tío con estilo.

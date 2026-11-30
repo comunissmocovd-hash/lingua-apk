@@ -1,0 +1,138 @@
+# Bloque 2 (d): sustantivos de la vida diaria
+steak|noun|filete|comida|Un steak frites.|Un filete con patatas fritas.|
+saucisse|noun|salchicha|comida|Des saucisses grillées.|Salchichas a la plancha.|
+jambon|noun|jamón|comida|Un sandwich au jambon.|Un bocadillo de jamón.|
+farine|noun|harina|comida|Un kilo de farine.|Un kilo de harina.|
+poivre|noun|pimienta|comida|Du sel et du poivre.|Sal y pimienta.|
+vinaigre|noun|vinagre|comida|De l'huile et du vinaigre.|Aceite y vinagre.|
+ail|noun|ajo|comida|Une gousse d'ail.|Un diente de ajo.|
+oignon|noun|cebolla|comida|Coupe un oignon.|Corta una cebolla.|
+carotte|noun|zanahoria|comida|Des carottes râpées.|Zanahoria rallada.|
+concombre|noun|pepino|comida|Une salade de concombre.|Una ensalada de pepino.|
+poivron|noun|pimiento|comida|Un poivron rouge.|Un pimiento rojo.|
+champignon|noun|seta; champiñón|comida|Une omelette aux champignons.|Una tortilla de champiñones.|
+haricot|noun|judía; alubia|comida|Des haricots verts.|Judías verdes.|h aspirada.
+raisin|noun|uva|comida|Une grappe de raisin.|Un racimo de uvas.|Falso amigo: «pasa» es raisin sec.
+fraise|noun|fresa|comida|Une tarte aux fraises.|Una tarta de fresas.|
+banane|noun|plátano|comida|Une banane bien mûre.|Un plátano bien maduro.|
+poire|noun|pera|comida|Une poire juteuse.|Una pera jugosa.|
+pêche|noun|melocotón; pesca|comida|Une pêche bien sucrée.|Un melocotón muy dulce.|Homónimo: la pêche = la pesca.
+cerise|noun|cereza|comida|Des cerises rouges.|Cerezas rojas.|
+chocolat|noun|chocolate|comida|Un chocolat chaud.|Un chocolate caliente.|
+bonbon|noun|caramelo|comida|Les enfants adorent les bonbons.|A los niños les encantan los caramelos.|
+tarte|noun|tarta|comida|Une tarte aux pommes.|Una tarta de manzana.|
+biscuit|noun|galleta|comida|Un paquet de biscuits.|Un paquete de galletas.|
+sauce|noun|salsa|comida|Des pâtes à la sauce tomate.|Pasta con salsa de tomate.|
+crème|noun|nata; crema|comida|Des fraises à la crème.|Fresas con nata.|
+yaourt|noun|yogur|comida|Un yaourt nature.|Un yogur natural.|
+confiture|noun|mermelada|comida|Du pain avec de la confiture.|Pan con mermelada.|
+dessert|noun|postre|comida|Qu'est-ce qu'il y a comme dessert ?|¿Qué hay de postre?|
+casserole|noun|cacerola|casa|Mets l'eau dans la casserole.|Echa el agua en la cacerola.|Falso amigo parcial: no es «cazuela» de barro.
+poêle|noun|sartén|casa|Fais cuire dans la poêle.|Cocínalo en la sartén.|
+four|noun|horno|casa|Le gâteau est au four.|El pastel está en el horno.|
+kilo|noun|kilo|numeros|Un kilo de pommes.|Un kilo de manzanas.|
+litre|noun|litro|numeros|Un litre de lait.|Un litro de leche.|
+gramme|noun|gramo|numeros|Deux cents grammes de fromage.|Doscientos gramos de queso.|
+tapis|noun|alfombra|casa|Un tapis persan.|Una alfombra persa.|
+étagère|noun|estantería|casa|Les livres sont sur l'étagère.|Los libros están en la estantería.|
+tiroir|noun|cajón|casa|Les clés sont dans le tiroir.|Las llaves están en el cajón.|
+placard|noun|armario (empotrado)|casa|Range les assiettes dans le placard.|Guarda los platos en el armario.|
+armoire|noun|armario|casa|Une vieille armoire.|Un armario viejo.|
+oreiller|noun|almohada|casa|Un oreiller moelleux.|Una almohada mullida.|
+couverture|noun|manta; cubierta|casa|J'ai froid, donne-moi une couverture.|Tengo frío, dame una manta.|
+drap|noun|sábana|casa|Change les draps.|Cambia las sábanas.|
+lavabo|noun|lavabo|casa|Le lavabo est bouché.|El lavabo está atascado.|
+évier|noun|fregadero|casa|La vaisselle est dans l'évier.|Los platos están en el fregadero.|
+baignoire|noun|bañera|casa|Une grande baignoire.|Una bañera grande.|
+poubelle|noun|cubo de basura|casa|Sors la poubelle.|Saca la basura.|
+déchet|noun|residuo|casa|Le tri des déchets.|La separación de residuos.|
+aspirateur|noun|aspiradora|casa|Passe l'aspirateur.|Pasa la aspiradora.|
+chauffage|noun|calefacción|casa|Le chauffage ne marche pas.|La calefacción no funciona.|
+climatisation|noun|aire acondicionado|casa|Il y a la climatisation ?|¿Hay aire acondicionado?|
+prise|noun|enchufe; toma|casa|Où est la prise ?|¿Dónde está el enchufe?|
+interrupteur|noun|interruptor|casa|L'interrupteur est à gauche.|El interruptor está a la izquierda.|
+balcon|noun|balcón|casa|On prend le café sur le balcon.|Tomamos café en el balcón.|
+cave|noun|sótano; bodega|casa|Le vin est à la cave.|El vino está en la bodega.|
+garage|noun|garaje|casa|La voiture est au garage.|El coche está en el garaje.|
+meuble|noun|mueble|casa|Des meubles anciens.|Muebles antiguos.|
+sonnette|noun|timbre|casa|Appuie sur la sonnette.|Toca el timbre.|
+serrure|noun|cerradura|casa|La clé est dans la serrure.|La llave está en la cerradura.|
+nuque|noun|nuca|cuerpo|J'ai mal à la nuque.|Me duele la nuca.|
+coude|noun|codo|cuerpo|Il s'est cogné le coude.|Se dio un golpe en el codo.|
+poignet|noun|muñeca (anatomía)|cuerpo|Une montre au poignet.|Un reloj en la muñeca.|
+cheville|noun|tobillo|cuerpo|Je me suis tordu la cheville.|Me torcí el tobillo.|
+os|noun|hueso|cuerpo|Le chien ronge un os.|El perro roe un hueso.|Plural os [o].
+sourcil|noun|ceja|cuerpo|Il fronce les sourcils.|Frunce el ceño.|
+ongle|noun|uña|cuerpo|Elle se coupe les ongles.|Se corta las uñas.|
+menton|noun|barbilla|cuerpo|Il a une barbe au menton.|Tiene barba en la barbilla.|
+cerveau|noun|cerebro|cuerpo|Le cerveau humain.|El cerebro humano.|
+estomac|noun|estómago|cuerpo|J'ai mal à l'estomac.|Me duele el estómago.|
+poumon|noun|pulmón|cuerpo|Les poumons d'un fumeur.|Los pulmones de un fumador.|
+toux|noun|tos|salud|J'ai une toux sèche.|Tengo tos seca.|
+grippe|noun|gripe|salud|Il a la grippe.|Tiene la gripe.|
+allergie|noun|alergia|salud|J'ai une allergie au pollen.|Tengo alergia al polen.|
+comprimé|noun|comprimido|salud|Prenez deux comprimés par jour.|Tome dos comprimidos al día.|
+piqûre|noun|inyección; picadura|salud|L'infirmière fait une piqûre.|La enfermera pone una inyección.|
+ordonnance|noun|receta (médica)|salud|Il me faut une ordonnance.|Necesito una receta.|
+blessure|noun|herida|salud|Une blessure légère.|Una herida leve.|
+ambulance|noun|ambulancia|salud|Appelez une ambulance !|¡Llamen a una ambulancia!|
+patient|noun|paciente|salud|Le médecin examine le patient.|El médico examina al paciente.|
+orage|noun|tormenta|tiempo|Il y a de l'orage.|Hay tormenta.|
+brouillard|noun|niebla|tiempo|Il y a du brouillard.|Hay niebla.|
+tempête|noun|temporal; tempestad|tiempo|Une tempête de neige.|Una tormenta de nieve.|
+arc-en-ciel|noun|arcoíris|tiempo|Un arc-en-ciel après la pluie.|Un arcoíris después de la lluvia.|
+incendie|noun|incendio|naturaleza|Un incendie de forêt.|Un incendio forestal.|
+colline|noun|colina|naturaleza|Une maison sur la colline.|Una casa en la colina.|
+vallée|noun|valle|naturaleza|Une vallée verte.|Un valle verde.|
+grotte|noun|cueva|naturaleza|Une grotte préhistorique.|Una cueva prehistórica.|
+rocher|noun|roca|naturaleza|Il s'assoit sur un rocher.|Se sienta en una roca.|
+vague|noun|ola|naturaleza|De grosses vagues.|Olas grandes.|
+racine|noun|raíz|naturaleza|Les racines de l'arbre.|Las raíces del árbol.|
+cochon|noun|cerdo|naturaleza|Les cochons de la ferme.|Los cerdos de la granja.|
+mouton|noun|oveja; cordero|naturaleza|Un troupeau de moutons.|Un rebaño de ovejas.|
+chèvre|noun|cabra|naturaleza|Du fromage de chèvre.|Queso de cabra.|
+poule|noun|gallina|naturaleza|Les poules pondent des œufs.|Las gallinas ponen huevos.|
+souris|noun|ratón|naturaleza,tecnologia|Le chat a attrapé une souris.|El gato cazó un ratón.|
+serpent|noun|serpiente|naturaleza|J'ai peur des serpents.|Me dan miedo las serpientes.|
+mouche|noun|mosca|naturaleza|Une mouche dans la soupe.|Una mosca en la sopa.|
+moustique|noun|mosquito|naturaleza|Les moustiques me piquent.|Los mosquitos me pican.|
+abeille|noun|abeja|naturaleza|Les abeilles font du miel.|Las abejas hacen miel.|
+papillon|noun|mariposa|naturaleza|Un joli papillon.|Una mariposa bonita.|
+araignée|noun|araña|naturaleza|Une araignée au plafond.|Una araña en el techo.|
+loup|noun|lobo|naturaleza|Le loup et l'agneau.|El lobo y el cordero.|
+ours|noun|oso|naturaleza|Un ours brun.|Un oso pardo.|
+renard|noun|zorro|naturaleza|Le renard est rusé.|El zorro es astuto.|
+lapin|noun|conejo|naturaleza|Un lapin blanc.|Un conejo blanco.|
+lion|noun|león|naturaleza|Le roi lion.|El rey león.|
+éléphant|noun|elefante|naturaleza|Un éléphant énorme.|Un elefante enorme.|
+canard|noun|pato|naturaleza|Des canards sur le lac.|Patos en el lago.|
+avenue|noun|avenida|ciudad|L'avenue des Champs-Élysées.|La avenida de los Campos Elíseos.|
+carrefour|noun|cruce|ciudad|Tourne à droite au carrefour.|Gira a la derecha en el cruce.|
+parking|noun|aparcamiento|ciudad|Le parking est complet.|El aparcamiento está lleno.|
+boulangerie|noun|panadería|ciudad,comida|Une baguette à la boulangerie.|Una barra en la panadería.|
+pâtisserie|noun|pastelería; pastel|ciudad,comida|Une pâtisserie française.|Una pastelería francesa.|
+boucherie|noun|carnicería|ciudad,comida|La boucherie du quartier.|La carnicería del barrio.|
+librairie|noun|librería|ciudad,cultura|J'ai acheté ce livre en librairie.|Compré este libro en una librería.|Falso amigo: bibliothèque = biblioteca.
+coiffeur|noun|peluquero|ciudad,trabajo|Je vais chez le coiffeur.|Voy a la peluquería.|
+mairie|noun|ayuntamiento|ciudad,sociedad|Le mariage à la mairie.|La boda en el ayuntamiento.|
+bagage|noun|equipaje|viajes|Où sont mes bagages ?|¿Dónde está mi equipaje?|
+destination|noun|destino|viajes|Le train à destination de Lyon.|El tren con destino a Lyon.|
+réservation|noun|reserva|viajes|J'ai une réservation.|Tengo una reserva.|
+douane|noun|aduana|viajes|Passer la douane.|Pasar la aduana.|
+frontière|noun|frontera|viajes|La frontière espagnole.|La frontera española.|
+ambassade|noun|embajada|viajes|L'ambassade de France.|La embajada de Francia.|
+visa|noun|visado|viajes|Il faut un visa ?|¿Hace falta visado?|
+guide|noun|guía|viajes|Le guide parle espagnol.|El guía habla español.|
+parapluie|noun|paraguas|tiempo|N'oublie pas ton parapluie.|No olvides el paraguas.|
+cravate|noun|corbata|ropa|Une cravate rouge.|Una corbata roja.|
+chaussette|noun|calcetín|ropa|Une paire de chaussettes.|Un par de calcetines.|
+écharpe|noun|bufanda|ropa|Une écharpe en laine.|Una bufanda de lana.|
+gant|noun|guante|ropa|Des gants en cuir.|Guantes de cuero.|
+blouson|noun|cazadora|ropa|Un blouson en cuir.|Una cazadora de cuero.|
+jean|noun|vaqueros|ropa|Un jean bleu.|Unos vaqueros azules.|
+pyjama|noun|pijama|ropa|Mets ton pyjama.|Ponte el pijama.|
+botte|noun|bota|ropa|Des bottes de pluie.|Botas de agua.|
+sandale|noun|sandalia|ropa|Des sandales d'été.|Sandalias de verano.|
+bouton|noun|botón; grano|ropa,tecnologia|Appuie sur le bouton.|Pulsa el botón.|
+bague|noun|anillo|ropa|Une bague en or.|Un anillo de oro.|
+collier|noun|collar|ropa|Un collier de perles.|Un collar de perlas.|

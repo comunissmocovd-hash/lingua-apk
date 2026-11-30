@@ -1,0 +1,183 @@
+# Bloque 2 (b): verbos
+suivre|verb|seguir|verbos_comunes|Suivez-moi.|Síganme.|
+poser|verb|poner; dejar; hacer (pregunta)|verbos_comunes|Je peux poser une question ?|¿Puedo hacer una pregunta?|
+manquer|verb|faltar; echar de menos; perder|emociones|Tu me manques.|Te echo de menos.|Construcción inversa: tu me manques = te echo de menos.
+désoler|verb|afligir|emociones|Je suis désolé.|Lo siento.|Casi solo en participio: désolé.
+ramener|verb|traer de vuelta; llevar|transporte|Je te ramène chez toi.|Te llevo a casa.|
+glisser|verb|resbalar; deslizar|verbos_comunes|Attention, ça glisse !|¡Cuidado, resbala!|
+lâcher|verb|soltar|verbos_comunes|Lâche-moi !|¡Suéltame!|
+tendre|verb|tender; extender|verbos_comunes|Il m'a tendu la main.|Me tendió la mano.|
+assurer|verb|asegurar|verbos_comunes|Je t'assure que c'est vrai.|Te aseguro que es verdad.|
+remonter|verb|volver a subir|verbos_comunes|Remonte dans ta chambre.|Vuelve a subir a tu cuarto.|
+jurer|verb|jurar|comunicacion|Je te jure que je n'ai rien dit.|Te juro que no he dicho nada.|
+échapper|verb|escapar|verbos_comunes|Le chien s'est échappé.|El perro se escapó.|
+rouler|verb|rodar; circular (vehículo)|transporte|On roule trop vite.|Vamos demasiado rápido.|
+maintenir|verb|mantener|verbos_comunes|Il faut maintenir la température.|Hay que mantener la temperatura.|
+charger|verb|cargar|tecnologia|Je dois charger mon téléphone.|Tengo que cargar el móvil.|
+tenter|verb|intentar; tentar|verbos_comunes|Tente ta chance !|¡Prueba suerte!|
+obliger|verb|obligar|verbos_comunes|Personne ne t'oblige.|Nadie te obliga.|
+arranger|verb|arreglar; convenir|verbos_comunes|Ça m'arrange.|Me viene bien.|
+emporter|verb|llevarse|compras|Sur place ou à emporter ?|¿Para tomar aquí o para llevar?|
+filer|verb|largarse; correr; hilar|verbos_comunes|Il faut que je file.|Me tengo que ir.|Coloquial.
+traîner|verb|arrastrar; entretenerse|verbos_comunes|Ne traîne pas !|¡No te entretengas!|
+parvenir|verb|llegar; lograr|verbos_comunes|Il est parvenu à finir.|Logró terminar.|
+baisser|verb|bajar|verbos_comunes|Baisse la musique !|¡Baja la música!|
+retirer|verb|retirar; sacar|economia|Je dois retirer de l'argent.|Tengo que sacar dinero.|
+épouser|verb|casarse con|familia|Il a épousé sa voisine.|Se casó con su vecina.|
+éloigner|verb|alejar|verbos_comunes|Éloigne-toi du feu.|Aléjate del fuego.|
+traiter|verb|tratar|verbos_comunes|Il me traite comme un enfant.|Me trata como a un niño.|
+fixer|verb|fijar|verbos_comunes|On fixe une date ?|¿Fijamos una fecha?|
+surprendre|verb|sorprender|emociones|Tu m'as surpris.|Me has sorprendido.|
+appartenir|verb|pertenecer|verbos_comunes|Ce livre m'appartient.|Este libro me pertenece.|
+pencher|verb|inclinar(se)|verbos_comunes|Ne te penche pas par la fenêtre.|No te asomes por la ventana.|
+saisir|verb|agarrar; captar|verbos_comunes|Je ne saisis pas.|No lo capto.|
+poursuivre|verb|perseguir; proseguir|verbos_comunes|Poursuivez, s'il vous plaît.|Continúe, por favor.|
+étonner|verb|asombrar|emociones|Ça m'étonne.|Me extraña.|
+attaquer|verb|atacar|sociedad|Le chien m'a attaqué.|El perro me atacó.|
+défendre|verb|defender; prohibir|sociedad|Il défend ses idées.|Defiende sus ideas.|
+couler|verb|fluir; hundirse; gotear|naturaleza|Le robinet coule.|El grifo gotea.|
+recommencer|verb|volver a empezar|verbos_comunes|Recommence depuis le début.|Empieza otra vez desde el principio.|
+attraper|verb|coger; atrapar|verbos_comunes|J'ai attrapé un rhume.|He pillado un resfriado.|
+arracher|verb|arrancar|verbos_comunes|Il s'est fait arracher une dent.|Le sacaron una muela.|
+supporter|verb|soportar; aguantar|emociones|Je ne supporte pas le bruit.|No soporto el ruido.|
+appuyer|verb|apoyar; pulsar|tecnologia|Appuie sur le bouton.|Pulsa el botón.|
+mêler|verb|mezclar|verbos_comunes|Ne te mêle pas de ça.|No te metas en eso.|
+sonner|verb|sonar; llamar (al timbre)|casa|Le téléphone sonne.|Suena el teléfono.|
+douter|verb|dudar|comunicacion|J'en doute.|Lo dudo.|
+relever|verb|levantar; recoger; señalar|verbos_comunes|Relève la tête.|Levanta la cabeza.|
+engager|verb|contratar; comprometer|trabajo|L'entreprise engage des ingénieurs.|La empresa contrata ingenieros.|
+diriger|verb|dirigir|trabajo|Elle dirige l'entreprise.|Dirige la empresa.|
+dégager|verb|despejar; liberar|verbos_comunes|Dégage !|¡Largo de aquí!|Imperativo coloquial y brusco.
+observer|verb|observar|verbos_comunes|Observe bien.|Observa bien.|
+coller|verb|pegar|verbos_comunes|Colle la photo ici.|Pega la foto aquí.|
+avouer|verb|confesar|comunicacion|J'avoue que j'ai eu peur.|Confieso que tuve miedo.|
+élever|verb|criar; elevar|familia|Elle a élevé trois enfants.|Crió a tres hijos.|
+prévoir|verb|prever|verbos_comunes|Qu'est-ce que tu as prévu ce soir ?|¿Qué planes tienes esta noche?|
+placer|verb|colocar|verbos_comunes|Placez-vous ici.|Colóquense aquí.|
+fuir|verb|huir; gotear|verbos_comunes|Il a fui à l'étranger.|Huyó al extranjero.|
+juger|verb|juzgar|sociedad|Ne juge pas les autres.|No juzgues a los demás.|
+hésiter|verb|dudar; vacilar|emociones|N'hésitez pas à m'appeler.|No dude en llamarme.|
+entraîner|verb|entrenar; arrastrar|deporte|Il entraîne l'équipe.|Entrena al equipo.|
+mériter|verb|merecer|abstracto|Tu mérites des vacances.|Te mereces unas vacaciones.|
+accrocher|verb|colgar; enganchar|casa|Accroche ton manteau.|Cuelga el abrigo.|
+éprouver|verb|sentir; experimentar|emociones|J'éprouve de la tristesse.|Siento tristeza.|
+former|verb|formar|educacion|On forme les nouveaux employés.|Formamos a los nuevos empleados.|
+prêter|verb|prestar|economia|Tu me prêtes ton stylo ?|¿Me prestas el boli?|
+ressentir|verb|sentir|emociones|Je ressens une douleur.|Siento un dolor.|
+blesser|verb|herir|salud|Il s'est blessé au genou.|Se hizo daño en la rodilla.|
+crever|verb|reventar; palmarla (vulg.)|verbos_comunes|J'ai crevé un pneu.|Pinché una rueda.|Coloquial: je crève de faim = me muero de hambre.
+repartir|verb|volver a irse; arrancar de nuevo|viajes|Il est reparti hier.|Se volvió a marchar ayer.|
+écraser|verb|aplastar; atropellar|verbos_comunes|Un chat s'est fait écraser.|Atropellaron a un gato.|
+marquer|verb|marcar|deporte|Il a marqué un but.|Marcó un gol.|
+commander|verb|pedir (en restaurante); mandar|comida|On peut commander ?|¿Podemos pedir?|
+remplir|verb|llenar; rellenar|verbos_comunes|Remplissez ce formulaire.|Rellene este formulario.|
+demeurer|verb|permanecer; residir|verbos_comunes|Il demeure à Paris.|Reside en París.|Formal.
+éclater|verb|estallar|verbos_comunes|Elle a éclaté de rire.|Se echó a reír.|
+livrer|verb|entregar; repartir|compras|On vous livre à domicile.|Le llevamos a domicilio.|
+prouver|verb|demostrar|comunicacion|Prouve-le !|¡Demuéstralo!|
+forcer|verb|forzar|verbos_comunes|Ne force pas la porte.|No fuerces la puerta.|
+régler|verb|arreglar; pagar; ajustar|economia|Je règle par carte.|Pago con tarjeta.|
+créer|verb|crear|verbos_comunes|Il a créé son entreprise.|Creó su empresa.|
+surveiller|verb|vigilar|verbos_comunes|Surveille les enfants.|Vigila a los niños.|
+soulever|verb|levantar|verbos_comunes|Soulève la boîte.|Levanta la caja.|
+entourer|verb|rodear|verbos_comunes|La maison est entourée d'arbres.|La casa está rodeada de árboles.|
+promener|verb|pasear|tiempo_libre|Je vais promener le chien.|Voy a pasear al perro.|se promener = pasearse.
+secouer|verb|sacudir|verbos_comunes|Secoue la bouteille.|Agita la botella.|
+représenter|verb|representar|abstracto|Ce tableau représente la mer.|Este cuadro representa el mar.|
+dépêcher|verb|despachar; darse prisa (pron.)|tiempo|Dépêche-toi !|¡Date prisa!|Casi siempre pronominal.
+éteindre|verb|apagar|casa|Éteins la lumière.|Apaga la luz.|
+étendre|verb|tender; extender|casa|J'étends le linge.|Tiendo la ropa.|
+causer|verb|causar; charlar|verbos_comunes|L'orage a causé des dégâts.|La tormenta causó daños.|
+coûter|verb|costar|compras|Ça coûte combien ?|¿Cuánto cuesta?|
+murmurer|verb|murmurar|comunicacion|Il murmure quelque chose.|Murmura algo.|
+allonger|verb|alargar; tumbarse (pron.)|casa|Allonge-toi un peu.|Túmbate un rato.|
+considérer|verb|considerar|verbos_comunes|Je le considère comme un ami.|Lo considero un amigo.|
+attirer|verb|atraer|verbos_comunes|La ville attire les touristes.|La ciudad atrae a los turistas.|
+songer|verb|pensar; soñar|verbos_comunes|Il songe à partir.|Piensa en irse.|Literario.
+plaindre|verb|compadecer; quejarse (pron.)|emociones|Il se plaint tout le temps.|Se queja todo el rato.|
+taper|verb|golpear; teclear|tecnologia|Tape ton mot de passe.|Teclea tu contraseña.|
+gêner|verb|molestar|emociones|La fumée vous gêne ?|¿Le molesta el humo?|
+adresser|verb|dirigir|comunicacion|Adressez-vous à l'accueil.|Diríjanse a recepción.|
+enfermer|verb|encerrar|verbos_comunes|Il s'est enfermé dans sa chambre.|Se encerró en su habitación.|
+trembler|verb|temblar|emociones|Il tremble de peur.|Tiembla de miedo.|
+enfoncer|verb|hundir; clavar|verbos_comunes|Enfonce le clou.|Clava el clavo.|
+désirer|verb|desear|emociones|Vous désirez ?|¿Qué desea?|
+fatiguer|verb|cansar|salud|Ce travail me fatigue.|Este trabajo me cansa.|
+ficher|verb|meter; pasar de (coloq.)|emociones|Je m'en fiche.|Me da igual.|Coloquial.
+posséder|verb|poseer|economia|Il possède trois maisons.|Posee tres casas.|
+libérer|verb|liberar|sociedad|Ils ont libéré les otages.|Liberaron a los rehenes.|
+virer|verb|echar; girar; transferir|trabajo|Il s'est fait virer.|Lo echaron (del trabajo).|Coloquial.
+inventer|verb|inventar|verbos_comunes|Il invente des histoires.|Se inventa historias.|
+presser|verb|apretar; exprimir; meter prisa|comida|Un jus d'orange pressé.|Un zumo de naranja natural.|
+chasser|verb|cazar; echar|naturaleza|Le chat chasse les souris.|El gato caza ratones.|
+hurler|verb|aullar; chillar|comunicacion|Ne hurle pas !|¡No chilles!|
+ennuyer|verb|aburrir; molestar|emociones|Je m'ennuie.|Me aburro.|
+moquer|verb|burlarse (pron.)|emociones|Ne te moque pas de moi.|No te burles de mí.|Casi siempre pronominal.
+dépasser|verb|superar; adelantar|transporte|Ne dépasse pas la limite.|No superes el límite.|
+endormir|verb|dormir; adormecer|casa|Je me suis endormi devant la télé.|Me quedé dormido delante de la tele.|
+apprécier|verb|apreciar|emociones|J'apprécie ton aide.|Aprecio tu ayuda.|
+reculer|verb|retroceder|transporte|Recule un peu.|Echa un poco hacia atrás.|
+construire|verb|construir|casa|Ils construisent une maison.|Construyen una casa.|
+accorder|verb|conceder; concordar|verbos_comunes|Accordez-moi une minute.|Concédame un minuto.|
+rapporter|verb|traer de vuelta; aportar|verbos_comunes|Rapporte-moi du pain.|Tráeme pan.|
+produire|verb|producir|economia|La région produit du vin.|La región produce vino.|
+ramasser|verb|recoger|casa|Ramasse tes jouets.|Recoge tus juguetes.|
+plonger|verb|zambullirse; bucear|deporte|Il a plongé dans la mer.|Se tiró al mar.|
+interdire|verb|prohibir|sociedad|Il est interdit de fumer.|Está prohibido fumar.|
+dresser|verb|levantar; adiestrar|verbos_comunes|Il a dressé son chien.|Adiestró a su perro.|
+attacher|verb|atar; abrochar|transporte|Attachez vos ceintures.|Abróchense los cinturones.|
+interroger|verb|interrogar|comunicacion|La police l'a interrogé.|La policía lo interrogó.|
+écarter|verb|apartar|verbos_comunes|Écarte-toi !|¡Apártate!|
+nourrir|verb|alimentar|comida|Il faut nourrir le chat.|Hay que dar de comer al gato.|
+briser|verb|romper|verbos_comunes|Il m'a brisé le cœur.|Me rompió el corazón.|
+peindre|verb|pintar|cultura|Il peint des paysages.|Pinta paisajes.|
+déposer|verb|dejar; depositar|transporte|Je te dépose à la gare ?|¿Te dejo en la estación?|
+ranger|verb|ordenar; guardar|casa|Range ta chambre !|¡Ordena tu habitación!|
+signifier|verb|significar|comunicacion|Qu'est-ce que ça signifie ?|¿Qué significa esto?|
+piquer|verb|picar; robar (coloq.)|naturaleza|Un moustique m'a piqué.|Me picó un mosquito.|
+déclarer|verb|declarar|comunicacion|Rien à déclarer.|Nada que declarar.|
+plaisanter|verb|bromear|emociones|Tu plaisantes ?|¿Bromeas?|
+pleuvoir|verb|llover|tiempo|Il pleut.|Llueve.|Impersonal.
+planter|verb|plantar|naturaleza|On a planté un arbre.|Plantamos un árbol.|
+remplacer|verb|sustituir|trabajo|Qui va remplacer le professeur ?|¿Quién va a sustituir al profesor?|
+saluer|verb|saludar|comunicacion|Saluez votre mère de ma part.|Salude a su madre de mi parte.|
+convenir|verb|convenir; acordar|verbos_comunes|Ça me convient.|Me viene bien.|
+souffler|verb|soplar|naturaleza|Souffle les bougies !|¡Sopla las velas!|
+prononcer|verb|pronunciar|comunicacion|Comment ça se prononce ?|¿Cómo se pronuncia?|
+confier|verb|confiar|emociones|Il m'a confié un secret.|Me confió un secreto.|
+débarrasser|verb|quitar; deshacerse (pron.)|casa|Je débarrasse la table.|Recojo la mesa.|
+grandir|verb|crecer|familia|Comme tu as grandi !|¡Cuánto has crecido!|
+briller|verb|brillar|naturaleza|Le soleil brille.|Brilla el sol.|
+dessiner|verb|dibujar|cultura|Il dessine très bien.|Dibuja muy bien.|
+admettre|verb|admitir|comunicacion|J'admets que j'avais tort.|Admito que me equivocaba.|
+insister|verb|insistir|comunicacion|N'insiste pas.|No insistas.|
+nommer|verb|nombrar|sociedad|Il a été nommé directeur.|Lo nombraron director.|
+balancer|verb|balancear; tirar (coloq.)|verbos_comunes|Il a balancé son sac.|Tiró su mochila.|
+récupérer|verb|recuperar; recoger|verbos_comunes|Je viens récupérer mes clés.|Vengo a recoger mis llaves.|
+réaliser|verb|realizar; darse cuenta|verbos_comunes|Il a réalisé son rêve.|Hizo realidad su sueño.|
+pénétrer|verb|penetrar; entrar|verbos_comunes|Il a pénétré dans la maison.|Entró en la casa.|
+renoncer|verb|renunciar|verbos_comunes|Il a renoncé à son projet.|Renunció a su proyecto.|
+croiser|verb|cruzar(se)|personas|Je l'ai croisé dans la rue.|Me lo crucé en la calle.|
+achever|verb|terminar; rematar|verbos_comunes|Il a achevé son travail.|Terminó su trabajo.|
+disposer|verb|disponer|verbos_comunes|Vous pouvez disposer.|Puede retirarse.|
+éclairer|verb|iluminar|casa|La lampe éclaire la pièce.|La lámpara ilumina la habitación.|
+agiter|verb|agitar|verbos_comunes|Agiter avant emploi.|Agitar antes de usar.|
+refermer|verb|volver a cerrar|casa|Referme la porte.|Vuelve a cerrar la puerta.|
+rater|verb|fallar; perder (tren…)|transporte|J'ai raté le bus.|Perdí el autobús.|
+convaincre|verb|convencer|comunicacion|Tu m'as convaincu.|Me has convencido.|
+prétendre|verb|afirmar; pretender|comunicacion|Il prétend qu'il est malade.|Afirma que está enfermo.|Falso amigo: no significa «pretender» en el sentido de intentar.
+transformer|verb|transformar|verbos_comunes|Ils ont transformé la grange en maison.|Convirtieron el granero en casa.|
+enfuir|verb|huir (pron.)|verbos_comunes|Le voleur s'est enfui.|El ladrón huyó.|Pronominal: s'enfuir.
+exprimer|verb|expresar|comunicacion|Il exprime ses sentiments.|Expresa sus sentimientos.|
+menacer|verb|amenazar|sociedad|Il m'a menacé.|Me amenazó.|
+imposer|verb|imponer|sociedad|Il impose ses règles.|Impone sus normas.|
+renvoyer|verb|devolver; despedir|trabajo|Il a été renvoyé.|Lo despidieron.|
+vider|verb|vaciar|casa|Vide la poubelle.|Vacía el cubo de basura.|
+avaler|verb|tragar|comida|Avale ton médicament.|Trágate la medicina.|
+pendre|verb|colgar|casa|Le linge pend au soleil.|La ropa cuelga al sol.|
+admirer|verb|admirar|emociones|J'admire ton courage.|Admiro tu valor.|
+concerner|verb|concernir|abstracto|Ça ne te concerne pas.|Esto no te concierne.|
+caresser|verb|acariciar|emociones|Il caresse le chat.|Acaricia al gato.|
+effacer|verb|borrar|educacion|Efface le tableau.|Borra la pizarra.|
+respecter|verb|respetar|emociones|Respecte les autres.|Respeta a los demás.|
+réunir|verb|reunir|personas|Il a réuni toute la famille.|Reunió a toda la familia.|

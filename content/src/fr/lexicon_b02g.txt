@@ -1,0 +1,64 @@
+# Bloque 2 (g): complementos (II)
+accueil|noun|acogida; recepción|viajes|Adressez-vous à l'accueil.|Diríjanse a recepción.|
+accueillir|verb|acoger; recibir|viajes|Ils nous ont bien accueillis.|Nos recibieron bien.|
+agence|noun|agencia|trabajo|Une agence de voyages.|Una agencia de viajes.|
+annonce|noun|anuncio|medios|Une petite annonce.|Un anuncio clasificado.|
+appareil|noun|aparato|tecnologia|Un appareil photo.|Una cámara de fotos.|
+augmenter|verb|aumentar|economia|Les prix augmentent.|Los precios suben.|
+baisse|noun|bajada|economia|Une baisse des prix.|Una bajada de precios.|
+bavarder|verb|charlar|comunicacion|On bavarde au café.|Charlamos en el café.|
+bricolage|noun|bricolaje|tiempo_libre|Il adore le bricolage.|Le encanta el bricolaje.|
+brûlure|noun|quemadura|salud|Une brûlure à la main.|Una quemadura en la mano.|
+cabinet|noun|consulta; despacho|salud|Le cabinet du médecin.|La consulta del médico.|
+candidat|noun|candidato|trabajo|Il y a trois candidats.|Hay tres candidatos.|
+carnet|noun|cuaderno; libreta; bono|educacion|Un carnet de tickets.|Un bono de billetes.|
+cauchemar|noun|pesadilla|emociones|J'ai fait un cauchemar.|Tuve una pesadilla.|
+ceinture|noun|cinturón|ropa|Attachez votre ceinture.|Abróchese el cinturón.|
+chiffre|noun|cifra|numeros|Un chiffre important.|Una cifra importante.|
+collègue|noun|compañero de trabajo|trabajo|Mes collègues sont sympas.|Mis compañeros son majos.|
+commerce|noun|comercio|economia|Le commerce international.|El comercio internacional.|
+concours|noun|concurso; oposición|educacion|Il a réussi le concours.|Aprobó la oposición.|
+conférence|noun|conferencia|trabajo|Une conférence sur le climat.|Una conferencia sobre el clima.|
+contrat|noun|contrato|trabajo|Signer un contrat.|Firmar un contrato.|
+courrier|noun|correo|comunicacion|Le courrier est arrivé.|Ha llegado el correo.|
+débat|noun|debate|comunicacion|Un débat politique.|Un debate político.|
+dépendre|verb|depender|abstracto|Ça dépend.|Depende.|
+diminuer|verb|disminuir|economia|Le chômage diminue.|El paro disminuye.|
+échanger|verb|intercambiar; cambiar|compras|Je voudrais échanger ce pull.|Quisiera cambiar este jersey.|
+embaucher|verb|contratar|trabajo|L'entreprise embauche.|La empresa contrata.|
+emploi|noun|empleo|trabajo|Il cherche un emploi.|Busca empleo.|
+enquête|noun|investigación; encuesta|sociedad|La police mène l'enquête.|La policía lleva la investigación.|
+entraînement|noun|entrenamiento|deporte|L'entraînement est à six heures.|El entrenamiento es a las seis.|
+facture|noun|factura|economia|La facture d'électricité.|La factura de la luz.|
+formation|noun|formación|educacion|Une formation professionnelle.|Una formación profesional.|
+formulaire|noun|formulario|comunicacion|Remplissez le formulaire.|Rellene el formulario.|
+gratuitement|adv|gratis|compras|Entrée gratuitement.|Entrada gratis.|
+guichet|noun|taquilla; ventanilla|viajes|Achetez vos billets au guichet.|Compren los billetes en la taquilla.|
+habitant|noun|habitante|sociedad|La ville compte un million d'habitants.|La ciudad tiene un millón de habitantes.|
+inscrire|verb|inscribir|educacion|Je me suis inscrit au cours.|Me inscribí en el curso.|
+inscription|noun|inscripción; matrícula|educacion|L'inscription est gratuite.|La inscripción es gratuita.|
+location|noun|alquiler|casa|Une voiture de location.|Un coche de alquiler.|Falso amigo: no significa «ubicación».
+lutte|noun|lucha|sociedad|La lutte contre le racisme.|La lucha contra el racismo.|
+lutter|verb|luchar|sociedad|Il faut lutter.|Hay que luchar.|
+marchandise|noun|mercancía|economia|Livraison de marchandises.|Entrega de mercancías.|
+mensonge|noun|mentira|comunicacion|C'est un mensonge !|¡Es mentira!|
+nourriture|noun|comida; alimento|comida|La nourriture est bonne ici.|Aquí la comida es buena.|
+paysage|noun|paisaje|naturaleza|Un beau paysage.|Un paisaje bonito.|
+pelouse|noun|césped|naturaleza|Ne marchez pas sur la pelouse.|No pisen el césped.|
+pneu|noun|neumático|transporte|J'ai un pneu crevé.|Tengo una rueda pinchada.|
+pourboire|noun|propina|comida|Laisser un pourboire.|Dejar propina.|
+progrès|noun|progreso|abstracto|Tu as fait des progrès.|Has progresado.|
+rayon|noun|sección; rayo; estante|compras|Le rayon des fruits.|La sección de fruta.|
+reçu|noun|recibo|compras|Je peux avoir un reçu ?|¿Me da un recibo?|
+remboursement|noun|reembolso|economia|Je demande un remboursement.|Pido un reembolso.|
+rembourser|verb|reembolsar; devolver|economia|Je te rembourse demain.|Te lo devuelvo mañana.|
+sentier|noun|sendero|naturaleza|Un sentier de montagne.|Un sendero de montaña.|
+spécialité|noun|especialidad|comida|La spécialité de la région.|La especialidad de la región.|
+stage|noun|prácticas; cursillo|trabajo|Il fait un stage.|Hace prácticas.|
+tarif|noun|tarifa|economia|Tarif réduit.|Tarifa reducida.|
+témoigner|verb|testificar; mostrar|sociedad|Il a témoigné au procès.|Testificó en el juicio.|
+tournée|noun|gira; ronda|tiempo_libre|C'est ma tournée !|¡Esta ronda la pago yo!|
+trajet|noun|trayecto|transporte|Le trajet dure une heure.|El trayecto dura una hora.|
+vitrine|noun|escaparate|compras|Le pull en vitrine.|El jersey del escaparate.|
+voyageur|noun|viajero|viajes|Les voyageurs attendent le train.|Los viajeros esperan el tren.|
+zone|noun|zona|lugares|Une zone piétonne.|Una zona peatonal.|
