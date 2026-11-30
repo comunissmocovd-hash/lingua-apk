@@ -73,7 +73,7 @@ class UiSmokeTest {
 
     private fun scrollListTo(text: String, key: String) {
         rule.waitUntil(15_000) { rule.onAllNodes(hasTestTag("list")).fetchSemanticsNodes().isNotEmpty() }
-        rule.onNode(hasTestTag("list")).performScrollToKey(key)
+        rule.waitUntil(15_000) { runCatching { rule.onNode(hasTestTag("list")).performScrollToKey(key) }.isSuccess }
         rule.waitUntil(5_000) { rule.onAllNodesWithText(text).fetchSemanticsNodes().isNotEmpty() }
     }
 
@@ -170,6 +170,8 @@ class UiSmokeTest {
         waitText("Lingua ·")
         rule.onNodeWithTag("home_list").performScrollToNode(hasText("Expresiones y refranes"))
         rule.onAllNodesWithText("Expresiones y refranes").onFirst().performClick()
+        waitText("Colocaciones")
+        rule.onAllNodesWithText("Refranes").onFirst().performClick()
         waitText("Refrán")
         shot("10_expresiones_fr")
     }
