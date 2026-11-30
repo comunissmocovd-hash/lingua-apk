@@ -15,7 +15,7 @@ Contenido 0.7.0-g1 · app 0.8.0-f4b1.
 - Los textos explicativos son redacción propia (`ai_draft`), contrastada con: Holton–Mackridge–Philippaki-Warburton y Triantafyllidis (griego); Wade y la Русская грамматика de 1980 (ruso); Grevisse–Goosse, Riegel et al. y Bescherelle (francés).
 
 ## Infraestructura
-- La base de datos viaja comprimida (`assets/content.db.gz`, ≈11 MB) y se descomprime en el primer arranque: el APK baja de ≈64 MB a ≈23 MB y el repositorio deja de acercarse al límite de GitHub.
+- La base de datos viaja comprimida (`assets/content.pack`, ≈11 MB) y se descomprime en el primer arranque: el APK baja de ≈64 MB a ≈23 MB y el repositorio deja de acercarse al límite de GitHub.
 - `tools/pack_assets.py` sustituye la copia manual.
 
 ## Limitaciones
