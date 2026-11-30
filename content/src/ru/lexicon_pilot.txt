@@ -1,0 +1,151 @@
+# lema|pos|pista (palabra inglesa para desambiguar en OpenRussian)|glosas (;)|categorías|ejemplo (sin acentos: se añaden automáticamente)|traducción|nota
+человек|noun||persona; ser humano|personas,ideograficas|Он очень хороший человек.|Es muy buena persona.|Plural supletivo: люди (gen. людей). Tras numerales: пять человек.
+год|noun||año|tiempo|Я живу здесь уже' три го'да.|Vivo aquí desde hace ya tres años.|Gen. pl. лет tras numerales (пять лет). Locativo в году́.
+время|noun||tiempo; época|tiempo|У меня нет времени.|No tengo tiempo.|Neutro en -мя: времени, временем; pl. времена.
+дело|noun||asunto; caso; negocio|trabajo,abstracto|Как дела'?|¿Qué tal? (lit. ¿cómo van los asuntos?)|
+жизнь|noun||vida|abstracto,ideograficas|Такова жизнь.|Así es la vida.|Femenino en -ь.
+день|noun||día|tiempo|Хорошего дня!|¡Que tengas un buen día!|Vocal móvil: дня, дню.
+рука|noun||mano; brazo|cuerpo|Дай мне руку.|Dame la mano.|Acento móvil: рука́ – ру́ку – ру́ки.
+работа|noun||trabajo|trabajo|Я иду на работу.|Voy al trabajo.|Se usa con на: на работе, на работу.
+слово|noun||palabra|comunicacion|Я не знаю этого сло'ва.|No conozco esta palabra.|Pl. слова́ (acento final).
+место|noun||lugar; sitio; plaza|lugares|Это место свободно?|¿Está libre este sitio?|
+дом|noun||casa; edificio; hogar|casa|Мы уже' до'ма.|Ya estamos en casa.|Pl. дома́. Дома = en casa; домой = a casa.
+мир|noun|world|mundo; paz|abstracto|Он объездил весь мир.|Ha recorrido el mundo entero.|Homónimo: мир = paz.
+друг|noun||amigo|personas,emociones|Это мой старый друг.|Es un viejo amigo mío.|Pl. irregular: друзья́, друзе́й.
+ребёнок|noun||niño (criatura)|personas,familia|Ребёнок спит.|El niño duerme.|Pl. supletivo: де́ти, дете́й.
+страна|noun||país|lugares,viajes|Росси'я — больша'я страна.|Rusia es un país grande.|
+вопрос|noun||pregunta; cuestión|comunicacion,abstracto|У меня есть вопрос.|Tengo una pregunta.|Задать вопрос = hacer una pregunta.
+город|noun||ciudad|lugares,ciudad|Я люблю этот город.|Me encanta esta ciudad.|Pl. города́.
+сторона|noun||lado; parte|lugares,abstracto|Магазин на другой стороне улицы.|La tienda está al otro lado de la calle.|Acento móvil: сто́рону.
+голова|noun||cabeza|cuerpo,salud|У меня боли'т голова.|Me duele la cabeza.|Acento móvil: го́лову, го́ловы.
+глаз|noun||ojo|cuerpo|У неё голубые глаза'.|Tiene los ojos azules.|Pl. irregular: глаза́, gen. глаз.
+вода|noun||agua|comida,naturaleza|Можно стакан воды'?|¿Me da un vaso de agua?|Acento móvil: во́ду, во́ды.
+деньги|noun||dinero|compras,trabajo|У меня нет денег.|No tengo dinero.|Solo plural: де́ньги, де́нег, деньга́м.
+мать|noun||madre|familia|Моя мать работает врачом.|Mi madre trabaja de médica.|Irregular: tema en -ер- en todos los casos salvo nom./ac. sg. (ма́тери, ма́терью).
+отец|noun||padre|familia|Отец читает газету.|El padre lee el periódico.|Vocal móvil y acento final: отца́, отцу́.
+дочь|noun||hija|familia|Их дочь учится в школе.|Su hija estudia en la escuela.|Irregular: tema en -ер- (до́чери); instr. pl. дочерьми́.
+сын|noun||hijo|familia|У них два сына.|Tienen dos hijos (varones).|Pl. irregular: сыновья́, сынове́й.
+брат|noun||hermano|familia|Мой брат живёт в Москве'.|Mi hermano vive en Moscú.|Pl. irregular: бра́тья, бра́тьев.
+сестра|noun||hermana|familia|У меня есть старшая сестра.|Tengo una hermana mayor.|Pl. сёстры, gen. pl. сестёр (vocal móvil + ё).
+семья|noun||familia|familia|У нас больша'я семья.|Tenemos una familia grande.|Gen. pl. семе́й.
+женщина|noun||mujer|personas|Эта женщина — наш новый врач.|Esta mujer es nuestra nueva médica.|Esposa = жена́.
+мужчина|noun||hombre|personas|Мужчина стои'т у две'ри.|Un hombre está de pie junto a la puerta.|Masculino gramatical con declinación en -а (э́тот мужчи́на).
+имя|noun||nombre (de pila)|comunicacion,personas|Как ва'ше имя?|¿Cuál es su nombre?|Neutro en -мя: и́мени; pl. имена́.
+ночь|noun||noche|tiempo|Спокойной ночи!|¡Buenas noches!|Femenino en -ь. Ночью = de noche.
+утро|noun||mañana (parte del día)|tiempo|Доброе утро!|¡Buenos días!|Утром = por la mañana.
+неделя|noun||semana|tiempo|Я приеду на следующей неделе.|Vendré la semana que viene.|
+месяц|noun||mes|tiempo|Он был в Испа'нии месяц.|Estuvo un mes en España.|
+час|noun||hora|tiempo|Сейчас два часа'.|Ahora son las dos.|Tras 2-4: часа́ (acento final); в ча́се.
+минута|noun||minuto|tiempo|Подожди минуту!|¡Espera un minuto!|
+школа|noun||escuela|educacion,lugares|Дети идут в школу.|Los niños van a la escuela.|
+книга|noun||libro|educacion|Я читаю интересную книгу.|Estoy leyendo un libro interesante.|
+язык|noun||lengua; idioma|comunicacion,cuerpo|Я изучаю русский язык.|Estudio la lengua rusa.|
+улица|noun||calle|ciudad|Мы живём на этой улице.|Vivimos en esta calle.|Se usa con на: на у́лице = en la calle / fuera.
+машина|noun||coche; máquina|transporte|У него' новая машина.|Tiene un coche nuevo.|
+дорога|noun||camino; carretera|transporte,viajes|Доро'га в аэропорт заняла час.|El camino al aeropuerto llevó una hora.|
+хлеб|noun||pan|comida|Купи, пожалуйста, хлеб.|Compra pan, por favor.|
+мясо|noun||carne|comida|Я не ем мясо.|No como carne.|
+молоко|noun||leche|comida|Она пьёт кофе с молоком.|Toma el café con leche.|
+чай|noun||té|comida|Хочешь чаю?|¿Quieres té?|Partitivo en -ю: ча́ю (un poco de té).
+кофе|noun||café|comida|Я пью кофе без са'хара.|Tomo el café sin azúcar.|Indeclinable y masculino en la norma (чёрный ко́фе); el neutro se tolera en el habla.
+еда|noun||comida|comida|Еда была очень вкусной.|La comida estaba muy rica.|
+врач|noun||médico|salud,trabajo|Мне нужно к врачу.|Necesito ir al médico.|Acento final en toda la declinación: врача́, врачу́.
+больница|noun||hospital|salud,lugares|Его отвезли в больницу.|Lo llevaron al hospital.|
+здоровье|noun||salud|salud|Как ва'ше здоровье?|¿Cómo está de salud?|
+путь|noun||camino; vía|viajes,abstracto|Счастливого пути!|¡Buen viaje!|Masculino irregular: gen./dat./prep. sg. пути́ (como femenino), instr. путём.
+любовь|noun||amor|emociones|Это была любовь с первого взгляда.|Fue amor a primera vista.|Vocal móvil: любви́, любо́вью.
+церковь|noun||iglesia|ciudad,sociedad|Это очень старая церковь.|Es una iglesia muy antigua.|Irregular: це́ркви, це́рковью; pl. це́ркви, церкве́й, церква́м.
+сердце|noun||corazón|cuerpo,emociones|У неё доброе сердце.|Tiene buen corazón.|La д no se pronuncia: [ˈsʲert͡sə].
+лицо|noun||cara; rostro; persona (gram.)|cuerpo|У него' грустное лицо.|Tiene la cara triste.|
+комната|noun||habitación|casa|Моя комната маленькая.|Mi habitación es pequeña.|
+магазин|noun||tienda|compras,ciudad|Магазин закрыт.|La tienda está cerrada.|Falso amigo: no es «revista» (= журна́л).
+цена|noun||precio|compras|Какая цена?|¿Cuál es el precio?|Acento móvil: це́ну, це́ны.
+поезд|noun||tren|transporte,viajes|Поезд опаздывает.|El tren llega con retraso.|Pl. поезда́.
+билет|noun||billete; entrada|viajes,transporte|Я купил билет на поезд.|Compré un billete de tren.|
+быть|verb||ser; estar; haber|verbos_comunes|Вчера я был до'ма.|Ayer estuve en casa.|Presente normalmente omitido (Я врач); есть = «hay / existe». Futuro бу́ду.
+мочь|verb||poder|verbos_comunes|Я не могу прийти.|No puedo venir.|Alternancia г/ж: могу́, мо́жешь, мо́гут; pasado мог, могла́.
+хотеть|verb||querer|verbos_comunes,emociones|Я хочу пить.|Tengo sed (lit. quiero beber).|Conjugación mixta: хочу́, хо́чешь, хо́чет, хоти́м, хоти́те, хотя́т.
+стать|verb|become|hacerse; convertirse en; ponerse a|verbos_comunes|Он стал врачом.|Se hizo médico.|Perfectivo. Rige instrumental (стать врачо́м).
+знать|verb||saber; conocer|verbos_comunes,educacion|Я не знаю.|No lo sé.|
+говорить|verb||hablar; decir|verbos_comunes,comunicacion|Вы говорите по-испа'нски?|¿Habla usted español?|Imperfectivo; perfectivo: сказа́ть (decir) / поговори́ть (hablar un rato).
+сказать|verb||decir|verbos_comunes,comunicacion|Скажите, пожалуйста, где метро?|Dígame, por favor, ¿dónde está el metro?|Perfectivo de говори́ть. з/ж: скажу́, ска́жешь.
+делать|verb||hacer|verbos_comunes|Что ты делаешь?|¿Qué haces?|Imperfectivo; perfectivo сде́лать.
+сделать|verb||hacer (terminar)|verbos_comunes|Я уже' сделал домашнее задание.|Ya he hecho los deberes.|Perfectivo de де́лать.
+видеть|verb||ver|verbos_comunes|Я тебя не вижу.|No te veo.|Alternancia д/ж en 1.ª sg.: ви́жу.
+идти|verb||ir (a pie, en una dirección)|verbos_comunes,viajes|Куда ты идёшь?|¿Adónde vas?|Verbo de movimiento unidireccional; pasado irregular шёл, шла.
+пойти|verb||ir (ponerse en camino)|verbos_comunes,viajes|Пойдём в кино!|¡Vamos al cine!|Perfectivo de идти́; pasado пошёл, пошла́.
+ехать|verb||ir (en vehículo, en una dirección)|verbos_comunes,viajes,transporte|Мы едем в Москву' на поезде.|Vamos a Moscú en tren.|Raíz irregular: е́ду, е́дешь; imperativo поезжа́й.
+жить|verb||vivir|verbos_comunes,casa|Где ты живёшь?|¿Dónde vives?|Inserción de -в-: живу́, живёшь. Pasado жила́.
+думать|verb||pensar|verbos_comunes,abstracto|Я думаю, что ты прав.|Creo que tienes razón.|Думать о + prep.
+смотреть|verb||mirar; ver (TV, película)|verbos_comunes|Мы смотрим фильм.|Estamos viendo una película.|Perfectivo посмотре́ть. Acento móvil: смотрю́, смо́тришь.
+давать|verb||dar|verbos_comunes|Он всегда даёт хорошие советы.|Siempre da buenos consejos.|Presente sin -ва-: даю́, даёшь. Perfectivo дать.
+дать|verb||dar|verbos_comunes|Дай мне, пожалуйста, ручку.|Dame un bolígrafo, por favor.|Perfectivo irregular: дам, дашь, даст, дади́м, дади́те, даду́т.
+брать|verb||tomar; coger|verbos_comunes|Я всегда беру зонт.|Siempre cojo el paraguas.|Presente con -е-: беру́, берёшь. Perfectivo взять.
+взять|verb||tomar; coger|verbos_comunes|Возьми мою' книгу.|Coge mi libro.|Perfectivo de брать; возьму́, возьмёшь.
+есть|verb|eat|comer|verbos_comunes,comida|Что ты будешь есть?|¿Qué vas a comer?|Muy irregular: ем, ешь, ест, еди́м, еди́те, едя́т. Homónimo de есть «hay».
+пить|verb||beber|verbos_comunes,comida|Что вы будете пить?|¿Qué van a beber?|пью, пьёшь; imperativo пей.
+писать|verb||escribir|verbos_comunes,educacion,comunicacion|Она пишет письмо.|Ella escribe una carta.|Alternancia с/ш: пишу́, пи́шешь. Perfectivo написа́ть.
+читать|verb||leer|verbos_comunes,educacion|Я люблю читать.|Me encanta leer.|Perfectivo прочита́ть.
+понимать|verb||entender; comprender|verbos_comunes,comunicacion|Я не понимаю.|No entiendo.|Perfectivo поня́ть.
+понять|verb||entender; comprender|verbos_comunes,comunicacion|Ты меня понял?|¿Me has entendido?|Perfectivo: пойму́, поймёшь; pasado по́нял, поняла́.
+любить|verb||amar; querer; gustar|verbos_comunes,emociones|Я люблю тебя.|Te quiero.|Inserción de -л- en 1.ª sg.: люблю́, лю́бишь.
+работать|verb||trabajar|verbos_comunes,trabajo|Где вы работаете?|¿Dónde trabaja usted?|Работать + instr.: работать врачо́м.
+спрашивать|verb||preguntar|verbos_comunes,comunicacion|Он часто спрашивает о тебе.|Pregunta a menudo por ti.|Perfectivo спроси́ть. Rige acusativo de persona.
+спросить|verb||preguntar|verbos_comunes,comunicacion|Можно спросить?|¿Puedo preguntar?|Perfectivo; с/ш: спрошу́.
+отвечать|verb||responder|verbos_comunes,comunicacion|Почему ты не отвечаешь?|¿Por qué no contestas?|Rige dativo de persona y на + acusativo de cosa.
+ответить|verb||responder|verbos_comunes,comunicacion|Он ответил на все вопросы.|Respondió a todas las preguntas.|Perfectivo; т/ч: отве́чу.
+помнить|verb||recordar|verbos_comunes,abstracto|Я помню этот день.|Recuerdo ese día.|
+забывать|verb||olvidar|verbos_comunes,abstracto|Я всегда забываю его имя.|Siempre olvido su nombre.|Perfectivo забы́ть.
+начинать|verb||empezar|verbos_comunes,tiempo|Мы начинаем уро'к в девять.|Empezamos la clase a las nueve.|Perfectivo нача́ть. Con -ся cuando el sujeto es la cosa que empieza.
+начать|verb||empezar|verbos_comunes,tiempo|Давай начнём.|Empecemos.|Perfectivo: начну́, начнёшь; pasado на́чал, начала́.
+покупать|verb||comprar|verbos_comunes,compras|Где ты покупаешь хлеб?|¿Dónde compras el pan?|Perfectivo купи́ть.
+купить|verb||comprar|verbos_comunes,compras|Я купил новый телефон.|Me compré un teléfono nuevo.|Perfectivo; inserción de -л-: куплю́, ку́пишь.
+помогать|verb||ayudar|verbos_comunes|Спасибо, что помогаешь мне.|Gracias por ayudarme.|Rige dativo: помога́ть ему́.
+ждать|verb||esperar|verbos_comunes|Я жду автобус.|Espero el autobús.|жду, ждёшь. Rige acusativo o genitivo.
+сидеть|verb||estar sentado|verbos_comunes,casa|Он сидит за столом.|Está sentado a la mesa.|Posición (no movimiento): сиди́т. Movimiento: сади́ться.
+стоять|verb||estar de pie; estar (colocado vertical)|verbos_comunes|Машина стои'т у до'ма.|El coche está junto a la casa.|
+лежать|verb||estar tumbado; estar (colocado horizontal)|verbos_comunes,casa|Книга лежит на столе.|El libro está sobre la mesa.|
+учиться|verb||estudiar (en un centro)|verbos_comunes,educacion|Моя сестра учится в университете.|Mi hermana estudia en la universidad.|Para «estudiar algo concreto»: изуча́ть + acus.
+открывать|verb||abrir|verbos_comunes,casa|Магазин открывают в девять.|La tienda abre a las nueve.|Perfectivo откры́ть.
+закрывать|verb||cerrar|verbos_comunes,casa|Закрывай окно, холодно.|Cierra la ventana, hace frío.|Perfectivo закры́ть.
+приходить|verb||venir; llegar (a pie)|verbos_comunes,viajes|Он приходит домой поздно.|Llega a casa tarde.|Perfectivo прийти́. д/ж: прихожу́.
+прийти|verb||venir; llegar (a pie)|verbos_comunes,viajes|Я приду завтра ве'чером.|Vendré mañana por la tarde.|Perfectivo: приду́; pasado пришёл, пришла́.
+хороший|adj||bueno|adjetivos_comunes|Сегодня хорошая погода.|Hoy hace buen tiempo.|Comparativo supletivo: лу́чше.
+плохой|adj||malo|adjetivos_comunes|У меня плохое настроение.|Estoy de mal humor.|Comparativo supletivo: ху́же.
+большой|adj||grande|adjetivos_comunes,cantidad|У них большой дом.|Tienen una casa grande.|Acento final: большо́й. Comparativo бо́льше.
+маленький|adj||pequeño|adjetivos_comunes,cantidad|Это маленький город.|Es una ciudad pequeña.|Comparativo supletivo: ме́ньше.
+новый|adj||nuevo|adjetivos_comunes|Это мой новый телефон.|Es mi teléfono nuevo.|
+старый|adj||viejo|adjetivos_comunes|Это очень старый дом.|Es una casa muy vieja.|
+молодой|adj||joven|adjetivos_comunes,personas|Он ещё молодой.|Todavía es joven.|Acento final.
+русский|adj||ruso|adjetivos_comunes,comunicacion|Мне нравится русская литература.|Me gusta la literatura rusa.|Gentilicio en minúscula. Hablar ruso: говори́ть по-ру́сски.
+первый|adj||primero|adjetivos_comunes,cantidad|Это мой первый уро'к.|Es mi primera clase.|
+последний|adj||último|adjetivos_comunes,cantidad|Это последний автобус.|Es el último autobús.|Adjetivo de declinación blanda (-ний).
+красивый|adj||bonito; guapo|adjetivos_comunes|Какой красивый вид!|¡Qué vista tan bonita!|
+лёгкий|adj||fácil; ligero|adjetivos_comunes,educacion|Это лёгкий вопрос.|Es una pregunta fácil.|Se pronuncia [ˈlʲɵxʲkʲɪj] (гк → [xk]).
+трудный|adj||difícil|adjetivos_comunes,educacion|Русский язык трудный, но интересный.|El ruso es difícil pero interesante.|
+дорогой|adj||caro; querido|adjetivos_comunes,compras,emociones|Этот ресторан очень дорого'й.|Este restaurante es muy caro.|También «querido» (Дорого́й друг!). Comparativo доро́же.
+дешёвый|adj||barato|adjetivos_comunes,compras|Здесь дешёвые фрукты.|Aquí la fruta es barata.|Comparativo деше́вле.
+горячий|adj||caliente (al tacto)|adjetivos_comunes,comida|Осторожно, чай горячий!|¡Cuidado, el té está caliente!|Para el tiempo: жа́ркий.
+холодный|adj||frío|adjetivos_comunes,naturaleza|Сегодня холодный день.|Hoy es un día frío.|
+свежий|adj||fresco|adjetivos_comunes,comida|Я купил свежий хлеб.|He comprado pan fresco.|Ortografía tras ж: свежего.
+весёлый|adj||alegre; divertido|adjetivos_comunes,emociones|Он весёлый человек.|Es una persona alegre.|
+больной|adj||enfermo|adjetivos_comunes,salud|Больной ребёнок спит.|El niño enfermo duerme.|Más usual la forma corta: я бо́лен.
+высокий|adj||alto|adjetivos_comunes|Мой брат очень высокий.|Mi hermano es muy alto.|Comparativo вы́ше.
+главный|adj||principal|adjetivos_comunes|Это главная улица го'рода.|Es la calle principal de la ciudad.|
+очень|adv||muy; mucho|adverbios,cantidad|Спасибо, очень вкусно!|¡Gracias, está muy rico!|
+сейчас|adv||ahora; enseguida|adverbios,tiempo|Сейчас я занят.|Ahora estoy ocupado.|
+здесь|adv||aquí|adverbios,lugares|Здесь нельзя курить.|Aquí no se puede fumar.|
+там|adv||allí|adverbios,lugares|Кто там?|¿Quién es? (lit. ¿quién está ahí?)|
+сегодня|adv||hoy|adverbios,tiempo|Сегодня понедельник.|Hoy es lunes.|La г se pronuncia [v]: [sʲɪˈvodʲnʲə].
+завтра|adv||mañana|adverbios,tiempo|До завтра!|¡Hasta mañana!|
+вчера|adv||ayer|adverbios,tiempo|Вчера был дождь.|Ayer llovió.|
+всегда|adv||siempre|adverbios,tiempo|Он всегда опаздывает.|Siempre llega tarde.|
+никогда|adv||nunca|adverbios,tiempo|Я никогда не был в Сиби'ри.|Nunca he estado en Siberia.|Doble negación obligatoria: никогда́ не.
+тоже|adv||también|adverbios|Я тоже хочу.|Yo también quiero.|Diferencia con та́кже (además, asimismo).
+уже|adv||ya|adverbios,tiempo|Я уже' поел.|Ya he comido.|
+ещё|adv||todavía; aún; más|adverbios,tiempo|Он ещё спит.|Todavía duerme.|Ещё раз = otra vez.
+только|adv||solo; solamente|adverbios|У меня только одна' сестра.|Solo tengo una hermana.|
+много|adv||mucho|adverbios,cantidad|У него' много друзей.|Tiene muchos amigos.|Rige genitivo: много воды́, много друзе́й.
+мало|adv||poco|adverbios,cantidad|У нас ма'ло времени.|Tenemos poco tiempo.|Rige genitivo.
+хорошо|adv||bien|adverbios|Всё будет хорошо.|Todo irá bien.|
+почему|adv||por qué|adverbios,comunicacion|Почему ты молчишь?|¿Por qué no dices nada?|

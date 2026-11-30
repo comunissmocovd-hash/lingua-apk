@@ -1,0 +1,151 @@
+# lema|pos|glosas (;)|categorías|ejemplo|traducción|nota
+homme|noun|hombre; ser humano|personas,ideograficas|C'est un homme très gentil.|Es un hombre muy amable.|H muda: l'homme, les hommes [lezɔm] (liaison).
+femme|noun|mujer; esposa|personas,familia|Sa femme est professeure.|Su mujer es profesora.|Pronunciación irregular: [fam], no *[fɛm].
+enfant|noun|niño; hijo|personas,familia|Ils ont deux enfants.|Tienen dos hijos.|Común en cuanto al género: un/une enfant.
+père|noun|padre|familia|Mon père travaille à Lyon.|Mi padre trabaja en Lyon.|
+mère|noun|madre|familia|Ma mère cuisine très bien.|Mi madre cocina muy bien.|
+fils|noun|hijo (varón)|familia|Leur fils habite à Paris.|Su hijo vive en París.|Pronunciación [fis]: ni l ni s muda.
+fille|noun|hija; chica|familia,personas|C'est une fille très intelligente.|Es una chica muy inteligente.|Ma fille = mi hija; une fille = una chica.
+frère|noun|hermano|familia|J'ai un frère et une sœur.|Tengo un hermano y una hermana.|
+sœur|noun|hermana|familia|Ma sœur est plus âgée que moi.|Mi hermana es mayor que yo.|Ligadura œ.
+famille|noun|familia|familia|Je passe Noël en famille.|Paso la Navidad en familia.|
+ami|noun|amigo|personas,emociones|C'est mon meilleur ami.|Es mi mejor amigo.|Femenino amie (misma pronunciación). Mon amie: el posesivo es «mon» ante vocal.
+jour|noun|día|tiempo|Je travaille huit heures par jour.|Trabajo ocho horas al día.|Jour (unidad) / journée (duración vivida).
+nuit|noun|noche|tiempo|Bonne nuit !|¡Buenas noches! (al acostarse)|Femenino. Espacio antes de «!» en la tipografía francesa.
+an|noun|año|tiempo|J'ai trente ans.|Tengo treinta años.|Con numerales: an; con duración/calificación: année (une bonne année).
+année|noun|año (duración)|tiempo|Bonne année !|¡Feliz año!|
+temps|noun|tiempo|tiempo,naturaleza|Je n'ai pas le temps.|No tengo tiempo.|También «tiempo meteorológico»: Quel temps fait-il ?
+heure|noun|hora|tiempo|Quelle heure est-il ?|¿Qué hora es?|H muda: l'heure, à six heures [ʒœʁ] con liaison.
+semaine|noun|semana|tiempo|Je viendrai la semaine prochaine.|Vendré la semana que viene.|
+mois|noun|mes|tiempo|Je pars en vacances le mois prochain.|Me voy de vacaciones el mes que viene.|Invariable en plural.
+matin|noun|mañana (parte del día)|tiempo|Je bois un café le matin.|Tomo un café por la mañana.|
+soir|noun|tarde; noche|tiempo|On se voit ce soir ?|¿Nos vemos esta noche?|
+vie|noun|vida|abstracto,ideograficas|C'est la vie.|Así es la vida.|
+monde|noun|mundo; gente|abstracto,personas|Il y a beaucoup de monde ici.|Hay mucha gente aquí.|Tout le monde = todo el mundo (verbo en singular).
+maison|noun|casa|casa|Nous rentrons à la maison.|Volvemos a casa.|
+chambre|noun|habitación; dormitorio|casa,viajes|Ma chambre est au premier étage.|Mi habitación está en el primer piso.|Falso amigo parcial: no es «cámara» (= appareil photo).
+porte|noun|puerta|casa|Ferme la porte, s'il te plaît.|Cierra la puerta, por favor.|
+ville|noun|ciudad|lugares,ciudad|J'habite dans une grande ville.|Vivo en una ciudad grande.|
+rue|noun|calle|ciudad|La boulangerie est dans cette rue.|La panadería está en esta calle.|
+pays|noun|país|lugares,viajes|La France est un beau pays.|Francia es un país bonito.|Invariable en plural.
+voiture|noun|coche|transporte|Elle a une nouvelle voiture.|Tiene un coche nuevo.|
+train|noun|tren|transporte,viajes|Le train part à huit heures.|El tren sale a las ocho.|Être en train de + inf. = estar haciendo algo.
+travail|noun|trabajo|trabajo|J'ai beaucoup de travail aujourd'hui.|Hoy tengo mucho trabajo.|Plural irregular: travaux.
+argent|noun|dinero; plata|compras,trabajo|Je n'ai pas d'argent.|No tengo dinero.|Tras negación: pas de / pas d'.
+eau|noun|agua|comida,naturaleza|Un verre d'eau, s'il vous plaît.|Un vaso de agua, por favor.|Femenino; plural eaux.
+pain|noun|pan|comida|J'achète du pain tous les matins.|Compro pan todas las mañanas.|Partitivo: du pain.
+viande|noun|carne|comida|Je ne mange pas de viande.|No como carne.|
+lait|noun|leche|comida|Je bois mon café avec du lait.|Tomo el café con leche.|Masculino (le lait), al contrario que en español.
+café|noun|café; cafetería|comida,ciudad|On va prendre un café ?|¿Vamos a tomar un café?|
+repas|noun|comida (de una hora concreta)|comida|Le repas est prêt.|La comida está lista.|Invariable en plural.
+main|noun|mano|cuerpo|Lave-toi les mains.|Lávate las manos.|Femenino.
+tête|noun|cabeza|cuerpo,salud|J'ai mal à la tête.|Me duele la cabeza.|Avoir mal à + parte del cuerpo.
+œil|noun|ojo|cuerpo|Elle a les yeux bleus.|Tiene los ojos azules.|Plural irregular: yeux [jø].
+cœur|noun|corazón|cuerpo,emociones|Je te remercie de tout cœur.|Te lo agradezco de todo corazón.|Apprendre par cœur = aprender de memoria.
+pied|noun|pie|cuerpo|Je vais au travail à pied.|Voy al trabajo a pie.|
+corps|noun|cuerpo|cuerpo,salud|Le sport est bon pour le corps.|El deporte es bueno para el cuerpo.|Invariable; p y s mudas [kɔʁ].
+médecin|noun|médico|salud,trabajo|Tu dois aller chez le médecin.|Tienes que ir al médico.|Chez + persona = a casa/consulta de.
+hôpital|noun|hospital|salud,lugares|On l'a emmené à l'hôpital.|Lo llevaron al hospital.|Plural en -aux: hôpitaux. H muda.
+santé|noun|salud|salud|À votre santé !|¡A su salud!|
+chose|noun|cosa|abstracto,ideograficas|J'ai quelque chose à te dire.|Tengo algo que decirte.|Quelque chose (masc.): quelque chose de bon.
+mot|noun|palabra|comunicacion,educacion|Je ne connais pas ce mot.|No conozco esta palabra.|
+livre|noun|libro|educacion|Je lis un livre intéressant.|Estoy leyendo un libro interesante.|Homónimo: une livre = libra.
+école|noun|escuela; colegio|educacion,lugares|Les enfants vont à l'école.|Los niños van al colegio.|
+nom|noun|nombre; apellido|comunicacion,personas|Quel est votre nom ?|¿Cuál es su nombre?|Nom = apellido; prénom = nombre de pila.
+idée|noun|idea|abstracto|C'est une bonne idée !|¡Es una buena idea!|
+question|noun|pregunta; cuestión|comunicacion,abstracto|J'ai une question.|Tengo una pregunta.|Poser une question = hacer una pregunta.
+problème|noun|problema|abstracto|Il n'y a pas de problème.|No hay problema.|
+voyage|noun|viaje|viajes|Bon voyage !|¡Buen viaje!|
+billet|noun|billete; entrada|viajes,transporte|J'ai acheté un billet de train.|He comprado un billete de tren.|
+être|verb|ser; estar|verbos_comunes|Je suis espagnol.|Soy español.|Auxiliar de los verbos de movimiento y pronominales (je suis allé).
+avoir|verb|tener; haber (auxiliar)|verbos_comunes|J'ai deux frères.|Tengo dos hermanos.|Auxiliar de la mayoría de los verbos (j'ai mangé). Il y a = hay.
+faire|verb|hacer|verbos_comunes|Qu'est-ce que tu fais ?|¿Qué haces?|Irregular: vous faites, ils font. Il fait froid = hace frío.
+aller|verb|ir|verbos_comunes,viajes|Je vais à la plage.|Voy a la playa.|Muy irregular: je vais, nous allons, ils vont; futuro j'irai.
+dire|verb|decir|verbos_comunes,comunicacion|Qu'est-ce que tu dis ?|¿Qué dices?|Irregular: vous dites.
+pouvoir|verb|poder|verbos_comunes|Je peux entrer ?|¿Puedo entrar?|Irregular: je peux, ils peuvent; futuro je pourrai.
+vouloir|verb|querer|verbos_comunes,emociones|Je voudrais un café, s'il vous plaît.|Querría un café, por favor.|Condicional de cortesía: je voudrais.
+voir|verb|ver|verbos_comunes|Je ne vois rien.|No veo nada.|Futuro irregular: je verrai.
+savoir|verb|saber|verbos_comunes,educacion|Je ne sais pas.|No lo sé.|Savoir = saber (dato, habilidad); connaître = conocer (persona, lugar).
+devoir|verb|deber; tener que|verbos_comunes|Je dois partir.|Tengo que irme.|Participio dû (con acento) / due.
+venir|verb|venir|verbos_comunes,viajes|Tu viens avec nous ?|¿Vienes con nosotros?|Venir de + inf. = acabar de.
+prendre|verb|tomar; coger|verbos_comunes|Je prends le bus tous les jours.|Cojo el autobús todos los días.|Irregular: nous prenons, ils prennent.
+parler|verb|hablar|verbos_comunes,comunicacion|Vous parlez français ?|¿Habla usted francés?|Modelo del primer grupo (-er).
+falloir|verb|hacer falta; ser necesario|verbos_comunes|Il faut partir maintenant.|Hay que irse ahora.|Impersonal: solo «il faut», «il fallait», «il faudra».
+passer|verb|pasar|verbos_comunes,tiempo|Je passe chez toi ce soir.|Paso por tu casa esta noche.|Passer un examen = presentarse a un examen (no aprobarlo).
+croire|verb|creer|verbos_comunes,abstracto|Je crois que tu as raison.|Creo que tienes razón.|
+aimer|verb|amar; querer; gustar|verbos_comunes,emociones|J'aime beaucoup ce film.|Me gusta mucho esta película.|Aimer bien = querer (amistad), menos que aimer.
+penser|verb|pensar|verbos_comunes,abstracto|À quoi tu penses ?|¿En qué piensas?|Penser à + algo.
+trouver|verb|encontrar; parecer (opinión)|verbos_comunes|Je ne trouve pas mes clés.|No encuentro mis llaves.|Je trouve que... = me parece que...
+donner|verb|dar|verbos_comunes|Donne-moi ton numéro.|Dame tu número.|
+mettre|verb|poner|verbos_comunes|Où est-ce que tu as mis les clés ?|¿Dónde has puesto las llaves?|Participio irregular: mis.
+attendre|verb|esperar|verbos_comunes|Je t'attends devant la gare.|Te espero delante de la estación.|Falso amigo: no es «atender». Transitivo directo: attendre quelqu'un.
+rester|verb|quedarse; permanecer|verbos_comunes|Je reste à la maison ce soir.|Me quedo en casa esta noche.|Falso amigo: no es «restar». Auxiliar être.
+partir|verb|irse; marcharse; salir|verbos_comunes,viajes|Le train part dans cinq minutes.|El tren sale dentro de cinco minutos.|Auxiliar être (je suis parti).
+connaître|verb|conocer|verbos_comunes,educacion|Tu connais Marie ?|¿Conoces a Marie?|Ortografía reformada 1990: connaitre (sin circunflejo) también válida.
+sortir|verb|salir|verbos_comunes,viajes|On sort ce soir ?|¿Salimos esta noche?|
+comprendre|verb|entender; comprender|verbos_comunes,comunicacion|Je ne comprends pas.|No entiendo.|Se conjuga como prendre.
+entendre|verb|oír|verbos_comunes,comunicacion|Tu m'entends ?|¿Me oyes?|Falso amigo parcial: entendre = oír; comprendre = entender.
+mourir|verb|morir|verbos_comunes,salud|Il est mort en 1990.|Murió en 1990.|Auxiliar être. Participio mort.
+vivre|verb|vivir|verbos_comunes,casa|Ils vivent à Marseille.|Viven en Marsella.|Habiter = residir; vivre = vivir (en general).
+écrire|verb|escribir|verbos_comunes,educacion,comunicacion|J'écris une lettre à ma grand-mère.|Escribo una carta a mi abuela.|Participio écrit.
+lire|verb|leer|verbos_comunes,educacion|J'aime lire le soir.|Me gusta leer por la noche.|Participio lu.
+boire|verb|beber|verbos_comunes,comida|Qu'est-ce que vous voulez boire ?|¿Qué quieren beber?|Irregular: nous buvons, ils boivent; participio bu.
+manger|verb|comer|verbos_comunes,comida|On mange au restaurant ce soir.|Esta noche comemos en el restaurante.|Ortografía: nous mangeons (e ante o).
+acheter|verb|comprar|verbos_comunes,compras|J'ai acheté du pain.|He comprado pan.|Alternancia e/è: j'achète, nous achetons.
+payer|verb|pagar|verbos_comunes,compras|Je peux payer par carte ?|¿Puedo pagar con tarjeta?|Dos formas admitidas: je paie / je paye.
+ouvrir|verb|abrir|verbos_comunes,casa|Tu peux ouvrir la fenêtre ?|¿Puedes abrir la ventana?|Se conjuga como un verbo en -er en presente: j'ouvre. Participio ouvert.
+finir|verb|terminar; acabar|verbos_comunes,tiempo|Le film finit à dix heures.|La película termina a las diez.|Modelo del segundo grupo: nous finissons.
+dormir|verb|dormir|verbos_comunes,casa|Tu as bien dormi ?|¿Has dormido bien?|Presente: je dors, nous dormons.
+apprendre|verb|aprender; enseñar|verbos_comunes,educacion|J'apprends le français depuis un an.|Aprendo francés desde hace un año.|Se conjuga como prendre. Apprendre qqch à qqn = enseñar.
+appeler|verb|llamar|verbos_comunes,comunicacion|Je t'appelle demain.|Te llamo mañana.|Duplica la l ante e muda: j'appelle, nous appelons.
+commencer|verb|empezar; comenzar|verbos_comunes,tiempo|Le cours commence à neuf heures.|La clase empieza a las nueve.|Ortografía: nous commençons (ç ante o).
+jeter|verb|tirar; echar|verbos_comunes,casa|Ne jette pas les papiers par terre.|No tires los papeles al suelo.|Duplica la t ante e muda: je jette.
+asseoir|verb|sentar|verbos_comunes,casa|Asseyez-vous, je vous en prie.|Siéntense, por favor.|Sobre todo pronominal (s'asseoir). Dos conjugaciones: je m'assieds / je m'assois.
+recevoir|verb|recibir|verbos_comunes,comunicacion|J'ai reçu ta lettre.|He recibido tu carta.|ç ante o/u: je reçois, reçu.
+conduire|verb|conducir|verbos_comunes,transporte|Tu sais conduire ?|¿Sabes conducir?|Participio conduit.
+envoyer|verb|enviar; mandar|verbos_comunes,comunicacion|Je t'envoie un message.|Te mando un mensaje.|Futuro irregular: j'enverrai.
+courir|verb|correr|verbos_comunes|Je cours tous les matins.|Corro todas las mañanas.|Futuro con rr: je courrai.
+travailler|verb|trabajar|verbos_comunes,trabajo|Je travaille dans une banque.|Trabajo en un banco.|
+servir|verb|servir|verbos_comunes,comida|Ça sert à quoi ?|¿Para qué sirve?|
+petit|adj|pequeño|adjetivos_comunes,cantidad|C'est un petit village.|Es un pueblo pequeño.|Antepuesto. Liaison: un petit_ami [tit‿ami].
+grand|adj|grande; alto|adjetivos_comunes,cantidad|Mon frère est très grand.|Mi hermano es muy alto.|Antepuesto con matiz: un grand homme = un gran hombre.
+bon|adj|bueno|adjetivos_comunes|C'est très bon !|¡Está muy bueno!|Comparativo irregular: meilleur.
+beau|adj|bonito; guapo|adjetivos_comunes|Il fait beau aujourd'hui.|Hoy hace buen tiempo.|Forma bel ante vocal: un bel homme. Femenino belle.
+nouveau|adj|nuevo|adjetivos_comunes|J'ai un nouveau téléphone.|Tengo un teléfono nuevo.|Forma nouvel ante vocal: un nouvel ami.
+vieux|adj|viejo|adjetivos_comunes|C'est une vieille maison.|Es una casa vieja.|Forma vieil ante vocal: un vieil homme. Femenino vieille.
+jeune|adj|joven|adjetivos_comunes,personas|Il est encore jeune.|Todavía es joven.|
+seul|adj|solo|adjetivos_comunes|Je vis seul.|Vivo solo.|Seulement (adverbio) = solamente.
+premier|adj|primero|adjetivos_comunes,cantidad|C'est la première fois que je viens ici.|Es la primera vez que vengo aquí.|
+dernier|adj|último|adjetivos_comunes,cantidad|C'est le dernier bus.|Es el último autobús.|La semaine dernière = la semana pasada (pospuesto).
+long|adj|largo|adjetivos_comunes|Le voyage est très long.|El viaje es muy largo.|Femenino longue.
+gros|adj|gordo; grueso; grande|adjetivos_comunes,cantidad|Il y a un gros problème.|Hay un problema gordo.|Femenino grosse.
+blanc|adj|blanco|adjetivos_comunes|Je voudrais un verre de vin blanc.|Querría una copa de vino blanco.|Femenino blanche.
+noir|adj|negro|adjetivos_comunes|Elle porte une robe noire.|Lleva un vestido negro.|
+fou|adj|loco|adjetivos_comunes,emociones|Tu es fou !|¡Estás loco!|Forma fol ante vocal (rara); femenino folle.
+doux|adj|suave; dulce; templado|adjetivos_comunes,naturaleza|Il fait doux ce soir.|Esta noche hace una temperatura agradable.|Femenino douce.
+cher|adj|caro; querido|adjetivos_comunes,compras,emociones|Cet hôtel est trop cher.|Este hotel es demasiado caro.|Antepuesto = querido (cher ami).
+facile|adj|fácil|adjetivos_comunes,educacion|Ce n'est pas facile.|No es fácil.|
+difficile|adj|difícil|adjetivos_comunes,educacion|Le français n'est pas si difficile.|El francés no es tan difícil.|
+chaud|adj|caliente; cálido|adjetivos_comunes,naturaleza|Attention, c'est chaud !|¡Cuidado, está caliente!|Il fait chaud = hace calor; j'ai chaud = tengo calor.
+froid|adj|frío|adjetivos_comunes,naturaleza|L'eau est froide.|El agua está fría.|J'ai froid = tengo frío.
+malade|adj|enfermo|adjetivos_comunes,salud|Je suis malade aujourd'hui.|Hoy estoy enfermo.|
+heureux|adj|feliz|adjetivos_comunes,emociones|Je suis très heureux de te voir.|Estoy muy feliz de verte.|Femenino heureuse.
+sûr|adj|seguro|adjetivos_comunes|Tu es sûr ?|¿Estás seguro?|Bien sûr = claro, por supuesto.
+plein|adj|lleno|adjetivos_comunes,cantidad|Le bus est plein.|El autobús está lleno.|
+très|adv|muy|adverbios,cantidad|Merci, c'est très gentil.|Gracias, es muy amable.|
+bien|adv|bien|adverbios|Tout va bien.|Todo va bien.|
+ici|adv|aquí|adverbios,lugares|Viens ici !|¡Ven aquí!|
+maintenant|adv|ahora|adverbios,tiempo|Je ne peux pas maintenant.|Ahora no puedo.|
+toujours|adv|siempre; todavía|adverbios,tiempo|Il est toujours en retard.|Siempre llega tarde.|También «todavía»: il est toujours là.
+jamais|adv|nunca; alguna vez|adverbios,tiempo|Je ne suis jamais allé en Corse.|Nunca he ido a Córcega.|Con ne: ne... jamais.
+déjà|adv|ya|adverbios,tiempo|J'ai déjà mangé.|Ya he comido.|
+encore|adv|todavía; aún; otra vez|adverbios,tiempo|Il dort encore.|Todavía duerme.|Pas encore = todavía no.
+aujourd'hui|adv|hoy|adverbios,tiempo|Aujourd'hui, c'est lundi.|Hoy es lunes.|
+demain|adv|mañana|adverbios,tiempo|À demain !|¡Hasta mañana!|
+hier|adv|ayer|adverbios,tiempo|Hier, il a plu toute la journée.|Ayer llovió todo el día.|
+beaucoup|adv|mucho|adverbios,cantidad|Merci beaucoup !|¡Muchas gracias!|Beaucoup de + sustantivo sin artículo.
+peu|adv|poco|adverbios,cantidad|Il mange peu.|Come poco.|Un peu = un poco.
+trop|adv|demasiado|adverbios,cantidad|C'est trop cher.|Es demasiado caro.|
+souvent|adv|a menudo|adverbios,tiempo|Je vais souvent au cinéma.|Voy a menudo al cine.|
+vite|adv|rápido; deprisa|adverbios|Il parle trop vite.|Habla demasiado rápido.|
+ensemble|adv|juntos|adverbios|On y va ensemble ?|¿Vamos juntos?|

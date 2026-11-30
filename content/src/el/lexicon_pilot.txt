@@ -1,0 +1,153 @@
+# lema|pos|clase|parámetros|glosas (;)|categorías (,)|ejemplo|traducción|nota
+# Clases nominales: m-os m-as m-is m-as-ad m-es-ad f-a f-a-ad f-i f-i-eis n-o n-i n-ma n-os IRR
+# Clases verbales: A B1 B2 DEP DEP-ame (+ formas irregulares en el_irregular.py)
+άνθρωπος|noun|m-os||persona; ser humano|personas,ideograficas|Είναι πολύ καλός άνθρωπος.|Es muy buena persona.|Proparoxítono: el acento pasa a la penúltima en genitivo y acusativo plural (ανθρώπου, ανθρώπων, ανθρώπους). Plural οι άνθρωποι = «la gente».
+άντρας|noun|m-as|gpl=final|hombre; marido|personas,familia|Ο άντρας της είναι γιατρός.|Su marido es médico.|Genitivo plural con acento final: αντρών. Variante culta: ανήρ (solo en expresiones fijas).
+γυναίκα|noun|f-a|gpl=final|mujer; esposa|personas,familia|Η γυναίκα μου δουλεύει σε νοσοκομείο.|Mi mujer trabaja en un hospital.|
+παιδί|noun|n-i||niño; hijo|personas,familia|Το παιδί παίζει στον δρόμο.|El niño juega en la calle.|Plural τα παιδιά también como vocativo informal «chicos».
+πατέρας|noun|m-as|gpl=keep|padre|familia|Ο πατέρας μου μένει στην Αθήνα.|Mi padre vive en Atenas.|
+μητέρα|noun|f-a|gpl=keep|madre|familia|Η μητέρα μου μαγειρεύει πολύ καλά.|Mi madre cocina muy bien.|Coloquial: μάνα. Genitivo plural μητέρων (acento no se desplaza).
+αδερφός|noun|m-os||hermano|familia|Ο αδερφός μου είναι μεγαλύτερος από μένα.|Mi hermano es mayor que yo.|Variante culta: αδελφός.
+αδερφή|noun|f-i||hermana|familia|Η αδερφή μου ζει στη Θεσσαλονίκη.|Mi hermana vive en Salónica.|Variante culta: αδελφή.
+γιος|noun|IRR||hijo (varón)|familia|Ο γιος τους σπουδάζει στο εξωτερικό.|Su hijo estudia en el extranjero.|Monosílabo sin tilde; vocativo γιε.
+κόρη|noun|f-i||hija; pupila (del ojo)|familia|Η κόρη μου είναι δέκα χρονών.|Mi hija tiene diez años.|
+φίλος|noun|m-os||amigo|personas,emociones|Ο Νίκος είναι ο καλύτερός μου φίλος.|Nikos es mi mejor amigo.|Femenino: φίλη. Vocativo φίλε (también como muletilla «tío»).
+μπαμπάς|noun|m-as-ad||papá|familia|Ο μπαμπάς έρχεται αύριο.|Papá viene mañana.|Imparisílabo: μπαμπάδες.
+μαμά|noun|f-a-ad||mamá|familia|Η μαμά είναι στην κουζίνα.|Mamá está en la cocina.|Imparisílabo: μαμάδες.
+οικογένεια|noun|f-a|gpl=final|familia|familia|Η οικογένειά μου είναι μεγάλη.|Mi familia es grande.|Ojo: con posesivo enclítico se añade una segunda tilde (οικογένειά μου).
+σπίτι|noun|n-i||casa; hogar|casa,lugares|Πάμε σπίτι;|¿Nos vamos a casa?|Πάω σπίτι sin preposición = «voy a casa».
+δουλειά|noun|f-a||trabajo; empleo|trabajo|Έχω πολλή δουλειά σήμερα.|Hoy tengo mucho trabajo.|
+ζωή|noun|f-i||vida|abstracto,ideograficas|Η ζωή στο νησί είναι ήσυχη.|La vida en la isla es tranquila.|
+χρόνος|noun|m-os||tiempo; año|tiempo|Δεν έχω χρόνο.|No tengo tiempo.|Plural doble: οι χρόνοι (tiempos verbales, años contados) y τα χρόνια (años de vida). Χρόνια πολλά = felicidades.
+ώρα|noun|f-a||hora; momento|tiempo|Τι ώρα είναι;|¿Qué hora es?|
+μέρα|noun|f-a||día|tiempo|Καλή μέρα!|¡Buen día!|Forma culta: ημέρα. Saludo: καλημέρα (una palabra).
+νύχτα|noun|f-a||noche|tiempo|Δούλεψα όλη τη νύχτα.|Trabajé toda la noche.|
+εβδομάδα|noun|f-a|gpl=keep|semana|tiempo|Θα έρθω την άλλη εβδομάδα.|Vendré la semana que viene.|Los nombres en -άδα conservan el acento en el genitivo plural (εβδομάδων).
+μήνας|noun|m-as|gpl=final|mes|tiempo|Τον άλλο μήνα πάμε διακοπές.|El mes que viene nos vamos de vacaciones.|Genitivo plural μηνών.
+κόσμος|noun|m-os||mundo; gente|abstracto,personas|Είχε πολύ κόσμο στην παραλία.|Había mucha gente en la playa.|Con artículo singular ο κόσμος = «la gente» (colectivo).
+χώρα|noun|f-a||país|lugares,viajes|Η Ελλάδα είναι μικρή χώρα.|Grecia es un país pequeño.|
+πόλη|noun|f-i-eis||ciudad|lugares,ciudad|Ζω σε μια μεγάλη πόλη.|Vivo en una ciudad grande.|Genitivo culto πόλεως en nombres fijos.
+δρόμος|noun|m-os||calle; camino|ciudad,lugares|Ο δρόμος είναι κλειστός.|La calle está cerrada.|
+αυτοκίνητο|noun|n-o||coche|transporte|Το αυτοκίνητο είναι καινούργιο.|El coche es nuevo.|Proparoxítono: αυτοκινήτου, αυτοκινήτων.
+λεωφορείο|noun|n-o||autobús|transporte,ciudad|Παίρνω το λεωφορείο κάθε πρωί.|Cojo el autobús cada mañana.|
+ξενοδοχείο|noun|n-o||hotel|viajes|Το ξενοδοχείο είναι κοντά στη θάλασσα.|El hotel está cerca del mar.|
+ταξίδι|noun|n-i||viaje|viajes|Καλό ταξίδι!|¡Buen viaje!|
+θάλασσα|noun|f-a||mar|naturaleza,viajes|Το καλοκαίρι πηγαίνουμε στη θάλασσα.|En verano vamos al mar.|Femenino en griego (η θάλασσα).
+ήλιος|noun|m-os||sol|naturaleza|Ο ήλιος καίει σήμερα.|Hoy el sol quema.|Dos sílabas por sinizesis (ή-λιος).
+καιρός|noun|m-os||tiempo (meteorológico); época|naturaleza,tiempo|Τι καιρό κάνει;|¿Qué tiempo hace?|No confundir con χρόνος (tiempo cronológico).
+νερό|noun|n-o||agua|comida,naturaleza|Ένα ποτήρι νερό, παρακαλώ.|Un vaso de agua, por favor.|Neutro (το νερό).
+ψωμί|noun|n-i||pan|comida|Αγόρασα φρέσκο ψωμί.|He comprado pan fresco.|
+κρέας|noun|IRR||carne|comida|Δεν τρώω κρέας.|No como carne.|Neutro irregular: κρέατος, κρέατα, κρεάτων.
+γάλα|noun|IRR||leche|comida|Πίνω τον καφέ με γάλα.|Tomo el café con leche.|Neutro irregular: γάλακτος (culto), plural γάλατα.
+φαγητό|noun|n-o||comida; plato|comida|Το φαγητό είναι έτοιμο.|La comida está lista.|
+καφές|noun|m-es-ad||café|comida,ciudad|Πάμε για καφέ;|¿Vamos a tomar un café?|Imparisílabo: καφέδες. Masculino (ο καφές).
+τραπέζι|noun|n-i||mesa|casa|Τα κλειδιά είναι πάνω στο τραπέζι.|Las llaves están encima de la mesa.|Στρώνω το τραπέζι = poner la mesa.
+πόρτα|noun|f-a||puerta|casa|Κλείσε την πόρτα, σε παρακαλώ.|Cierra la puerta, por favor.|
+βιβλίο|noun|n-o||libro|educacion|Διαβάζω ένα ωραίο βιβλίο.|Estoy leyendo un libro bonito.|
+σχολείο|noun|n-o||escuela; colegio|educacion,lugares|Τα παιδιά πάνε σχολείο το πρωί.|Los niños van al colegio por la mañana.|
+γλώσσα|noun|f-a||lengua; idioma|comunicacion,cuerpo|Μιλάς άλλες γλώσσες;|¿Hablas otros idiomas?|
+λέξη|noun|f-i-eis||palabra|comunicacion,educacion|Δεν ξέρω αυτή τη λέξη.|No conozco esta palabra.|
+όνομα|noun|n-ma||nombre|comunicacion,personas|Πώς σε λένε; Ποιο είναι το όνομά σου;|¿Cómo te llamas? ¿Cuál es tu nombre?|Neutro en -μα: ονόματος, ονόματα, ονομάτων.
+πρόβλημα|noun|n-ma||problema|abstracto|Δεν υπάρχει πρόβλημα.|No hay problema.|Neutro (το πρόβλημα), no masculino como en español.
+πράγμα|noun|n-ma||cosa|abstracto,ideograficas|Πήρες όλα τα πράγματά σου;|¿Has cogido todas tus cosas?|
+θέση|noun|f-i-eis||sitio; plaza; puesto|lugares,trabajo|Αυτή η θέση είναι ελεύθερη;|¿Está libre este sitio?|
+φορά|noun|f-a||vez|tiempo,cantidad|Ήρθα μία φορά μόνο.|Vine solo una vez.|
+τρόπος|noun|m-os||manera; modo|abstracto|Με κανέναν τρόπο!|¡De ninguna manera!|
+φως|noun|IRR||luz|casa,naturaleza|Άναψε το φως.|Enciende la luz.|Neutro irregular: φωτός, φώτα, φώτων.
+χέρι|noun|n-i||mano; brazo|cuerpo|Πλύνε τα χέρια σου.|Lávate las manos.|
+πόδι|noun|n-i||pie; pierna|cuerpo|Με πονάει το πόδι μου.|Me duele el pie.|Πάω με τα πόδια = voy a pie.
+κεφάλι|noun|n-i||cabeza|cuerpo,salud|Έχω πονοκέφαλο, με πονάει το κεφάλι.|Tengo jaqueca, me duele la cabeza.|
+μάτι|noun|n-i||ojo|cuerpo|Έχει μπλε μάτια.|Tiene los ojos azules.|
+καρδιά|noun|f-a||corazón|cuerpo,emociones|Σ' ευχαριστώ από καρδιάς.|Te lo agradezco de corazón.|Dos sílabas por sinizesis (καρ-διά). Genitivo arcaizante «από καρδιάς» en expresión fija.
+γιατρός|noun|m-os||médico; médica|salud,trabajo|Πρέπει να πας στον γιατρό.|Tienes que ir al médico.|Común en cuanto al género: ο/η γιατρός.
+νοσοκομείο|noun|n-o||hospital|salud,lugares|Τον πήγαν στο νοσοκομείο.|Lo llevaron al hospital.|
+φάρμακο|noun|n-o||medicamento|salud|Πάρε το φάρμακο μετά το φαγητό.|Tómate el medicamento después de comer.|Proparoxítono: φαρμάκου, φαρμάκων.
+γραφείο|noun|n-o||oficina; escritorio; despacho|trabajo|Είμαι ακόμα στο γραφείο.|Todavía estoy en la oficina.|
+σκύλος|noun|m-os||perro|naturaleza,casa|Ο σκύλος μας είναι πολύ φιλικός.|Nuestro perro es muy amistoso.|Diminutivo frecuente: σκυλί (neutro).
+αγορά|noun|f-a||mercado; compra|compras,ciudad|Η λαϊκή αγορά είναι κάθε Σάββατο.|El mercadillo es cada sábado.|
+μαγαζί|noun|n-i||tienda|compras,ciudad|Το μαγαζί κλείνει στις εννιά.|La tienda cierra a las nueve.|
+τιμή|noun|f-i||precio; honor|compras|Ποια είναι η τιμή;|¿Cuál es el precio?|
+είμαι|verb|IRR||ser; estar|verbos_comunes|Είμαι από την Ισπανία.|Soy de España.|Irregular: sin aoristo; pasado ήμουν. Un solo verbo para «ser» y «estar».
+έχω|verb|A||tener; haber (auxiliar)|verbos_comunes|Έχω δύο αδέρφια.|Tengo dos hermanos.|Sin aoristo; pasado είχα. Auxiliar de los tiempos perfectos: έχω γράψει.
+κάνω|verb|A|aor=έκανα|hacer|verbos_comunes|Τι κάνεις;|¿Qué tal? (lit. ¿qué haces?)|Imperfecto y aoristo coinciden en la forma (έκανα); se distinguen por el contexto. Κάνει κρύο = hace frío.
+λέω|verb|A||decir|verbos_comunes,comunicacion|Τι λες;|¿Qué dices?|Muy irregular: aoristo είπα, subjuntivo πω, imperativo πες.
+θέλω|verb|A|aor=θέλησα|querer|verbos_comunes,emociones|Θέλω έναν καφέ.|Quiero un café.|Aumento temporal en η-: ήθελα.
+μπορώ|verb|B2|aor=μπόρεσα|poder|verbos_comunes|Μπορώ να μπω;|¿Puedo entrar?|Μπορεί = «puede ser, quizá».
+ξέρω|verb|A||saber; conocer|verbos_comunes,educacion|Δεν ξέρω.|No lo sé.|Sin aoristo; pasado ήξερα. Para «conocer a alguien» también γνωρίζω.
+πηγαίνω|verb|A||ir|verbos_comunes,viajes|Πηγαίνω στη δουλειά με τα πόδια.|Voy al trabajo a pie.|Forma coloquial πάω (πας, πάει…). Aoristo πήγα.
+έρχομαι|verb|DEP|aor=ήρθα;dep_stem=έρθ|venir|verbos_comunes,viajes|Έρχεσαι μαζί μας;|¿Vienes con nosotros?|Deponente con aoristo activo ήρθα; imperativo έλα / ελάτε.
+βλέπω|verb|A|pres_pass=1|ver|verbos_comunes|Σε βλέπω αύριο.|Te veo mañana.|Aoristo supletivo είδα, subjuntivo δω.
+τρώω|verb|A||comer|verbos_comunes,comida|Τι θα φάμε σήμερα;|¿Qué vamos a comer hoy?|Aoristo supletivo έφαγα, subjuntivo φάω.
+πίνω|verb|A||beber|verbos_comunes,comida|Πίνεις κρασί;|¿Bebes vino?|Aoristo ήπια, subjuntivo πιω.
+δίνω|verb|A|aor=έδωσα;pres_pass=1;aor_pass=δόθηκα;part=δοσμένος|dar|verbos_comunes|Δώσε μου το νερό, σε παρακαλώ.|Dame el agua, por favor.|Aoristo pasivo con cambio vocálico: δόθηκα.
+παίρνω|verb|A|aor=πήρα;dep_stem=πάρ;pres_pass=1;aor_pass=πάρθηκα;part=παρμένος|tomar; coger; recibir|verbos_comunes|Πάρε μια ομπρέλα, θα βρέξει.|Coge un paraguas, va a llover.|Aoristo πήρα pero subjuntivo πάρω. Σε παίρνω τηλέφωνο = te llamo.
+βάζω|verb|A|aor=έβαλα;part=βαλμένος|poner; meter|verbos_comunes|Πού έβαλες τα κλειδιά;|¿Dónde has puesto las llaves?|
+βρίσκω|verb|A|aor=βρήκα;pres_pass=1;aor_pass=βρέθηκα|encontrar|verbos_comunes|Δεν βρίσκω το κινητό μου.|No encuentro mi móvil.|Subjuntivo βρω. Pasiva βρίσκομαι = encontrarse, estar (en un lugar).
+μένω|verb|A|aor=έμεινα;dep_stem=μείν|vivir (residir); quedarse|verbos_comunes,casa|Πού μένεις;|¿Dónde vives?|Para «vivir» en sentido existencial: ζω.
+φεύγω|verb|A|aor=έφυγα|irse; marcharse; salir|verbos_comunes,viajes|Το τρένο φεύγει στις οκτώ.|El tren sale a las ocho.|
+γράφω|verb|A|aor=έγραψα;pres_pass=1;aor_pass=γράφτηκα;part=γραμμένος|escribir|verbos_comunes,educacion,comunicacion|Γράφω ένα γράμμα στη γιαγιά μου.|Escribo una carta a mi abuela.|Raíz de aoristo γραψ- (φ + σ → ψ). Pasiva γράφομαι = inscribirse.
+διαβάζω|verb|A|aor=διάβασα;pres_pass=1;aor_pass=διαβάστηκα;part=διαβασμένος|leer; estudiar|verbos_comunes,educacion|Διαβάζω για τις εξετάσεις.|Estudio para los exámenes.|Raíz de aoristo διαβασ- (ζ → σ).
+μιλώ|verb|B1|aor=μίλησα|hablar|verbos_comunes,comunicacion|Μιλάς ελληνικά;|¿Hablas griego?|Forma frecuente μιλάω. Conjugación B1 (-άω/-ώ).
+αγαπώ|verb|B1|aor=αγάπησα;pres_pass=1;aor_pass=αγαπήθηκα;part=αγαπημένος|amar; querer|verbos_comunes,emociones|Σ' αγαπώ.|Te quiero.|Forma frecuente αγαπάω.
+ρωτώ|verb|B1|aor=ρώτησα;pres_pass=1;aor_pass=ρωτήθηκα|preguntar|verbos_comunes,comunicacion|Ρώτα τον δάσκαλο.|Pregúntale al profesor.|Forma frecuente ρωτάω. Rige acusativo de persona: ρωτάω τον Γιάννη.
+απαντώ|verb|B1|aor=απάντησα|responder|verbos_comunes,comunicacion|Δεν μου απάντησε ακόμα.|Todavía no me ha respondido.|Forma frecuente απαντάω.
+ακούω|verb|A|aor=άκουσα;aor_pass=ακούστηκα;part=ακουσμένος|oír; escuchar|verbos_comunes,comunicacion|Ακούς μουσική;|¿Escuchas música?|Irregular en presente e imperfecto (άκουγα). Pasiva ακούγομαι = oírse, sonar.
+δουλεύω|verb|A|aor=δούλεψα|trabajar; funcionar|verbos_comunes,trabajo|Δουλεύω σε μια τράπεζα.|Trabajo en un banco.|ευ + σ → ψ en el aoristo (δούλεψα). Δεν δουλεύει = no funciona.
+αγοράζω|verb|A|aor=αγόρασα;pres_pass=1;aor_pass=αγοράστηκα;part=αγορασμένος|comprar|verbos_comunes,compras|Αγόρασα ένα καινούργιο κινητό.|Me he comprado un móvil nuevo.|
+πληρώνω|verb|A|aor=πλήρωσα;pres_pass=1;aor_pass=πληρώθηκα;part=πληρωμένος|pagar|verbos_comunes,compras|Πληρώνω με κάρτα.|Pago con tarjeta.|
+ανοίγω|verb|A|aor=άνοιξα;aor_pass=ανοίχτηκα;part=ανοιγμένος|abrir|verbos_comunes,casa|Μπορείς να ανοίξεις το παράθυρο;|¿Puedes abrir la ventana?|γ → ξ en el aoristo activo, γ → χτ en el pasivo.
+κλείνω|verb|A|aor=έκλεισα;pres_pass=1;aor_pass=κλείστηκα;part=κλεισμένος|cerrar|verbos_comunes,casa|Τα μαγαζιά κλείνουν νωρίς την Κυριακή.|Las tiendas cierran pronto el domingo.|
+περιμένω|verb|A|aor=περίμενα|esperar (aguardar)|verbos_comunes|Σε περιμένω έξω.|Te espero fuera.|Aoristo idéntico al imperfecto (περίμενα). Para «esperar = tener esperanza»: ελπίζω.
+καταλαβαίνω|verb|A|aor=κατάλαβα|entender; comprender|verbos_comunes,comunicacion|Δεν καταλαβαίνω τι λες.|No entiendo lo que dices.|Aoristo con raíz distinta: κατάλαβα / καταλάβω.
+μαθαίνω|verb|A|aor=έμαθα|aprender; enterarse|verbos_comunes,educacion|Μαθαίνω ελληνικά εδώ και ένα χρόνο.|Aprendo griego desde hace un año.|Aoristo έμαθα / μάθω.
+ζω|verb|B2|aor=έζησα|vivir|verbos_comunes|Ζω στην Ισπανία.|Vivo en España.|Monosílabo irregular: ζεις, ζει, ζούμε.
+κάθομαι|verb|DEP|aor=κάθισα|sentarse; estar sentado; quedarse|verbos_comunes,casa|Κάτσε εδώ, δίπλα μου.|Siéntate aquí, a mi lado.|Deponente con aoristo activo κάθισα; subjuntivo coloquial κάτσω, imperativo κάτσε.
+γίνομαι|verb|DEP|aor=έγινα|hacerse; convertirse; ocurrir|verbos_comunes|Τι έγινε;|¿Qué ha pasado?|Deponente con aoristo activo έγινα. Γίνεται = se puede.
+σκέφτομαι|verb|DEP|aor_pass=σκέφτηκα;imp_pass_sg=σκέψου|pensar|verbos_comunes,abstracto|Τι σκέφτεσαι;|¿En qué piensas?|Deponente; aoristo σκέφτηκα. Para «opinar»: νομίζω.
+θυμάμαι|verb|DEP-ame|aor_pass=θυμήθηκα;imp_pass_sg=θυμήσου|recordar; acordarse|verbos_comunes,abstracto|Δεν θυμάμαι το όνομά του.|No recuerdo su nombre.|Deponente en -άμαι.
+φοβάμαι|verb|DEP-ame|aor_pass=φοβήθηκα|tener miedo; temer|verbos_comunes,emociones|Φοβάμαι τα σκυλιά.|Tengo miedo a los perros.|Deponente en -άμαι; rige acusativo (φοβάμαι κάτι).
+χρειάζομαι|verb|DEP|aor_pass=χρειάστηκα|necesitar|verbos_comunes|Χρειάζομαι βοήθεια.|Necesito ayuda.|Χρειάζεται = hace falta.
+αρχίζω|verb|A|aor=άρχισα|empezar; comenzar|verbos_comunes,tiempo|Το μάθημα αρχίζει στις εννιά.|La clase empieza a las nueve.|
+βοηθώ|verb|B1|aor=βοήθησα;pres_pass=1;aor_pass=βοηθήθηκα|ayudar|verbos_comunes|Μπορείς να με βοηθήσεις;|¿Puedes ayudarme?|Forma frecuente βοηθάω.
+ξεχνώ|verb|B1|aor=ξέχασα;pres_pass=1;aor_pass=ξεχάστηκα;part=ξεχασμένος|olvidar|verbos_comunes,abstracto|Μην το ξεχάσεις!|¡No lo olvides!|Forma frecuente ξεχνάω. Aoristo con -ασ-: ξέχασα (no *ξέχνησα).
+φτάνω|verb|A|aor=έφτασα|llegar; bastar|verbos_comunes,viajes|Φτάσαμε!|¡Hemos llegado!|Φτάνει! = ¡Basta!
+ταξιδεύω|verb|A|aor=ταξίδεψα|viajar|verbos_comunes,viajes|Μου αρέσει να ταξιδεύω.|Me gusta viajar.|
+πιστεύω|verb|A|aor=πίστεψα;pres_pass=1;aor_pass=πιστεύτηκα|creer|verbos_comunes,abstracto|Δεν το πιστεύω!|¡No me lo creo!|
+παίζω|verb|A|aor=έπαιξα;pres_pass=1;aor_pass=παίχτηκα|jugar; tocar (instrumento)|verbos_comunes|Παίζεις κιθάρα;|¿Tocas la guitarra?|ζ → ξ en el aoristo (έπαιξα).
+τρέχω|verb|A|aor=έτρεξα|correr|verbos_comunes|Τρέχω κάθε πρωί στο πάρκο.|Corro cada mañana en el parque.|
+κοιτάζω|verb|A|aor=κοίταξα|mirar|verbos_comunes|Κοίτα!|¡Mira!|ζ → ξ en el aoristo (κοίταξα). Imperativo coloquial κοίτα.
+καλός|adj|a-os-i-o||bueno|adjetivos_comunes|Είναι πολύ καλό φαγητό.|Es una comida muy buena.|Comparativo καλύτερος.
+κακός|adj|a-os-i-o||malo|adjetivos_comunes|Δεν είναι κακή ιδέα.|No es mala idea.|
+μεγάλος|adj|a-os-i-o||grande; mayor (edad)|adjetivos_comunes,cantidad|Ζουν σε ένα μεγάλο σπίτι.|Viven en una casa grande.|
+μικρός|adj|a-os-i-o||pequeño; joven|adjetivos_comunes,cantidad|Ο μικρός μου αδερφός είναι οχτώ χρονών.|Mi hermano pequeño tiene ocho años.|
+νέος|adj|a-os-a-o||nuevo; joven|adjetivos_comunes|Είναι νέος και έξυπνος.|Es joven y listo.|Femenino en -α tras vocal (νέα). Para objetos nuevos se usa más καινούργιος.
+παλιός|adj|a-os-ia-o||viejo; antiguo|adjetivos_comunes|Μένουμε σε μια παλιά πολυκατοικία.|Vivimos en un edificio viejo.|Femenino παλιά (dos sílabas). Para personas mayores: ηλικιωμένος.
+ωραίος|adj|a-os-a-o||bonito; guapo; agradable|adjetivos_comunes,emociones|Τι ωραία μέρα!|¡Qué día tan bonito!|
+όμορφος|adj|a-os-i-o||hermoso; guapo|adjetivos_comunes|Η Ελλάδα είναι μια όμορφη χώρα.|Grecia es un país hermoso.|Los adjetivos no desplazan el acento: όμορφου, όμορφων.
+ζεστός|adj|a-os-i-o||caliente; caluroso|adjetivos_comunes,naturaleza|Θέλω ένα ζεστό τσάι.|Quiero un té caliente.|Κάνει ζέστη = hace calor (sustantivo, no adjetivo).
+κρύος|adj|a-os-a-o||frío|adjetivos_comunes,naturaleza|Το νερό είναι κρύο.|El agua está fría.|Femenino κρύα. Κάνει κρύο = hace frío.
+ακριβός|adj|a-os-i-o||caro|adjetivos_comunes,compras|Το ξενοδοχείο είναι πολύ ακριβό.|El hotel es muy caro.|No confundir con ακριβής (exacto).
+φτηνός|adj|a-os-i-o||barato|adjetivos_comunes,compras|Τα φρούτα είναι φτηνά στη λαϊκή.|La fruta es barata en el mercadillo.|Variante culta: φθηνός.
+εύκολος|adj|a-os-i-o||fácil|adjetivos_comunes,educacion|Δεν είναι εύκολο.|No es fácil.|
+δύσκολος|adj|a-os-i-o||difícil|adjetivos_comunes,educacion|Τα ελληνικά δεν είναι τόσο δύσκολα.|El griego no es tan difícil.|Nombre de lengua en neutro plural: τα ελληνικά.
+γρήγορος|adj|a-os-i-o||rápido|adjetivos_comunes|Είναι πολύ γρήγορος οδηγός.|Es un conductor muy rápido.|Adverbio: γρήγορα.
+αργός|adj|a-os-i-o||lento|adjetivos_comunes|Το ίντερνετ είναι αργό σήμερα.|Internet va lento hoy.|Adverbio αργά = despacio; tarde.
+πρώτος|adj|a-os-i-o||primero|adjetivos_comunes,cantidad|Είναι η πρώτη μου φορά στην Αθήνα.|Es mi primera vez en Atenas.|
+τελευταίος|adj|a-os-a-o||último|adjetivos_comunes,cantidad|Αυτό είναι το τελευταίο λεωφορείο.|Este es el último autobús.|
+ελληνικός|adj|a-os-i-o||griego|adjetivos_comunes,comunicacion|Μου αρέσει η ελληνική κουζίνα.|Me gusta la cocina griega.|Gentilicios en minúscula. Τα ελληνικά = la lengua griega.
+άρρωστος|adj|a-os-i-o||enfermo|adjetivos_comunes,salud|Είμαι άρρωστος σήμερα.|Hoy estoy enfermo.|
+χαρούμενος|adj|a-os-i-o||alegre; contento|adjetivos_comunes,emociones|Είναι πάντα χαρούμενη.|Siempre está alegre.|
+πολύς|adj|IRR||mucho|adjetivos_comunes,cantidad|Έχουμε πολλή δουλειά.|Tenemos mucho trabajo.|Irregular: πολύς, πολλή, πολύ; plural πολλοί, πολλές, πολλά. Adverbio: πολύ.
+βαθύς|adj|a-ys-ia-y||profundo|adjetivos_comunes,naturaleza|Η λίμνη είναι βαθιά.|El lago es profundo.|Tipo -ύς, -ιά, -ύ.
+ακριβής|adj|a-is-is-es||exacto; preciso|adjetivos_comunes|Δεν ξέρω την ακριβή ώρα.|No sé la hora exacta.|Tipo -ής, -ής, -ές (genitivo -ούς). No confundir con ακριβός (caro).
+πολύ|adv|||muy; mucho|adverbios,cantidad|Σ' ευχαριστώ πολύ.|Muchas gracias.|
+τώρα|adv|||ahora|adverbios,tiempo|Τώρα δεν μπορώ.|Ahora no puedo.|
+εδώ|adv|||aquí|adverbios,lugares|Έλα εδώ!|¡Ven aquí!|
+εκεί|adv|||allí; ahí|adverbios,lugares|Ποιος είναι εκεί;|¿Quién está ahí?|
+σήμερα|adv|||hoy|adverbios,tiempo|Σήμερα έχει ήλιο.|Hoy hace sol.|
+αύριο|adv|||mañana|adverbios,tiempo|Τα λέμε αύριο.|Hasta mañana.|
+χθες|adv|||ayer|adverbios,tiempo|Χθες έβρεχε όλη μέρα.|Ayer llovió todo el día.|Variante χτες.
+πάντα|adv|||siempre|adverbios,tiempo|Πάντα πίνω καφέ το πρωί.|Siempre tomo café por la mañana.|
+ποτέ|adv|||nunca; alguna vez|adverbios,tiempo|Δεν έχω πάει ποτέ στην Κρήτη.|Nunca he ido a Creta.|Necesita negación δεν para «nunca»; sin ella = «alguna vez» en preguntas.
+μαζί|adv|||juntos; con|adverbios|Πάμε μαζί!|¡Vamos juntos!|Μαζί με + acusativo = junto con.
+ακόμα|adv|||todavía; aún; más|adverbios,tiempo|Δεν ήρθε ακόμα.|Todavía no ha venido.|Variante ακόμη.

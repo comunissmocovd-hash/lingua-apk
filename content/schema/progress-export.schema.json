@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lingua.local/schema/progress-export.schema.json",
+  "title": "Copia de seguridad del progreso del usuario",
+  "description": "checksum = SHA-256 (hex) del JSON canónico de 'data' (claves ordenadas, sin espacios, UTF-8).",
+  "type": "object",
+  "required": ["format", "format_version", "app_version", "content_version", "exported_at", "languages", "data", "checksum"],
+  "properties": {
+    "format": { "const": "lingua-progress" },
+    "format_version": { "const": 1 },
+    "app_version": { "type": "string" },
+    "content_version": { "type": "string" },
+    "exported_at": { "type": "string", "format": "date-time" },
+    "device": { "type": "string" },
+    "languages": { "type": "array", "items": { "enum": ["el", "ru", "fr"] } },
+    "data": {
+      "type": "object",
+      "required": ["saved_items", "notes", "review_states", "quiz_sessions", "settings"],
+      "properties": {
+        "saved_items": { "type": "array", "items": { "type": "object", "required": ["item_id", "saved_at"],
+          "properties": { "item_id": {"type": "string"}, "saved_at": {"type": "string"}, "tags": {"type": "array", "items": {"type": "string"}} } } },
+        "notes": { "type": "array", "items": { "type": "object", "required": ["item_id", "text", "updated_at"],
+          "properties": { "item_id": {"type": "string"}, "text": {"type": "string"}, "updated_at": {"type": "string"} } } },
+        "review_states": { "type": "array", "items": { "type": "object",
+          "required": ["item_id", "skill", "stability", "difficulty", "due", "reps", "lapses", "last_review"],
+          "properties": { "item_id": {"type": "string"}, "skill": { "enum": ["recognition", "production", "listening", "spelling", "inflection"] },
+            "stability": {"type": "number"}, "difficulty": {"type": "number"}, "due": {"type": "string"},
+            "reps": {"type": "integer"}, "lapses": {"type": "integer"}, "last_review": {"type": "string"} } } },
+        "quiz_sessions": { "type": "array", "items": { "type": "object", "required": ["id", "lang", "started_at", "answers"],
+          "properties": { "id": {"type": "string"}, "lang": {"type": "string"}, "started_at": {"type": "string"}, "config": {"type": "object"},
+            "answers": { "type": "array", "items": { "type": "object", "required": ["item_id", "qtype", "correct", "ms"],
+              "properties": { "item_id": {"type": "string"}, "qtype": {"type": "string"}, "correct": {"type": "boolean"}, "ms": {"type": "integer"}, "given": {"type": "string"} } } } } } },
+        "quiz_templates": { "type": "array", "items": { "type": "object" } },
+        "route_marks": { "type": "array", "items": { "type": "object", "required": ["item_id", "state"],
+          "properties": { "item_id": {"type": "string"}, "state": { "enum": ["seen", "studied", "mastered"] } } } },
+        "settings": { "type": "object" }
+      }
+    },
+    "checksum": { "type": "string", "pattern": "^[0-9a-f]{64}$" }
+  }
+}

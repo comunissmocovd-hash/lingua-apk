@@ -1,0 +1,9 @@
+.gradle/
+build/*.pkl
+android/build/
+android/app/build/
+android/.gradle/
+android/local.properties
+*.iml
+.idea/
+__pycache__/

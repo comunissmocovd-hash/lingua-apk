@@ -1,0 +1,147 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lingua.local/schema/content.schema.json",
+  "title": "Paquete de contenido lingüístico (un idioma)",
+  "type": "object",
+  "required": ["schema_version", "lang", "generated_at", "sources", "lexemes", "grammar_topics", "tables", "preposition_governance"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": 1 },
+    "lang": { "$ref": "#/$defs/lang" },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "sources": { "type": "array", "items": { "$ref": "#/$defs/source" } },
+    "lexemes": { "type": "array", "items": { "$ref": "#/$defs/lexeme" } },
+    "expressions": { "type": "array", "items": { "$ref": "#/$defs/expression" } },
+    "grammar_topics": { "type": "array", "items": { "$ref": "#/$defs/grammar_topic" } },
+    "tables": { "type": "array", "items": { "$ref": "#/$defs/table" } },
+    "preposition_governance": { "type": "array", "items": { "$ref": "#/$defs/prep_gov" } }
+  },
+  "$defs": {
+    "lang": { "enum": ["el", "ru", "fr"] },
+    "status": {
+      "description": "verified = ≥2 fuentes independientes coinciden; single_source = 1 fuente; ai_draft = redactado por IA y validado solo automáticamente; pending = [PENDIENTE DE VERIFICACIÓN]",
+      "enum": ["verified", "single_source", "ai_draft", "pending"]
+    },
+    "cefr": { "enum": ["A1", "A2", "B1", "B2", "C1"] },
+    "source": {
+      "type": "object", "required": ["id", "name", "license"],
+      "properties": { "id": {"type": "string"}, "name": {"type": "string"}, "url": {"type": "string"}, "license": {"type": "string"}, "note": {"type": "string"} }
+    },
+    "provenance": {
+      "type": "object", "required": ["status"],
+      "properties": {
+        "status": { "$ref": "#/$defs/status" },
+        "sources": { "type": "array", "items": {"type": "string"} },
+        "checks": { "type": "array", "items": {"type": "string"}, "description": "Comprobaciones automáticas superadas" },
+        "issues": { "type": "array", "items": {"type": "string"}, "description": "Avisos abiertos; si hay alguno el estado no puede ser verified" }
+      }
+    },
+    "form": {
+      "type": "object", "required": ["form", "tags"],
+      "properties": {
+        "form": { "type": "string", "description": "Forma con acento (ruso: tilde aguda U+0301; griego: ortografía monotónica)" },
+        "tags": { "type": "array", "items": {"type": "string"}, "description": "Etiquetas UniMorph (NOM, GEN, SG, PL, 1, PRS, PFV, PASS...)" },
+        "irregular": { "type": "boolean" },
+        "translit": { "type": "string" },
+        "ipa": { "type": "string" },
+        "ok": { "type": "boolean", "description": "Forma confirmada por una fuente externa (corpus/diccionario ortográfico)" }
+      }
+    },
+    "example": {
+      "type": "object", "required": ["text", "es"],
+      "properties": {
+        "text": {"type": "string"}, "es": {"type": "string"},
+        "translit": {"type": "string"}, "ipa": {"type": "string"},
+        "highlight": {"type": "string", "description": "Forma de la palabra que aparece en la frase"},
+        "provenance": { "$ref": "#/$defs/provenance" }
+      }
+    },
+    "lexeme": {
+      "type": "object",
+      "required": ["id", "lang", "lemma", "pos", "glosses_es", "categories", "freq_rank", "examples", "provenance"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^(el|ru|fr):[^:]+:[a-z]+:[0-9]+$" },
+        "lang": { "$ref": "#/$defs/lang" },
+        "lemma": { "type": "string" },
+        "lemma_accented": { "type": "string" },
+        "translit": { "type": "string" },
+        "ipa": { "type": "string" },
+        "pos": { "enum": ["noun", "verb", "adj", "adv", "pron", "prep", "conj", "num", "part", "interj", "det"] },
+        "gender": { "enum": ["m", "f", "n", "m/f", "mf"] },
+        "animate": { "type": "boolean" },
+        "aspect": { "enum": ["ipfv", "pfv", "biasp"] },
+        "aspect_partner": { "type": "string" },
+        "inflection_class": { "type": "string" },
+        "irregular": { "type": "boolean" },
+        "irregularity_note": { "type": "string" },
+        "glosses_es": { "type": "array", "minItems": 1, "items": {"type": "string"} },
+        "categories": { "type": "array", "minItems": 1, "items": {"type": "string"} },
+        "cefr": { "$ref": "#/$defs/cefr" },
+        "freq_rank": { "type": "integer", "minimum": 1 },
+        "zipf": { "type": "number" },
+        "principal_parts": { "type": "object", "additionalProperties": {"type": "string"} },
+        "forms": { "type": "array", "items": { "$ref": "#/$defs/form" } },
+        "table_ref": { "type": "string", "description": "Tabla modelo: 'se declina/conjuga como…'" },
+        "governs": { "type": "string", "description": "Régimen (caso/preposición que rige el verbo)" },
+        "false_friend_es": { "type": "string" },
+        "usage_notes": { "type": "string" },
+        "examples": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/example" } },
+        "provenance": { "$ref": "#/$defs/provenance" }
+      }
+    },
+    "expression": {
+      "type": "object", "required": ["id", "lang", "kind", "text", "literal_es", "meaning_es", "provenance"],
+      "properties": {
+        "id": {"type": "string"}, "lang": { "$ref": "#/$defs/lang" },
+        "kind": { "enum": ["idiom", "proverb", "slang", "collocation"] },
+        "text": {"type": "string"}, "translit": {"type": "string"}, "ipa": {"type": "string"},
+        "literal_es": {"type": "string"}, "meaning_es": {"type": "string"},
+        "register": { "enum": ["neutral", "coloquial", "vulgar", "formal", "juvenil"] },
+        "example": { "$ref": "#/$defs/example" },
+        "cefr": { "$ref": "#/$defs/cefr" },
+        "provenance": { "$ref": "#/$defs/provenance" }
+      }
+    },
+    "grammar_topic": {
+      "type": "object", "required": ["id", "lang", "title", "cefr", "body_md", "provenance"],
+      "properties": {
+        "id": {"type": "string"}, "lang": { "$ref": "#/$defs/lang" },
+        "title": {"type": "string"}, "cefr": { "$ref": "#/$defs/cefr" },
+        "skills": { "type": "array", "items": {"type": "string"}, "description": "Puntos gramaticales y habilidades" },
+        "is_difficulty": { "type": "boolean", "description": "Pertenece a 'Dificultades prevalentes'" },
+        "body_md": {"type": "string"},
+        "tables": { "type": "array", "items": {"type": "string"} },
+        "common_errors": { "type": "array", "items": { "type": "object", "required": ["wrong", "right", "why"],
+          "properties": { "wrong": {"type": "string"}, "right": {"type": "string"}, "why": {"type": "string"} } } },
+        "examples": { "type": "array", "items": { "$ref": "#/$defs/example" } },
+        "related_lexemes": { "type": "array", "items": {"type": "string"} },
+        "exam_competences": { "type": "array", "items": {"type": "string"} },
+        "references": { "type": "array", "items": {"type": "string"} },
+        "provenance": { "$ref": "#/$defs/provenance" }
+      }
+    },
+    "table": {
+      "type": "object", "required": ["id", "lang", "title", "columns", "rows"],
+      "properties": {
+        "id": {"type": "string"}, "lang": { "$ref": "#/$defs/lang" }, "title": {"type": "string"},
+        "model_lexeme": {"type": "string"},
+        "columns": { "type": "array", "items": {"type": "string"} },
+        "rows": { "type": "array", "items": { "type": "object", "required": ["label", "cells"],
+          "properties": { "label": {"type": "string"}, "cells": { "type": "array", "items": {"type": "string"} },
+            "irregular_cells": { "type": "array", "items": {"type": "integer"} } } } },
+        "note": {"type": "string"},
+        "provenance": { "$ref": "#/$defs/provenance" }
+      }
+    },
+    "prep_gov": {
+      "type": "object", "required": ["id", "lang", "preposition", "case", "meaning_es", "examples"],
+      "properties": {
+        "id": {"type": "string"}, "lang": { "$ref": "#/$defs/lang" },
+        "preposition": {"type": "string"}, "case": {"type": "string"}, "meaning_es": {"type": "string"},
+        "note": {"type": "string"},
+        "examples": { "type": "array", "items": { "$ref": "#/$defs/example" } },
+        "provenance": { "$ref": "#/$defs/provenance" }
+      }
+    }
+  }
+}
