@@ -1,0 +1,195 @@
+# Bloque 2 (b): verbos (aspecto y pareja aspectual desde OpenRussian)
+составлять|verb||componer; constituir; redactar|verbos_comunes|Расходы составляют сто рублей.|Los gastos ascienden a cien rublos.|
+составить|verb||componer; redactar; hacer (lista)|verbos_comunes|Составь список покупок.|Haz la lista de la compra.|
+представить|verb||presentar; imaginar|comunicacion|Представь себе!|¡Imagínate!|предста́вить себе́ = imaginarse.
+представлять|verb||representar; presentar; imaginar|comunicacion|Я не представляю, что делать.|No me imagino qué hacer.|
+оставаться|verb||quedarse; permanecer|verbos_comunes|Я остаюсь дома.|Me quedo en casa.|
+попасть|verb||ir a parar; acertar; entrar|verbos_comunes|Как попасть в центр?|¿Cómo se llega al centro?|
+проходить|verb||pasar; atravesar|verbos_comunes|Проходите, пожалуйста.|Pasen, por favor.|
+следовать|verb||seguir|verbos_comunes|Следуйте за мной.|Síganme.|
+установить|verb||instalar; establecer|tecnologia|Я установил новую программу.|Instalé un programa nuevo.|
+погибнуть|verb||perecer; morir (violentamente)|sociedad|В аварии никто не погиб.|En el accidente no murió nadie.|
+привести|verb||traer (a alguien); llevar a|verbos_comunes|Это привело к проблемам.|Eso llevó a problemas.|
+связать|verb||atar; relacionar; tejer|verbos_comunes|Мама связа'ла мне шарф.|Mamá me tejió una bufanda.|
+удаться|verb||salir bien; lograr (impers.)|verbos_comunes|Мне удало'сь купить билеты.|Logré comprar las entradas.|Impersonal con dativo: мне удало́сь.
+убить|verb||matar|sociedad|Он убил муху.|Mató una mosca.|
+выступать|verb||actuar; intervenir; hablar en público|cultura|Она выступает на конференции.|Interviene en la conferencia.|
+выиграть|verb||ganar|deporte|Наша команда выиграла.|Nuestro equipo ganó.|
+проводить|verb||pasar (tiempo); realizar; acompañar|tiempo_libre|Где ты проводишь отпуск?|¿Dónde pasas las vacaciones?|
+относиться|verb||tratar; tener actitud; referirse a|emociones|Как ты относишься к этому?|¿Qué te parece esto?|
+выглядеть|verb||parecer; tener aspecto|personas|Ты хорошо выглядишь.|Tienes buen aspecto.|
+заметить|verb||notar; observar|verbos_comunes|Я заметил ошибку.|Noté un error.|
+отметить|verb||señalar; celebrar|cultura|Мы отметили день рождения.|Celebramos el cumpleaños.|
+заявить|verb||declarar|comunicacion|Министр заявил о реформе.|El ministro anunció la reforma.|
+позволить|verb||permitir|verbos_comunes|Позвольте представиться.|Permítame presentarme.|
+позволять|verb||permitir|verbos_comunes|Погода не позволяет гулять.|El tiempo no permite pasear.|
+бывать|verb||estar (a menudo); ocurrir|verbos_comunes|Ты бывал в Испании?|¿Has estado en España?|
+обнаружить|verb||descubrir; detectar|verbos_comunes|Врач обнаружил проблему.|El médico detectó un problema.|
+признать|verb||reconocer; admitir|comunicacion|Он признал свою ошибку.|Reconoció su error.|
+подумать|verb||pensar (un poco)|verbos_comunes|Дай мне подумать.|Déjame pensar.|
+состоять|verb||consistir; constar|verbos_comunes|Квартира состоит из трёх комнат.|El piso consta de tres habitaciones.|
+вызвать|verb||llamar (a un servicio); provocar|verbos_comunes|Вызовите врача!|¡Llamen a un médico!|
+требовать|verb||exigir|verbos_comunes|Работа требует времени.|El trabajo requiere tiempo.|
+объявить|verb||anunciar|comunicacion|Объявили посадку на рейс.|Anunciaron el embarque del vuelo.|
+построить|verb||construir|casa|Они построили дом.|Construyeron una casa.|
+строить|verb||construir|casa|Здесь стро'ят новую школу.|Aquí construyen una escuela nueva.|
+опубликовать|verb||publicar|medios|Журнал опубликовал статью.|La revista publicó un artículo.|
+отказаться|verb||negarse; renunciar|comunicacion|Он отказался от помощи.|Rechazó la ayuda.|
+получиться|verb||salir; resultar|verbos_comunes|Торт получился вкусным.|La tarta salió rica.|
+предлагать|verb||proponer; ofrecer|comunicacion|Что ты предлагаешь?|¿Qué propones?|
+случиться|verb||ocurrir; pasar|verbos_comunes|Что случилось?|¿Qué ha pasado?|
+снять|verb||quitar; alquilar; filmar|verbos_comunes|Мы сняли квартиру.|Alquilamos un piso.|
+участвовать|verb||participar|sociedad|Я участвую в конкурсе.|Participo en el concurso.|
+победить|verb||vencer; ganar|deporte|Кто победил?|¿Quién ganó?|
+отправить|verb||enviar|comunicacion|Я отправил письмо.|Envié la carta.|
+отправлять|verb||enviar|comunicacion|Отправляй сообщение.|Envía el mensaje.|
+вернуть|verb||devolver|verbos_comunes|Верни мне книгу.|Devuélveme el libro.|
+возвращать|verb||devolver|verbos_comunes|Он всегда возвращает долги.|Siempre devuelve las deudas.|
+достигнуть|verb||alcanzar; lograr|verbos_comunes|Он достиг успеха.|Alcanzó el éxito.|
+принадлежать|verb||pertenecer|verbos_comunes|Эта машина принадлежит мне.|Este coche me pertenece.|
+занимать|verb||ocupar; prestar (pedir prestado)|verbos_comunes|Это занимает много времени.|Esto lleva mucho tiempo.|
+желать|verb||desear|emociones|Желаю тебе удачи!|¡Te deseo suerte!|
+направить|verb||dirigir; enviar|verbos_comunes|Врач направил меня к специалисту.|El médico me derivó al especialista.|
+передать|verb||pasar; transmitir; dar (recado)|comunicacion|Передай привет маме.|Saluda a tu madre de mi parte.|
+отдать|verb||dar; entregar; devolver|verbos_comunes|Отдай мне ключи.|Dame las llaves.|
+соответствовать|verb||corresponder|abstracto|Это не соответствует правде.|Esto no se corresponde con la verdad.|
+подписать|verb||firmar|trabajo|Подпишите здесь.|Firme aquí.|
+выполнить|verb||cumplir; realizar|trabajo|Он выполнил задание.|Cumplió la tarea.|
+сыграть|verb||jugar; tocar; interpretar|tiempo_libre|Давай сыграем в шахматы.|Juguemos al ajedrez.|
+ловить|verb||coger; pescar; atrapar|naturaleza|Кошка ловит мышей.|El gato caza ratones.|
+поймать|verb||coger; atrapar|verbos_comunes|Я поймал такси.|Cogí un taxi.|
+бить|verb||golpear; pegar|verbos_comunes|Не бей собаку!|¡No le pegues al perro!|
+рисовать|verb||dibujar; pintar|cultura|Ребёнок любит рисовать.|Al niño le encanta dibujar.|
+нарисовать|verb||dibujar|cultura|Нарисуй дом.|Dibuja una casa.|
+стирать|verb||lavar (ropa); borrar|casa|Я стираю бельё.|Lavo la ropa.|
+убирать|verb||recoger; ordenar; limpiar|casa|Я убираю квартиру по субботам.|Limpio el piso los sábados.|
+убрать|verb||recoger; quitar; ordenar|casa|Убери свою комнату!|¡Ordena tu habitación!|
+чистить|verb||limpiar; pelar; cepillar|casa|Чисти зубы!|¡Lávate los dientes!|
+варить|verb||cocer; hervir; preparar (sopa)|comida|Мама варит суп.|Mamá prepara sopa.|
+жарить|verb||freír; asar|comida|Я жарю картошку.|Frío patatas.|
+печь|verb||hornear|comida|Бабушка печёт пироги.|La abuela hace empanadas.|Homógrafo de печь «horno».
+резать|verb||cortar|comida|Режь хлеб.|Corta el pan.|
+налить|verb||servir (líquido); verter|comida|Налей мне чаю.|Sírveme té.|
+кормить|verb||dar de comer|familia|Я кормлю кошку.|Doy de comer al gato.|
+будить|verb||despertar (a alguien)|casa|Не буди ребёнка.|No despiertes al niño.|
+разбудить|verb||despertar (a alguien)|casa|Разбуди меня в семь.|Despiértame a las siete.|
+просыпаться|verb||despertarse|casa|Я просыпаюсь рано.|Me despierto temprano.|
+проснуться|verb||despertarse|casa|Я проснулся в шесть.|Me desperté a las seis.|
+умываться|verb||lavarse (la cara)|casa|Утром я умываюсь холодной водой.|Por la mañana me lavo con agua fría.|
+одеться|verb||vestirse|ropa|Оденься теплее.|Abrígate más.|
+раздеваться|verb||desvestirse; quitarse el abrigo|ropa|Раздевайтесь, проходите.|Quítense el abrigo y pasen.|
+мыться|verb||lavarse; ducharse|casa|Он моется в душе.|Se ducha.|
+спешить|verb||tener prisa; adelantar (reloj)|tiempo|Я спешу' на работу.|Tengo prisa por ir al trabajo.|
+подождать|verb||esperar (un poco)|tiempo|Подожди минуту.|Espera un minuto.|
+доехать|verb||llegar (en vehículo)|transporte|Как доехать до вокзала?|¿Cómo se llega a la estación?|
+приезжать|verb||llegar (en vehículo)|viajes|Он приезжает завтра.|Llega mañana.|
+прилететь|verb||llegar (en avión)|viajes|Самолёт прилетел вовремя.|El avión llegó a tiempo.|
+улететь|verb||irse volando; salir (en avión)|viajes|Он улетел в Мадрид.|Se fue a Madrid en avión.|
+переехать|verb||mudarse; cruzar|casa|Мы переехали в новую квартиру.|Nos mudamos a un piso nuevo.|
+путешествовать|verb||viajar|viajes|Я люблю путешествовать.|Me encanta viajar.|
+плыть|verb||nadar; navegar (en una dirección)|deporte|Лодка плывёт по реке.|La barca navega por el río.|
+погулять|verb||dar un paseo|tiempo_libre|Пойдём погуляем.|Vamos a dar un paseo.|
+прыгать|verb||saltar|deporte|Дети прыгают от радости.|Los niños saltan de alegría.|
+падать|verb||caer|verbos_comunes|Снег падает.|Cae la nieve.|
+поднимать|verb||levantar; subir|verbos_comunes|Он поднима'ет ру'ку.|Levanta la mano.|
+бросать|verb||tirar; lanzar; dejar|verbos_comunes|Не бросай мусор!|¡No tires basura!|
+тянуть|verb||tirar de; arrastrar|verbos_comunes|Тяни дверь на себя.|Tira de la puerta hacia ti.|
+толкать|verb||empujar|verbos_comunes|Не толка'й его!|¡No lo empujes!|
+нажать|verb||pulsar; apretar|tecnologia|Нажми на кнопку.|Pulsa el botón.|
+ломать|verb||romper|verbos_comunes|Не ломай игрушки!|¡No rompas los juguetes!|
+сломать|verb||romper|verbos_comunes|Он сломал ногу.|Se rompió la pierna.|
+чинить|verb||arreglar; reparar|casa|Папа чинит велосипед.|Papá arregla la bici.|
+починить|verb||arreglar; reparar|casa|Мастер починил кран.|El técnico arregló el grifo.|
+обнять|verb||abrazar|emociones|Она обняла сына.|Abrazó a su hijo.|
+обнимать|verb||abrazar|emociones|Мама обнимает дочь.|La madre abraza a su hija.|
+поцеловать|verb||besar|emociones|Он поцеловал её.|La besó.|
+целовать|verb||besar|emociones|Целую, твоя мама.|Besos, tu madre.|
+ненавидеть|verb||odiar|emociones|Я ненавижу холод.|Odio el frío.|
+волноваться|verb||preocuparse; ponerse nervioso|emociones|Не волнуйся!|¡No te preocupes!|
+беспокоиться|verb||preocuparse|emociones|Не беспокойтесь.|No se preocupe.|
+радоваться|verb||alegrarse|emociones|Я радуюсь за тебя.|Me alegro por ti.|
+удивляться|verb||sorprenderse|emociones|Я ничему не удивляюсь.|No me sorprendo de nada.|
+удивиться|verb||sorprenderse|emociones|Он очень удивился.|Se sorprendió mucho.|
+обидеться|verb||ofenderse|emociones|Ты на меня обиделся?|¿Te has enfadado conmigo?|
+мешать|verb||molestar; estorbar; remover|emociones|Не мешай мне работать.|No me molestes mientras trabajo.|
+ругать|verb||reñir; regañar|familia|Мама ругает сына.|La madre riñe a su hijo.|
+хвалить|verb||alabar; elogiar|comunicacion|Учитель хвалит ученика.|El profesor elogia al alumno.|
+благодарить|verb||agradecer|comunicacion|Благодарю вас за помощь.|Le agradezco su ayuda.|
+поблагодарить|verb||agradecer|comunicacion|Я хочу поблагодарить всех.|Quiero dar las gracias a todos.|
+поздравлять|verb||felicitar|cultura|Поздравляю с днём рождения!|¡Feliz cumpleaños!|
+поздравить|verb||felicitar|cultura|Мы поздравили его с победой.|Lo felicitamos por la victoria.|
+приглашать|verb||invitar|comunicacion|Приглашаю тебя в гости.|Te invito a casa.|
+пригласить|verb||invitar|comunicacion|Он пригласил её в кино.|La invitó al cine.|
+познакомиться|verb||conocerse; conocer (a alguien)|personas|Приятно познакомиться!|¡Encantado de conocerte!|
+обещать|verb||prometer|comunicacion|Обещаю прийти.|Prometo venir.|
+пообещать|verb||prometer|comunicacion|Он пообещал позвонить.|Prometió llamar.|
+советовать|verb||aconsejar|comunicacion|Что вы советуете?|¿Qué me aconseja?|
+посоветовать|verb||aconsejar|comunicacion|Посоветуй хороший фильм.|Recomiéndame una buena película.|
+обсуждать|verb||discutir; tratar|comunicacion|Мы обсуждаем план.|Estamos discutiendo el plan.|
+обсудить|verb||discutir; tratar|comunicacion|Давай обсудим это завтра.|Hablemos de esto mañana.|
+договориться|verb||ponerse de acuerdo; quedar|comunicacion|Мы договорились встретиться в шесть.|Quedamos en vernos a las seis.|
+соглашаться|verb||estar de acuerdo; aceptar|comunicacion|Я не соглаша'юсь с тобо'й.|No estoy de acuerdo contigo.|
+отказываться|verb||negarse; renunciar|comunicacion|Он отказывается есть.|Se niega a comer.|
+разрешать|verb||permitir|verbos_comunes|Родители не разрешают ему гулять поздно.|Sus padres no le dejan salir tarde.|
+разрешить|verb||permitir; resolver|verbos_comunes|Разрешите войти?|¿Puedo pasar?|
+запрещать|verb||prohibir|sociedad|Врач запрещает ему курить.|El médico le prohíbe fumar.|
+запретить|verb||prohibir|sociedad|Курение запретили в барах.|Prohibieron fumar en los bares.|
+выучить|verb||aprender (de memoria)|educacion|Я выучил новые слова.|Aprendí palabras nuevas.|
+научиться|verb||aprender (a hacer algo)|educacion|Он научился плавать.|Aprendió a nadar.|
+преподавать|verb||enseñar; dar clases|educacion|Она преподаёт русский язык.|Enseña lengua rusa.|
+повторять|verb||repetir; repasar|educacion|Повторяйте за мной.|Repitan conmigo.|
+повторить|verb||repetir|educacion|Повторите, пожалуйста.|Repita, por favor.|
+запомнить|verb||memorizar; recordar|educacion|Запомни этот номер.|Memoriza este número.|
+вспоминать|verb||recordar|verbos_comunes|Я часто вспоминаю детство.|A menudo recuerdo mi infancia.|
+узнавать|verb||reconocer; enterarse|verbos_comunes|Ты меня не узнаёшь?|¿No me reconoces?|
+проверять|verb||comprobar; revisar|educacion|Учитель проверяет тетради.|El profesor corrige los cuadernos.|
+проверить|verb||comprobar; revisar|educacion|Проверь, закрыта ли дверь.|Comprueba si la puerta está cerrada.|
+исправить|verb||corregir; arreglar|educacion|Исправьте ошибки.|Corrijan los errores.|
+перевести|verb||traducir; transferir; cruzar (a alguien)|comunicacion|Переведи это на испанский.|Traduce esto al español.|
+прочитать|verb||leer (entero)|educacion|Я прочитал эту книгу.|Me he leído este libro.|
+записать|verb||anotar; grabar; inscribir|comunicacion|Запиши мой телефон.|Apunta mi teléfono.|
+сдавать|verb||examinarse; entregar; alquilar (dar)|educacion|Завтра я сдаю экзамен.|Mañana me examino.|сдава́ть экза́мен = presentarse; сдать = aprobar.
+сдать|verb||aprobar (examen); entregar; alquilar|educacion|Я сдал экзамен!|¡Aprobé el examen!|
+поступить|verb||ingresar; actuar|educacion|Она поступила в университет.|Entró en la universidad.|
+заканчивать|verb||terminar|verbos_comunes|Я заканчиваю работу в пять.|Termino el trabajo a las cinco.|
+кончиться|verb||acabarse|verbos_comunes|Фильм кончился.|La película terminó.|
+начинаться|verb||empezar (intr.)|verbos_comunes|Урок начинается в девять.|La clase empieza a las nueve.|
+продолжаться|verb||continuar (intr.)|verbos_comunes|Дождь продолжается.|Sigue lloviendo.|
+остановиться|verb||pararse; alojarse|viajes|Мы остановились в гостинице.|Nos alojamos en un hotel.|
+двигаться|verb||moverse|verbos_comunes|Не двигайся!|¡No te muevas!|
+измениться|verb||cambiar (intr.)|verbos_comunes|Ты совсем не изменился.|No has cambiado nada.|
+вырасти|verb||crecer|familia|Как ты вырос!|¡Cuánto has crecido!|
+заболеть|verb||enfermar|salud|Я заболел.|Me he puesto enfermo.|
+кашлять|verb||toser|salud|Ребёнок кашляет всю ночь.|El niño tose toda la noche.|
+зарабатывать|verb||ganar (dinero)|economia,trabajo|Сколько ты зарабатываешь?|¿Cuánto ganas?|
+заработать|verb||ganar (dinero)|economia|Он заработал много денег.|Ganó mucho dinero.|
+тратить|verb||gastar|economia|Ты тратишь слишком много.|Gastas demasiado.|
+потратить|verb||gastar|economia|Я потратил всю зарплату.|Me gasté todo el sueldo.|
+дарить|verb||regalar|cultura|Что тебе подарить?|¿Qué te regalo?|
+подарить|verb||regalar|cultura|Он подарил мне цветы.|Me regaló flores.|
+посылать|verb||enviar|comunicacion|Я посылаю тебе фото.|Te envío una foto.|
+привезти|verb||traer (en vehículo)|viajes|Что ты привёз из Испании?|¿Qué has traído de España?|
+возить|verb||llevar (en vehículo, habitual)|transporte|Он возит детей в школу.|Lleva a los niños al colegio en coche.|
+водить|verb||llevar (a pie); conducir|transporte|Ты умеешь водить машину?|¿Sabes conducir?|
+везти|verb||llevar (en vehículo); tener suerte (impers.)|transporte|Мне везёт!|¡Tengo suerte!|Impersonal: мне везёт = tengo suerte.
+находить|verb||encontrar|verbos_comunes|Я всегда нахожу ключи в кармане.|Siempre encuentro las llaves en el bolsillo.|
+прятать|verb||esconder|verbos_comunes|Куда ты прячешь деньги?|¿Dónde escondes el dinero?|
+спрятать|verb||esconder|verbos_comunes|Он спрятал подарок.|Escondió el regalo.|
+услышать|verb||oír|comunicacion|Я услышал шум.|Oí un ruido.|
+послушать|verb||escuchar (un rato)|cultura|Послушай эту песню.|Escucha esta canción.|
+почувствовать|verb||sentir|emociones|Я почувствовал боль.|Sentí dolor.|
+пахнуть|verb||oler (tener olor)|cuerpo|Здесь вкусно па'хнет.|Aquí huele bien.|
+трогать|verb||tocar|cuerpo|Не трогай!|¡No toques!|
+касаться|verb||tocar; concernir|verbos_comunes|Это тебя не касается.|Esto no te concierne.|
+проиграть|verb||perder (juego)|deporte|Команда проиграла.|El equipo perdió.|
+готовиться|verb||prepararse|educacion|Я готовлюсь к экзамену.|Me preparo para el examen.|
+стремиться|verb||aspirar a; tender a|abstracto|Он стремится к успеху.|Aspira al éxito.|
+служить|verb||servir|sociedad|Он служил в армии.|Sirvió en el ejército.|
+бороться|verb||luchar|sociedad|Мы боремся за мир.|Luchamos por la paz.|
+отличаться|verb||diferenciarse|abstracto|Чем они отличаются?|¿En qué se diferencian?|
+сравнивать|verb||comparar|abstracto|Не сравнивай себя с другими.|No te compares con los demás.|
+определить|verb||determinar; definir|abstracto|Трудно определить причину.|Es difícil determinar la causa.|
+развиваться|verb||desarrollarse|abstracto|Город быстро развивается.|La ciudad se desarrolla deprisa.|
+увеличить|verb||aumentar|economia|Нам увеличили зарплату.|Nos aumentaron el sueldo.|
+уменьшить|verb||reducir|economia|Уменьши звук.|Baja el volumen.|
+сохранить|verb||guardar; conservar|tecnologia|Сохрани файл.|Guarda el archivo.|

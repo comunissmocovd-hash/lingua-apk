@@ -192,6 +192,15 @@ for lemma, pos, hint, gl, cats, ex, ex_es, note in rows:
         checks.append("Formas cortas omitidas: adjetivo relacional sin forma corta atestiguada en OpenCorpora")
     n_oc = n_st = 0
     for f in forms:
+        # OpenRussian marca dos acentos cuando ambos son admisibles (кру́пны́): se separan en dos variantes
+        vv = []
+        for v in [v.strip() for v in f["form"].split(",") if v.strip()]:
+            if v.count("\u0301") == 2:
+                i1 = v.index("\u0301"); i2 = v.index("\u0301", i1 + 1)
+                vv += [v[:i2] + v[i2 + 1:], v[:i1] + v[i1 + 1:]]
+            else:
+                vv.append(v)
+        f["form"] = ", ".join(vv)
         g = f.pop("_g")
         vs = [v.strip() for v in f["form"].split(",") if v.strip()]
         ok = any(oc_ok(v, lemma, g, [extra.get("aspect_partner")] if "IMP" in f["tags"] else []) for v in vs)
@@ -211,7 +220,7 @@ for lemma, pos, hint, gl, cats, ex, ex_es, note in rows:
         checks.append(f"formas confirmadas por OpenCorpora: {n_oc}/{len(forms)}")
         checks.append(f"formas con un único acento marcado: {n_st}/{len(forms)} (fuente única del acento: OpenRussian)")
     stats["forms"] += len(forms); stats["oc"] += n_oc
-    if ru_vowels(acc) > 1 and ru_count_stress(acc) != 1:
+    if any(ru_vowels(w) > 1 and ru_count_stress(w) != 1 for w in acc.split()):
         issues.append("Lema sin acento marcado")
     allf = [lemma] + [ru_strip(v.strip()) for f in forms for v in f["form"].split(",")]
     rank = min(RANK.get(x.replace("ё", "е"), RANK.get(x, 10**6)) for x in allf)

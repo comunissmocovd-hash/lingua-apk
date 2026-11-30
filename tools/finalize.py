@@ -102,6 +102,8 @@ def tokens_ok(lang, text, known):
                     bad.append(p)
         elif lang == "ru":
             plain = ru_strip(t2).replace("ё", "е").replace("'", "")
+            if plain in ("нибудь", "либо", "то", "таки", "ка"):  # partículas tras guion (кто-нибудь, что-то)
+                continue
             if not M.word_is_known(plain):
                 bad.append(t)
         else:

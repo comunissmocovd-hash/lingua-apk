@@ -1,0 +1,164 @@
+# Bloque 2 (e): sustantivos de la vida diaria
+колбаса|noun||embutido; salchichón|comida|Бутерброд с колбасой.|Un bocadillo de embutido.|
+ветчина|noun||jamón|comida|Яичница с ветчиной.|Huevos fritos con jamón.|
+мука|noun|flour|harina|comida|Купи муку' и сахар.|Compra harina y azúcar.|Homógrafo: му́ка «tormento».
+перец|noun||pimienta; pimiento|comida|Соль и перец.|Sal y pimienta.|
+чеснок|noun||ajo|comida|Суп с чесноком.|Sopa con ajo.|
+морковь|noun||zanahoria|comida|Морковь полезна для глаз.|La zanahoria es buena para la vista.|
+капуста|noun||col; repollo|comida|Щи варят из капусты.|La sopa shchi se hace con col.|
+гриб|noun||seta|comida,naturaleza|Мы собирали грибы в лесу'.|Recogíamos setas en el bosque.|
+виноград|noun||uvas|comida|Сладкий виноград.|Uvas dulces.|
+клубника|noun||fresa|comida|Клубника со сливками.|Fresas con nata.|
+арбуз|noun||sandía|comida|Летом мы едим арбузы.|En verano comemos sandías.|
+груша|noun||pera|comida|Спелая груша.|Una pera madura.|
+вишня|noun||guinda; cereza|comida|Пирог с вишней.|Pastel de guindas.|
+орех|noun||nuez; fruto seco|comida|Грецкий орех.|Nuez.|
+шоколад|noun||chocolate|comida|Горячий шоколад.|Chocolate caliente.|
+конфета|noun||caramelo; bombón|comida|Дети любят конфеты.|A los niños les encantan los caramelos.|
+пирог|noun||pastel; empanada|comida|Бабушкин пирог.|La empanada de la abuela.|
+печенье|noun||galleta|comida|Чай с печеньем.|Té con galletas.|
+блин|noun||crep (blin); ¡jo! (coloq.)|comida,cultura|На Масленицу пекут блины.|En Maslenitsa se hacen blinis.|
+пельмень|noun||pelmeni (empanadilla rusa)|comida,cultura|Сибирские пельмени.|Pelmeni siberianos.|
+соус|noun||salsa|comida|Мясо с соусом.|Carne con salsa.|
+сливки|noun||nata|comida|Кофе со сливками.|Café con nata.|Solo plural.
+сметана|noun||nata agria|comida|Борщ со сметаной.|Borsch con nata agria.|
+творог|noun||requesón|comida|На завтрак я ем творог.|Desayuno requesón.|
+кефир|noun||kéfir|comida|Стакан кефира.|Un vaso de kéfir.|
+напиток|noun||bebida|comida|Горячие напитки.|Bebidas calientes.|
+десерт|noun||postre|comida|Что на десерт?|¿Qué hay de postre?|
+меню|noun||menú; carta|comida|Принесите меню, пожалуйста.|Tráiganos la carta, por favor.|Indeclinable.
+официант|noun||camarero|comida,trabajo|Официант, счёт, пожалуйста!|¡Camarero, la cuenta, por favor!|
+повар|noun||cocinero|comida,trabajo|Повар готовит у'жин.|El cocinero prepara la cena.|
+кастрюля|noun||cacerola; olla|casa,comida|Поставь кастрюлю на плиту.|Pon la olla en el fuego.|
+сковорода|noun||sartén|casa,comida|Жарь на сковороде.|Fríe en la sartén.|
+плита|noun||cocina (fogón); losa|casa|Газовая плита.|Cocina de gas.|
+коробка|noun||caja|casa|Коробка конфет.|Una caja de bombones.|
+банка|noun||tarro; lata|comida|Банка варенья.|Un tarro de mermelada.|
+варенье|noun||mermelada (casera)|comida|Чай с вареньем.|Té con mermelada.|
+килограмм|noun||kilogramo|numeros|Килограмм яблок.|Un kilo de manzanas.|
+литр|noun||litro|numeros|Литр молока.|Un litro de leche.|
+грамм|noun||gramo|numeros|Сто грамм сыра.|Cien gramos de queso.|
+штука|noun||pieza; unidad; cosa|numeros|Пять штук.|Cinco unidades.|
+занавеска|noun||cortina|casa|Задёрни занавески.|Corre las cortinas.|
+ковёр|noun||alfombra|casa|На полу' лежит ковёр.|En el suelo hay una alfombra.|
+полка|noun||estante; balda|casa|Книги на полке.|Los libros están en la estantería.|
+шкаф|noun||armario|casa|Одежда в шкафу'.|La ropa está en el armario.|Locativo в шкафу́.
+диван|noun||sofá|casa|Кот спит на диване.|El gato duerme en el sofá.|
+кресло|noun||sillón|casa|Он сидит в кресле.|Está sentado en el sillón.|
+подушка|noun||almohada; cojín|casa|Мягкая подушка.|Una almohada blanda.|
+одеяло|noun||manta; edredón|casa|Тёплое одеяло.|Una manta caliente.|
+зеркало|noun||espejo|casa|Посмотри в зеркало.|Mírate al espejo.|
+раковина|noun||lavabo; fregadero; concha|casa|Посуда в раковине.|Los platos están en el fregadero.|
+мусор|noun||basura|casa|Вынеси мусор.|Saca la basura.|
+пылесос|noun||aspiradora|casa|Включи пылесос.|Enciende la aspiradora.|
+утюг|noun||plancha|casa|Горячий утюг.|La plancha está caliente.|
+кондиционер|noun||aire acondicionado|casa|Включи кондиционер.|Enciende el aire acondicionado.|
+отопление|noun||calefacción|casa|Центральное отопление.|Calefacción central.|
+батарея|noun||radiador; batería|casa,tecnologia|Батарея горячая.|El radiador está caliente.|
+розетка|noun||enchufe|casa,tecnologia|Где розетка?|¿Dónde está el enchufe?|
+выключатель|noun||interruptor|casa|Выключатель у двери.|El interruptor está junto a la puerta.|
+крыша|noun||tejado|casa|Кошка на крыше.|El gato está en el tejado.|
+подъезд|noun||portal|casa|Встретимся у подъезда.|Nos vemos en el portal.|
+лифт|noun||ascensor|casa|Лифт не работает.|El ascensor no funciona.|
+лестница|noun||escalera|casa|Поднимись по лестнице.|Sube por la escalera.|
+балкон|noun||balcón|casa|Мы пьём чай на балконе.|Tomamos té en el balcón.|
+забор|noun||valla|casa|Высокий забор.|Una valla alta.|
+мебель|noun||muebles|casa|Новая мебель.|Muebles nuevos.|Sustantivo colectivo, solo singular.
+звонок|noun||timbre; llamada|casa,comunicacion|Звонок в дверь.|Llaman a la puerta.|
+замок|noun|lock|cerradura|casa|Ключ не подходит к замку'.|La llave no encaja en la cerradura.|Homógrafo: за́мок «castillo».
+шея|noun||cuello|cuerpo|У меня болит шея.|Me duele el cuello.|
+плечо|noun||hombro|cuerpo|Он положил руку мне на плечо.|Me puso la mano en el hombro.|
+колено|noun||rodilla|cuerpo|Я ударил колено.|Me di un golpe en la rodilla.|
+грудь|noun||pecho|cuerpo|Боль в груди.|Dolor en el pecho.|
+кожа|noun||piel; cuero|cuerpo|Сумка из кожи.|Un bolso de piel.|
+кость|noun||hueso|cuerpo|Собака грызёт кость.|El perro roe un hueso.|
+губа|noun||labio|cuerpo|Красные губы.|Labios rojos.|
+бровь|noun||ceja|cuerpo|Он по'днял брови.|Levantó las cejas.|
+ноготь|noun||uña|cuerpo|Длинные ногти.|Uñas largas.|
+лоб|noun||frente|cuerpo|У него горячий лоб.|Tiene la frente caliente.|Locativo на лбу́.
+щека|noun||mejilla|cuerpo|Она поцеловала его в щёку.|Le dio un beso en la mejilla.|
+желудок|noun||estómago|cuerpo,salud|У меня болит желудок.|Me duele el estómago.|
+грипп|noun||gripe|salud|У него грипп.|Tiene gripe.|
+насморк|noun||resfriado (moqueo)|salud|У меня насморк.|Tengo mocos.|
+аллергия|noun||alergia|salud|У меня аллергия на кошек.|Tengo alergia a los gatos.|
+таблетка|noun||pastilla|salud|Выпей таблетку.|Tómate una pastilla.|
+укол|noun||inyección; pinchazo|salud|Медсестра сделала укол.|La enfermera puso una inyección.|
+рецепт|noun||receta|salud,comida|Рецепт от врача.|Receta del médico.|
+рана|noun||herida|salud|Рана заживает.|La herida se cura.|
+медсестра|noun||enfermera|salud,trabajo|Медсестра измерила давление.|La enfermera tomó la tensión.|
+пациент|noun||paciente|salud|Врач осмотрел пациента.|El médico examinó al paciente.|
+давление|noun||presión; tensión arterial|salud|У меня высокое давление.|Tengo la tensión alta.|
+облако|noun||nube|tiempo|Белые облака.|Nubes blancas.|
+туман|noun||niebla|tiempo|Утром был туман.|Por la mañana había niebla.|
+гроза|noun||tormenta|tiempo|Ночью была гроза.|Por la noche hubo tormenta.|
+мороз|noun||helada; frío intenso|tiempo|Сегодня сильный мороз.|Hoy hiela mucho.|
+лёд|noun||hielo|tiempo|Осторожно, лёд!|¡Cuidado, hielo!|
+радуга|noun||arcoíris|tiempo|После дождя появилась радуга.|Después de la lluvia salió el arcoíris.|
+землетрясение|noun||terremoto|naturaleza|Сильное землетрясение.|Un fuerte terremoto.|
+пожар|noun||incendio|naturaleza|В лесу' пожар.|Hay un incendio en el bosque.|
+холм|noun||colina|naturaleza|Дом на холме.|La casa en la colina.|
+долина|noun||valle|naturaleza|Зелёная долина.|Un valle verde.|
+пещера|noun||cueva|naturaleza|Тёмная пещера.|Una cueva oscura.|
+пляж|noun||playa|naturaleza,viajes|Мы лежали на пляже.|Estuvimos tumbados en la playa.|
+песок|noun||arena|naturaleza|Белый песок.|Arena blanca.|
+волна|noun||ola|naturaleza|Большие во'лны.|Olas grandes.|
+трава|noun||hierba|naturaleza|Зелёная трава.|Hierba verde.|
+ветка|noun||rama|naturaleza|Птица сидит на ветке.|El pájaro está en la rama.|
+корень|noun||raíz|naturaleza|Корни дерева.|Las raíces del árbol.|
+роза|noun||rosa|naturaleza|Красные розы.|Rosas rojas.|
+берёза|noun||abedul|naturaleza|Белая берёза.|Un abedul blanco.|
+корова|noun||vaca|naturaleza|Корова даёт молоко.|La vaca da leche.|
+лошадь|noun||caballo|naturaleza|Он ездит на лошади.|Monta a caballo.|
+свинья|noun||cerdo|naturaleza|Свиньи на ферме.|Cerdos en la granja.|
+овца|noun||oveja|naturaleza|Стадо овец.|Un rebaño de ovejas.|
+коза|noun||cabra|naturaleza|Коза ест траву.|La cabra come hierba.|
+мышь|noun||ratón|naturaleza,tecnologia|Кошка поймала мышь.|El gato cazó un ratón.|
+змея|noun||serpiente|naturaleza|Я боюсь змей.|Me dan miedo las serpientes.|
+муха|noun||mosca|naturaleza|Муха летает по комнате.|Una mosca vuela por la habitación.|
+комар|noun||mosquito|naturaleza|Меня укусил комар.|Me picó un mosquito.|
+пчела|noun||abeja|naturaleza|Пчёлы делают мёд.|Las abejas hacen miel.|
+бабочка|noun||mariposa|naturaleza|Красивая бабочка.|Una mariposa bonita.|
+волк|noun||lobo|naturaleza|Серый волк.|Un lobo gris.|
+медведь|noun||oso|naturaleza|Бурый медведь.|Un oso pardo.|
+лиса|noun||zorro|naturaleza|Хитрая лиса.|Un zorro astuto.|
+заяц|noun||liebre|naturaleza|Заяц бегает быстро.|La liebre corre rápido.|
+белка|noun||ardilla|naturaleza|Белка в парке.|Una ardilla en el parque.|
+лев|noun||león|naturaleza|Лев — царь зверей.|El león es el rey de los animales.|
+слон|noun||elefante|naturaleza|Большой слон.|Un gran elefante.|
+утка|noun||pato|naturaleza|Утки на пруду.|Patos en el estanque.|
+проспект|noun||avenida|ciudad|Невский проспект.|La avenida Nevski.|
+перекрёсток|noun||cruce|ciudad,transporte|На перекрёстке поверни налево.|En el cruce gira a la izquierda.|
+светофор|noun||semáforo|ciudad,transporte|Жди зелёного света светофора.|Espera a que el semáforo se ponga verde.|
+переход|noun||paso (de peatones); transbordo|ciudad,transporte|Подземный переход.|Paso subterráneo.|
+парковка|noun||aparcamiento|ciudad,transporte|Бесплатная парковка.|Aparcamiento gratuito.|
+почта|noun||correos; correo|ciudad,comunicacion|Я иду на почту.|Voy a correos.|
+булочная|noun||panadería|ciudad,comida|Купи хлеб в булочной.|Compra pan en la panadería.|Sustantivo de declinación adjetival.
+супермаркет|noun||supermercado|compras|Я иду в супермаркет.|Voy al supermercado.|
+багаж|noun||equipaje|viajes|Где получить багаж?|¿Dónde se recoge el equipaje?|
+рейс|noun||vuelo; trayecto|viajes|Рейс задерживается.|El vuelo se retrasa.|
+бронирование|noun||reserva|viajes|Бронирование номера.|Reserva de habitación.|
+таможня|noun||aduana|viajes|Мы прошли таможню.|Pasamos la aduana.|
+посольство|noun||embajada|viajes,sociedad|Посольство Испании.|La embajada de España.|
+виза|noun||visado|viajes|Мне нужна виза.|Necesito visado.|
+турист|noun||turista|viajes|Много туристов.|Muchos turistas.|
+экскурсия|noun||excursión; visita guiada|viajes|Экскурсия по городу.|Visita guiada por la ciudad.|
+достопримечательность|noun||lugar de interés|viajes|Достопримечательности Петербу'рга.|Los lugares de interés de San Petersburgo.|
+зонт|noun||paraguas|tiempo|Возьми зонт.|Coge el paraguas.|
+купальник|noun||bañador (de mujer)|ropa,viajes|Новый купальник.|Un bañador nuevo.|
+юбка|noun||falda|ropa|Длинная юбка.|Una falda larga.|
+пиджак|noun||chaqueta; americana|ropa|Он в сером пиджаке.|Lleva una americana gris.|
+костюм|noun||traje|ropa|Деловой костюм.|Traje de negocios.|
+галстук|noun||corbata|ropa|Красный галстук.|Una corbata roja.|
+носок|noun||calcetín|ropa|Пара носков.|Un par de calcetines.|
+шарф|noun||bufanda|ropa|Тёплый шарф.|Una bufanda de abrigo.|
+перчатка|noun||guante|ropa|Кожаные перчатки.|Guantes de piel.|
+шляпа|noun||sombrero|ropa|Летняя шляпа.|Sombrero de verano.|
+пальто|noun||abrigo|ropa|Зимнее пальто.|Abrigo de invierno.|Indeclinable.
+свитер|noun||jersey|ropa|Тёплый свитер.|Un jersey calentito.|
+джинсы|noun||vaqueros|ropa|Синие джинсы.|Vaqueros azules.|Solo plural.
+сапог|noun||bota|ropa|Зимние сапоги.|Botas de invierno.|
+карман|noun||bolsillo|ropa|Телефон в кармане.|El teléfono está en el bolsillo.|
+пуговица|noun||botón (de ropa)|ropa|Пришей пуговицу.|Cose el botón.|
+кольцо|noun||anillo|ropa|Обручальное кольцо.|Anillo de boda.|
+серьга|noun||pendiente (joya)|ropa|Золотые серьги.|Pendientes de oro.|
+пижама|noun||pijama|ropa|Надень пижаму.|Ponte el pijama.|

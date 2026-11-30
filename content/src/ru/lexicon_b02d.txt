@@ -1,0 +1,113 @@
+# Bloque 2 (d): adverbios, pronombres, conjunciones, preposiciones, partículas y numerales
+так|adv||así; tan|adverbios|Не делай так.|No lo hagas así.|
+именно|part||precisamente; justamente|gramatical|Именно это я и хотел сказать.|Eso es precisamente lo que quería decir.|
+назад|adv||atrás; hace|adverbios,tiempo|Два года назад.|Hace dos años.|
+например|adv||por ejemplo|adverbios|Например, в Москве.|Por ejemplo, en Moscú.|
+значит|adv||o sea; entonces|adverbios|Значит, ты не придёшь?|¿O sea que no vendrás?|
+возможно|adv||posiblemente; es posible|adverbios|Возможно, он прав.|Posiblemente tenga razón.|
+менее|adv||menos|cantidad|Не менее важно.|No menos importante.|
+более|adv||más|cantidad|Более или менее.|Más o menos.|
+уж|part||ya; (enfático)|gramatical|Ну уж нет!|¡Eso sí que no!|
+равно|adv||igual; igualmente|gramatical|Всё равно.|Da igual.|всё равно́ = da igual; de todos modos.
+согласно|prep||según; conforme a|gramatical|Согласно пра'вилам.|Según las normas.|Rige dativo.
+хоть|part||aunque; al menos|gramatical|Дай хоть немного.|Dame aunque sea un poco.|
+будто|conj||como si|gramatical|Он говорит, будто ничего не знает.|Dice que no sabe nada (como si).|
+поскольку|conj||puesto que|gramatical|Поскольку шёл дождь, мы остались дома.|Puesto que llovía, nos quedamos en casa.|
+полностью|adv||completamente|adverbios|Я полностью согласен.|Estoy completamente de acuerdo.|
+сильно|adv||fuertemente; mucho|adverbios|Он сильно устал.|Está muy cansado.|
+несмотря на|prep||a pesar de|gramatical|Несмотря на дождь, мы пошли гулять.|A pesar de la lluvia, fuimos a pasear.|
+скорее|adv||más bien; más rápido|adverbios|Скорее всего, он не придёт.|Lo más probable es que no venga.|ско́рее всего́ = lo más probable.
+прежде|adv||antes|tiempo|Прежде всего.|Ante todo.|
+благодаря|prep||gracias a|gramatical|Благодаря тебе я сдал экзамен.|Gracias a ti aprobé el examen.|Rige dativo.
+вроде|part||como; parece que|gramatical|Вроде бы всё правильно.|Parece que todo está bien.|
+вновь|adv||de nuevo|adverbios|Он вновь опоздал.|Llegó tarde de nuevo.|
+известно|adv||se sabe|adverbios|Как известно, Земля круглая.|Como es sabido, la Tierra es redonda.|
+столько|adv||tanto|cantidad|У меня столько работы!|¡Tengo tanto trabajo!|
+важно|adv||importante (es)|adverbios|Это очень важно.|Esto es muy importante.|
+довольно|adv||bastante|cantidad|Довольно холодно.|Hace bastante frío.|
+кстати|adv||por cierto|adverbios|Кстати, ты знаешь А'нну?|Por cierto, ¿conoces a Anna?|
+наверное|adv||probablemente|adverbios|Наверное, он занят.|Probablemente esté ocupado.|
+постоянно|adv||constantemente|adverbios,tiempo|Он постоянно опаздывает.|Siempre llega tarde.|
+ранее|adv||anteriormente|tiempo|Как было ска'зано ранее.|Como se dijo anteriormente.|
+необходимо|adv||es necesario|adverbios|Необходимо подписать документ.|Es necesario firmar el documento.|
+совершенно|adv||completamente|adverbios|Совершенно верно!|¡Exactamente!|
+примерно|adv||aproximadamente|cantidad|Примерно через час.|Dentro de una hora aproximadamente.|
+выше|adv||más alto; arriba|adverbios|Он выше меня.|Es más alto que yo.|
+ниже|adv||más bajo; abajo|adverbios|Смотри ниже.|Mira abajo.|
+иначе|adv||de otro modo; si no|adverbios|Поторопись, иначе опоздаем.|Date prisa, si no llegaremos tarde.|
+невозможно|adv||es imposible|adverbios|Это невозможно!|¡Es imposible!|
+практически|adv||prácticamente|adverbios|Работа практически зако'нчена.|El trabajo está prácticamente terminado.|
+чтоб|conj||para que (coloq.)|gramatical|Скажи, чтоб он пришёл.|Dile que venga.|Variante coloquial de что́бы.
+двое|num||dos (colectivo)|numeros|У них двое детей.|Tienen dos hijos.|Numeral colectivo.
+трое|num||tres (colectivo)|numeros|Нас было трое.|Éramos tres.|Numeral colectivo.
+одиннадцать|num||once|numeros|Одиннадцать часов.|Las once.|
+двенадцать|num||doce|numeros|Двенадцать месяцев.|Doce meses.|
+пятнадцать|num||quince|numeros|Пятнадцать минут.|Quince minutos.|
+тридцать|num||treinta|numeros|Тридцать дней.|Treinta días.|
+сорок|num||cuarenta|numeros|Ему сорок лет.|Tiene cuarenta años.|
+пятьдесят|num||cincuenta|numeros|Пятьдесят рублей.|Cincuenta rublos.|
+шестьдесят|num||sesenta|numeros|Шестьдесят минут.|Sesenta minutos.|
+семьдесят|num||setenta|numeros|Семьдесят лет.|Setenta años.|
+восемьдесят|num||ochenta|numeros|Восемьдесят процентов.|El ochenta por ciento.|
+девяносто|num||noventa|numeros|Девяносто дней.|Noventa días.|
+двести|num||doscientos|numeros|Двести граммов.|Doscientos gramos.|
+пятьсот|num||quinientos|numeros|Пятьсот рублей.|Quinientos rublos.|
+четвёртый|num||cuarto|numeros|Четвёртый этаж.|El cuarto piso.|
+пятый|num||quinto|numeros|Пятое место.|El quinto puesto.|
+десятый|num||décimo|numeros|Десятый класс.|Décimo curso.|
+кто-то|pron||alguien|gramatical|Кто-то звонит.|Alguien llama.|
+что-то|pron||algo|gramatical|Я что-то слышал.|He oído algo.|
+где-то|adv||en algún sitio|adverbios|Где-то здесь.|Por aquí, en algún sitio.|
+когда-то|adv||en otro tiempo; alguna vez|tiempo|Когда-то здесь был лес.|Antes aquí había un bosque.|
+какой-то|pron||algún; cierto|gramatical|Какой-то человек тебя ищет.|Un hombre te busca.|
+кто-нибудь|pron||alguien (cualquiera)|gramatical|Кто-нибудь знает?|¿Alguien lo sabe?|
+что-нибудь|pron||algo (cualquier cosa)|gramatical|Хочешь что-нибудь выпить?|¿Quieres tomar algo?|
+куда-нибудь|adv||a algún sitio|adverbios|Пойдём куда-нибудь.|Vamos a algún sitio.|
+нигде|adv||en ningún sitio|adverbios|Я нигде не могу найти ключи.|No encuentro las llaves en ningún sitio.|
+никуда|adv||a ningún sitio|adverbios|Я никуда не пойду.|No iré a ningún sitio.|
+некогда|adv||no hay tiempo|tiempo|Мне некогда.|No tengo tiempo.|
+незачем|adv||no hay por qué|adverbios|Незачем спеши'ть.|No hay por qué darse prisa.|
+таков|pron||así es|gramatical|Такова жизнь.|Así es la vida.|
+тот же|pron||el mismo|gramatical|Тот же самый человек.|La misma persona.|
+оттуда|adv||de allí|adverbios|Я только что оттуда.|Acabo de volver de allí.|
+отсюда|adv||de aquí|adverbios|Далеко отсюда?|¿Está lejos de aquí?|
+наоборот|adv||al revés; al contrario|adverbios|Наоборот, мне очень нравится.|Al contrario, me gusta mucho.|
+отдельно|adv||por separado|adverbios|Они живут отдельно.|Viven por separado.|
+пешком|adv||a pie|transporte|Я хожу на работу пешком.|Voy al trabajo a pie.|
+вслух|adv||en voz alta|comunicacion|Читай вслух.|Lee en voz alta.|
+наизусть|adv||de memoria|educacion|Он знает стихи наизусть.|Se sabe poemas de memoria.|
+вовремя|adv||a tiempo|tiempo|Поезд пришёл вовремя.|El tren llegó a tiempo.|
+заранее|adv||de antemano|tiempo|Купи билеты заранее.|Compra las entradas con antelación.|
+сейчас же|adv||ahora mismo|tiempo|Иди сейчас же!|¡Ve ahora mismo!|
+надолго|adv||para mucho tiempo|tiempo|Ты надолго приехал?|¿Has venido para mucho tiempo?|
+ненадолго|adv||por poco tiempo|tiempo|Я ненадолго.|Vengo solo un momento.|
+ежедневно|adv||a diario|tiempo|Музей открыт ежедневно.|El museo abre a diario.|
+послезавтра|adv||pasado mañana|tiempo|Увидимся послезавтра.|Nos vemos pasado mañana.|
+позавчера|adv||anteayer|tiempo|Позавчера был праздник.|Anteayer fue fiesta.|
+летом|adv||en verano|tiempo|Летом жарко.|En verano hace calor.|
+зимой|adv||en invierno|tiempo|Зимой идёт снег.|En invierno nieva.|
+весной|adv||en primavera|tiempo|Весной всё цветёт.|En primavera todo florece.|
+осенью|adv||en otoño|tiempo|Осенью часто идёт дождь.|En otoño llueve a menudo.|
+пусто|adv||vacío (está)|adverbios|В комнате пусто.|La habitación está vacía.|
+темно|adv||oscuro (está)|adverbios|На улице уже темно.|Fuera ya está oscuro.|
+светло|adv||claro; hay luz|adverbios|Летом долго светло.|En verano hay luz hasta tarde.|
+тесно|adv||estrecho; apretado (está)|adverbios|В автобусе тесно.|En el autobús vamos apretados.|
+душно|adv||sofocante (está)|tiempo|Здесь душно, открой окно.|Aquí hace bochorno, abre la ventana.|
+прохладно|adv||fresco (hace)|tiempo|Вечером прохладно.|Por la tarde hace fresco.|
+обидно|adv||da rabia; duele|emociones|Мне обидно.|Me duele.|
+стыдно|adv||da vergüenza|emociones|Мне стыдно.|Me da vergüenza.|
+ура|interj||¡hurra!|comunicacion|Ура! Мы победили!|¡Hurra! ¡Hemos ganado!|
+ой|interj||¡ay!; ¡uy!|comunicacion|Ой, извините!|¡Uy, perdone!|
+эх|interj||¡ay! (pesar)|comunicacion|Эх, жаль!|¡Ay, qué pena!|
+алло|interj||¿diga? (al teléfono)|comunicacion|Алло, кто это?|¿Diga? ¿Quién es?|
+сквозь|prep||a través de|gramatical|Сквозь окно светит солнце.|El sol entra por la ventana.|Rige acusativo.
+вдоль|prep||a lo largo de|gramatical|Мы гуляли вдоль реки.|Paseamos a lo largo del río.|Rige genitivo.
+напротив|prep||enfrente de|gramatical|Напротив дома есть парк.|Enfrente de la casa hay un parque.|Rige genitivo.
+возле|prep||junto a|gramatical|Возле окна стои'т стол.|Junto a la ventana hay una mesa.|Rige genitivo.
+сзади|adv||detrás|adverbios|Сзади кто-то идёт.|Alguien viene detrás.|
+спереди|adv||delante|adverbios|Спереди есть свободные места.|Delante hay asientos libres.|
+насчёт|prep||acerca de|gramatical|Что насчёт у'жина?|¿Qué hay de la cena?|Rige genitivo. Coloquial.
+кроме того|adv||además|adverbios|Кроме того, это дорого.|Además, es caro.|
+так как|conj||ya que|gramatical|Я не пришёл, так как был болен.|No vine porque estaba enfermo.|
+как будто|conj||como si|gramatical|Он смотрит, как будто не знает меня.|Me mira como si no me conociera.|
+то есть|conj||es decir|gramatical|Через неделю, то есть в понедельник.|Dentro de una semana, es decir, el lunes.|

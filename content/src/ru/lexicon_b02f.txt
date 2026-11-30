@@ -1,0 +1,166 @@
+# Bloque 2 (f): profesiones, familia, educación, cultura, tecnología, economía
+карандаш|noun||lápiz|educacion|Пиши карандашом.|Escribe a lápiz.|
+ластик|noun||goma de borrar|educacion|Дай мне ластик.|Dame la goma.|
+доска|noun||pizarra; tabla|educacion|Учитель пишет на доске.|El profesor escribe en la pizarra.|
+перемена|noun||recreo; cambio|educacion|На перемене дети играют.|En el recreo los niños juegan.|
+упражнение|noun||ejercicio|educacion|Сделайте упражнение пять.|Hagan el ejercicio cinco.|
+диплом|noun||título; diploma; tesina|educacion|Он получил диплом.|Obtuvo el título.|
+стипендия|noun||beca|educacion|Студенты получают стипендию.|Los estudiantes reciben una beca.|
+факультет|noun||facultad|educacion|Филологический факультет.|Facultad de Filología.|
+лекция|noun||clase magistral; conferencia|educacion|Лекция начинается в десять.|La clase empieza a las diez.|
+семинар|noun||seminario|educacion|Семинар по истории.|Seminario de historia.|
+учебник|noun||libro de texto|educacion|Учебник русского языка.|Libro de texto de ruso.|
+словарь|noun||diccionario|educacion|Посмотри в словаре.|Mira en el diccionario.|
+тетрадь|noun||cuaderno|educacion|Открой тетрадь.|Abre el cuaderno.|
+ученик|noun||alumno|educacion|Ученик отвечает у доски.|El alumno responde en la pizarra.|
+школьник|noun||escolar|educacion|Школьники на каникулах.|Los escolares están de vacaciones.|
+математика|noun||matemáticas|educacion|Я люблю математику.|Me encantan las matemáticas.|
+физика|noun||física|educacion|Экзамен по физике.|Examen de física.|
+химия|noun||química|educacion|Урок химии.|Clase de química.|
+география|noun||geografía|educacion|Учебник географии.|Libro de geografía.|
+фермер|noun||granjero; agricultor|trabajo|Фермер выращивает овощи.|El granjero cultiva verduras.|
+рыбак|noun||pescador|trabajo|Рыбак поймал рыбу.|El pescador pescó un pez.|
+водитель|noun||conductor|transporte,trabajo|Водитель автобуса.|El conductor del autobús.|
+лётчик|noun||piloto|transporte,trabajo|Лётчик ведёт самолёт.|El piloto lleva el avión.|
+продавец|noun||vendedor; dependiente|compras,trabajo|Продавец помог мне.|El dependiente me ayudó.|
+кассир|noun||cajero|compras,trabajo|Заплатите кассиру.|Paguen al cajero.|
+бухгалтер|noun||contable|trabajo|Бухгалтер считает деньги.|El contable cuenta el dinero.|
+архитектор|noun||arquitecto|trabajo|Известный архитектор.|Un arquitecto famoso.|
+юрист|noun||jurista; abogado|trabajo|Мне нужен юрист.|Necesito un abogado.|
+адвокат|noun||abogado (defensor)|trabajo,sociedad|Адвокат защищает клиента.|El abogado defiende al cliente.|
+судья|noun||juez; árbitro|sociedad,deporte|Судья принял решение.|El juez tomó una decisión.|Masculino aunque acabe en -я.
+пожарный|noun||bombero|trabajo|Пожарные потушили огонь.|Los bomberos apagaron el fuego.|Sustantivo de declinación adjetival.
+полицейский|noun||policía (agente)|trabajo,sociedad|Полицейский остановил машину.|El policía paró el coche.|Sustantivo de declinación adjetival.
+поэт|noun||poeta|cultura|Пу'шкин — великий поэт.|Pushkin es un gran poeta.|
+фотограф|noun||fotógrafo|trabajo|Фотограф делает снимки.|El fotógrafo saca fotos.|
+программист|noun||programador|tecnologia,trabajo|Он работает программистом.|Trabaja de programador.|
+журналист|noun||periodista|medios,trabajo|Журналист взял интервью.|El periodista hizo una entrevista.|
+переводчик|noun||traductor; intérprete|comunicacion,trabajo|Мне нужен переводчик.|Necesito un traductor.|
+актёр|noun||actor|cultura|Известный актёр.|Un actor famoso.|
+актриса|noun||actriz|cultura|Молодая актриса.|Una actriz joven.|
+певец|noun||cantante|cultura|Оперный певец.|Cantante de ópera.|
+музыкант|noun||músico|cultura|Уличный музыкант.|Un músico callejero.|
+бизнесмен|noun||empresario; hombre de negocios|economia|Успешный бизнесмен.|Un empresario de éxito.|
+забастовка|noun||huelga|trabajo|Рабочие объявили забастовку.|Los obreros convocaron una huelga.|
+безработица|noun||paro; desempleo|economia|Безработица растёт.|El paro aumenta.|
+пенсия|noun||pensión; jubilación|economia|Дедушка на пенсии.|El abuelo está jubilado.|
+пенсионер|noun||jubilado|personas|Пенсионеры гуляют в парке.|Los jubilados pasean en el parque.|
+конференция|noun||congreso; conferencia|trabajo|Международная конференция.|Congreso internacional.|
+командировка|noun||viaje de trabajo|trabajo|Он в командировке.|Está de viaje de trabajo.|
+резюме|noun||currículum|trabajo|Отправьте резюме.|Envíe su currículum.|Indeclinable.
+собеседование|noun||entrevista (de trabajo)|trabajo|У меня собеседование в понедельник.|Tengo una entrevista el lunes.|
+жених|noun||novio (prometido)|familia|Жених и невеста.|Los novios.|
+невеста|noun||novia (prometida)|familia|Невеста в белом платье.|La novia lleva vestido blanco.|
+свадьба|noun||boda|familia,cultura|Свадьба будет летом.|La boda será en verano.|
+развод|noun||divorcio|familia|Они' по'дали на развод.|Han pedido el divorcio.|
+внук|noun||nieto|familia|У бабушки трое внуков.|La abuela tiene tres nietos.|
+внучка|noun||nieta|familia|Моя внучка учится в школе.|Mi nieta va al colegio.|
+племянник|noun||sobrino|familia|Мой племянник.|Mi sobrino.|
+племянница|noun||sobrina|familia|Моя племянница.|Mi sobrina.|
+тёща|noun||suegra (madre de la esposa)|familia|Тёща приехала в гости.|Ha venido la suegra de visita.|
+свекровь|noun||suegra (madre del marido)|familia|Свекровь любит внуков.|La suegra quiere a sus nietos.|
+родственник|noun||pariente|familia|Мои родственники живут в Москве.|Mis parientes viven en Moscú.|
+близнец|noun||gemelo|familia|Они близнецы.|Son gemelos.|
+подросток|noun||adolescente|personas|Трудный подросток.|Un adolescente difícil.|
+взрослый|adj||adulto|personas|Билет для взрослых.|Billete de adulto.|Sustantivo/adjetivo.
+старик|noun||anciano|personas|Старик сидит на скамейке.|Un anciano está sentado en el banco.|
+старуха|noun||anciana|personas|Старуха кормит голубей.|Una anciana da de comer a las palomas.|
+вдова|noun||viuda|familia|Она рано стала вдовой.|Se quedó viuda pronto.|
+сирота|noun||huérfano|familia|Он сирота.|Es huérfano.|Común en cuanto al género.
+детство|noun||infancia|personas|Счастливое детство.|Una infancia feliz.|
+молодость|noun||juventud|personas|В молодости он много путешествовал.|En su juventud viajó mucho.|
+старость|noun||vejez|personas|Спокойная старость.|Una vejez tranquila.|
+похороны|noun||funeral; entierro|cultura|Мы были на похоронах.|Estuvimos en el funeral.|Solo plural.
+обычай|noun||costumbre|cultura|Старый русский обычай.|Una vieja costumbre rusa.|
+привычка|noun||costumbre; hábito|abstracto|Плохая привычка.|Un mal hábito.|
+поэзия|noun||poesía|cultura|Русская поэзия.|Poesía rusa.|
+стихи|noun||versos; poesía|cultura|Он пишет стихи.|Escribe poemas.|Singular стих.
+рассказ|noun||relato; cuento|cultura|Рассказ Че'хова.|Un relato de Chéjov.|
+сказка|noun||cuento (de hadas)|cultura|Бабушка рассказывает сказку.|La abuela cuenta un cuento.|
+скульптура|noun||escultura|cultura|Мраморная скульптура.|Una escultura de mármol.|
+оркестр|noun||orquesta|cultura|Симфонический оркестр.|Orquesta sinfónica.|
+гитара|noun||guitarra|cultura|Он играет на гитаре.|Toca la guitarra.|
+пианино|noun||piano|cultura|Она играет на пианино.|Toca el piano.|Indeclinable.
+балет|noun||ballet|cultura|Мы были на балете.|Fuimos al ballet.|
+опера|noun||ópera|cultura|Мы были в о'пере.|Estuvimos en la ópera.|
+зритель|noun||espectador|cultura|Зрители аплодировали.|Los espectadores aplaudieron.|
+публика|noun||público|cultura|Публика в восторге.|El público está encantado.|
+реклама|noun||publicidad; anuncio|medios|Реклама по телевизору.|Anuncios en la televisión.|
+радио|noun||radio|medios|Я слушаю радио.|Escucho la radio.|Indeclinable.
+экран|noun||pantalla|tecnologia|Большой экран.|Pantalla grande.|
+клавиатура|noun||teclado|tecnologia|Русская клавиатура.|Teclado ruso.|
+пароль|noun||contraseña|tecnologia|Введите пароль.|Introduzca la contraseña.|
+файл|noun||archivo|tecnologia|Открой файл.|Abre el archivo.|
+приложение|noun||aplicación; anexo|tecnologia|Установи' это приложение.|Instala esta aplicación.|
+зарядка|noun||cargador; ejercicios matinales|tecnologia|У тебя есть зарядка?|¿Tienes cargador?|
+ноутбук|noun||portátil|tecnologia|Новый ноутбук.|Un portátil nuevo.|
+налог|noun||impuesto|economia|Платить налоги.|Pagar impuestos.|
+кредит|noun||crédito; préstamo|economia|Взять креди'т.|Pedir un crédito.|
+монета|noun||moneda|economia|Старая монета.|Una moneda antigua.|
+купюра|noun||billete (de dinero)|economia|Купюра в тысячу рублей.|Un billete de mil rublos.|
+кошелёк|noun||monedero; cartera|compras|Я потерял кошелёк.|Perdí el monedero.|
+прибыль|noun||beneficio; ganancia|economia|Компания получила прибыль.|La empresa obtuvo beneficios.|
+расход|noun||gasto|economia|Большие расходы.|Grandes gastos.|
+доход|noun||ingreso; renta|economia|Средний доход.|Ingreso medio.|
+вред|noun||daño; perjuicio|abstracto|Курение приносит вред здоровью.|Fumar perjudica la salud.|
+матч|noun||partido|deporte|Футбольный матч.|Partido de fútbol.|
+баскетбол|noun||baloncesto|deporte|Играть в баскетбол.|Jugar al baloncesto.|
+теннис|noun||tenis|deporte|Играть в теннис.|Jugar al tenis.|
+хоккей|noun||hockey|deporte|Хоккей на льду.|Hockey sobre hielo.|
+плавание|noun||natación|deporte|Плавание полезно для здоровья.|La natación es buena para la salud.|
+болельщик|noun||hincha|deporte|Болельщики кричат.|Los hinchas gritan.|
+медаль|noun||medalla|deporte|Золотая медаль.|Medalla de oro.|
+соревнование|noun||competición|deporte|Спортивные соревнования.|Competiciones deportivas.|
+шахматы|noun||ajedrez|tiempo_libre|Играть в шахматы.|Jugar al ajedrez.|Solo plural.
+хобби|noun||afición; hobby|tiempo_libre|Какое у тебя хобби?|¿Cuál es tu afición?|Indeclinable.
+досуг|noun||ocio; tiempo libre|tiempo_libre|Как вы проводите досуг?|¿Cómo pasa su tiempo libre?|
+вечеринка|noun||fiesta|tiempo_libre|Вечеринка у друга.|Una fiesta en casa de un amigo.|
+поход|noun||excursión (a pie); campaña|tiempo_libre|Мы ходили в поход.|Fuimos de excursión.|
+палатка|noun||tienda (de campaña); puesto|tiempo_libre|Мы спали в палатке.|Dormimos en una tienda de campaña.|
+рыбалка|noun||pesca|tiempo_libre|Папа ездит на рыбалку.|Papá va de pesca.|
+игрушка|noun||juguete|familia|Детские игрушки.|Juguetes infantiles.|
+кукла|noun||muñeca|familia|Девочка играет с куклой.|La niña juega con una muñeca.|
+мяч|noun||balón; pelota|deporte|Брось мне мяч.|Tírame la pelota.|
+велосипед|noun||bicicleta|transporte|Я езжу на велосипеде.|Voy en bicicleta.|
+мотоцикл|noun||moto|transporte|Он ездит на мотоцикле.|Va en moto.|
+трамвай|noun||tranvía|transporte|Трамвай идёт в центр.|El tranvía va al centro.|
+троллейбус|noun||trolebús|transporte|Остановка троллейбуса.|Parada de trolebús.|
+электричка|noun||tren de cercanías|transporte|Мы поехали на дачу на электричке.|Fuimos a la dacha en el tren de cercanías.|
+пассажир|noun||pasajero|transporte|Пассажиры в самолёте.|Los pasajeros del avión.|
+пробка|noun||atasco; tapón|transporte|Мы стояли в пробке.|Estuvimos en un atasco.|
+авария|noun||accidente; avería|transporte|Авария на дороге.|Accidente en la carretera.|
+бензин|noun||gasolina|transporte|Кончился бензин.|Se acabó la gasolina.|
+шум|noun||ruido|ciudad|Шум на улице.|Ruido en la calle.|
+тишина|noun||silencio|emociones|В комнате тишина.|En la habitación hay silencio.|
+дым|noun||humo|naturaleza|Дым из трубы.|Humo de la chimenea.|
+грязь|noun||barro; suciedad|naturaleza|На улице грязь.|En la calle hay barro.|
+тень|noun||sombra|naturaleza|Сядем в тени.|Sentémonos a la sombra.|
+запах|noun||olor|cuerpo|Приятный запах.|Un olor agradable.|
+вкус|noun||sabor; gusto|comida|Какой вкус!|¡Qué sabor!|
+опасность|noun||peligro|abstracto|Он в опасности.|Está en peligro.|
+трудность|noun||dificultad|abstracto|У нас есть трудности.|Tenemos dificultades.|
+преимущество|noun||ventaja|abstracto|Главное преимущество.|La principal ventaja.|
+недостаток|noun||defecto; desventaja|abstracto|У всех есть недостатки.|Todos tenemos defectos.|
+стыд|noun||vergüenza|emociones|Мне было стыдно.|Me dio vergüenza.|
+гордость|noun||orgullo|emociones|Он говорит с гордостью.|Habla con orgullo.|
+зависть|noun||envidia|emociones|Белая зависть.|Envidia sana.|
+ревность|noun||celos|emociones|Он му'чается от ревности.|Sufre de celos.|
+скука|noun||aburrimiento|emociones|Умереть от скуки.|Morirse de aburrimiento.|
+тоска|noun||nostalgia; melancolía|emociones|Тоска по родине.|Nostalgia de la patria.|
+удивление|noun||sorpresa; asombro|emociones|К моему удивлению.|Para mi sorpresa.|
+улыбка|noun||sonrisa|emociones|Красивая улыбка.|Una sonrisa bonita.|
+смех|noun||risa|emociones|Громкий смех.|Una risa fuerte.|
+слеза|noun||lágrima|emociones|Слёзы радости.|Lágrimas de alegría.|
+жалоба|noun||queja|comunicacion|У меня есть жалоба.|Tengo una queja.|
+просьба|noun||petición; ruego|comunicacion|У меня к вам просьба.|Tengo que pedirle un favor.|
+приглашение|noun||invitación|comunicacion|Спасибо за приглашение.|Gracias por la invitación.|
+поздравление|noun||felicitación|cultura|Поздравление с Новым годом.|Felicitación de Año Nuevo.|
+извинение|noun||disculpa|comunicacion|Примите мои извинения.|Acepte mis disculpas.|
+объяснение|noun||explicación|comunicacion|Простое объяснение.|Una explicación sencilla.|
+спор|noun||discusión; disputa|comunicacion|Долгий спор.|Una larga discusión.|
+ссора|noun||pelea; riña|emociones|Ссора с другом.|Una pelea con un amigo.|
+обман|noun||engaño|sociedad|Это обман!|¡Es un engaño!|
+вор|noun||ladrón|sociedad|Полиция поймала вора.|La policía atrapó al ladrón.|
+наказание|noun||castigo|sociedad|Преступление и наказание.|Crimen y castigo.|
+тюрьма|noun||cárcel|sociedad|Он сидит в тюрьме.|Está en la cárcel.|
+свидетель|noun||testigo|sociedad|Свидетель аварии.|Testigo del accidente.|

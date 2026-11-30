@@ -41,3 +41,19 @@ OVERRIDES.update({
                  "SET": {("N", "NOM", "PL"): "выходны́е", ("N", "GEN", "PL"): "выходны́х", ("N", "DAT", "PL"): "выходны́м",
                          ("N", "ACC", "PL"): "выходны́е", ("N", "INS", "PL"): "выходны́ми", ("N", "ESS", "PL"): "выходны́х"}},
 })  # OpenCorpora lematiza el pluralia tantum como «деньга»
+
+MANUAL_ACCENT.update({"установить": "установи́ть", "значит": "зна́чит", "несмотря на": "несмотря́ на", "одиннадцать": "оди́ннадцать",
+    "пятнадцать": "пятна́дцать", "тридцать": "три́дцать", "двести": "две́сти", "куда-нибудь": "куда́-нибудь", "тот же": "тот же",
+    "сейчас же": "сейча́с же", "кроме того": "кро́ме того́", "так как": "так как", "пока не": "пока́ не", "как будто": "как бу́дто",
+    "то есть": "то есть"})
+OVERRIDES.update({
+    "участок": {"why": "Inanimado: el acusativo coincide con el nominativo (уча́сток, уча́стки).",
+                "SET": {("N", "ACC", "SG"): "уча́сток", ("N", "ACC", "PL"): "уча́стки"}},
+    "жарить": {"why": "Imperativo plural жа́рьте (OpenRussian da жа́рите).", "SET": {("V", "IMP", "2", "PL"): "жа́рьте"}},
+    "двигаться": {"why": "Imperativo estándar дви́гайся, дви́гайтесь.", "SET": {("V", "IMP", "2", "SG"): "дви́гайся", ("V", "IMP", "2", "PL"): "дви́гайтесь"}},
+    "груша": {"why": "Ortografía: tras ш se escribe и (гру́ши).", "SET": {("N", "GEN", "SG"): "гру́ши"}},
+    "таможня": {"why": "Genitivo plural тамо́жен (OpenCorpora).", "SET": {("N", "GEN", "PL"): "тамо́жен"}},
+    "тень": {"why": "Inanimado: acusativo plural те́ни.", "SET": {("N", "ACC", "PL"): "те́ни"}},
+    "глухой": {"why": "Acento del comparativo (глу́ше) añadido.", "SET": {("ADJ", "CMPR"): "глу́ше"}},
+})
+OVERRIDES.update({"серьга": {"why": "Artefacto en OpenRussian («серёг=>»); genitivo plural серёг.", "SET": {("N", "GEN", "PL"): "серёг"}}})

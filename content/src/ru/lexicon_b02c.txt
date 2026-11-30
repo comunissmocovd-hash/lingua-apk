@@ -1,0 +1,129 @@
+# Bloque 2 (c): adjetivos
+должный|adj||debido|abstracto|Он не уделяет этому должного внимания.|No le presta la debida atención.|
+самый|adj||el más; mismo|gramatical|Это самый красивый город.|Es la ciudad más bonita.|Forma el superlativo: са́мый + adjetivo.
+российский|adj||ruso (de Rusia)|lugares|Российские города.|Ciudades rusas.|ру́сский = étnico/lingüístico; росси́йский = del Estado ruso.
+военный|adj||militar|sociedad|Военная служба.|Servicio militar.|
+государственный|adj||estatal; público|sociedad|Государственный университет.|Universidad estatal.|
+советский|adj||soviético|sociedad|Советский фильм.|Una película soviética.|
+международный|adj||internacional|sociedad|Международный аэропорт.|Aeropuerto internacional.|
+крупный|adj||grande; importante|adjetivos_comunes|Крупная компания.|Una gran empresa.|
+национальный|adj||nacional|sociedad|Национальный парк.|Parque nacional.|
+московский|adj||moscovita; de Moscú|lugares|Московское метро.|El metro de Moscú.|
+народный|adj||popular; del pueblo|cultura|Народная песня.|Canción popular.|
+официальный|adj||oficial|sociedad|Официальный язык.|Lengua oficial.|
+общественный|adj||público; social|sociedad|Общественный тра'нспорт.|Transporte público.|
+различный|adj||diverso; distinto|adjetivos_comunes|Различные мнения.|Opiniones distintas.|
+мировой|adj||mundial|sociedad|Мировая война.|Guerra mundial.|
+единственный|adj||único|adjetivos_comunes|Это единственный выход.|Es la única salida.|
+социальный|adj||social|sociedad|Социальные сети.|Redes sociales.|
+поздний|adj||tardío|tiempo|Поздний вечер.|Noche avanzada.|
+остальной|adj||restante; demás|cantidad|Остальные ушли домой.|Los demás se fueron a casa.|
+далёкий|adj||lejano|lugares|Далёкая страна.|Un país lejano.|
+городской|adj||urbano; municipal|ciudad|Городской тра'нспорт.|Transporte urbano.|
+внутренний|adj||interior; interno|abstracto|Внутренний двор.|Patio interior.|
+подобный|adj||semejante; parecido|abstracto|Я никогда не видел ничего подобного.|Nunca he visto nada parecido.|
+научный|adj||científico|educacion|Научная статья.|Artículo científico.|
+западный|adj||occidental|lugares|Западная Евро'па.|Europa occidental.|
+технический|adj||técnico|tecnologia|Технические проблемы.|Problemas técnicos.|
+личный|adj||personal|personas|Это личный вопрос.|Es una pregunta personal.|
+специальный|adj||especial|adjetivos_comunes|Специальное предложение.|Oferta especial.|
+исторический|adj||histórico|cultura|Исторический центр.|Centro histórico.|
+восточный|adj||oriental|lugares|Восточная кухня.|Cocina oriental.|
+южный|adj||meridional; del sur|lugares|Южный ветер.|Viento del sur.|
+северный|adj||septentrional; del norte|lugares|Северный полюс.|Polo Norte.|
+центральный|adj||central|lugares|Центральная площадь.|La plaza central.|
+прямой|adj||recto; directo|adjetivos_comunes|Прямой рейс.|Vuelo directo.|
+открытый|adj||abierto|adjetivos_comunes|Магазин открыт до восьми.|La tienda está abierta hasta las ocho.|
+немецкий|adj||alemán|lugares|Немецкий язык.|El idioma alemán.|
+отдельный|adj||separado; individual|adjetivos_comunes|Отдельная комната.|Habitación individual.|
+прекрасный|adj||magnífico; precioso|adjetivos_comunes|Прекрасная погода!|¡Qué tiempo tan estupendo!|
+золотой|adj||de oro; dorado|colores|Золотое кольцо.|Un anillo de oro.|
+европейский|adj||europeo|lugares|Европейский союз.|La Unión Europea.|
+всякий|pron||todo; cualquiera|gramatical|На всякий случай.|Por si acaso.|
+французский|adj||francés|lugares|Французское вино.|Vino francés.|
+федеральный|adj||federal|sociedad|Федеральный закон.|Ley federal.|
+гражданский|adj||civil|sociedad|Гражданская война.|Guerra civil.|
+возможный|adj||posible|abstracto|Это вполне возможно.|Es muy posible.|
+обычный|adj||habitual; corriente|adjetivos_comunes|Обычный день.|Un día corriente.|
+необходимый|adj||necesario|adjetivos_comunes|Необходимые документы.|Los documentos necesarios.|
+реальный|adj||real|abstracto|Реальная жизнь.|La vida real.|
+сельский|adj||rural|lugares|Сельская местность.|El campo.|
+активный|adj||activo|personas|Активный отдых.|Vacaciones activas.|
+морской|adj||marino; de mar|naturaleza|Морской воздух.|Aire de mar.|
+иной|adj||otro; distinto|gramatical|Иными словами.|En otras palabras.|
+нижний|adj||inferior; de abajo|lugares|Нижняя полка.|La balda de abajo.|
+учебный|adj||de estudio; escolar|educacion|Учебный год.|Curso escolar.|
+внешний|adj||exterior; externo|abstracto|Внешний вид.|Aspecto exterior.|
+постоянный|adj||permanente; constante|tiempo|Постоянная работа.|Trabajo fijo.|
+похожий|adj||parecido|personas|Ты похож на отца.|Te pareces a tu padre.|Forma corta: похо́ж на + acusativo.
+китайский|adj||chino|lugares|Китайская кухня.|Cocina china.|
+женский|adj||femenino; de mujer|personas|Женский род.|Género femenino.|
+мужской|adj||masculino; de hombre|personas|Мужской род.|Género masculino.|
+медицинский|adj||médico (adj.)|salud|Медицинская помощь.|Atención médica.|
+олимпийский|adj||olímpico|deporte|Олимпийские игры.|Juegos Olímpicos.|
+дополнительный|adj||adicional|abstracto|Дополнительная информация.|Información adicional.|
+святой|adj||santo; sagrado|cultura|Святая вода.|Agua bendita.|
+отличный|adj||excelente|adjetivos_comunes|Отличная идея!|¡Excelente idea!|
+способный|adj||capaz; talentoso|personas|Он способный студент.|Es un estudiante con talento.|
+прежний|adj||anterior; de antes|tiempo|Он уже не прежний.|Ya no es el de antes.|
+частный|adj||privado; particular|economia|Частная школа.|Colegio privado.|
+дальнейший|adj||ulterior; siguiente|tiempo|Дальнейшие планы.|Planes futuros.|
+малый|adj||pequeño|adjetivos_comunes|Малый бизнес.|Pequeña empresa.|
+боевой|adj||de combate|sociedad|Боевой самолёт.|Avión de combate.|
+слабый|adj||débil|adjetivos_comunes|Слабый чай.|Té flojo.|
+мягкий|adj||blando; suave|adjetivos_comunes|Мягкая подушка.|Una almohada blanda.|
+твёрдый|adj||duro; firme|adjetivos_comunes|Твёрдый знак.|Signo duro.|
+острый|adj||afilado; picante; agudo|comida|Острый нож.|Un cuchillo afilado.|
+сладкий|adj||dulce|comida|Сладкий чай.|Té con azúcar.|
+солёный|adj||salado|comida|Солёные огурцы.|Pepinillos en salmuera.|
+кислый|adj||ácido; agrio|comida|Кислое яблоко.|Una manzana ácida.|
+горький|adj||amargo|comida|Горький шоколад.|Chocolate negro.|
+жирный|adj||graso|comida|Жирная еда.|Comida grasienta.|
+сырой|adj||crudo; húmedo|comida|Сырая рыба.|Pescado crudo.|
+мокрый|adj||mojado|tiempo|Мокрая одежда.|Ropa mojada.|
+сухой|adj||seco|tiempo|Сухая погода.|Tiempo seco.|
+тёплый|adj||templado; cálido|tiempo|Тёплая куртка.|Una chaqueta de abrigo.|
+прохладный|adj||fresco|tiempo|Прохладный вечер.|Una noche fresca.|
+тёмный|adj||oscuro|colores|Тёмная комната.|Una habitación oscura.|
+светлый|adj||claro; luminoso|colores|Светлая квартира.|Un piso luminoso.|
+коричневый|adj||marrón|colores|Коричневые туфли.|Zapatos marrones.|
+розовый|adj||rosa|colores|Розовое платье.|Un vestido rosa.|
+фиолетовый|adj||violeta; morado|colores|Фиолетовый цвет.|Color violeta.|
+оранжевый|adj||naranja (color)|colores|Оранжевый апельсин.|Una naranja anaranjada.|
+толстый|adj||gordo; grueso|cuerpo|Толстая книга.|Un libro gordo.|
+худой|adj||delgado|cuerpo|Он очень худой.|Está muy delgado.|
+узкий|adj||estrecho|adjetivos_comunes|Узкая улица.|Una calle estrecha.|
+глубокий|adj||profundo|naturaleza|Глубокое озеро.|Un lago profundo.|
+круглый|adj||redondo|adjetivos_comunes|Круглый стол.|Mesa redonda.|
+пустой|adj||vacío|adjetivos_comunes|Пустая бутылка.|Una botella vacía.|
+ровный|adj||plano; liso; uniforme|adjetivos_comunes|Ровная дорога.|Una carretera llana.|
+чужой|adj||ajeno; de otro|adjetivos_comunes|Это чужая сумка.|Es un bolso ajeno.|
+вежливый|adj||educado; cortés|personas|Вежливый ответ.|Una respuesta educada.|
+ленивый|adj||perezoso|personas|Ленивый кот.|Un gato perezoso.|
+честный|adj||honesto|personas|Честный человек.|Una persona honesta.|
+смелый|adj||valiente|personas|Смелое решение.|Una decisión valiente.|
+злой|adj||malvado; enfadado|emociones|Злая собака.|Un perro malo.|
+сердитый|adj||enfadado|emociones|Почему ты такой сердитый?|¿Por qué estás tan enfadado?|
+несчастный|adj||desgraciado; infeliz|emociones|Несчастный случай.|Un accidente.|
+довольный|adj||satisfecho; contento|emociones|Он доволен результатом.|Está satisfecho con el resultado.|Forma corta: дово́лен + instrumental.
+благодарный|adj||agradecido|emociones|Я тебе очень благодарен.|Te estoy muy agradecido.|
+знаменитый|adj||célebre|personas|Знаменитый театр.|Un teatro célebre.|
+модный|adj||de moda|ropa|Модная одежда.|Ropa de moda.|
+удачный|adj||logrado; afortunado|abstracto|Удачная покупка.|Una buena compra.|
+лучший|adj||mejor|adjetivos_comunes|Мой лучший друг.|Mi mejor amigo.|
+худший|adj||peor|adjetivos_comunes|Худший день в жизни.|El peor día de mi vida.|
+старинный|adj||antiguo|cultura|Старинный за'мок.|Un castillo antiguo.|
+бедный|adj||pobre|economia|Бедная страна.|Un país pobre.|
+платный|adj||de pago|compras|Платная парковка.|Aparcamiento de pago.|
+частый|adj||frecuente|tiempo|Частые дожди.|Lluvias frecuentes.|
+редкий|adj||raro; poco común|adjetivos_comunes|Редкая птица.|Un ave rara.|
+лишний|adj||sobrante; de más|cantidad|У тебя есть лишний билет?|¿Te sobra una entrada?|
+пьяный|adj||borracho|tiempo_libre|Он был пьяный.|Estaba borracho.|
+сытый|adj||saciado; lleno|comida|Я сыт, спасибо.|Estoy lleno, gracias.|Forma corta: сыт.
+слепой|adj||ciego|salud|Слепой музыкант.|Un músico ciego.|
+глухой|adj||sordo|salud|Он немного глухой.|Está un poco sordo.|
+беременный|adj||embarazada|salud|Она беременна.|Está embarazada.|Forma corta: бере́менна.
+женатый|adj||casado (hombre)|familia|Он женат.|Está casado.|Para la mujer: заму́жем.
+холостой|adj||soltero (hombre)|familia|Он холост.|Está soltero.|
+родной|adj||natal; querido; propio|familia|Родной язык.|Lengua materna.|
+двоюродный|adj||primo (en parentesco)|familia|Двоюродный брат.|Primo.|дво́юродная сестра́ = prima.

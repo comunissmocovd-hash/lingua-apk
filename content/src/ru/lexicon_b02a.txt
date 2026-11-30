@@ -1,0 +1,171 @@
+# Bloque 2 (a): sustantivos de sociedad, instituciones y abstractos
+область|noun||región; óblast; ámbito|lugares,sociedad|Он живёт в Московской области.|Vive en la región de Moscú.|
+программа|noun||programa|medios,tecnologia|Это интересная программа.|Es un programa interesante.|
+образ|noun||imagen; modo|abstracto|Он ведёт здоровый образ жизни.|Lleva un estilo de vida sano.|о́браз жи́зни = estilo de vida; таки́м о́бразом = de este modo.
+партия|noun||partido (político); partida|sociedad|Он член партии.|Es miembro del partido.|
+сайт|noun||sitio web|tecnologia|Информация есть на сайте.|La información está en la web.|
+состав|noun||composición; plantilla|abstracto|Посмотри состав продукта.|Mira la composición del producto.|
+управление|noun||dirección; gestión; control|trabajo|Он работает в управлении города.|Trabaja en la administración de la ciudad.|
+мама|noun||mamá|familia|Мама дома?|¿Está mamá en casa?|
+чемпионат|noun||campeonato|deporte|Чемпионат мира по футболу.|El Mundial de fútbol.|
+создание|noun||creación|abstracto|Создание сайта заняло месяц.|La creación del sitio llevó un mes.|
+строительство|noun||construcción|trabajo|Строительство моста закончилось.|La construcción del puente terminó.|
+мера|noun||medida|abstracto|По крайней мере он пришёл.|Al menos vino.|по кра́йней ме́ре = al menos.
+серия|noun||serie; episodio|medios|Я посмотрел первую серию.|He visto el primer episodio.|
+предприятие|noun||empresa; fábrica|economia,trabajo|Он директор предприятия.|Es director de la empresa.|
+федерация|noun||federación|sociedad|Российская Федерация.|La Federación de Rusia.|
+исследование|noun||investigación; estudio|educacion|Это важное исследование.|Es una investigación importante.|
+борьба|noun||lucha|sociedad|Борьба с бедностью.|La lucha contra la pobreza.|
+труд|noun||trabajo; esfuerzo|trabajo|Это результат долгого труда.|Es el resultado de un largo trabajo.|
+союз|noun||unión; alianza; conjunción|sociedad|Советский Союз.|La Unión Soviética.|
+ход|noun||marcha; curso; jugada|abstracto|Чей ход?|¿A quién le toca?|в хо́де = durante.
+представитель|noun||representante|sociedad|Он представитель компании.|Es representante de la empresa.|
+версия|noun||versión|tecnologia|Новая версия программы.|La nueva versión del programa.|
+граница|noun||frontera; límite|lugares|Мы пересекли границу.|Cruzamos la frontera.|за грани́цей = en el extranjero.
+материал|noun||material|trabajo|Это хороший материал.|Es un buen material.|
+участник|noun||participante|sociedad|Все участники получили подарки.|Todos los participantes recibieron regalos.|
+операция|noun||operación|salud|Операция прошла успешно.|La operación salió bien.|
+рост|noun||crecimiento; estatura|cuerpo,economia|Какой у тебя рост?|¿Cuánto mides?|
+основа|noun||base; fundamento|abstracto|Это основа нашей работы.|Es la base de nuestro trabajo.|
+точка|noun||punto|gramatical|Поставь точку в конце предложения.|Pon un punto al final de la oración.|
+сеть|noun||red|tecnologia|Социальные сети.|Las redes sociales.|
+институт|noun||instituto; centro de educación superior|educacion|Она учится в институте.|Estudia en el instituto superior.|
+депутат|noun||diputado|sociedad|Депутат выступил в парламенте.|El diputado intervino en el parlamento.|
+объект|noun||objeto; instalación|abstracto|Это важный объект.|Es una instalación importante.|
+край|noun||borde; región|lugares|Он сидит на краю стола.|Está sentado en el borde de la mesa.|Locativo на краю́.
+источник|noun||fuente|abstracto|Это надёжный источник.|Es una fuente fiable.|
+участок|noun||parcela; tramo; comisaría|lugares|У нас есть участок за городом.|Tenemos una parcela fuera de la ciudad.|
+выборы|noun||elecciones|sociedad|Выборы будут в марте.|Las elecciones serán en marzo.|Solo plural.
+линия|noun||línea|transporte|Синяя линия метро.|La línea azul del metro.|
+модель|noun||modelo|abstracto|Это новая модель телефона.|Es un nuevo modelo de teléfono.|
+использование|noun||uso; utilización|abstracto|Использование телефона запрещено.|El uso del teléfono está prohibido.|
+руководство|noun||dirección; manual|trabajo|Руководство компании.|La dirección de la empresa.|
+комитет|noun||comité|sociedad|Комитет принял решение.|El comité tomó una decisión.|
+зона|noun||zona|lugares|Зона отдыха.|Zona de descanso.|
+итог|noun||resultado; balance|abstracto|В итоге мы опоздали.|Al final llegamos tarde.|в ито́ге = al final.
+убийство|noun||asesinato|sociedad|Полиция расследует убийство.|La policía investiga el asesinato.|
+степень|noun||grado|abstracto|В какой-то степени ты прав.|En cierto grado tienes razón.|
+пункт|noun||punto; puesto|abstracto|Первый пункт плана.|El primer punto del plan.|
+регион|noun||región|lugares|Это богатый регион.|Es una región rica.|
+бизнес|noun||negocio|economia|У него свой бизнес.|Tiene su propio negocio.|
+позиция|noun||posición; postura|abstracto|Какая ваша позиция?|¿Cuál es su postura?|
+председатель|noun||presidente (de un órgano)|sociedad|Председатель открыл собрание.|El presidente abrió la reunión.|
+база|noun||base|abstracto|База данных.|Base de datos.|
+защита|noun||defensa; protección|sociedad|Защита окружающей среды.|La protección del medio ambiente.|
+режим|noun||régimen; modo; horario|abstracto|Режим работы магазина.|El horario de la tienda.|
+оценка|noun||nota; evaluación|educacion|Он получил хорошую оценку.|Sacó buena nota.|
+поддержка|noun||apoyo|abstracto|Спасибо за поддержку.|Gracias por el apoyo.|
+срок|noun||plazo|tiempo|Какой срок?|¿Cuál es el plazo?|
+подготовка|noun||preparación|educacion|Подготовка к экзамену.|La preparación del examen.|
+вариант|noun||variante; opción|abstracto|Есть другой вариант.|Hay otra opción.|
+техника|noun||técnica; aparatos|tecnologia|Бытовая техника.|Electrodomésticos.|
+бой|noun||combate|sociedad|Солдаты готовы к бо'ю.|Los soldados están listos para el combate.|
+контроль|noun||control|abstracto|Всё под контролем.|Todo está bajo control.|
+лига|noun||liga|deporte|Футбо'льная лига.|La liga de fútbol.|
+этап|noun||etapa|abstracto|Первый этап закончился.|La primera etapa ha terminado.|
+огонь|noun||fuego|naturaleza|Не играй с огнём!|¡No juegues con fuego!|
+картина|noun||cuadro; imagen|cultura|Это картина известного художника.|Es un cuadro de un pintor famoso.|
+гражданин|noun||ciudadano|sociedad|Он гражданин Испании.|Es ciudadano español.|Plural irregular: гра́ждане.
+кровь|noun||sangre|cuerpo|У него идёт кровь.|Le sale sangre.|
+издание|noun||edición; publicación|cultura|Новое издание книги.|Nueva edición del libro.|
+станция|noun||estación|transporte|Следующая станция — «Арба'тская».|Próxima estación: Arbátskaya.|
+сотрудник|noun||empleado; colaborador|trabajo|Он новый сотрудник.|Es un empleado nuevo.|
+очередь|noun||cola; turno|compras|Мы стоим в очереди.|Estamos haciendo cola.|
+литература|noun||literatura|cultura|Русская литература.|La literatura rusa.|
+опыт|noun||experiencia; experimento|trabajo|У неё большой опыт.|Tiene mucha experiencia.|
+метод|noun||método|abstracto|Это хороший метод.|Es un buen método.|
+стена|noun||pared; muro|casa|На стене висит картина.|En la pared cuelga un cuadro.|
+роман|noun||novela; romance|cultura|Я читаю роман Толстого.|Leo una novela de Tolstói.|
+пример|noun||ejemplo|educacion|Например, вот этот.|Por ejemplo, este.|
+корабль|noun||barco; nave|transporte|Большой корабль в порту.|Un gran barco en el puerto.|
+выбор|noun||elección; surtido|abstracto|У нас нет выбора.|No tenemos elección.|
+канал|noun||canal|medios|Какой канал ты смотришь?|¿Qué canal ves?|
+взгляд|noun||mirada; punto de vista|abstracto|На мой взгляд, это правильно.|En mi opinión, es correcto.|
+договор|noun||contrato; tratado|trabajo|Мы подписали договор.|Firmamos el contrato.|
+знак|noun||señal; signo|abstracto|Это хороший знак.|Es una buena señal.|
+руководитель|noun||jefe; director|trabajo|Руководитель проекта.|El jefe del proyecto.|
+запад|noun||oeste|lugares|Солнце садится на западе.|El sol se pone por el oeste.|
+текст|noun||texto|educacion|Прочитайте текст.|Lean el texto.|
+отдел|noun||departamento; sección|trabajo|Отдел кадров.|Departamento de personal.|
+тренер|noun||entrenador|deporte|Тренер доволен командой.|El entrenador está contento con el equipo.|
+фонд|noun||fondo; fundación|economia|Благотворительный фонд.|Fundación benéfica.|
+остров|noun||isla|naturaleza|Мы отдыхали на острове.|Pasamos las vacaciones en una isla.|
+структура|noun||estructura|abstracto|Структура текста.|La estructura del texto.|
+господин|noun||señor|personas|Господин Ивано'в.|El señor Ivanov.|Formal; plural господа́.
+министерство|noun||ministerio|sociedad|Министерство образования.|Ministerio de Educación.|
+продажа|noun||venta|economia|Квартира в продаже.|El piso está en venta.|
+мальчик|noun||niño; chico|personas|Мальчик играет в футбол.|El niño juega al fútbol.|
+учёный|adj||científico|educacion|Учёные сделали открытие.|Los científicos hicieron un descubrimiento.|Sustantivo de declinación adjetival.
+рождение|noun||nacimiento|familia|Место рождения.|Lugar de nacimiento.|
+чемпион|noun||campeón|deporte|Он чемпион мира.|Es campeón del mundo.|
+комиссия|noun||comisión|sociedad|Комиссия проверила документы.|La comisión revisó los documentos.|
+честь|noun||honor|abstracto|Это большая честь.|Es un gran honor.|
+повод|noun||motivo; pretexto|abstracto|Нет повода для беспокойства.|No hay motivo de preocupación.|
+попытка|noun||intento|abstracto|Это была первая попытка.|Fue el primer intento.|
+хозяйство|noun||economía; hacienda; tareas domésticas|casa,economia|Домашнее хозяйство.|Las tareas de la casa.|
+король|noun||rey|sociedad|Король и королева.|El rey y la reina.|
+судьба|noun||destino; suerte|abstracto|Такая у него судьба.|Ese es su destino.|
+устройство|noun||dispositivo; estructura|tecnologia|Это устройство не работает.|Este dispositivo no funciona.|
+турнир|noun||torneo|deporte|Теннисный турнир.|Torneo de tenis.|
+технология|noun||tecnología|tecnologia|Новые технологии.|Nuevas tecnologías.|
+сон|noun||sueño|casa|Мне приснился странный сон.|Tuve un sueño extraño.|Genitivo сна.
+род|noun||género; familia; linaje|gramatical,familia|Мужской род.|Género masculino.|
+музей|noun||museo|cultura|Мы были в музее.|Estuvimos en el museo.|
+мастер|noun||maestro; técnico; artesano|trabajo|Мастер починил кран.|El técnico arregló el grifo.|
+шаг|noun||paso|abstracto|Это первый шаг.|Es el primer paso.|
+требование|noun||exigencia; requisito|abstracto|Требования к кандидатам.|Requisitos para los candidatos.|
+запись|noun||grabación; anotación; cita|comunicacion|Запись к врачу.|Cita con el médico.|
+поиск|noun||búsqueda|tecnologia|Поиск в интернете.|Búsqueda en internet.|
+скорость|noun||velocidad|transporte|Он ехал с большой скоростью.|Iba a gran velocidad.|
+принцип|noun||principio|abstracto|В принципе, я согласен.|En principio, estoy de acuerdo.|
+конкурс|noun||concurso|cultura|Она выиграла конкурс.|Ganó el concurso.|
+желание|noun||deseo|emociones|Загадай желание!|¡Pide un deseo!|
+футбол|noun||fútbol|deporte|Мы играем в футбол.|Jugamos al fútbol.|
+основание|noun||fundamento; base; fundación|abstracto|На каком основании?|¿Con qué fundamento?|
+влияние|noun||influencia|abstracto|Он оказывает большое влияние.|Ejerce una gran influencia.|
+произведение|noun||obra|cultura|Это лучшее произведение автора.|Es la mejor obra del autor.|
+удар|noun||golpe|deporte|Сильный удар по мячу.|Un fuerte golpe al balón.|
+товар|noun||producto; mercancía|economia,compras|Этот товар закончился.|Este producto se ha agotado.|
+газ|noun||gas|casa|Выключи газ.|Apaga el gas.|
+воздух|noun||aire|naturaleza|Свежий воздух.|Aire fresco.|
+капитан|noun||capitán|trabajo|Капитан корабля.|El capitán del barco.|
+специалист|noun||especialista|trabajo|Он хороший специалист.|Es un buen especialista.|
+лидер|noun||líder|sociedad|Лидер партии.|El líder del partido.|
+художник|noun||pintor; artista|cultura|Известный русский художник.|Un pintor ruso famoso.|
+ум|noun||mente; inteligencia|abstracto|Он человек большого ума.|Es una persona muy inteligente.|
+мозг|noun||cerebro|cuerpo|Мозг человека.|El cerebro humano.|
+собрание|noun||reunión; asamblea|trabajo|Собрание начнётся в три.|La reunión empezará a las tres.|
+солдат|noun||soldado|sociedad|Солдат стои'т на посту.|El soldado está de guardia.|Genitivo plural солда́т.
+передача|noun||programa (de TV/radio); transmisión|medios|Интересная передача по радио.|Un programa interesante en la radio.|
+перевод|noun||traducción; transferencia|comunicacion|Это хороший перевод.|Es una buena traducción.|
+сумма|noun||suma; importe|economia|Какая сумма?|¿Qué importe?|
+генерал|noun||general|sociedad|Генерал отдал приказ.|El general dio la orden.|
+практика|noun||práctica; prácticas|educacion,trabajo|Летом у меня практика.|En verano hago prácticas.|
+писатель|noun||escritor|cultura|Мой любимый писатель — Чехов.|Mi escritor favorito es Chéjov.|
+услуга|noun||servicio; favor|economia|Окажи' мне услугу.|Hazme un favor.|
+должность|noun||cargo; puesto|trabajo|Он занимает высокую должность.|Ocupa un cargo alto.|
+камера|noun||cámara|tecnologia|Камера в телефоне.|La cámara del teléfono.|
+преступление|noun||delito; crimen|sociedad|Преступление и наказание.|Crimen y castigo.|
+отсутствие|noun||ausencia; falta|abstracto|В отсутствие директора.|En ausencia del director.|
+теория|noun||teoría|educacion|В теории это просто.|En teoría es sencillo.|
+работник|noun||trabajador|trabajo|Он хороший работник.|Es un buen trabajador.|
+берег|noun||orilla; costa|naturaleza|Мы гуляли по бе'регу моря.|Paseábamos por la orilla del mar.|Locativo на берегу́.
+выставка|noun||exposición|cultura|Выставка открыта до мая.|La exposición está abierta hasta mayo.|
+круг|noun||círculo; vuelta|abstracto|Круг друзей.|Círculo de amigos.|
+схема|noun||esquema; plano|abstracto|Схема метро.|El plano del metro.|
+характер|noun||carácter|personas|У неё сильный характер.|Tiene un carácter fuerte.|
+враг|noun||enemigo|sociedad|У него нет врагов.|No tiene enemigos.|
+метр|noun||metro (medida)|numeros|Сто метров отсюда.|A cien metros de aquí.|
+надежда|noun||esperanza|emociones|Есть надежда.|Hay esperanza.|
+черта|noun||rasgo; línea|abstracto|Это хорошая черта характера.|Es un buen rasgo de carácter.|
+предмет|noun||asignatura; objeto|educacion|Мой любимый предмет — история.|Mi asignatura favorita es la historia.|
+сравнение|noun||comparación|abstracto|По сравнению с прошлым годом.|En comparación con el año pasado.|
+сцена|noun||escenario; escena|cultura|Актёр вышел на сцену.|El actor salió al escenario.|
+стоимость|noun||coste; valor|economia|Стоимость билета.|El precio del billete.|
+заместитель|noun||adjunto; suplente|trabajo|Заместитель директора.|El subdirector.|
+боль|noun||dolor|salud|У меня сильная боль.|Tengo un dolor fuerte.|
+кубок|noun||copa (trofeo)|deporte|Команда выиграла кубок.|El equipo ganó la copa.|
+оборона|noun||defensa|sociedad|Министерство обороны.|Ministerio de Defensa.|
+выпуск|noun||número; edición; promoción|medios|Новый выпуск журнала.|El nuevo número de la revista.|
+штат|noun||estado (federado); plantilla|lugares|Штат Калифорния.|El estado de California.|
+акция|noun||acción (bolsa); promoción; campaña|economia|Акция в магазине: скидка 50%.|Promoción en la tienda: descuento del 50%.|
