@@ -1,0 +1,13 @@
+# tipo|texto|literal|significado|registro|ejemplo|traducción del ejemplo
+idiom|Avoir du pain sur la planche|Tener pan sobre la tabla|Tener mucho trabajo por delante|coloquial|On a du pain sur la planche.|Tenemos mucho trabajo por delante.
+idiom|Tourner autour du pot|Dar vueltas alrededor del puchero|Andarse con rodeos|neutral|Arrête de tourner autour du pot.|Deja de andarte con rodeos.
+idiom|Mettre des bâtons dans les roues|Poner palos en las ruedas|Poner trabas|neutral|Il me met toujours des bâtons dans les roues.|Siempre me pone trabas.
+idiom|Prendre la mouche|Coger la mosca|Picarse; enfadarse por nada|coloquial|Il prend la mouche pour un rien.|Se pica por cualquier cosa.
+idiom|Se mettre le doigt dans l'œil|Meterse el dedo en el ojo|Equivocarse de medio a medio|coloquial|Tu te mets le doigt dans l'œil.|Te equivocas de medio a medio.
+idiom|Être dans de beaux draps|Estar en bonitas sábanas|Estar en un buen lío|coloquial|Nous voilà dans de beaux draps !|¡Menudo lío!
+proverb|Il ne faut pas vendre la peau de l'ours avant de l'avoir tué.|No hay que vender la piel del oso antes de haberlo matado.|No vendas la piel del oso antes de cazarlo|neutral|Attends les résultats : il ne faut pas vendre la peau de l'ours avant de l'avoir tué.|Espera a los resultados: no vendas la piel del oso antes de cazarlo.
+proverb|Qui sème le vent récolte la tempête.|Quien siembra el viento recoge la tempestad.|Quien siembra vientos recoge tempestades|neutral|Il a provoqué tout le monde : qui sème le vent récolte la tempête.|Provocó a todos: quien siembra vientos recoge tempestades.
+collocation|faire face à|hacer cara a|afrontar|neutral|Faire face à une crise.|Afrontar una crisis.
+collocation|tenir compte de|tener cuenta de|tener en cuenta|neutral|Il faut tenir compte de son avis.|Hay que tener en cuenta su opinión.
+collocation|mettre l'accent sur|poner el acento sobre|hacer hincapié en|formal|Mettre l'accent sur la prévention.|Hacer hincapié en la prevención.
+collocation|dresser un bilan|levantar un balance|hacer balance|formal|Dresser le bilan de l'année.|Hacer balance del año.

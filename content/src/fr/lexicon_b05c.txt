@@ -1,0 +1,479 @@
+# Bloque 5 (c): vocabulario C1 (III): matices, registro culto
+acharnement|noun|ensañamiento; empeño|emociones|Travailler avec acharnement.|Trabajar con empeño.|
+accalmie|noun|calma pasajera|tiempo|Une accalmie dans la tempête.|Una tregua en la tormenta.|
+accolade|noun|abrazo; llave tipográfica|emociones|Une chaleureuse accolade.|Un cálido abrazo.|
+accommoder|verb|acomodar; adaptarse (pron.)|abstracto|Il s'accommode de tout.|Se adapta a todo.|
+accoutumer|verb|acostumbrar|abstracto|On s'accoutume au bruit.|Uno se acostumbra al ruido.|
+accréditer|verb|acreditar|sociedad|Accréditer un journaliste.|Acreditar a un periodista.|
+acquiescer|verb|asentir|comunicacion|Il acquiesça d'un signe de tête.|Asintió con la cabeza.|
+adage|noun|adagio; refrán|cultura|Comme dit l'adage.|Como dice el refrán.|
+adéquat|adj|adecuado|abstracto|Une réponse adéquate.|Una respuesta adecuada.|
+adoucir|verb|suavizar|abstracto|Adoucir le ton.|Suavizar el tono.|
+affranchir|verb|franquear; liberar|comunicacion|Affranchir une lettre.|Franquear una carta.|
+agencer|verb|disponer; organizar|abstracto|Agencer un espace.|Distribuir un espacio.|
+aguerri|adj|curtido; aguerrido|personas|Un professionnel aguerri.|Un profesional curtido.|
+aigreur|noun|acidez; acritud|emociones|Avec aigreur.|Con acritud.|
+aisance|noun|soltura; holgura|abstracto|Parler avec aisance.|Hablar con soltura.|
+ajuster|verb|ajustar|abstracto|Ajuster les horaires.|Ajustar los horarios.|
+aléa|noun|imprevisto; azar|abstracto|Les aléas de la vie.|Los imprevistos de la vida.|
+allégresse|noun|júbilo|emociones|Dans l'allégresse générale.|En medio del júbilo general.|
+allier|verb|aliar; combinar|abstracto|Allier l'utile à l'agréable.|Unir lo útil a lo agradable.|
+altérer|verb|alterar|abstracto|Altérer la vérité.|Alterar la verdad.|
+amadouer|verb|engatusar; ablandar|emociones|Il essaie de l'amadouer.|Intenta ablandarlo.|
+amalgame|noun|amalgama; confusión|abstracto|Il ne faut pas faire d'amalgame.|No hay que mezclarlo todo.|
+ambiance|noun|ambiente|emociones|Une bonne ambiance.|Un buen ambiente.|
+amertume|noun|amargura|emociones|Avec amertume.|Con amargura.|
+amorcer|verb|iniciar; cebar|abstracto|Amorcer un dialogue.|Iniciar un diálogo.|
+antagonisme|noun|antagonismo|sociedad|L'antagonisme entre les deux camps.|El antagonismo entre ambos bandos.|
+apanage|noun|privilegio exclusivo|abstracto|Ce n'est pas l'apanage des riches.|No es privilegio de los ricos.|
+aplomb|noun|aplomo|personas|Il répond avec aplomb.|Responde con aplomo.|
+apogée|noun|apogeo|abstracto|À l'apogée de sa carrière.|En el apogeo de su carrera.|
+aptitude|noun|aptitud|trabajo|Des aptitudes physiques.|Aptitudes físicas.|
+arbitrage|noun|arbitraje|deporte|Une erreur d'arbitrage.|Un error arbitral.|
+aride|adj|árido|naturaleza|Un climat aride.|Un clima árido.|
+arpenter|verb|recorrer a grandes pasos|abstracto|Arpenter les rues.|Patear las calles.|
+arrogance|noun|arrogancia|personas|Avec arrogance.|Con arrogancia.|
+assainir|verb|sanear|economia|Assainir les finances publiques.|Sanear las finanzas públicas.|
+assouplir|verb|flexibilizar|abstracto|Assouplir les règles.|Flexibilizar las normas.|
+astreindre|verb|obligar|abstracto|Être astreint au secret.|Estar obligado al secreto.|
+atrocité|noun|atrocidad|sociedad|Les atrocités de la guerre.|Las atrocidades de la guerra.|
+attentat|noun|atentado|sociedad|Un attentat terroriste.|Un atentado terrorista.|
+attiser|verb|atizar|abstracto|Attiser la haine.|Atizar el odio.|
+aubaine|noun|ganga; golpe de suerte|economia|C'est une aubaine !|¡Es una ganga!|
+audace|noun|audacia|personas|Quelle audace !|¡Qué audacia!|
+augure|noun|augurio|cultura|De bon augure.|De buen augurio.|
+avènement|noun|advenimiento; llegada|tiempo|L'avènement d'Internet.|La llegada de Internet.|
+avide|adj|ávido|emociones|Avide de savoir.|Ávido de saber.|
+avilir|verb|envilecer|abstracto|Le mensonge avilit.|La mentira envilece.|
+aviron|noun|remo (deporte)|deporte|Faire de l'aviron.|Practicar remo.|
+bafouer|verb|pisotear; burlar|sociedad|Bafouer les droits.|Pisotear los derechos.|
+balbutier|verb|balbucear|comunicacion|Il balbutia une excuse.|Balbuceó una excusa.|
+balbutiement|noun|balbuceo; inicio|abstracto|Les balbutiements d'Internet.|Los inicios de Internet.|
+bavure|noun|error grave; abuso (policial)|sociedad|Une bavure policière.|Un abuso policial.|
+béat|adj|embelesado; bobalicón|emociones|Un sourire béat.|Una sonrisa bobalicona.|
+bénin|adj|benigno|salud|Une tumeur bénigne.|Un tumor benigno.|
+besogne|noun|faena|trabajo|Une rude besogne.|Una dura faena.|
+bévue|noun|metedura de pata|comunicacion|Commettre une bévue.|Meter la pata.|
+blafard|adj|pálido; mortecino|colores|Une lumière blafarde.|Una luz mortecina.|
+bluffer|verb|farolear; impresionar|emociones|Il bluffe !|¡Va de farol!|
+bouc|noun|macho cabrío; perilla|naturaleza|Un bouc émissaire.|Un chivo expiatorio.|
+boycott|noun|boicot|sociedad|Un appel au boycott.|Un llamamiento al boicot.|
+braconnier|noun|cazador furtivo|naturaleza|Les braconniers d'éléphants.|Los cazadores furtivos de elefantes.|
+brader|verb|malvender|economia|Brader les prix.|Tirar los precios.|
+brièveté|noun|brevedad|tiempo|La brièveté de la vie.|La brevedad de la vida.|
+brimade|noun|vejación; novatada|sociedad|Subir des brimades.|Sufrir vejaciones.|
+brio|noun|brío; brillantez|abstracto|Avec brio.|Con brillantez.|
+bruissement|noun|susurro; murmullo|naturaleza|Le bruissement des feuilles.|El susurro de las hojas.|
+brutalité|noun|brutalidad|sociedad|Les brutalités policières.|La brutalidad policial.|
+butin|noun|botín|sociedad|Le butin des voleurs.|El botín de los ladrones.|
+cadence|noun|cadencia; ritmo|abstracto|À une cadence infernale.|A un ritmo infernal.|
+calamité|noun|calamidad|abstracto|Une véritable calamité.|Una auténtica calamidad.|
+calomnie|noun|calumnia|comunicacion|Des calomnies sans fondement.|Calumnias sin fundamento.|
+candeur|noun|candor|personas|Avec candeur.|Con candor.|
+capter|verb|captar|abstracto|Capter l'attention.|Captar la atención.|
+carcan|noun|corsé; yugo|abstracto|Le carcan des traditions.|El yugo de las tradiciones.|
+caricature|noun|caricatura|cultura|Une caricature politique.|Una caricatura política.|
+chagriner|verb|apenar|emociones|Cela me chagrine.|Eso me apena.|
+chantage|noun|chantaje|sociedad|Faire du chantage.|Hacer chantaje.|
+châtiment|noun|castigo|sociedad|Crime et châtiment.|Crimen y castigo.|
+chavirer|verb|zozobrar|transporte|La barque a chaviré.|La barca zozobró.|
+chétif|adj|enclenque|salud|Un enfant chétif.|Un niño enclenque.|
+chimère|noun|quimera|abstracto|Poursuivre des chimères.|Perseguir quimeras.|
+circonspect|adj|circunspecto; cauto|personas|Rester circonspect.|Mantenerse cauto.|
+clairvoyance|noun|clarividencia|abstracto|Faire preuve de clairvoyance.|Dar muestras de clarividencia.|
+clandestin|adj|clandestino|sociedad|Un travail clandestin.|Un trabajo clandestino.|
+clément|adj|clemente; benigno|tiempo|Un hiver clément.|Un invierno benigno.|
+cliché|noun|tópico; foto|abstracto|Un cliché sur les Français.|Un tópico sobre los franceses.|
+cocasse|adj|chusco; cómico|emociones|Une situation cocasse.|Una situación cómica.|
+coercition|noun|coerción|sociedad|Des mesures de coercition.|Medidas coercitivas.|
+colmater|verb|tapar; taponar|abstracto|Colmater une fuite.|Tapar una fuga.|
+combativité|noun|combatividad|deporte|La combativité de l'équipe.|La combatividad del equipo.|
+commérage|noun|chisme; cotilleo|comunicacion|Des commérages de village.|Chismes de pueblo.|
+commodité|noun|comodidad|abstracto|Pour plus de commodité.|Para mayor comodidad.|
+compatir|verb|compadecerse|emociones|Je compatis à votre douleur.|Me compadezco de su dolor.|
+complaisance|noun|complacencia|personas|Par complaisance.|Por complacencia.|
+complot|noun|complot|sociedad|Un complot contre le roi.|Un complot contra el rey.|
+concilier|verb|conciliar|abstracto|Concilier travail et famille.|Conciliar trabajo y familia.|
+concorder|verb|concordar|abstracto|Les témoignages concordent.|Los testimonios concuerdan.|
+concourir|verb|concursar; contribuir|abstracto|Concourir au succès.|Contribuir al éxito.|
+condescendance|noun|condescendencia|personas|Avec condescendance.|Con condescendencia.|
+confiner|verb|confinar|salud|Rester confiné chez soi.|Quedarse confinado en casa.|
+conforter|verb|reforzar; afianzar|abstracto|Cela conforte mon opinion.|Eso refuerza mi opinión.|
+congédier|verb|despedir|trabajo|Congédier un employé.|Despedir a un empleado.|
+conjecture|noun|conjetura|abstracto|Se perdre en conjectures.|Perderse en conjeturas.|
+conjurer|verb|conjurar|abstracto|Conjurer le mauvais sort.|Conjurar la mala suerte.|
+connivence|noun|connivencia|abstracto|Un sourire de connivence.|Una sonrisa cómplice.|
+conséquent|adj|consecuente; considerable|abstracto|Une somme conséquente.|Una suma considerable.|
+consterner|verb|consternar|emociones|Cette nouvelle m'a consterné.|Esa noticia me consternó.|
+contrefaçon|noun|falsificación|economia|Des produits de contrefaçon.|Productos falsificados.|
+convoiter|verb|codiciar|emociones|Un poste très convoité.|Un puesto muy codiciado.|
+cordial|adj|cordial|personas|Un accueil cordial.|Una acogida cordial.|
+corroborer|verb|corroborar|abstracto|Les faits corroborent sa version.|Los hechos corroboran su versión.|
+cossu|adj|acomodado; lujoso|economia|Un quartier cossu.|Un barrio acomodado.|
+courtoisie|noun|cortesía|personas|Par courtoisie.|Por cortesía.|
+crédule|adj|crédulo|personas|Il est trop crédule.|Es demasiado crédulo.|
+crispation|noun|crispación|emociones|Une crispation politique.|Crispación política.|
+cupide|adj|codicioso|personas|Un homme cupide.|Un hombre codicioso.|
+cynique|adj|cínico|personas|Une remarque cynique.|Un comentario cínico.|
+cynisme|noun|cinismo|personas|Avec cynisme.|Con cinismo.|
+débâcle|noun|debacle|abstracto|Une débâcle électorale.|Una debacle electoral.|
+débauche|noun|libertinaje; derroche|abstracto|Une débauche d'énergie.|Un derroche de energía.|
+débordement|noun|desbordamiento; exceso|sociedad|Des débordements lors du match.|Altercados durante el partido.|
+débouché|noun|salida (laboral, comercial)|trabajo|Les débouchés professionnels.|Las salidas profesionales.|
+décalage|noun|desfase|tiempo|Le décalage horaire.|El desfase horario.|
+déceler|verb|detectar|abstracto|Déceler une erreur.|Detectar un error.|
+décerner|verb|otorgar|cultura|Décerner un prix.|Otorgar un premio.|
+déchéance|noun|decadencia; pérdida (de derechos)|sociedad|La déchéance de nationalité.|La privación de la nacionalidad.|
+déclin|noun|declive|abstracto|Le déclin de l'empire.|El declive del imperio.|
+décrépit|adj|decrépito|abstracto|Un immeuble décrépit.|Un edificio decrépito.|
+décrier|verb|desacreditar|comunicacion|Une réforme très décriée.|Una reforma muy criticada.|
+déduire|verb|deducir|abstracto|J'en déduis que tu es d'accord.|Deduzco que estás de acuerdo.|
+défaillance|noun|fallo; desfallecimiento|tecnologia|Une défaillance technique.|Un fallo técnico.|
+défection|noun|deserción; baja|sociedad|La défection d'un allié.|La deserción de un aliado.|
+déférence|noun|deferencia|personas|Avec déférence.|Con deferencia.|
+déficience|noun|deficiencia|salud|Une déficience visuelle.|Una deficiencia visual.|
+défunt|noun|difunto|cultura|La famille du défunt.|La familia del difunto.|
+dégradation|noun|deterioro|abstracto|La dégradation de l'environnement.|El deterioro del medio ambiente.|
+délabré|adj|ruinoso|casa|Une maison délabrée.|Una casa ruinosa.|
+délaisser|verb|abandonar; desatender|abstracto|Délaisser ses amis.|Desatender a los amigos.|
+délibérer|verb|deliberar|sociedad|Le jury délibère.|El jurado delibera.|
+délit|noun|delito|sociedad|Un délit de fuite.|Un delito de fuga.|
+démagogie|noun|demagogia|sociedad|Faire de la démagogie.|Hacer demagogia.|
+démanteler|verb|desmantelar|sociedad|Démanteler un réseau.|Desmantelar una red.|
+démesure|noun|desmesura|abstracto|La démesure du projet.|La desmesura del proyecto.|
+démuni|adj|desamparado; sin recursos|sociedad|Les plus démunis.|Los más desfavorecidos.|
+dénigrer|verb|denigrar|comunicacion|Dénigrer ses concurrents.|Denigrar a la competencia.|
+dénouement|noun|desenlace|cultura|Un dénouement heureux.|Un desenlace feliz.|
+dénuement|noun|indigencia|sociedad|Vivre dans le dénuement.|Vivir en la indigencia.|
+dépeindre|verb|describir; pintar|comunicacion|Dépeindre la société.|Retratar la sociedad.|
+dépérir|verb|languidecer; decaer|abstracto|La plante dépérit.|La planta se marchita.|
+déraciner|verb|desarraigar|abstracto|Se sentir déraciné.|Sentirse desarraigado.|
+dérisoire|adj|irrisorio|cantidad|Un salaire dérisoire.|Un sueldo irrisorio.|
+désabusé|adj|desengañado|emociones|Un ton désabusé.|Un tono desengañado.|
+désarroi|noun|desconcierto|emociones|Dans le plus grand désarroi.|En el mayor desconcierto.|
+désavouer|verb|desautorizar|comunicacion|Le ministre a été désavoué.|Desautorizaron al ministro.|
+désinvolte|adj|desenvuelto; displicente|personas|Un ton désinvolte.|Un tono displicente.|
+désinvolture|noun|desenvoltura; displicencia|personas|Avec désinvolture.|Con displicencia.|
+désœuvrement|noun|ociosidad|tiempo_libre|Par désœuvrement.|Por no tener nada que hacer.|
+dessein|noun|designio; propósito|abstracto|À dessein.|A propósito.|
+détracteur|noun|detractor|comunicacion|Ses détracteurs l'accusent.|Sus detractores lo acusan.|
+dévouement|noun|entrega; abnegación|personas|Un dévouement total.|Una entrega total.|
+dicton|noun|dicho; refrán|cultura|Un vieux dicton.|Un viejo refrán.|
+dilemme|noun|dilema|abstracto|Un dilemme moral.|Un dilema moral.|
+diligence|noun|diligencia|trabajo|Avec diligence.|Con diligencia.|
+discernement|noun|discernimiento|abstracto|Agir avec discernement.|Actuar con criterio.|
+disparate|adj|dispar|abstracto|Des éléments disparates.|Elementos dispares.|
+disproportion|noun|desproporción|cantidad|Une disproportion flagrante.|Una desproporción flagrante.|
+divaguer|verb|divagar|comunicacion|Le malade divague.|El enfermo divaga.|
+divulguer|verb|divulgar|comunicacion|Divulguer un secret.|Divulgar un secreto.|
+docile|adj|dócil|personas|Un animal docile.|Un animal dócil.|
+dorloter|verb|mimar|emociones|Se faire dorloter.|Dejarse mimar.|
+duperie|noun|engaño|abstracto|Une vaste duperie.|Un gran engaño.|
+ébauche|noun|esbozo|abstracto|Une première ébauche.|Un primer esbozo.|
+ébahi|adj|boquiabierto|emociones|Il resta ébahi.|Se quedó boquiabierto.|
+éclectique|adj|ecléctico|cultura|Des goûts éclectiques.|Gustos eclécticos.|
+éconduire|verb|despachar; rechazar|personas|Il a été éconduit.|Lo despacharon.|
+édifier|verb|edificar|ciudad|Édifier un monument.|Erigir un monumento.|
+effarer|verb|espantar|emociones|Un chiffre effarant.|Una cifra espantosa.|
+effectif|noun|plantilla; efectivo|trabajo|Réduire les effectifs.|Reducir la plantilla.|
+effondrement|noun|hundimiento|abstracto|L'effondrement de la Bourse.|El hundimiento de la Bolsa.|
+effréné|adj|desenfrenado|abstracto|Une course effrénée.|Una carrera desenfrenada.|
+égide|noun|égida|sociedad|Sous l'égide des Nations unies.|Bajo la égida de las Naciones Unidas.|
+égratigner|verb|arañar|cuerpo|Je me suis égratigné.|Me arañé.|
+élucider|verb|esclarecer|sociedad|Élucider un mystère.|Esclarecer un misterio.|
+éluder|verb|eludir|comunicacion|Éluder la question.|Eludir la pregunta.|
+émanciper|verb|emancipar|sociedad|S'émanciper de sa famille.|Emanciparse de la familia.|
+embarras|noun|apuro; vergüenza|emociones|Tirer quelqu'un d'embarras.|Sacar a alguien de un apuro.|
+embûche|noun|escollo|abstracto|Un parcours semé d'embûches.|Un camino lleno de escollos.|
+émeute|noun|motín; disturbio|sociedad|Des émeutes urbaines.|Disturbios urbanos.|
+émoi|noun|conmoción; emoción|emociones|Toute la ville est en émoi.|Toda la ciudad está conmocionada.|
+empathie|noun|empatía|emociones|Faire preuve d'empathie.|Mostrar empatía.|
+empiéter|verb|invadir; usurpar|abstracto|Empiéter sur la vie privée.|Invadir la vida privada.|
+empirique|adj|empírico|ciencia|Une méthode empirique.|Un método empírico.|
+emprise|noun|dominio; influencia|abstracto|Sous l'emprise de l'alcool.|Bajo los efectos del alcohol.|
+encenser|verb|ensalzar|comunicacion|La critique l'encense.|La crítica lo ensalza.|
+endiguer|verb|contener; poner dique|abstracto|Endiguer l'épidémie.|Contener la epidemia.|
+endosser|verb|asumir; endosar|abstracto|Endosser la responsabilité.|Asumir la responsabilidad.|
+engouement|noun|entusiasmo; furor|emociones|L'engouement pour le vélo.|El furor por la bici.|
+enivrer|verb|embriagar|emociones|Enivré par le succès.|Embriagado por el éxito.|
+enjoliver|verb|adornar; embellecer|comunicacion|Enjoliver la réalité.|Adornar la realidad.|
+enliser|verb|empantanarse (pron.)|abstracto|Les négociations s'enlisent.|Las negociaciones se empantanan.|
+enraciner|verb|arraigar|abstracto|Une tradition enracinée.|Una tradición arraigada.|
+entrave|noun|traba|abstracto|Une entrave à la liberté.|Una traba a la libertad.|
+envergure|noun|envergadura|abstracto|Un projet d'envergure.|Un proyecto de envergadura.|
+épanouir|verb|abrirse; realizarse (pron.)|emociones|Elle s'épanouit dans son travail.|Se realiza en su trabajo.|
+épanouissement|noun|plenitud; desarrollo personal|emociones|L'épanouissement personnel.|La realización personal.|
+éperdu|adj|perdido; loco (de)|emociones|Éperdu d'amour.|Loco de amor.|
+épineux|adj|espinoso|abstracto|Une question épineuse.|Una cuestión espinosa.|
+équivoque|adj|equívoco|comunicacion|Une réponse sans équivoque.|Una respuesta inequívoca.|
+éradiquer|verb|erradicar|salud|Éradiquer une maladie.|Erradicar una enfermedad.|
+ériger|verb|erigir|ciudad|Ériger une statue.|Erigir una estatua.|
+errance|noun|vagabundeo|abstracto|Des années d'errance.|Años de vagabundeo.|
+escroc|noun|estafador|sociedad|Un escroc notoire.|Un estafador conocido.|
+escroquerie|noun|estafa|sociedad|Victime d'une escroquerie.|Víctima de una estafa.|
+esquiver|verb|esquivar|abstracto|Esquiver un coup.|Esquivar un golpe.|
+estomper|verb|difuminar|abstracto|Les souvenirs s'estompent.|Los recuerdos se difuminan.|
+étayer|verb|apuntalar; fundamentar|abstracto|Étayer une thèse.|Fundamentar una tesis.|
+étoffer|verb|enriquecer; ampliar|abstracto|Étoffer son CV.|Enriquecer su currículum.|
+évincer|verb|desbancar|sociedad|Il a été évincé du poste.|Lo apartaron del puesto.|
+exacerber|verb|exacerbar|abstracto|Exacerber les tensions.|Exacerbar las tensiones.|
+exalter|verb|exaltar|emociones|Exalter le courage.|Exaltar el valor.|
+exaspérer|verb|exasperar|emociones|Son attitude m'exaspère.|Su actitud me exaspera.|
+excéder|verb|exceder; exasperar|cantidad|Ne pas excéder la dose.|No exceder la dosis.|
+exhorter|verb|exhortar|comunicacion|Exhorter au calme.|Exhortar a la calma.|
+exode|noun|éxodo|sociedad|L'exode rural.|El éxodo rural.|
+expédient|noun|expediente; recurso|abstracto|Vivre d'expédients.|Vivir de trapicheos.|
+exploit|noun|hazaña|deporte|Un exploit sportif.|Una hazaña deportiva.|
+exproprier|verb|expropiar|sociedad|Les habitants ont été expropriés.|Expropiaron a los habitantes.|
+exubérant|adj|exuberante|personas|Un caractère exubérant.|Un carácter exuberante.|
+fallacieux|adj|falaz|comunicacion|Un argument fallacieux.|Un argumento falaz.|
+fastidieux|adj|tedioso|emociones|Un travail fastidieux.|Un trabajo tedioso.|
+fébrile|adj|febril|emociones|Une attente fébrile.|Una espera febril.|
+fécond|adj|fecundo|naturaleza|Une terre féconde.|Una tierra fecunda.|
+fervent|adj|ferviente|emociones|Un fervent défenseur.|Un ferviente defensor.|
+ferveur|noun|fervor|emociones|Avec ferveur.|Con fervor.|
+fiasco|noun|fiasco|abstracto|Un fiasco total.|Un fiasco total.|
+fléchir|verb|doblar; ceder|abstracto|Fléchir les genoux.|Doblar las rodillas.|
+florissant|adj|floreciente|economia|Une entreprise florissante.|Una empresa floreciente.|
+foisonner|verb|abundar|cantidad|Les idées foisonnent.|Abundan las ideas.|
+fomenter|verb|fomentar; tramar|sociedad|Fomenter un complot.|Tramar un complot.|
+fougue|noun|ímpetu; fogosidad|emociones|Avec fougue.|Con ímpetu.|
+fourberie|noun|bellaquería|personas|Les Fourberies de Scapin.|Las trapacerías de Scapin.|
+fracas|noun|estrépito|abstracto|Avec fracas.|Con estrépito.|
+franchise|noun|franqueza; franquicia|personas|En toute franchise.|Con toda franqueza.|
+fraude|noun|fraude|sociedad|La fraude fiscale.|El fraude fiscal.|
+fringant|adj|apuesto; brioso|personas|Un jeune homme fringant.|Un joven apuesto.|
+fulgurant|adj|fulgurante|abstracto|Une ascension fulgurante.|Un ascenso fulgurante.|
+furtif|adj|furtivo|abstracto|Un regard furtif.|Una mirada furtiva.|
+futile|adj|fútil|abstracto|Des préoccupations futiles.|Preocupaciones fútiles.|
+gâchis|noun|desperdicio; desastre|abstracto|Quel gâchis !|¡Qué desperdicio!|
+galvaniser|verb|galvanizar; enardecer|emociones|Galvaniser les foules.|Enardecer a las masas.|
+gratifier|verb|gratificar; obsequiar|abstracto|Il m'a gratifié d'un sourire.|Me obsequió con una sonrisa.|
+grief|noun|agravio; queja|comunicacion|Exposer ses griefs.|Exponer sus quejas.|
+griffonner|verb|garabatear|comunicacion|Griffonner une note.|Garabatear una nota.|
+grincheux|adj|gruñón|personas|Un vieux grincheux.|Un viejo gruñón.|
+hantise|noun|obsesión; temor|emociones|La hantise de l'échec.|El temor al fracaso.|h aspirada.
+hardi|adj|audaz|personas|Une idée hardie.|Una idea audaz.|h aspirada.
+harceler|verb|acosar|sociedad|Harceler quelqu'un.|Acosar a alguien.|h aspirada.
+harcèlement|noun|acoso|sociedad|Le harcèlement scolaire.|El acoso escolar.|h aspirada.
+hargne|noun|rabia; saña|emociones|Avec hargne.|Con saña.|h aspirada.
+hautain|adj|altivo|personas|Un air hautain.|Un aire altivo.|h aspirada.
+hégémonie|noun|hegemonía|sociedad|L'hégémonie culturelle.|La hegemonía cultural.|
+hétéroclite|adj|heteróclito|abstracto|Un mélange hétéroclite.|Una mezcla heterogénea.|
+hiérarchie|noun|jerarquía|sociedad|La hiérarchie militaire.|La jerarquía militar.|h aspirada.
+hostilité|noun|hostilidad|sociedad|L'hostilité du public.|La hostilidad del público.|
+humiliation|noun|humillación|emociones|Une humiliation publique.|Una humillación pública.|
+hypocrisie|noun|hipocresía|personas|Quelle hypocrisie !|¡Qué hipocresía!|
+idéaliste|adj|idealista|personas|Un jeune idéaliste.|Un joven idealista.|
+ignominie|noun|ignominia|sociedad|L'ignominie de ce crime.|La ignominia de este crimen.|
+immuable|adj|inmutable|abstracto|Des règles immuables.|Reglas inmutables.|
+impasse|noun|callejón sin salida|abstracto|Les négociations sont dans l'impasse.|Las negociaciones están en punto muerto.|
+impérieux|adj|imperioso|abstracto|Une nécessité impérieuse.|Una necesidad imperiosa.|
+impertinent|adj|impertinente|personas|Une question impertinente.|Una pregunta impertinente.|
+implacable|adj|implacable|abstracto|Une logique implacable.|Una lógica implacable.|
+imprévu|noun|imprevisto|abstracto|En cas d'imprévu.|En caso de imprevisto.|
+imprudent|adj|imprudente|personas|Un conducteur imprudent.|Un conductor imprudente.|
+impunité|noun|impunidad|sociedad|En toute impunité.|Con total impunidad.|
+inaltérable|adj|inalterable|abstracto|Une amitié inaltérable.|Una amistad inalterable.|
+incessant|adj|incesante|tiempo|Un bruit incessant.|Un ruido incesante.|
+incertitude|noun|incertidumbre|abstracto|Dans l'incertitude.|En la incertidumbre.|
+incongru|adj|incongruente; fuera de lugar|abstracto|Une remarque incongrue.|Un comentario fuera de lugar.|
+incrédule|adj|incrédulo|emociones|Un regard incrédule.|Una mirada incrédula.|
+indigent|adj|indigente; pobre|sociedad|Un scénario indigent.|Un guion pobre.|
+indulgence|noun|indulgencia|personas|Avec indulgence.|Con indulgencia.|
+inébranlable|adj|inquebrantable|abstracto|Une foi inébranlable.|Una fe inquebrantable.|
+inepte|adj|necio; absurdo|abstracto|Une remarque inepte.|Un comentario necio.|
+inerte|adj|inerte|abstracto|Un corps inerte.|Un cuerpo inerte.|
+infamie|noun|infamia|sociedad|Une infamie.|Una infamia.|
+infime|adj|ínfimo|cantidad|Une quantité infime.|Una cantidad ínfima.|
+infondé|adj|infundado|abstracto|Des rumeurs infondées.|Rumores infundados.|
+ingénu|adj|ingenuo|personas|Un air ingénu.|Un aire ingenuo.|
+ingérence|noun|injerencia|sociedad|L'ingérence étrangère.|La injerencia extranjera.|
+inhérent|adj|inherente|abstracto|Les risques inhérents au métier.|Los riesgos inherentes al oficio.|
+inné|adj|innato|personas|Un talent inné.|Un talento innato.|
+inouï|adj|inaudito|abstracto|Une violence inouïe.|Una violencia inaudita.|
+insidieux|adj|insidioso|abstracto|Une maladie insidieuse.|Una enfermedad insidiosa.|
+insolent|adj|insolente|personas|Un enfant insolent.|Un niño insolente.|
+insouciance|noun|despreocupación|emociones|L'insouciance de la jeunesse.|La despreocupación de la juventud.|
+insouciant|adj|despreocupado|personas|Un air insouciant.|Un aire despreocupado.|
+insurger|verb|sublevarse (pron.)|sociedad|S'insurger contre l'injustice.|Rebelarse contra la injusticia.|
+intempérie|noun|inclemencia del tiempo|tiempo|Malgré les intempéries.|A pesar del mal tiempo.|
+intransigeant|adj|intransigente|personas|Une position intransigeante.|Una postura intransigente.|
+intrépide|adj|intrépido|personas|Un explorateur intrépide.|Un explorador intrépido.|
+invectiver|verb|increpar|comunicacion|Il invective les passants.|Increpa a los transeúntes.|
+invétéré|adj|empedernido|personas|Un fumeur invétéré.|Un fumador empedernido.|
+irréfutable|adj|irrefutable|abstracto|Une preuve irréfutable.|Una prueba irrefutable.|
+irrévocable|adj|irrevocable|abstracto|Une décision irrévocable.|Una decisión irrevocable.|
+jalon|noun|hito; jalón|abstracto|Poser les jalons.|Sentar las bases.|
+jouissance|noun|disfrute; goce|emociones|La jouissance d'un bien.|El disfrute de un bien.|
+juxtaposer|verb|yuxtaponer|abstracto|Juxtaposer deux images.|Yuxtaponer dos imágenes.|
+labeur|noun|trabajo duro|trabajo|Des années de labeur.|Años de duro trabajo.|
+laborieux|adj|laborioso; trabajoso|abstracto|Un début laborieux.|Un comienzo trabajoso.|
+laconique|adj|lacónico|comunicacion|Une réponse laconique.|Una respuesta lacónica.|
+lancinant|adj|punzante; obsesivo|salud|Une douleur lancinante.|Un dolor punzante.|
+languir|verb|languidecer; consumirse|emociones|Ne me fais pas languir !|¡No me tengas en vilo!|
+larmoyant|adj|lacrimoso|emociones|Un film larmoyant.|Una película lacrimógena.|
+lassitude|noun|cansancio; hastío|emociones|Une profonde lassitude.|Un profundo hastío.|
+laxisme|noun|laxitud|sociedad|Le laxisme des autorités.|La laxitud de las autoridades.|
+léguer|verb|legar|familia|Léguer sa fortune.|Legar su fortuna.|
+léthargie|noun|letargo|salud|Sortir de sa léthargie.|Salir del letargo.|
+leurre|noun|señuelo; engaño|abstracto|C'est un leurre.|Es un engaño.|
+lugubre|adj|lúgubre|emociones|Un endroit lugubre.|Un lugar lúgubre.|
+lésiner|verb|escatimar|economia|Ne pas lésiner sur les moyens.|No escatimar medios.|
+malentendu|noun|malentendido|comunicacion|Un simple malentendu.|Un simple malentendido.|
+malveillance|noun|malevolencia|personas|Par malveillance.|Por malevolencia.|
+manigance|noun|manejo; tejemaneje|sociedad|Des manigances politiques.|Tejemanejes políticos.|
+marasme|noun|marasmo|economia|Le marasme économique.|El marasmo económico.|
+méconnaître|verb|desconocer; ignorar|abstracto|Méconnaître la réalité.|Ignorar la realidad.|
+mélancolie|noun|melancolía|emociones|Une douce mélancolie.|Una dulce melancolía.|
+mesquin|adj|mezquino|personas|Un comportement mesquin.|Un comportamiento mezquino.|
+mièvre|adj|empalagoso; cursi|cultura|Un roman mièvre.|Una novela cursi.|
+morose|adj|sombrío; taciturno|emociones|Une ambiance morose.|Un ambiente sombrío.|
+morosité|noun|pesimismo; desánimo|emociones|La morosité économique.|El pesimismo económico.|
+mutisme|noun|mutismo|comunicacion|Il s'enferme dans le mutisme.|Se encierra en el mutismo.|
+naïveté|noun|ingenuidad|personas|Avec naïveté.|Con ingenuidad.|
+nébuleux|adj|nebuloso|abstracto|Un projet nébuleux.|Un proyecto nebuloso.|
+négligence|noun|negligencia|abstracto|Une faute par négligence.|Una falta por negligencia.|
+nonchalance|noun|indolencia|personas|Avec nonchalance.|Con indolencia.|
+notoire|adj|notorio|abstracto|Un fait notoire.|Un hecho notorio.|
+novice|noun|novato|trabajo|Un novice en informatique.|Un novato en informática.|
+nuance|noun|matiz|abstracto|Une nuance importante.|Un matiz importante.|
+obstination|noun|obstinación|personas|Avec obstination.|Con obstinación.|
+obstiné|adj|obstinado|personas|Un refus obstiné.|Una negativa obstinada.|
+obtus|adj|obtuso|personas|Un esprit obtus.|Una mente obtusa.|
+occulter|verb|ocultar; eclipsar|abstracto|Occulter la vérité.|Ocultar la verdad.|
+oisif|adj|ocioso|tiempo_libre|Une vie oisive.|Una vida ociosa.|
+onéreux|adj|costoso|economia|Un voyage onéreux.|Un viaje costoso.|
+opiniâtre|adj|tenaz; pertinaz|personas|Un travail opiniâtre.|Un trabajo tenaz.|
+opprimer|verb|oprimir|sociedad|Les peuples opprimés.|Los pueblos oprimidos.|
+opulence|noun|opulencia|economia|Vivre dans l'opulence.|Vivir en la opulencia.|
+outrage|noun|ultraje|sociedad|Outrage à agent.|Desacato a la autoridad.|
+palpable|adj|palpable|abstracto|Une tension palpable.|Una tensión palpable.|
+panacée|noun|panacea|abstracto|Ce n'est pas une panacée.|No es una panacea.|
+parcimonie|noun|parquedad|cantidad|Avec parcimonie.|Con moderación.|
+partialité|noun|parcialidad|sociedad|La partialité du juge.|La parcialidad del juez.|
+pastiche|noun|pastiche|cultura|Un pastiche de Proust.|Un pastiche de Proust.|
+péremptoire|adj|tajante|comunicacion|Un ton péremptoire.|Un tono tajante.|
+péricliter|verb|decaer; ir a pique|economia|Le commerce commence à péricliter.|El comercio empieza a decaer.|
+perfide|adj|pérfido|personas|Une allusion perfide.|Una alusión pérfida.|
+pernicieux|adj|pernicioso|abstracto|Des effets pernicieux.|Efectos perniciosos.|
+perplexe|adj|perplejo|emociones|Je reste perplexe.|Me quedo perplejo.|
+persévérance|noun|perseverancia|personas|Avec persévérance.|Con perseverancia.|
+pertinence|noun|pertinencia|abstracto|La pertinence de la question.|La pertinencia de la pregunta.|
+pervers|adj|perverso|personas|Un effet pervers.|Un efecto perverso.|
+piètre|adj|pobre; mediocre|abstracto|Un piètre résultat.|Un pobre resultado.|
+pittoresque|adj|pintoresco|viajes|Un village pittoresque.|Un pueblo pintoresco.|
+placide|adj|plácido|personas|Un tempérament placide.|Un temperamento plácido.|
+plagiat|noun|plagio|cultura|Accusé de plagiat.|Acusado de plagio.|
+plaidoyer|noun|alegato|sociedad|Un plaidoyer pour la paix.|Un alegato a favor de la paz.|
+plausible|adj|plausible|abstracto|Une explication plausible.|Una explicación plausible.|
+pléthore|noun|plétora|cantidad|Une pléthore de candidats.|Una plétora de candidatos.|
+polémique|noun|polémica|comunicacion|Une vive polémique.|Una viva polémica.|
+pompeux|adj|pomposo|comunicacion|Un discours pompeux.|Un discurso pomposo.|
+ponctuel|adj|puntual|tiempo|Un employé ponctuel.|Un empleado puntual.|
+postérité|noun|posteridad|cultura|Passer à la postérité.|Pasar a la posteridad.|
+préalable|noun|requisito previo|abstracto|Au préalable.|Previamente.|
+précepte|noun|precepto|cultura|Un précepte moral.|Un precepto moral.|
+précipitation|noun|precipitación; prisa|abstracto|Agir avec précipitation.|Actuar precipitadamente.|
+préjudice|noun|perjuicio|sociedad|Subir un préjudice.|Sufrir un perjuicio.|
+prémices|noun|primicias; inicios|abstracto|Les prémices d'une crise.|Los inicios de una crisis.|Plural.
+présomption|noun|presunción|sociedad|La présomption d'innocence.|La presunción de inocencia.|
+prétentieux|adj|pretencioso|personas|Un ton prétentieux.|Un tono pretencioso.|
+prétention|noun|pretensión|abstracto|Sans prétention.|Sin pretensiones.|
+prévaloir|verb|prevalecer|abstracto|L'intérêt général doit prévaloir.|El interés general debe prevalecer.|
+primer|verb|primar; premiar|abstracto|La sécurité prime sur tout.|La seguridad prima sobre todo.|
+probant|adj|concluyente|abstracto|Des résultats probants.|Resultados concluyentes.|
+prodige|noun|prodigio|personas|Un enfant prodige.|Un niño prodigio.|
+prodigue|adj|pródigo|personas|Le fils prodigue.|El hijo pródigo.|
+prolifique|adj|prolífico|cultura|Un auteur prolifique.|Un autor prolífico.|
+prospérité|noun|prosperidad|economia|Une période de prospérité.|Un período de prosperidad.|
+protagoniste|noun|protagonista|cultura|Le protagoniste du roman.|El protagonista de la novela.|
+provocation|noun|provocación|comunicacion|Une provocation gratuite.|Una provocación gratuita.|
+prudence|noun|prudencia|personas|Avec prudence.|Con prudencia.|
+puéril|adj|pueril|personas|Un comportement puéril.|Un comportamiento pueril.|
+quiétude|noun|quietud|emociones|En toute quiétude.|Con toda tranquilidad.|
+quiproquo|noun|malentendido; quid pro quo|comunicacion|Un quiproquo comique.|Un malentendido cómico.|
+rabâcher|verb|machacar; repetir|comunicacion|Il rabâche toujours la même chose.|Repite siempre lo mismo.|
+rancune|noun|rencor|emociones|Sans rancune !|¡Sin rencores!|
+rancœur|noun|resentimiento|emociones|Garder de la rancœur.|Guardar resentimiento.|
+ravage|noun|estrago|abstracto|Les ravages de la guerre.|Los estragos de la guerra.|
+rébarbatif|adj|árido; ingrato|abstracto|Un sujet rébarbatif.|Un tema árido.|
+réciproque|adj|recíproco|abstracto|Un respect réciproque.|Un respeto mutuo.|
+réconcilier|verb|reconciliar|emociones|Ils se sont réconciliés.|Se reconciliaron.|
+récurrent|adj|recurrente|tiempo|Un problème récurrent.|Un problema recurrente.|
+redondant|adj|redundante|comunicacion|Une phrase redondante.|Una frase redundante.|
+réfuter|verb|refutar|comunicacion|Réfuter un argument.|Refutar un argumento.|
+regain|noun|repunte; renovación|abstracto|Un regain d'intérêt.|Un renovado interés.|
+réhabiliter|verb|rehabilitar|ciudad|Réhabiliter un quartier.|Rehabilitar un barrio.|
+réitérer|verb|reiterar|comunicacion|Réitérer sa demande.|Reiterar su petición.|
+réjouissance|noun|festejo|cultura|Les réjouissances populaires.|Los festejos populares.|
+relater|verb|relatar|comunicacion|Relater les faits.|Relatar los hechos.|
+reléguer|verb|relegar|abstracto|Être relégué au second plan.|Quedar relegado a un segundo plano.|
+remanier|verb|remodelar|sociedad|Remanier le gouvernement.|Remodelar el gobierno.|
+rendement|noun|rendimiento|economia|Le rendement d'un placement.|El rendimiento de una inversión.|
+répercussion|noun|repercusión|abstracto|Des répercussions graves.|Repercusiones graves.|
+répit|noun|respiro|tiempo|Sans répit.|Sin respiro.|
+réprimande|noun|reprimenda|comunicacion|Recevoir une réprimande.|Recibir una reprimenda.|
+réquisitoire|noun|requisitoria; alegato|sociedad|Un réquisitoire sévère.|Un alegato severo.|
+résilience|noun|resiliencia|emociones|Faire preuve de résilience.|Dar muestras de resiliencia.|
+résolu|adj|resuelto; decidido|personas|Un air résolu.|Un aire decidido.|
+réticence|noun|reticencia|emociones|Sans réticence.|Sin reticencias.|
+retombée|noun|repercusión; efecto|abstracto|Les retombées économiques.|Las repercusiones económicas.|
+revirement|noun|giro; cambio brusco|abstracto|Un revirement de situation.|Un vuelco de la situación.|
+rhétorique|noun|retórica|comunicacion|Une question de rhétorique.|Una pregunta retórica.|
+risible|adj|risible|emociones|Un argument risible.|Un argumento risible.|
+rivalité|noun|rivalidad|sociedad|Une vieille rivalité.|Una vieja rivalidad.|
+ruminer|verb|rumiar|emociones|Ruminer sa colère.|Rumiar su ira.|
+saccager|verb|saquear; destrozar|sociedad|Les vandales ont saccagé le parc.|Los vándalos destrozaron el parque.|
+sagace|adj|sagaz|personas|Un observateur sagace.|Un observador sagaz.|
+salutaire|adj|saludable; beneficioso|abstracto|Un choc salutaire.|Un revulsivo saludable.|
+sarcasme|noun|sarcasmo|comunicacion|Avec sarcasme.|Con sarcasmo.|
+scrupule|noun|escrúpulo|personas|Sans scrupules.|Sin escrúpulos.|
+sérénité|noun|serenidad|emociones|Avec sérénité.|Con serenidad.|
+sermonner|verb|sermonear|comunicacion|Arrête de me sermonner.|Deja de sermonearme.|
+sévir|verb|actuar con rigor; hacer estragos|sociedad|La crise sévit.|La crisis hace estragos.|
+simulacre|noun|simulacro|abstracto|Un simulacre de procès.|Una farsa de juicio.|
+sobriété|noun|sobriedad|personas|La sobriété énergétique.|La sobriedad energética.|
+sommaire|noun|sumario; índice|educacion|Le sommaire du livre.|El índice del libro.|
+sordide|adj|sórdido|abstracto|Une affaire sordide.|Un caso sórdido.|
+sournois|adj|solapado|personas|Un sourire sournois.|Una sonrisa taimada.|
+spéculer|verb|especular|economia|Spéculer en Bourse.|Especular en Bolsa.|
+sporadique|adj|esporádico|tiempo|Des combats sporadiques.|Combates esporádicos.|
+stagner|verb|estancarse|economia|Les salaires stagnent.|Los sueldos se estancan.|
+stigmatiser|verb|estigmatizar|sociedad|Stigmatiser une minorité.|Estigmatizar a una minoría.|
+stoïque|adj|estoico|personas|Rester stoïque.|Mantenerse estoico.|
+subjuguer|verb|subyugar; cautivar|emociones|Le public est subjugué.|El público está cautivado.|
+subterfuge|noun|subterfugio|abstracto|User de subterfuges.|Recurrir a subterfugios.|
+subvenir|verb|cubrir (necesidades)|economia|Subvenir aux besoins de sa famille.|Mantener a su familia.|
+supercherie|noun|engaño; superchería|abstracto|Une supercherie dévoilée.|Un engaño desvelado.|
+supplice|noun|suplicio|emociones|C'est un supplice !|¡Es un suplicio!|
+surenchère|noun|puja; escalada|economia|La surenchère électorale.|La puja electoral.|
+tabou|noun|tabú|cultura|Briser un tabou.|Romper un tabú.|
+tâtonner|verb|tantear|abstracto|Avancer en tâtonnant.|Avanzar a tientas.|
+taciturne|adj|taciturno|personas|Un homme taciturne.|Un hombre taciturno.|
+ténacité|noun|tenacidad|personas|Avec ténacité.|Con tenacidad.|
+tergiverser|verb|andarse con rodeos|comunicacion|Arrête de tergiverser.|Deja de andarte con rodeos.|
+tirade|noun|parrafada|comunicacion|Une longue tirade.|Una larga parrafada.|
+tortueux|adj|tortuoso|abstracto|Un chemin tortueux.|Un camino tortuoso.|
+touffu|adj|frondoso; denso|naturaleza|Une forêt touffue.|Un bosque frondoso.|
+tracas|noun|preocupación; quebradero|emociones|Les tracas du quotidien.|Los quebraderos de cabeza diarios.|
+trépidant|adj|trepidante|abstracto|Une vie trépidante.|Una vida trepidante.|
+trêve|noun|tregua|sociedad|Une trêve de Noël.|Una tregua de Navidad.|
+trivial|adj|trivial; vulgar|abstracto|Un détail trivial.|Un detalle trivial.|
+tumulte|noun|tumulto|sociedad|Dans le tumulte.|En medio del tumulto.|
+usurper|verb|usurpar|sociedad|Usurper une identité.|Usurpar una identidad.|
+utopie|noun|utopía|abstracto|C'est une utopie.|Es una utopía.|
+vaciller|verb|vacilar; tambalearse|abstracto|La flamme vacille.|La llama vacila.|
+vaniteux|adj|vanidoso|personas|Un homme vaniteux.|Un hombre vanidoso.|
+véhément|adj|vehemente|comunicacion|Un discours véhément.|Un discurso vehemente.|
+véracité|noun|veracidad|abstracto|La véracité des faits.|La veracidad de los hechos.|
+verdict|noun|veredicto|sociedad|Le verdict est tombé.|Se ha dictado el veredicto.|
+vexation|noun|vejación; humillación|emociones|Une vexation de plus.|Una humillación más.|
+vigilance|noun|vigilancia; alerta|sociedad|Alerte vigilance orange.|Alerta naranja.|
+vigueur|noun|vigor|abstracto|La loi en vigueur.|La ley en vigor.|
+vivace|adj|vivaz; persistente|abstracto|Un souvenir vivace.|Un recuerdo persistente.|
+vociférer|verb|vociferar|comunicacion|Vociférer des insultes.|Vociferar insultos.|
+volubile|adj|locuaz|comunicacion|Une personne volubile.|Una persona locuaz.|
+vorace|adj|voraz|comida|Un appétit vorace.|Un apetito voraz.|
+vulgariser|verb|divulgar|ciencia|Vulgariser la science.|Divulgar la ciencia.|
+zèle|noun|celo|trabajo|Faire du zèle.|Pasarse de celo.|

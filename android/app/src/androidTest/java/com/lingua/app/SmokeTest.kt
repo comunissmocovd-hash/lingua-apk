@@ -39,8 +39,8 @@ class RepositoryTest {
     private val repo = ContentRepository(InstrumentationRegistry.getInstrumentation().targetContext)
 
     @Test fun countsPerLanguage() {
-        Lang.entries.forEach { assertTrue(repo.lexemes(it, LexiconFilter()).size >= 3700) }
-        Lang.entries.forEach { assertTrue(repo.expressions(it).size >= 75) }
+        Lang.entries.forEach { assertTrue(repo.lexemes(it, LexiconFilter()).size >= 4800) }
+        Lang.entries.forEach { assertTrue(repo.expressions(it).size >= 85) }
     }
 
     @Test fun searchByInflectedFormAndGloss() {

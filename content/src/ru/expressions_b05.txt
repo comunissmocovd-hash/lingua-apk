@@ -1,0 +1,13 @@
+# tipo|texto|literal|significado|registro|ejemplo|traducción del ejemplo
+idiom|Вешать лапшу на уши|Colgar fideos en las orejas|Engañar; contar milongas|coloquial|Не вешай мне лапшу на уши!|¡No me cuentes milongas!
+idiom|Бить баклу'ши|Golpear tarugos|Holgazanear|coloquial|Хватит бить баклу'ши!|¡Basta de holgazanear!
+idiom|Кот напла'кал|Lo que lloró el gato|Muy poco|coloquial|Денег у меня кот напла'кал.|Tengo cuatro perras.
+idiom|Делать из мухи слона|Hacer de una mosca un elefante|Hacer una montaña de un grano de arena|neutral|Не делай из мухи слона.|No hagas una montaña de un grano de arena.
+idiom|Водить за нос|Llevar por la nariz|Tomar el pelo; engañar|coloquial|Он долго водил нас за нос.|Nos estuvo engañando mucho tiempo.
+idiom|Выноси'ть сор из избы|Sacar la basura de la isba|Airear los trapos sucios|neutral|Не надо выноси'ть сор из избы.|No hay que airear los trapos sucios.
+proverb|Не было бы счастья, да несчастье помогло.|No habría felicidad si la desgracia no hubiera ayudado.|No hay mal que por bien no venga|neutral|Опоздал на поезд и встретил друга — не было бы счастья, да несчастье помогло.|Perdí el tren y me encontré a un amigo: no hay mal que por bien no venga.
+proverb|Терпение и труд всё перетрут.|La paciencia y el trabajo lo muelen todo.|Con paciencia y esfuerzo todo se consigue|neutral|Не сдавайся: терпение и труд всё перетрут.|No te rindas: con paciencia todo se consigue.
+collocation|придавать значение|dar significado|dar importancia|neutral|Он не придаёт этому значения.|No le da importancia.
+collocation|вносить вклад|aportar contribución|contribuir|formal|Он внёс большой вклад в науку.|Hizo una gran contribución a la ciencia.
+collocation|подводить итоги|llevar a los resultados|hacer balance|formal|Подведём итоги года.|Hagamos balance del año.
+collocation|идти на компромисс|ir al compromiso|transigir; ceder|neutral|О'бе стороны пошли на компромисс.|Ambas partes cedieron.

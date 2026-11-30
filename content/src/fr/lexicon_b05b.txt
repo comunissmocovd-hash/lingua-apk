@@ -1,0 +1,76 @@
+# Bloque 5 (b): vocabulario C1 (II): registro culto, académico y de actualidad
+appréhender|verb|temer; aprehender|emociones|J'appréhende cet entretien.|Temo esta entrevista.|
+atténuer|verb|atenuar|abstracto|Atténuer la douleur.|Atenuar el dolor.|
+contester|verb|impugnar; cuestionar|sociedad|Contester une décision.|Impugnar una decisión.|
+minimiser|verb|minimizar|abstracto|Minimiser les risques.|Minimizar los riesgos.|
+privilégier|verb|privilegiar|abstracto|Privilégier la qualité.|Dar prioridad a la calidad.|
+promouvoir|verb|promover|economia|Promouvoir l'égalité.|Promover la igualdad.|
+qualifier|verb|calificar; clasificar|abstracto|On peut le qualifier de génie.|Se le puede calificar de genio.|
+redoubler|verb|redoblar; repetir curso|educacion|Il a redoublé sa troisième.|Repitió tercero.|
+réformer|verb|reformar|sociedad|Réformer le système.|Reformar el sistema.|
+sanctionner|verb|sancionar|sociedad|Sanctionner une faute.|Sancionar una falta.|
+valoriser|verb|valorar; poner en valor|abstracto|Valoriser le patrimoine.|Poner en valor el patrimonio.|
+véhiculer|verb|transmitir; vehicular|comunicacion|Véhiculer des valeurs.|Transmitir valores.|
+accroissement|noun|incremento|cantidad|L'accroissement de la population.|El crecimiento de la población.|
+aménagement|noun|acondicionamiento; ordenación|ciudad|L'aménagement du territoire.|La ordenación del territorio.|
+ampleur|noun|amplitud; magnitud|abstracto|L'ampleur des dégâts.|La magnitud de los daños.|
+appartenance|noun|pertenencia|sociedad|Le sentiment d'appartenance.|El sentimiento de pertenencia.|
+atout|noun|baza; ventaja|abstracto|C'est un atout majeur.|Es una gran baza.|
+bienfait|noun|beneficio|salud|Les bienfaits du sport.|Los beneficios del deporte.|
+carence|noun|carencia|salud|Une carence en fer.|Una carencia de hierro.|
+cohérence|noun|coherencia|abstracto|Un manque de cohérence.|Una falta de coherencia.|
+cohésion|noun|cohesión|sociedad|La cohésion sociale.|La cohesión social.|
+controverse|noun|controversia|comunicacion|Une vive controverse.|Una viva controversia.|
+dépendance|noun|dependencia; adicción|salud|La dépendance au tabac.|La adicción al tabaco.|
+dérive|noun|deriva|abstracto|Les dérives du système.|Las derivas del sistema.|
+dispositif|noun|dispositivo; sistema|abstracto|Un dispositif de sécurité.|Un dispositivo de seguridad.|
+éclairage|noun|iluminación; enfoque|abstracto|Un nouvel éclairage.|Una nueva perspectiva.|
+essor|noun|auge; despegue|economia|L'essor du numérique.|El auge de lo digital.|
+exclusion|noun|exclusión|sociedad|L'exclusion sociale.|La exclusión social.|
+fléau|noun|plaga; lacra|sociedad|Le fléau de la drogue.|La lacra de la droga.|
+gaspillage|noun|despilfarro|economia|Le gaspillage alimentaire.|El desperdicio de alimentos.|
+hausse|noun|subida|economia|Une hausse des prix.|Una subida de precios.|h aspirada.
+impact|noun|impacto|abstracto|L'impact sur l'environnement.|El impacto ambiental.|
+insertion|noun|inserción|sociedad|L'insertion professionnelle.|La inserción laboral.|
+lacune|noun|laguna; carencia|educacion|Combler ses lacunes.|Colmar sus lagunas.|
+mutation|noun|mutación; traslado|abstracto|Une société en mutation.|Una sociedad en plena transformación.|
+nuisance|noun|molestia|ciudad|Les nuisances sonores.|La contaminación acústica.|
+paradoxe|noun|paradoja|abstracto|C'est un paradoxe.|Es una paradoja.|
+pénurie|noun|escasez|economia|Une pénurie d'eau.|Una escasez de agua.|
+préjugé|noun|prejuicio|sociedad|Lutter contre les préjugés.|Luchar contra los prejuicios.|
+procédure|noun|procedimiento|sociedad|Une procédure judiciaire.|Un procedimiento judicial.|
+recul|noun|retroceso; perspectiva|abstracto|Prendre du recul.|Tomar distancia.|
+revendication|noun|reivindicación|sociedad|Les revendications des syndicats.|Las reivindicaciones de los sindicatos.|
+urbanisme|noun|urbanismo|ciudad|Un plan d'urbanisme.|Un plan urbanístico.|
+vulnérabilité|noun|vulnerabilidad|sociedad|La vulnérabilité des personnes âgées.|La vulnerabilidad de las personas mayores.|
+contribuable|noun|contribuyente|economia|L'argent du contribuable.|El dinero del contribuyente.|
+employeur|noun|empleador|trabajo|Mon employeur.|Mi empleador.|
+entrepreneur|noun|empresario; emprendedor|economia|Un jeune entrepreneur.|Un joven emprendedor.|
+interlocuteur|noun|interlocutor|comunicacion|Mon interlocuteur.|Mi interlocutor.|
+lycéen|noun|estudiante de bachillerato|educacion|Les lycéens manifestent.|Los estudiantes de bachillerato se manifiestan.|
+militant|noun|militante|sociedad|Un militant écologiste.|Un militante ecologista.|
+usager|noun|usuario|transporte|Les usagers du métro.|Los usuarios del metro.|
+approfondi|adj|profundo; detallado|abstracto|Une étude approfondie.|Un estudio profundo.|
+complexe|adj|complejo|abstracto|Une question complexe.|Una cuestión compleja.|
+contemporain|adj|contemporáneo|cultura|L'art contemporain.|El arte contemporáneo.|
+convaincant|adj|convincente|comunicacion|Un argument convaincant.|Un argumento convincente.|
+défavorisé|adj|desfavorecido|sociedad|Les quartiers défavorisés.|Los barrios desfavorecidos.|
+fiscal|adj|fiscal|economia|La fraude fiscale.|El fraude fiscal.|
+inévitable|adj|inevitable|abstracto|Un conflit inévitable.|Un conflicto inevitable.|
+juridique|adj|jurídico|sociedad|Un vide juridique.|Un vacío legal.|
+néfaste|adj|nefasto|abstracto|Des effets néfastes.|Efectos nefastos.|
+numérique|adj|digital|tecnologia|L'ère numérique.|La era digital.|
+prioritaire|adj|prioritario|abstracto|Un objectif prioritaire.|Un objetivo prioritario.|
+solidaire|adj|solidario|sociedad|Une économie solidaire.|Una economía solidaria.|
+viable|adj|viable|abstracto|Une solution viable.|Una solución viable.|
+virtuel|adj|virtual|tecnologia|La réalité virtuelle.|La realidad virtual.|
+dorénavant|adv|de ahora en adelante|tiempo|Dorénavant, soyez à l'heure.|De ahora en adelante, sea puntual.|
+éventuellement|adv|eventualmente; si acaso|adverbios|On pourrait éventuellement partir plus tôt.|Si acaso podríamos irnos antes.|
+globalement|adv|globalmente|adverbios|Globalement, c'est positif.|En conjunto, es positivo.|
+nettement|adv|claramente|adverbios|Nettement mieux.|Claramente mejor.|
+quasiment|adv|casi|adverbios|C'est quasiment impossible.|Es casi imposible.|
+radicalement|adv|radicalmente|adverbios|Radicalement différent.|Radicalmente distinto.|
+relativement|adv|relativamente|adverbios|Relativement simple.|Relativamente sencillo.|
+respectivement|adv|respectivamente|adverbios|Dix et vingt euros respectivement.|Diez y veinte euros respectivamente.|
+systématiquement|adv|sistemáticamente|adverbios|Il arrive systématiquement en retard.|Llega sistemáticamente tarde.|
+volontairement|adv|voluntariamente; adrede|adverbios|Il l'a fait volontairement.|Lo hizo adrede.|

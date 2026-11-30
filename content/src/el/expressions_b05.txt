@@ -1,0 +1,13 @@
+# tipo|texto|literal|significado|registro|ejemplo|traducción del ejemplo
+idiom|Τα κάνω θάλασσα|Lo hago mar|Hacerlo todo un desastre|coloquial|Τα έκανα θάλασσα στη συνέντευξη.|Metí la pata hasta el fondo en la entrevista.
+idiom|Κάνω τα στραβά μάτια|Hago los ojos torcidos|Hacer la vista gorda|neutral|Ο φύλακας έκανε τα στραβά μάτια.|El vigilante hizo la vista gorda.
+idiom|Του έψησε το ψάρι στα χείλη|Le asó el pez en los labios|Le hizo la vida imposible|coloquial|Η πεθερά του του έψησε το ψάρι στα χείλη.|Su suegra le hizo la vida imposible.
+idiom|Πνίγομαι σε μια κουταλιά νερό|Me ahogo en una cucharada de agua|Ahogarse en un vaso de agua|neutral|Μην πνίγεσαι σε μια κουταλιά νερό.|No te ahogues en un vaso de agua.
+idiom|Χάνω τη γη κάτω από τα πόδια μου|Pierdo la tierra bajo mis pies|Quedarse desconcertado|neutral|Όταν το άκουσα, έχασα τη γη κάτω από τα πόδια μου.|Cuando lo oí, me quedé sin palabras.
+idiom|Βάζω νερό στο κρασί μου|Pongo agua en mi vino|Moderar las pretensiones|neutral|Πρέπει να βάλεις νερό στο κρασί σου.|Tienes que rebajar tus pretensiones.
+proverb|Η καλή μέρα από το πρωί φαίνεται.|El buen día se ve desde la mañana.|Lo que bien empieza, bien acaba|neutral|Κερδίσαμε το πρώτο παιχνίδι· η καλή μέρα από το πρωί φαίνεται.|Ganamos el primer partido: buen comienzo.
+proverb|Όποιος βιάζεται σκοντάφτει.|Quien tiene prisa tropieza.|Vísteme despacio, que tengo prisa|neutral|Πήγαινε σιγά· όποιος βιάζεται σκοντάφτει.|Ve despacio: vísteme despacio, que tengo prisa.
+collocation|θέτω σε εφαρμογή|pongo en aplicación|poner en práctica|formal|Η κυβέρνηση έθεσε σε εφαρμογή το σχέδιο.|El gobierno puso en práctica el plan.
+collocation|λαμβάνω υπόψη|tomo en consideración|tener en cuenta|formal|Πρέπει να λάβουμε υπόψη το κόστος.|Debemos tener en cuenta el coste.
+collocation|φέρνω στο φως|traigo a la luz|sacar a la luz|neutral|Η έρευνα έφερε στο φως νέα στοιχεία.|La investigación sacó a la luz nuevos datos.
+collocation|διαδραματίζω ρόλο|desempeño papel|desempeñar un papel|formal|Η Ελλάδα διαδραματίζει σημαντικό ρόλο.|Grecia desempeña un papel importante.

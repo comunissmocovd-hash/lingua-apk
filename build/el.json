@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "lang": "el",
- "generated_at": "2026-11-30T20:02:11+00:00",
+ "generated_at": "2026-11-30T20:25:46+00:00",
  "sources": [
   {
    "id": "claude",
@@ -170620,7 +170620,7 @@
      "text": "Πάω στο σούπερ μάρκετ.",
      "es": "Voy al supermercado.",
      "translit": "páo sto soúper márket.",
-     "highlight": "σούπερ",
+     "highlight": "μάρκετ",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -1181315,6 +1181315,282 @@
     "checks": [],
     "issues": [
      "Palabras no reconocidas: κουλ, κουλ"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:84",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Τα κάνω θάλασσα",
+   "literal_es": "Lo hago mar",
+   "meaning_es": "Hacerlo todo un desastre",
+   "register": "coloquial",
+   "example": {
+    "text": "Τα έκανα θάλασσα στη συνέντευξη.",
+    "es": "Metí la pata hasta el fondo en la entrevista."
+   },
+   "translit": "ta káno thálassa",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:85",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Κάνω τα στραβά μάτια",
+   "literal_es": "Hago los ojos torcidos",
+   "meaning_es": "Hacer la vista gorda",
+   "register": "neutral",
+   "example": {
+    "text": "Ο φύλακας έκανε τα στραβά μάτια.",
+    "es": "El vigilante hizo la vista gorda."
+   },
+   "translit": "káno ta stravá mátia",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:86",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Του έψησε το ψάρι στα χείλη",
+   "literal_es": "Le asó el pez en los labios",
+   "meaning_es": "Le hizo la vida imposible",
+   "register": "coloquial",
+   "example": {
+    "text": "Η πεθερά του του έψησε το ψάρι στα χείλη.",
+    "es": "Su suegra le hizo la vida imposible."
+   },
+   "translit": "tou épsise to psári sta cheíli",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:87",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Πνίγομαι σε μια κουταλιά νερό",
+   "literal_es": "Me ahogo en una cucharada de agua",
+   "meaning_es": "Ahogarse en un vaso de agua",
+   "register": "neutral",
+   "example": {
+    "text": "Μην πνίγεσαι σε μια κουταλιά νερό.",
+    "es": "No te ahogues en un vaso de agua."
+   },
+   "translit": "pnígomai se mia koutaliá neró",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:88",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Χάνω τη γη κάτω από τα πόδια μου",
+   "literal_es": "Pierdo la tierra bajo mis pies",
+   "meaning_es": "Quedarse desconcertado",
+   "register": "neutral",
+   "example": {
+    "text": "Όταν το άκουσα, έχασα τη γη κάτω από τα πόδια μου.",
+    "es": "Cuando lo oí, me quedé sin palabras."
+   },
+   "translit": "cháno ti gi káto apó ta pódia mou",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:89",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Βάζω νερό στο κρασί μου",
+   "literal_es": "Pongo agua en mi vino",
+   "meaning_es": "Moderar las pretensiones",
+   "register": "neutral",
+   "example": {
+    "text": "Πρέπει να βάλεις νερό στο κρασί σου.",
+    "es": "Tienes que rebajar tus pretensiones."
+   },
+   "translit": "vázo neró sto krasí mou",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:proverb:90",
+   "lang": "el",
+   "kind": "proverb",
+   "text": "Η καλή μέρα από το πρωί φαίνεται.",
+   "literal_es": "El buen día se ve desde la mañana.",
+   "meaning_es": "Lo que bien empieza, bien acaba",
+   "register": "neutral",
+   "example": {
+    "text": "Κερδίσαμε το πρώτο παιχνίδι· η καλή μέρα από το πρωί φαίνεται.",
+    "es": "Ganamos el primer partido: buen comienzo."
+   },
+   "translit": "i kalí méra apó to proí faínetai.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:proverb:91",
+   "lang": "el",
+   "kind": "proverb",
+   "text": "Όποιος βιάζεται σκοντάφτει.",
+   "literal_es": "Quien tiene prisa tropieza.",
+   "meaning_es": "Vísteme despacio, que tengo prisa",
+   "register": "neutral",
+   "example": {
+    "text": "Πήγαινε σιγά· όποιος βιάζεται σκοντάφτει.",
+    "es": "Ve despacio: vísteme despacio, que tengo prisa."
+   },
+   "translit": "ópoios viázetai skontáftei.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:collocation:92",
+   "lang": "el",
+   "kind": "collocation",
+   "text": "θέτω σε εφαρμογή",
+   "literal_es": "pongo en aplicación",
+   "meaning_es": "poner en práctica",
+   "register": "formal",
+   "example": {
+    "text": "Η κυβέρνηση έθεσε σε εφαρμογή το σχέδιο.",
+    "es": "El gobierno puso en práctica el plan."
+   },
+   "translit": "théto se efarmogí",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:collocation:93",
+   "lang": "el",
+   "kind": "collocation",
+   "text": "λαμβάνω υπόψη",
+   "literal_es": "tomo en consideración",
+   "meaning_es": "tener en cuenta",
+   "register": "formal",
+   "example": {
+    "text": "Πρέπει να λάβουμε υπόψη το κόστος.",
+    "es": "Debemos tener en cuenta el coste."
+   },
+   "translit": "lamváno ypópsi",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:collocation:94",
+   "lang": "el",
+   "kind": "collocation",
+   "text": "φέρνω στο φως",
+   "literal_es": "traigo a la luz",
+   "meaning_es": "sacar a la luz",
+   "register": "neutral",
+   "example": {
+    "text": "Η έρευνα έφερε στο φως νέα στοιχεία.",
+    "es": "La investigación sacó a la luz nuevos datos."
+   },
+   "translit": "férno sto fos",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:collocation:95",
+   "lang": "el",
+   "kind": "collocation",
+   "text": "διαδραματίζω ρόλο",
+   "literal_es": "desempeño papel",
+   "meaning_es": "desempeñar un papel",
+   "register": "formal",
+   "example": {
+    "text": "Η Ελλάδα διαδραματίζει σημαντικό ρόλο.",
+    "es": "Grecia desempeña un papel importante."
+   },
+   "translit": "diadramatízo rólo",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
     ]
    }
   }

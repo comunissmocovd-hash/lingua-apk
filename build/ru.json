@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "lang": "ru",
- "generated_at": "2026-11-30T20:15:15+00:00",
+ "generated_at": "2026-11-30T20:25:57+00:00",
  "sources": [
   {
    "id": "claude",
@@ -909288,6 +909288,282 @@
     "es": "Olvídalo, es una tontería."
    },
    "translit": "zabéj",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:77",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Ве́шать лапшу́ на у́ши",
+   "literal_es": "Colgar fideos en las orejas",
+   "meaning_es": "Engañar; contar milongas",
+   "register": "coloquial",
+   "example": {
+    "text": "Не ве́шай мне лапшу́ на у́ши!",
+    "es": "¡No me cuentes milongas!"
+   },
+   "translit": "véšatʹ lapšú na úši",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:78",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Бить баклу́ши",
+   "literal_es": "Golpear tarugos",
+   "meaning_es": "Holgazanear",
+   "register": "coloquial",
+   "example": {
+    "text": "Хва́тит бить баклу́ши!",
+    "es": "¡Basta de holgazanear!"
+   },
+   "translit": "bitʹ baklúši",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:79",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Кот напла́кал",
+   "literal_es": "Lo que lloró el gato",
+   "meaning_es": "Muy poco",
+   "register": "coloquial",
+   "example": {
+    "text": "Де́нег у меня́ кот напла́кал.",
+    "es": "Tengo cuatro perras."
+   },
+   "translit": "kot naplákal",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:80",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Де́лать из му́хи слона́",
+   "literal_es": "Hacer de una mosca un elefante",
+   "meaning_es": "Hacer una montaña de un grano de arena",
+   "register": "neutral",
+   "example": {
+    "text": "Не де́лай из му́хи слона́.",
+    "es": "No hagas una montaña de un grano de arena."
+   },
+   "translit": "délatʹ iz múhi sloná",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:81",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Води́ть за нос",
+   "literal_es": "Llevar por la nariz",
+   "meaning_es": "Tomar el pelo; engañar",
+   "register": "coloquial",
+   "example": {
+    "text": "Он до́лго води́л нас за нос.",
+    "es": "Nos estuvo engañando mucho tiempo."
+   },
+   "translit": "vodítʹ za nos",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:82",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Выноси́ть сор из избы́",
+   "literal_es": "Sacar la basura de la isba",
+   "meaning_es": "Airear los trapos sucios",
+   "register": "neutral",
+   "example": {
+    "text": "Не на́до выноси́ть сор из избы́.",
+    "es": "No hay que airear los trapos sucios."
+   },
+   "translit": "vynosítʹ sor iz izbý",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:proverb:83",
+   "lang": "ru",
+   "kind": "proverb",
+   "text": "Не бы́ло бы сча́стья, да несча́стье помогло́.",
+   "literal_es": "No habría felicidad si la desgracia no hubiera ayudado.",
+   "meaning_es": "No hay mal que por bien no venga",
+   "register": "neutral",
+   "example": {
+    "text": "Опозда́л на по́езд и встре́тил дру́га — не бы́ло бы сча́стья, да несча́стье помогло́.",
+    "es": "Perdí el tren y me encontré a un amigo: no hay mal que por bien no venga."
+   },
+   "translit": "ne býlo by sčástʹâ, da nesčástʹe pomogló.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:proverb:84",
+   "lang": "ru",
+   "kind": "proverb",
+   "text": "Терпе́ние и труд всё перетру́т.",
+   "literal_es": "La paciencia y el trabajo lo muelen todo.",
+   "meaning_es": "Con paciencia y esfuerzo todo se consigue",
+   "register": "neutral",
+   "example": {
+    "text": "Не сдава́йся: терпе́ние и труд всё перетру́т.",
+    "es": "No te rindas: con paciencia todo se consigue."
+   },
+   "translit": "terpénie i trud vsë peretrút.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:collocation:85",
+   "lang": "ru",
+   "kind": "collocation",
+   "text": "придава́ть значе́ние",
+   "literal_es": "dar significado",
+   "meaning_es": "dar importancia",
+   "register": "neutral",
+   "example": {
+    "text": "Он не придаёт э́тому значе́ния.",
+    "es": "No le da importancia."
+   },
+   "translit": "pridavátʹ značénie",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:collocation:86",
+   "lang": "ru",
+   "kind": "collocation",
+   "text": "вноси́ть вклад",
+   "literal_es": "aportar contribución",
+   "meaning_es": "contribuir",
+   "register": "formal",
+   "example": {
+    "text": "Он внёс большо́й вклад в нау́ку.",
+    "es": "Hizo una gran contribución a la ciencia."
+   },
+   "translit": "vnosítʹ vklad",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:collocation:87",
+   "lang": "ru",
+   "kind": "collocation",
+   "text": "подводи́ть ито́ги",
+   "literal_es": "llevar a los resultados",
+   "meaning_es": "hacer balance",
+   "register": "formal",
+   "example": {
+    "text": "Подведём ито́ги го́да.",
+    "es": "Hagamos balance del año."
+   },
+   "translit": "podvodítʹ itógi",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:collocation:88",
+   "lang": "ru",
+   "kind": "collocation",
+   "text": "идти́ на компроми́сс",
+   "literal_es": "ir al compromiso",
+   "meaning_es": "transigir; ceder",
+   "register": "neutral",
+   "example": {
+    "text": "О́бе стороны́ пошли́ на компроми́сс.",
+    "es": "Ambas partes cedieron."
+   },
+   "translit": "idtí na kompromíss",
    "provenance": {
     "status": "ai_draft",
     "sources": [

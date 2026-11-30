@@ -1,0 +1,538 @@
+# Bloque 5 (a): vocabulario C1 (I)
+comte|noun|conde|sociedad|Le comte de Monte-Cristo.|El conde de Montecristo.|
+abattre|verb|derribar; abatir|abstracto|Abattre un arbre.|Talar un árbol.|
+rompre|verb|romper|abstracto|Rompre le silence.|Romper el silencio.|
+contenter|verb|contentar; conformarse (pron.)|emociones|Il se contente de peu.|Se conforma con poco.|
+môme|noun|crío (coloq.)|personas|Les mômes jouent dehors.|Los críos juegan fuera.|Coloquial.
+bosser|verb|currar (coloq.)|trabajo|Je bosse demain.|Mañana curro.|Coloquial.
+démon|noun|demonio|cultura|Ses vieux démons.|Sus viejos demonios.|
+maîtresse|noun|maestra; amante; dueña|personas|La maîtresse d'école.|La maestra.|
+parc|noun|parque|ciudad|Un parc d'attractions.|Un parque de atracciones.|
+bouffer|verb|zampar (coloq.)|comida|On a bien bouffé.|Hemos comido de maravilla.|Coloquial.
+navire|noun|buque|transporte|Un navire de guerre.|Un buque de guerra.|
+grille|noun|reja; parrilla; cuadrícula|casa|La grille du jardin.|La verja del jardín.|
+plaque|noun|placa|transporte|Une plaque d'immatriculation.|Una matrícula.|
+majesté|noun|majestad|sociedad|Votre Majesté.|Su Majestad.|
+race|noun|raza|naturaleza|Un chien de race.|Un perro de raza.|
+pointer|verb|apuntar; fichar|trabajo|Pointer à l'usine.|Fichar en la fábrica.|
+caméra|noun|cámara|tecnologia|Une caméra de surveillance.|Una cámara de vigilancia.|
+métal|noun|metal|ciencia|Un métal précieux.|Un metal precioso.|
+barrer|verb|tachar; cerrar el paso|abstracto|Barrer un mot.|Tachar una palabra.|
+bagnole|noun|coche (coloq.)|transporte|Une vieille bagnole.|Un coche viejo.|Coloquial.
+revolver|noun|revólver|sociedad|Il a sorti un revolver.|Sacó un revólver.|
+whisky|noun|whisky|comida|Un verre de whisky.|Un vaso de whisky.|
+habit|noun|traje; hábito|ropa|L'habit ne fait pas le moine.|El hábito no hace al monje.|
+puer|verb|apestar|cuerpo|Ça pue ici !|¡Aquí apesta!|
+voiler|verb|velar; cubrir|abstracto|Le ciel se voile.|El cielo se nubla.|
+piger|verb|pillar; entender (coloq.)|comunicacion|Tu piges ?|¿Lo pillas?|Coloquial.
+grange|noun|granero|naturaleza|Le foin dans la grange.|El heno en el granero.|
+portier|noun|portero|trabajo|Le portier de l'hôtel.|El portero del hotel.|
+tracer|verb|trazar|abstracto|Tracer une ligne.|Trazar una línea.|
+flanc|noun|costado; ladera|naturaleza|Le flanc de la montagne.|La ladera de la montaña.|
+particulièrement|adv|particularmente|adverbios|Particulièrement difficile.|Particularmente difícil.|
+veuf|noun|viudo|familia|Il est veuf depuis deux ans.|Es viudo desde hace dos años.|
+baron|noun|barón|sociedad|Le baron et la baronne.|El barón y la baronesa.|
+assassiner|verb|asesinar|sociedad|Le président a été assassiné.|Asesinaron al presidente.|
+maréchal|noun|mariscal|sociedad|Le maréchal Foch.|El mariscal Foch.|
+cercueil|noun|ataúd|cultura|Le cercueil en chêne.|El ataúd de roble.|
+crétin|noun|cretino|personas|Quel crétin !|¡Qué cretino!|
+cigare|noun|puro|salud|Fumer le cigare.|Fumar puros.|
+sacrer|verb|consagrar; coronar|cultura|Il fut sacré roi.|Fue coronado rey.|
+commission|noun|comisión; recado|trabajo|La Commission européenne.|La Comisión Europea.|
+indifférence|noun|indiferencia|emociones|Avec indifférence.|Con indiferencia.|
+torturer|verb|torturar|sociedad|Les prisonniers ont été torturés.|Torturaron a los prisioneros.|
+planquer|verb|esconder (coloq.)|abstracto|Il a planqué l'argent.|Escondió el dinero.|Coloquial.
+plaquer|verb|chapar; dejar plantado (coloq.)|emociones|Elle l'a plaqué.|Lo dejó plantado.|
+clore|verb|cerrar; clausurar|abstracto|Clore le débat.|Cerrar el debate.|
+tâcher|verb|procurar (de)|abstracto|Tâche d'arriver à l'heure.|Procura llegar a la hora.|
+adjudant|noun|ayudante (suboficial)|sociedad|L'adjudant-chef.|El brigada.|
+apprêter|verb|disponerse (pron.)|abstracto|Il s'apprête à partir.|Se dispone a marcharse.|
+fasciner|verb|fascinar|emociones|Ce film me fascine.|Esta película me fascina.|
+noce|noun|boda (festejo)|familia|Un repas de noce.|Un banquete de boda.|
+grouiller|verb|hormiguear; darse prisa (coloq.)|abstracto|La place grouille de monde.|La plaza está atestada de gente.|
+tube|noun|tubo; éxito (canción)|cultura|Le tube de l'été.|La canción del verano.|
+déboucher|verb|destapar; desembocar|abstracto|Déboucher une bouteille.|Descorchar una botella.|
+fourrer|verb|meter; rellenar|abstracto|Fourrer ses mains dans ses poches.|Meterse las manos en los bolsillos.|
+boucher|noun|carnicero|compras|Le boucher du quartier.|El carnicero del barrio.|
+aviser|verb|avisar; ver|comunicacion|Je vous aviserai.|Le avisaré.|
+lécher|verb|lamer|cuerpo|Le chat lèche sa patte.|El gato se lame la pata.|
+gueuler|verb|gritar (coloq.)|comunicacion|Arrête de gueuler !|¡Deja de gritar!|Coloquial.
+équipage|noun|tripulación|transporte|L'équipage de l'avion.|La tripulación del avión.|
+lisse|adj|liso|abstracto|Une peau lisse.|Una piel lisa.|
+résonner|verb|resonar|cultura|Sa voix résonne.|Su voz resuena.|
+troupeau|noun|rebaño|naturaleza|Un troupeau de moutons.|Un rebaño de ovejas.|
+obus|noun|obús|sociedad|Un obus a explosé.|Explotó un obús.|
+pension|noun|pensión|economia|Une pension de retraite.|Una pensión de jubilación.|
+tension|noun|tensión|salud|Prendre la tension.|Tomar la tensión.|
+personnalité|noun|personalidad|personas|Une forte personnalité.|Una fuerte personalidad.|
+ruelle|noun|callejuela|ciudad|Une ruelle étroite.|Una callejuela estrecha.|
+reproche|noun|reproche|comunicacion|Faire des reproches.|Hacer reproches.|
+représentant|noun|representante|trabajo|Un représentant de commerce.|Un representante comercial.|
+hall|noun|vestíbulo|casa|Le hall de l'hôtel.|El vestíbulo del hotel.|
+rude|adj|rudo; duro|abstracto|Un hiver rude.|Un invierno duro.|
+basculer|verb|volcar; dar un vuelco|abstracto|Sa vie a basculé.|Su vida dio un vuelco.|
+berger|noun|pastor|naturaleza|Le berger et ses moutons.|El pastor y sus ovejas.|
+classique|adj|clásico|cultura|La musique classique.|La música clásica.|
+bicyclette|noun|bicicleta|transporte|Aller à bicyclette.|Ir en bicicleta.|
+désastre|noun|desastre|abstracto|C'est un désastre.|Es un desastre.|
+flatter|verb|halagar|comunicacion|Vous me flattez.|Me halaga.|
+préoccuper|verb|preocupar|emociones|Cela me préoccupe.|Eso me preocupa.|
+encre|noun|tinta|educacion|Un stylo à encre.|Una pluma estilográfica.|
+fendre|verb|partir; hender|abstracto|Fendre du bois.|Partir leña.|
+coton|noun|algodón|ropa|Une chemise en coton.|Una camisa de algodón.|
+transparent|adj|transparente|abstracto|Un verre transparent.|Un vidrio transparente.|
+panne|noun|avería|transporte|La voiture est en panne.|El coche está averiado.|
+infini|adj|infinito|abstracto|Une patience infinie.|Una paciencia infinita.|
+fillette|noun|niña|personas|Une fillette de sept ans.|Una niña de siete años.|
+misérable|adj|miserable|sociedad|Une vie misérable.|Una vida miserable.|
+nouer|verb|anudar; entablar|abstracto|Nouer des liens.|Entablar lazos.|
+adversaire|noun|adversario|deporte|Un adversaire redoutable.|Un adversario temible.|
+suspect|noun|sospechoso|sociedad|Le suspect a été arrêté.|Detuvieron al sospechoso.|
+carré|noun|cuadrado|ciencia|Un mètre carré.|Un metro cuadrado.|
+loge|noun|palco; portería; camerino|cultura|La loge de l'actrice.|El camerino de la actriz.|
+refus|noun|negativa|comunicacion|Un refus catégorique.|Una negativa rotunda.|
+cap|noun|cabo; rumbo|lugares|Le cap de Bonne-Espérance.|El cabo de Buena Esperanza.|
+pose|noun|postura; colocación|abstracto|Prendre la pose.|Posar.|
+communauté|noun|comunidad|sociedad|La communauté internationale.|La comunidad internacional.|
+grimace|noun|mueca|emociones|Faire des grimaces.|Hacer muecas.|
+dégoûter|verb|asquear|emociones|Ça me dégoûte.|Me da asco.|
+médecine|noun|medicina|salud|Faire des études de médecine.|Estudiar medicina.|
+duc|noun|duque|sociedad|Le duc et la duchesse.|El duque y la duquesa.|
+dialogue|noun|diálogo|comunicacion|Un dialogue de sourds.|Un diálogo de sordos.|
+honorer|verb|honrar|abstracto|Honorer sa parole.|Cumplir su palabra.|
+allusion|noun|alusión|comunicacion|Faire allusion à.|Hacer alusión a.|
+comble|noun|colmo|abstracto|C'est le comble !|¡Es el colmo!|
+témoignage|noun|testimonio|sociedad|Un témoignage précieux.|Un testimonio valioso.|
+épisode|noun|episodio|cultura|Le dernier épisode.|El último episodio.|
+préserver|verb|preservar|naturaleza|Préserver l'environnement.|Preservar el medio ambiente.|
+vivement|adv|vivamente|adverbios|Vivement les vacances !|¡Que lleguen ya las vacaciones!|
+vertige|noun|vértigo|salud|J'ai le vertige.|Tengo vértigo.|
+drôlement|adv|muy (coloq.)|adverbios|Il fait drôlement froid.|Hace un frío tremendo.|
+écouler|verb|transcurrir; vender|tiempo|Le temps s'écoule.|El tiempo transcurre.|
+bible|noun|biblia|cultura|La Bible.|La Biblia.|
+procureur|noun|fiscal|sociedad|Le procureur de la République.|El fiscal de la República.|
+manœuvre|noun|maniobra|abstracto|Une manœuvre politique.|Una maniobra política.|
+pilule|noun|píldora|salud|Prendre la pilule.|Tomar la píldora.|
+nœud|noun|nudo|abstracto|Faire un nœud.|Hacer un nudo.|
+demi-tour|noun|media vuelta|transporte|Faire demi-tour.|Dar media vuelta.|
+géant|noun|gigante|cultura|Un géant de l'informatique.|Un gigante de la informática.|
+passant|noun|transeúnte|ciudad|Les passants regardent.|Los transeúntes miran.|
+tablier|noun|delantal|casa|Mets ton tablier.|Ponte el delantal.|
+absorber|verb|absorber|ciencia|L'éponge absorbe l'eau.|La esponja absorbe el agua.|
+clarté|noun|claridad|abstracto|Avec clarté.|Con claridad.|
+musical|adj|musical|cultura|Une comédie musicale.|Un musical.|
+soviétique|adj|soviético|historia|L'Union soviétique.|La Unión Soviética.|
+entamer|verb|empezar; entablar|abstracto|Entamer des négociations.|Entablar negociaciones.|
+instituteur|noun|maestro|educacion|L'instituteur du village.|El maestro del pueblo.|
+fatal|adj|fatal|abstracto|Une erreur fatale.|Un error fatal.|
+fonctionnaire|noun|funcionario|trabajo|Elle est fonctionnaire.|Es funcionaria.|
+murmure|noun|murmullo|comunicacion|Un murmure de voix.|Un murmullo de voces.|
+marquis|noun|marqués|sociedad|Le marquis de Sade.|El marqués de Sade.|
+ministère|noun|ministerio|sociedad|Le ministère de la Santé.|El Ministerio de Sanidad.|
+intimité|noun|intimidad|personas|Dans l'intimité.|En la intimidad.|
+paroi|noun|pared (de roca, órgano)|naturaleza|La paroi rocheuse.|La pared rocosa.|
+banal|adj|banal|abstracto|Une histoire banale.|Una historia banal.|
+aérien|adj|aéreo|transporte|Le transport aérien.|El transporte aéreo.|
+renfort|noun|refuerzo|sociedad|Appeler des renforts.|Pedir refuerzos.|
+relâcher|verb|soltar; aflojar|abstracto|Relâcher un prisonnier.|Liberar a un preso.|
+descente|noun|bajada; descenso|deporte|La descente à ski.|El descenso de esquí.|
+buisson|noun|arbusto|naturaleza|Caché derrière un buisson.|Escondido tras un arbusto.|
+écoute|noun|escucha|comunicacion|Être à l'écoute.|Estar a la escucha.|
+vapeur|noun|vapor|ciencia|Cuire à la vapeur.|Cocinar al vapor.|
+commentaire|noun|comentario|comunicacion|Sans commentaire.|Sin comentarios.|
+rétablir|verb|restablecer|abstracto|Rétablir l'ordre.|Restablecer el orden.|
+combler|verb|colmar; llenar|abstracto|Combler un vide.|Llenar un vacío.|
+décidément|adv|decididamente; está visto que|adverbios|Décidément, tu ne changes pas !|¡Está visto que no cambias!|
+bourgeois|adj|burgués|sociedad|Une famille bourgeoise.|Una familia burguesa.|
+tragique|adj|trágico|emociones|Un accident tragique.|Un accidente trágico.|
+empoisonner|verb|envenenar|salud|Il a été empoisonné.|Lo envenenaron.|
+indifférent|adj|indiferente|emociones|Ça m'est indifférent.|Me es indiferente.|
+morale|noun|moral; moraleja|abstracto|La morale de l'histoire.|La moraleja de la historia.|
+index|noun|índice|cuerpo|L'index de la main droite.|El índice de la mano derecha.|
+enfantin|adj|infantil|personas|Un jeu enfantin.|Un juego de niños.|
+envers|noun|revés|abstracto|À l'envers.|Al revés.|
+aligner|verb|alinear|abstracto|Aligner les chaises.|Alinear las sillas.|
+pincer|verb|pellizcar|cuerpo|Il m'a pincé le bras.|Me pellizcó el brazo.|
+grogner|verb|gruñir|emociones|Le chien grogne.|El perro gruñe.|
+vedette|noun|estrella (famoso)|cultura|Une vedette de cinéma.|Una estrella de cine.|
+perle|noun|perla|ropa|Un collier de perles.|Un collar de perlas.|
+dérober|verb|hurtar|sociedad|On lui a dérobé son portefeuille.|Le robaron la cartera.|
+immédiat|adj|inmediato|tiempo|Un effet immédiat.|Un efecto inmediato.|
+bec|noun|pico|naturaleza|Le bec de l'oiseau.|El pico del pájaro.|
+volume|noun|volumen|abstracto|Baisse le volume.|Baja el volumen.|
+ultime|adj|último; final|abstracto|Une ultime tentative.|Un último intento.|
+réception|noun|recepción|trabajo|Adressez-vous à la réception.|Diríjase a la recepción.|
+abuser|verb|abusar|abstracto|N'abuse pas de ma patience.|No abuses de mi paciencia.|
+orner|verb|adornar|cultura|Des tableaux ornent les murs.|Unos cuadros adornan las paredes.|
+grossier|adj|grosero; burdo|personas|Une erreur grossière.|Un error garrafal.|
+serviteur|noun|servidor; criado|sociedad|Votre humble serviteur.|Su humilde servidor.|
+sinistre|adj|siniestro|emociones|Un endroit sinistre.|Un lugar siniestro.|
+abriter|verb|albergar; resguardar|casa|Le bâtiment abrite un musée.|El edificio alberga un museo.|
+emballer|verb|embalar; entusiasmar|compras|Emballer un cadeau.|Envolver un regalo.|
+discipline|noun|disciplina|educacion|Une discipline olympique.|Una disciplina olímpica.|
+vanter|verb|alabar; presumir (pron.)|comunicacion|Il se vante de tout.|Presume de todo.|
+dater|verb|fechar; datar|tiempo|Ça date de l'an dernier.|Eso data del año pasado.|
+banquette|noun|banqueta; asiento corrido|casa|La banquette arrière.|El asiento trasero.|
+chic|adj|elegante|ropa|Un restaurant chic.|Un restaurante elegante.|Invariable en género.
+chrétien|adj|cristiano|cultura|La foi chrétienne.|La fe cristiana.|
+effrayant|adj|aterrador|emociones|Un bruit effrayant.|Un ruido aterrador.|
+symbole|noun|símbolo|cultura|Un symbole de paix.|Un símbolo de paz.|
+charbon|noun|carbón|naturaleza|Une mine de charbon.|Una mina de carbón.|
+sympathie|noun|simpatía|emociones|J'ai de la sympathie pour lui.|Me cae bien.|
+tunnel|noun|túnel|transporte|Le tunnel sous la Manche.|El túnel del Canal de la Mancha.|
+espérance|noun|esperanza|emociones|L'espérance de vie.|La esperanza de vida.|
+attarder|verb|entretenerse (pron.)|tiempo|Ne t'attarde pas.|No te entretengas.|
+indépendance|noun|independencia|sociedad|La guerre d'indépendance.|La guerra de independencia.|
+chœur|noun|coro|cultura|Chanter en chœur.|Cantar a coro.|
+signature|noun|firma|trabajo|La signature du contrat.|La firma del contrato.|
+spécialiste|noun|especialista|trabajo|Consulter un spécialiste.|Consultar a un especialista.|
+mousse|noun|espuma; musgo|comida|Une mousse au chocolat.|Una mousse de chocolate.|
+immobiliser|verb|inmovilizar|abstracto|La voiture est immobilisée.|El coche está inmovilizado.|
+douer|verb|dotar (estar dotado)|personas|Il est doué pour la musique.|Tiene talento para la música.|
+salir|verb|ensuciar|casa|Tu as sali ta chemise.|Te has manchado la camisa.|
+serment|noun|juramento|sociedad|Prêter serment.|Prestar juramento.|
+fiston|noun|hijito (coloq.)|familia|Viens ici, fiston.|Ven aquí, hijo.|Coloquial.
+parisien|adj|parisino|lugares|La banlieue parisienne.|Las afueras de París.|
+personnellement|adv|personalmente|adverbios|Personnellement, je préfère rester.|Personalmente, prefiero quedarme.|
+production|noun|producción|economia|La production industrielle.|La producción industrial.|
+égarer|verb|extraviar|abstracto|J'ai égaré mes clés.|He extraviado mis llaves.|
+relier|verb|unir; conectar|abstracto|Un pont relie les deux rives.|Un puente une las dos orillas.|
+palier|noun|rellano; nivel|casa|Mon voisin de palier.|Mi vecino de rellano.|
+tailleur|noun|sastre; traje de chaqueta|ropa|Un tailleur gris.|Un traje de chaqueta gris.|
+marée|noun|marea|naturaleza|La marée haute.|La marea alta.|
+trouille|noun|miedo (coloq.)|emociones|J'ai la trouille.|Estoy cagado de miedo.|Coloquial.
+hommage|noun|homenaje|cultura|Rendre hommage.|Rendir homenaje.|
+couvert|noun|cubierto|comida|Mettre le couvert.|Poner la mesa.|
+cerf|noun|ciervo|naturaleza|Un cerf dans la forêt.|Un ciervo en el bosque.|
+bagarre|noun|pelea|sociedad|Une bagarre a éclaté.|Estalló una pelea.|
+gentiment|adv|amablemente|adverbios|Il m'a gentiment aidé.|Me ayudó amablemente.|
+barrage|noun|presa; barrera|naturaleza|Un barrage hydroélectrique.|Una presa hidroeléctrica.|
+seau|noun|cubo|casa|Un seau d'eau.|Un cubo de agua.|
+version|noun|versión|abstracto|En version originale.|En versión original.|
+délire|noun|delirio|salud|C'est du délire !|¡Es una locura!|
+entasser|verb|amontonar|abstracto|Entasser des livres.|Amontonar libros.|
+glacer|verb|helar|tiempo|Un vent glacé.|Un viento helado.|
+injuste|adj|injusto|sociedad|C'est injuste !|¡Es injusto!|
+sanglot|noun|sollozo|emociones|Éclater en sanglots.|Romper a llorar.|
+définitivement|adv|definitivamente|adverbios|Il est parti définitivement.|Se fue para siempre.|
+déplaire|verb|desagradar|emociones|Ça ne me déplaît pas.|No me disgusta.|
+tempe|noun|sien|cuerpo|Une douleur aux tempes.|Un dolor en las sienes.|
+ardeur|noun|ardor; entusiasmo|emociones|Travailler avec ardeur.|Trabajar con entusiasmo.|
+normalement|adv|normalmente|adverbios|Normalement, il arrive à huit heures.|Normalmente llega a las ocho.|
+âne|noun|burro|naturaleza|Têtu comme un âne.|Terco como una mula.|
+dimension|noun|dimensión|abstracto|En trois dimensions.|En tres dimensiones.|
+aveu|noun|confesión|sociedad|Passer aux aveux.|Confesar.|
+innombrable|adj|innumerable|cantidad|D'innombrables étoiles.|Innumerables estrellas.|
+ricaner|verb|reírse burlonamente|emociones|Il ricane bêtement.|Se ríe con sorna.|
+encombrer|verb|estorbar; abarrotar|casa|Des cartons encombrent l'entrée.|Unas cajas estorban en la entrada.|
+cancer|noun|cáncer|salud|La lutte contre le cancer.|La lucha contra el cáncer.|
+romain|adj|romano|cultura|L'Empire romain.|El Imperio romano.|
+conquérir|verb|conquistar|sociedad|Conquérir le marché.|Conquistar el mercado.|
+remarque|noun|observación; comentario|comunicacion|Une remarque pertinente.|Una observación pertinente.|
+ruiner|verb|arruinar|economia|La crise l'a ruiné.|La crisis lo arruinó.|
+expédier|verb|enviar|comunicacion|Expédier un colis.|Enviar un paquete.|
+crisper|verb|crispar|emociones|Son attitude me crispe.|Su actitud me crispa.|
+abruti|noun|imbécil (coloq.)|personas|Espèce d'abruti !|¡Pedazo de imbécil!|Coloquial.
+reproduire|verb|reproducir|abstracto|Reproduire une expérience.|Reproducir un experimento.|
+abandon|noun|abandono|abstracto|L'abandon des animaux.|El abandono de animales.|
+compliment|noun|cumplido|comunicacion|Faire un compliment.|Hacer un cumplido.|
+otage|noun|rehén|sociedad|Une prise d'otages.|Una toma de rehenes.|
+relire|verb|releer|educacion|Relis ton texte.|Relee tu texto.|
+vocation|noun|vocación|trabajo|Une vocation tardive.|Una vocación tardía.|
+ruisseau|noun|arroyo|naturaleza|Un petit ruisseau.|Un arroyuelo.|
+barrière|noun|barrera|abstracto|La barrière de la langue.|La barrera del idioma.|
+fac|noun|facultad (coloq.)|educacion|Je vais à la fac.|Voy a la facultad.|Coloquial.
+combinaison|noun|combinación; mono (prenda)|ropa|Une combinaison de ski.|Un mono de esquí.|
+poison|noun|veneno|salud|Un poison mortel.|Un veneno mortal.|
+entrevoir|verb|vislumbrar|abstracto|Entrevoir une solution.|Vislumbrar una solución.|
+réfugier|verb|refugiarse (pron.)|sociedad|Ils se sont réfugiés en France.|Se refugiaron en Francia.|
+milliard|noun|mil millones|numeros|Un milliard d'euros.|Mil millones de euros.|
+déguiser|verb|disfrazar|cultura|Il s'est déguisé en pirate.|Se disfrazó de pirata.|
+honteux|adj|vergonzoso|emociones|C'est honteux !|¡Es vergonzoso!|
+saut|noun|salto|deporte|Le saut en hauteur.|El salto de altura.|
+aîné|noun|primogénito; mayor|familia|C'est l'aîné de la famille.|Es el mayor de la familia.|
+civilisation|noun|civilización|cultura|La civilisation grecque.|La civilización griega.|
+lasser|verb|cansar; hartar|emociones|Je me suis lassé.|Me he cansado.|
+révolte|noun|revuelta|sociedad|Une révolte populaire.|Una revuelta popular.|
+fonds|noun|fondo (dinero)|economia|Le Fonds monétaire international.|El Fondo Monetario Internacional.|
+pratiquement|adv|prácticamente|adverbios|C'est pratiquement fini.|Está prácticamente terminado.|
+malaise|noun|malestar; desmayo|salud|Elle a fait un malaise.|Le dio un desmayo.|
+capacité|noun|capacidad|abstracto|Une capacité d'adaptation.|Capacidad de adaptación.|
+détour|noun|rodeo; desvío|transporte|Faire un détour.|Dar un rodeo.|
+ruban|noun|cinta|ropa|Un ruban rouge.|Una cinta roja.|
+extrêmement|adv|extremadamente|adverbios|Extrêmement dangereux.|Extremadamente peligroso.|
+irriter|verb|irritar|emociones|Son ton m'irrite.|Su tono me irrita.|
+coq|noun|gallo|naturaleza|Le chant du coq.|El canto del gallo.|
+portail|noun|portal; verja|casa|Le portail du jardin.|La verja del jardín.|
+pavillon|noun|pabellón; casa unifamiliar|casa|Un pavillon de banlieue.|Una casa en las afueras.|
+mont|noun|monte|naturaleza|Le mont Blanc.|El Mont Blanc.|
+massacrer|verb|masacrar|sociedad|Les villageois ont été massacrés.|Masacraron a los aldeanos.|
+indice|noun|indicio; índice|abstracto|Un indice important.|Una pista importante.|
+mâchoire|noun|mandíbula|cuerpo|Il s'est cassé la mâchoire.|Se rompió la mandíbula.|
+sonore|adj|sonoro|cultura|La bande sonore.|La banda sonora.|
+gronder|verb|regañar; tronar|emociones|Sa mère l'a grondé.|Su madre lo regañó.|
+jet|noun|chorro; lanzamiento|abstracto|Un jet d'eau.|Un chorro de agua.|
+bœuf|noun|buey; carne de vaca|comida|Un bœuf bourguignon.|Un estofado de ternera a la borgoñona.|
+contraindre|verb|obligar|abstracto|Il a été contraint de partir.|Se vio obligado a irse.|
+job|noun|curro (coloq.)|trabajo|Un petit job d'été.|Un trabajillo de verano.|Coloquial.
+surveillance|noun|vigilancia|sociedad|Sous surveillance.|Bajo vigilancia.|
+office|noun|oficio; oficina|trabajo|L'office du tourisme.|La oficina de turismo.|
+labo|noun|laboratorio (coloq.)|ciencia|Les résultats du labo.|Los resultados del laboratorio.|Coloquial.
+venue|noun|llegada; venida|abstracto|La venue du président.|La llegada del presidente.|
+étoffe|noun|tela|ropa|Une étoffe de soie.|Una tela de seda.|
+calcul|noun|cálculo|ciencia|Le calcul mental.|El cálculo mental.|
+inattendu|adj|inesperado|abstracto|Une visite inattendue.|Una visita inesperada.|
+braquer|verb|apuntar; atracar|sociedad|Braquer une banque.|Atracar un banco.|
+dose|noun|dosis|salud|Une dose de vaccin.|Una dosis de vacuna.|
+valet|noun|criado; sota|sociedad|Le valet de chambre.|El ayuda de cámara.|
+autorisation|noun|autorización|sociedad|Une autorisation de sortie.|Un permiso de salida.|
+fossé|noun|zanja; brecha|abstracto|Le fossé entre les générations.|La brecha generacional.|
+précision|noun|precisión|abstracto|Avec précision.|Con precisión.|
+nid|noun|nido|naturaleza|Un nid d'oiseau.|Un nido de pájaro.|
+enfouir|verb|enterrar; ocultar|abstracto|Des déchets enfouis.|Residuos enterrados.|
+revivre|verb|revivir|abstracto|Revivre le passé.|Revivir el pasado.|
+haleine|noun|aliento|cuerpo|Reprendre haleine.|Recobrar el aliento.|
+arrestation|noun|arresto|sociedad|Une arrestation musclée.|Una detención violenta.|
+autobus|noun|autobús|transporte|Prendre l'autobus.|Coger el autobús.|
+ramper|verb|reptar; gatear|cuerpo|Le bébé rampe.|El bebé gatea.|
+visiblement|adv|visiblemente|adverbios|Il était visiblement fatigué.|Estaba visiblemente cansado.|
+gêne|noun|molestia; apuro|emociones|Sans gêne.|Sin reparos.|
+humble|adj|humilde|personas|Une humble demeure.|Una humilde morada.|
+bistrot|noun|bar; bistró|comida|Un café au bistrot.|Un café en el bar.|
+vice|noun|vicio|personas|Le jeu est son vice.|El juego es su vicio.|
+innocence|noun|inocencia|sociedad|Prouver son innocence.|Demostrar su inocencia.|
+clinique|noun|clínica|salud|Une clinique privée.|Una clínica privada.|
+néant|noun|nada; vacío|abstracto|Sortir du néant.|Salir de la nada.|
+maximum|noun|máximo|cantidad|Au maximum.|Como máximo.|
+engagement|noun|compromiso|abstracto|Tenir ses engagements.|Cumplir sus compromisos.|
+vampire|noun|vampiro|cultura|Un film de vampires.|Una película de vampiros.|
+saleté|noun|suciedad; porquería|casa|Quelle saleté !|¡Qué porquería!|
+crête|noun|cresta|naturaleza|La crête de la montagne.|La cresta de la montaña.|
+hisser|verb|izar|abstracto|Hisser le drapeau.|Izar la bandera.|h aspirada.
+lot|noun|lote; premio|economia|Le gros lot.|El premio gordo.|
+bond|noun|salto; brinco|abstracto|Faire un bond.|Dar un salto.|
+cervelle|noun|sesos; cerebro|cuerpo|Se creuser la cervelle.|Devanarse los sesos.|
+ronde|noun|ronda|abstracto|Faire sa ronde.|Hacer la ronda.|
+ardent|adj|ardiente|emociones|Un désir ardent.|Un deseo ardiente.|
+assommer|verb|aturdir; aburrir|abstracto|Ce discours m'assomme.|Este discurso me aburre a muerte.|
+frisson|noun|escalofrío|emociones|Ça me donne des frissons.|Me da escalofríos.|
+légitime|adj|legítimo|sociedad|La légitime défense.|La legítima defensa.|
+humilier|verb|humillar|emociones|Il l'a humilié en public.|Lo humilló en público.|
+brouiller|verb|revolver; enemistar (pron.)|abstracto|Des œufs brouillés.|Huevos revueltos.|
+touche|noun|tecla; toque|tecnologia|Appuyez sur la touche Entrée.|Pulse la tecla Intro.|
+racheter|verb|volver a comprar; redimir|economia|Racheter une entreprise.|Adquirir una empresa.|
+assistance|noun|asistencia|abstracto|Assistance technique.|Asistencia técnica.|
+bassin|noun|estanque; cuenca; pelvis|naturaleza|Le bassin méditerranéen.|La cuenca mediterránea.|
+convoquer|verb|convocar|trabajo|Il a été convoqué par le directeur.|Lo convocó el director.|
+défaite|noun|derrota|deporte|Une défaite humiliante.|Una derrota humillante.|
+massacre|noun|masacre|sociedad|Un massacre de civils.|Una masacre de civiles.|
+réussite|noun|éxito|abstracto|Une belle réussite.|Un gran éxito.|
+pub|noun|anuncio (coloq.)|medios|Une pub à la télé.|Un anuncio en la tele.|Coloquial.
+gaieté|noun|alegría|emociones|Avec gaieté.|Con alegría.|
+mondial|adj|mundial|sociedad|La Seconde Guerre mondiale.|La Segunda Guerra Mundial.|
+complicité|noun|complicidad|emociones|Un regard de complicité.|Una mirada de complicidad.|
+extrémité|noun|extremo|lugares|À l'extrémité de la rue.|Al final de la calle.|
+démolir|verb|derribar; demoler|ciudad|Démolir un immeuble.|Derribar un edificio.|
+chevelure|noun|cabellera|cuerpo|Une longue chevelure.|Una larga cabellera.|
+meurtrier|noun|asesino|sociedad|Le meurtrier a avoué.|El asesino confesó.|
+torture|noun|tortura|sociedad|L'interdiction de la torture.|La prohibición de la tortura.|
+renifler|verb|olfatear; sorber por la nariz|cuerpo|Arrête de renifler !|¡Deja de sorber!|
+ruse|noun|astucia; ardid|abstracto|Une ruse habile.|Un ardid hábil.|
+excès|noun|exceso|abstracto|Un excès de vitesse.|Un exceso de velocidad.|
+rupture|noun|ruptura|emociones|Une rupture difficile.|Una ruptura difícil.|
+création|noun|creación|cultura|La création artistique.|La creación artística.|
+frôler|verb|rozar|abstracto|Frôler la catastrophe.|Rozar la catástrofe.|
+établissement|noun|establecimiento; centro|educacion|Un établissement scolaire.|Un centro escolar.|
+monstrueux|adj|monstruoso|emociones|Un crime monstrueux.|Un crimen monstruoso.|
+tribu|noun|tribu|sociedad|Une tribu africaine.|Una tribu africana.|
+sursauter|verb|sobresaltarse|emociones|Le bruit l'a fait sursauter.|El ruido lo sobresaltó.|
+pan|noun|faldón; lienzo; trozo|abstracto|Un pan de mur.|Un lienzo de pared.|
+foot|noun|fútbol (coloq.)|deporte|Jouer au foot.|Jugar al fútbol.|
+chérir|verb|querer; apreciar|emociones|Chérir un souvenir.|Atesorar un recuerdo.|
+hâter|verb|apresurar|tiempo|Hâter le pas.|Apretar el paso.|h aspirada.
+album|noun|álbum|cultura|Un album photo.|Un álbum de fotos.|
+destruction|noun|destrucción|sociedad|Des armes de destruction massive.|Armas de destrucción masiva.|
+désespérer|verb|desesperar|emociones|Il ne faut pas désespérer.|No hay que desesperar.|
+affiche|noun|cartel|cultura|Une affiche de film.|Un cartel de película.|
+pavé|noun|adoquín|ciudad|Les pavés de Paris.|Los adoquines de París.|
+coudre|verb|coser|ropa|Coudre un bouton.|Coser un botón.|
+onde|noun|onda|ciencia|Les ondes radio.|Las ondas de radio.|
+sabot|noun|zueco; casco (animal)|ropa|Des sabots en bois.|Zuecos de madera.|
+remède|noun|remedio|salud|Un remède naturel.|Un remedio natural.|
+historique|adj|histórico|cultura|Un monument historique.|Un monumento histórico.|
+tambour|noun|tambor|cultura|Battre le tambour.|Tocar el tambor.|
+pénombre|noun|penumbra|naturaleza|Dans la pénombre.|En la penumbra.|
+massif|adj|masivo; macizo|abstracto|Une manifestation massive.|Una manifestación masiva.|
+haie|noun|seto; valla|naturaleza|Tailler la haie.|Podar el seto.|h aspirada.
+disperser|verb|dispersar|sociedad|La police a dispersé la foule.|La policía dispersó a la multitud.|
+récompense|noun|recompensa|abstracto|Une récompense méritée.|Una recompensa merecida.|
+divan|noun|diván|casa|Allongé sur le divan.|Tumbado en el diván.|
+organe|noun|órgano|cuerpo|Le don d'organes.|La donación de órganos.|
+pêcher|verb|pescar|tiempo_libre|Pêcher la truite.|Pescar truchas.|
+ravissant|adj|encantador|emociones|Une robe ravissante.|Un vestido precioso.|
+ressusciter|verb|resucitar|cultura|Ressusciter les morts.|Resucitar a los muertos.|
+enchaîner|verb|encadenar|abstracto|Enchaîner les succès.|Encadenar éxitos.|
+intervention|noun|intervención|abstracto|Une intervention chirurgicale.|Una intervención quirúrgica.|
+luisant|adj|reluciente|abstracto|Un sol luisant.|Un suelo reluciente.|
+selle|noun|silla de montar; sillín|deporte|La selle du vélo.|El sillín de la bici.|
+voûte|noun|bóveda|cultura|La voûte de l'église.|La bóveda de la iglesia.|
+vibrer|verb|vibrar|abstracto|Mon téléphone vibre.|Mi teléfono vibra.|
+marge|noun|margen|abstracto|Une marge d'erreur.|Un margen de error.|
+pétrole|noun|petróleo|economia|Le prix du pétrole.|El precio del petróleo.|
+bouffée|noun|bocanada|naturaleza|Une bouffée d'air frais.|Una bocanada de aire fresco.|
+narine|noun|fosa nasal|cuerpo|Les narines.|Las fosas nasales.|
+caporal|noun|cabo (militar)|sociedad|Le caporal et ses hommes.|El cabo y sus hombres.|
+roche|noun|roca|naturaleza|Une roche volcanique.|Una roca volcánica.|
+complice|noun|cómplice|sociedad|Ses complices ont été arrêtés.|Detuvieron a sus cómplices.|
+teint|noun|tez|cuerpo|Un teint pâle.|Una tez pálida.|
+pasteur|noun|pastor (protestante)|cultura|Le pasteur de l'église.|El pastor de la iglesia.|
+outre|adv|además de (en outre)|adverbios|En outre, il est en retard.|Además, llega tarde.|
+provenir|verb|provenir|abstracto|D'où provient cette odeur ?|¿De dónde viene este olor?|
+accumuler|verb|acumular|cantidad|Accumuler des dettes.|Acumular deudas.|
+multiplier|verb|multiplicar|ciencia|Multiplier deux par trois.|Multiplicar dos por tres.|
+choquer|verb|chocar; escandalizar|emociones|Ses propos ont choqué.|Sus palabras escandalizaron.|
+borne|noun|mojón; límite; terminal|abstracto|Dépasser les bornes.|Pasarse de la raya.|
+fourrure|noun|piel (de animal)|ropa|Un manteau de fourrure.|Un abrigo de piel.|
+maternel|adj|materno|familia|La langue maternelle.|La lengua materna.|
+machin|noun|chisme (coloq.)|abstracto|C'est quoi, ce machin ?|¿Qué es este chisme?|Coloquial.
+effleurer|verb|rozar|abstracto|Effleurer un sujet.|Rozar un tema.|
+maillot|noun|camiseta (deporte); bañador|ropa|Un maillot de bain.|Un bañador.|
+piéger|verb|atrapar; tender una trampa|abstracto|Il s'est fait piéger.|Lo pillaron en la trampa.|
+dentelle|noun|encaje|ropa|Une robe en dentelle.|Un vestido de encaje.|
+sirène|noun|sirena|cultura|La sirène des pompiers.|La sirena de los bomberos.|
+cachette|noun|escondite|abstracto|En cachette.|A escondidas.|
+tranche|noun|loncha; rebanada; tramo|comida|Une tranche de jambon.|Una loncha de jamón.|
+revêtir|verb|revestir|abstracto|Revêtir une importance capitale.|Revestir una importancia capital.|
+camionnette|noun|furgoneta|transporte|Une camionnette de livraison.|Una furgoneta de reparto.|
+cristal|noun|cristal|casa|Un verre en cristal.|Una copa de cristal.|
+électricité|noun|electricidad|casa|Une panne d'électricité.|Un apagón.|
+graver|verb|grabar|cultura|Graver un nom sur une pierre.|Grabar un nombre en una piedra.|
+tremblement|noun|temblor|naturaleza|Un tremblement de terre.|Un terremoto.|
+domestique|adj|doméstico|casa|Un animal domestique.|Un animal doméstico.|
+revers|noun|revés|deporte|Un revers de la fortune.|Un revés de la fortuna.|
+reparler|verb|volver a hablar|comunicacion|On en reparlera.|Ya hablaremos de ello.|
+accusation|noun|acusación|sociedad|Une accusation grave.|Una acusación grave.|
+fidélité|noun|fidelidad|emociones|Une carte de fidélité.|Una tarjeta de fidelización.|
+bandit|noun|bandido|sociedad|Un bandit de grand chemin.|Un salteador de caminos.|
+détective|noun|detective|sociedad|Un détective privé.|Un detective privado.|
+chariot|noun|carro; carrito|compras|Un chariot de supermarché.|Un carrito del súper.|
+agenouiller|verb|arrodillarse (pron.)|cuerpo|Il s'est agenouillé.|Se arrodilló.|
+volontaire|noun|voluntario|sociedad|Les volontaires de la Croix-Rouge.|Los voluntarios de la Cruz Roja.|
+ride|noun|arruga|cuerpo|Des rides autour des yeux.|Arrugas alrededor de los ojos.|
+étendue|noun|extensión|lugares|Une vaste étendue d'eau.|Una vasta extensión de agua.|
+soutien|noun|apoyo|abstracto|Merci pour ton soutien.|Gracias por tu apoyo.|
+traquer|verb|acosar; perseguir|sociedad|La police traque les fugitifs.|La policía persigue a los fugitivos.|
+buffet|noun|aparador; bufé|comida|Un buffet à volonté.|Un bufé libre.|
+charité|noun|caridad|sociedad|Une œuvre de charité.|Una obra de caridad.|
+faucher|verb|segar; atropellar; birlar|naturaleza|Faucher l'herbe.|Segar la hierba.|
+retentir|verb|resonar|abstracto|Un cri a retenti.|Resonó un grito.|
+convoi|noun|convoy|transporte|Un convoi humanitaire.|Un convoy humanitario.|
+tentation|noun|tentación|emociones|Résister à la tentation.|Resistir la tentación.|
+frémir|verb|estremecerse|emociones|Frémir d'horreur.|Estremecerse de horror.|
+privilège|noun|privilegio|sociedad|C'est un privilège.|Es un privilegio.|
+hésitation|noun|vacilación|emociones|Sans hésitation.|Sin vacilar.|
+répétition|noun|repetición; ensayo|cultura|La répétition générale.|El ensayo general.|
+révélation|noun|revelación|abstracto|Une révélation choc.|Una revelación impactante.|
+charrette|noun|carreta|transporte|Une charrette à bras.|Una carretilla de mano.|
+bienvenue|noun|bienvenida|comunicacion|Bienvenue en France !|¡Bienvenido a Francia!|
+confidence|noun|confidencia|comunicacion|Faire une confidence.|Hacer una confidencia.|
+donnée|noun|dato|tecnologia|Une base de données.|Una base de datos.|
+frangin|noun|hermano (coloq.)|familia|Mon frangin.|Mi hermano.|Coloquial.
+amateur|noun|aficionado|tiempo_libre|Un amateur de jazz.|Un aficionado al jazz.|
+colonie|noun|colonia|sociedad|Une colonie de vacances.|Un campamento de verano.|
+foire|noun|feria|economia|La foire du livre.|La feria del libro.|
+détresse|noun|angustia; apuro|emociones|Un appel de détresse.|Una llamada de socorro.|
+infiniment|adv|infinitamente|adverbios|Je vous remercie infiniment.|Se lo agradezco infinitamente.|
+élégance|noun|elegancia|ropa|Avec élégance.|Con elegancia.|
+mâle|noun|macho; varón|naturaleza|Un mâle dominant.|Un macho dominante.|
+représentation|noun|representación|cultura|La dernière représentation.|La última función.|
+afficher|verb|mostrar; colgar (cartel)|tecnologia|Afficher un message.|Mostrar un mensaje.|
+marine|noun|marina|transporte|La marine nationale.|La Armada.|
+lance|noun|lanza; manguera|sociedad|Une lance d'incendie.|Una manguera de incendios.|
+au-dessous|adv|debajo|lugares|L'étage au-dessous.|El piso de abajo.|
+vachement|adv|muy (coloq.)|adverbios|C'est vachement bien.|Está genial.|Coloquial.
+ficelle|noun|cordel; truco|abstracto|Tirer les ficelles.|Mover los hilos.|
+flaque|noun|charco|naturaleza|Une flaque d'eau.|Un charco.|
+épaisseur|noun|espesor; grosor|abstracto|L'épaisseur du mur.|El grosor de la pared.|
+brandir|verb|blandir; esgrimir|abstracto|Brandir une menace.|Esgrimir una amenaza.|
+ressort|noun|muelle; competencia|abstracto|Ce n'est pas de mon ressort.|No es de mi competencia.|
+mérite|noun|mérito|abstracto|Il a du mérite.|Tiene mérito.|
+souriant|adj|sonriente|emociones|Un visage souriant.|Una cara sonriente.|
+correct|adj|correcto|abstracto|La réponse correcte.|La respuesta correcta.|
+évacuer|verb|evacuar|sociedad|Évacuer le bâtiment.|Evacuar el edificio.|
+foudre|noun|rayo|tiempo|Le coup de foudre.|El flechazo.|
+graisse|noun|grasa|comida|Une tache de graisse.|Una mancha de grasa.|
+piétiner|verb|pisotear; estancarse|abstracto|Les négociations piétinent.|Las negociaciones están estancadas.|
+vexer|verb|ofender|emociones|Je ne voulais pas te vexer.|No quería ofenderte.|
+fermeture|noun|cierre|abstracto|La fermeture éclair.|La cremallera.|
+engin|noun|máquina; artefacto|tecnologia|Un engin explosif.|Un artefacto explosivo.|
+caprice|noun|capricho|emociones|Faire un caprice.|Tener una rabieta.|
+corne|noun|cuerno|naturaleza|Les cornes du taureau.|Los cuernos del toro.|
+barreau|noun|barrote; colegio de abogados|sociedad|Inscrit au barreau.|Colegiado como abogado.|
+feindre|verb|fingir|abstracto|Feindre l'indifférence.|Fingir indiferencia.|
+minable|adj|lamentable|emociones|Un salaire minable.|Un sueldo lamentable.|
+alarme|noun|alarma|casa|Une alarme incendie.|Una alarma de incendio.|
+métallique|adj|metálico|ciencia|Un bruit métallique.|Un ruido metálico.|
+vulgaire|adj|vulgar|personas|Un langage vulgaire.|Un lenguaje vulgar.|
+coussin|noun|cojín|casa|Un coussin sur le canapé.|Un cojín en el sofá.|
+obligation|noun|obligación|abstracto|Sans obligation d'achat.|Sin obligación de compra.|
+domicile|noun|domicilio|casa|Livraison à domicile.|Entrega a domicilio.|
+refuge|noun|refugio|naturaleza|Un refuge de montagne.|Un refugio de montaña.|
+horloge|noun|reloj (de pared)|casa|L'horloge de la gare.|El reloj de la estación.|
+maquiller|verb|maquillar|cuerpo|Elle se maquille légèrement.|Se maquilla un poco.|
+bonnet|noun|gorro|ropa|Un bonnet de laine.|Un gorro de lana.|
+clouer|verb|clavar|casa|Clouer une planche.|Clavar una tabla.|
+compromettre|verb|comprometer|abstracto|Compromettre sa carrière.|Poner en riesgo su carrera.|
+engueuler|verb|echar la bronca (coloq.)|comunicacion|Il s'est fait engueuler.|Le echaron la bronca.|Coloquial.
+buste|noun|busto|cuerpo|Un buste en marbre.|Un busto de mármol.|
+engloutir|verb|engullir; tragar|abstracto|La mer a englouti le navire.|El mar se tragó el barco.|
+splendide|adj|espléndido|emociones|Une vue splendide.|Una vista espléndida.|
+fouet|noun|látigo; batidor|comida|Un coup de fouet.|Un latigazo.|
+guise|noun|manera (à sa guise)|abstracto|Fais à ta guise.|Haz lo que quieras.|
+parquet|noun|parqué; fiscalía|casa|Un parquet en chêne.|Un parqué de roble.|
+triompher|verb|triunfar|abstracto|La vérité triomphera.|La verdad triunfará.|
+accabler|verb|abrumar|emociones|Accablé de travail.|Agobiado de trabajo.|
+diviser|verb|dividir|ciencia|Diviser par deux.|Dividir entre dos.|
+ébranler|verb|sacudir; hacer tambalear|abstracto|Sa confiance est ébranlée.|Su confianza se tambalea.|
+tireur|noun|tirador|sociedad|Un tireur d'élite.|Un francotirador.|
+moulin|noun|molino|naturaleza|Un moulin à vent.|Un molino de viento.|
+dévisager|verb|mirar fijamente|abstracto|Il me dévisage.|Me mira fijamente.|
+tourmenter|verb|atormentar|emociones|Cette idée me tourmente.|Esa idea me atormenta.|
+guerrier|noun|guerrero|sociedad|Un guerrier courageux.|Un guerrero valiente.|
+désespéré|adj|desesperado|emociones|Un cri désespéré.|Un grito desesperado.|
+achat|noun|compra|compras|Faire des achats.|Hacer compras.|
+sanglant|adj|sangriento|sociedad|Une bataille sanglante.|Una batalla sangrienta.|
+cirer|verb|encerar; lustrar|casa|Cirer ses chaussures.|Lustrar los zapatos.|
+sincèrement|adv|sinceramente|adverbios|Sincèrement désolé.|Sinceramente, lo siento.|
+fée|noun|hada|cultura|Un conte de fées.|Un cuento de hadas.|
+cachet|noun|pastilla; sello; caché|salud|Un cachet d'aspirine.|Una aspirina.|
+institution|noun|institución|sociedad|Les institutions européennes.|Las instituciones europeas.|
+associé|noun|socio|economia|Mon associé.|Mi socio.|
+spirituel|adj|espiritual; ingenioso|cultura|La vie spirituelle.|La vida espiritual.|
+traité|noun|tratado|sociedad|Le traité de Rome.|El Tratado de Roma.|
+abîme|noun|abismo|naturaleza|Au bord de l'abîme.|Al borde del abismo.|
+hanter|verb|frecuentar; obsesionar|cultura|Une maison hantée.|Una casa encantada.|h aspirada.
+rampe|noun|barandilla; rampa|casa|Tenir la rampe.|Agarrarse a la barandilla.|
+japonais|adj|japonés|lugares|La cuisine japonaise.|La cocina japonesa.|
+alerte|noun|alerta|sociedad|Donner l'alerte.|Dar la alerta.|
+crochet|noun|gancho; corchete|abstracto|Entre crochets.|Entre corchetes.|
+poursuite|noun|persecución; continuación|sociedad|Une course-poursuite.|Una persecución.|
+pape|noun|papa|cultura|Le pape François.|El papa Francisco.|
+déterminer|verb|determinar|abstracto|Déterminer les causes.|Determinar las causas.|
+affoler|verb|enloquecer; alarmar|emociones|Pas de quoi s'affoler.|No hay por qué alarmarse.|
+remarquable|adj|notable|abstracto|Un travail remarquable.|Un trabajo notable.|
+anonyme|adj|anónimo|abstracto|Une lettre anonyme.|Una carta anónima.|
+tonton|noun|tito (coloq.)|familia|Mon tonton Paul.|Mi tío Paul.|Coloquial.
+illuminer|verb|iluminar|abstracto|Son visage s'illumina.|Se le iluminó la cara.|
+retarder|verb|retrasar|tiempo|Retarder le départ.|Retrasar la salida.|
+terriblement|adv|terriblemente|adverbios|Terriblement déçu.|Terriblemente decepcionado.|
+insulte|noun|insulto|comunicacion|Une insulte grave.|Un insulto grave.|
+trône|noun|trono|sociedad|L'héritier du trône.|El heredero del trono.|
+pizza|noun|pizza|comida|Une pizza aux quatre fromages.|Una pizza cuatro quesos.|
+gigantesque|adj|gigantesco|cantidad|Un projet gigantesque.|Un proyecto gigantesco.|
+coiffure|noun|peinado; peluquería|cuerpo|Un salon de coiffure.|Una peluquería.|
+baptiser|verb|bautizar|cultura|Baptiser un enfant.|Bautizar a un niño.|
+confesser|verb|confesar|cultura|Confesser ses péchés.|Confesar sus pecados.|
+durée|noun|duración|tiempo|Pour une durée indéterminée.|Por tiempo indefinido.|
+défoncer|verb|destrozar; derribar|abstracto|Défoncer une porte.|Derribar una puerta.|
+édition|noun|edición|cultura|Une édition de poche.|Una edición de bolsillo.|

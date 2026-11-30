@@ -84,3 +84,12 @@ RESOLUTIONS.update({
     "villa": {"_ipa": "/vila/ ~ /villa/", "_ipa_why": "Ambas pronunciaciones están documentadas."},
     "demi-heure": {"_ipa": "/dəmijœʁ/ ~ /dəmiœʁ/", "_ipa_why": "Con o sin yod de transición; ambas fuentes recogen una variante."},
 })
+RESOLUTIONS.update({k: {"_accept": "Solo Lexique da la pronunciación."} for k in ("ardent", "bienvenue")})
+RESOLUTIONS.update({"urbanisme": {"_ipa": "/yʁbanism/ ~ /yʁbanizm/", "_ipa_why": "El sufijo -isme admite [ism] y [izm]."}})
+RESOLUTIONS.update({
+    **{k: {"_ipa": v, "_ipa_why": "El sufijo -isme admite [ism] y [izm]."} for k, v in (
+        ("antagonisme", "/ɑ̃tagɔnism/ ~ /ɑ̃tagonizm/"), ("cynisme", "/sinism/ ~ /sinizm/"),
+        ("laxisme", "/laksism/ ~ /laksizm/"), ("mutisme", "/mytism/ ~ /mytizm/"))},
+    "étayer": {"Verbiste «étayassent»": "Forma correcta del imperfecto de subjuntivo; la de UniMorph («étayassen») es una errata."},
+    "consterner": {"_accept": "Solo ipa-dict da la pronunciación del infinitivo; las formas conjugadas proceden de Lexique."},
+})
