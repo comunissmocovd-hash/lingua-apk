@@ -4,7 +4,7 @@ set +e
 gradle :app:connectedDebugAndroidTest --no-daemon
 status=$?
 mkdir -p ../device-out
-adb pull /sdcard/Android/data/com.lingua.app/files/shots ../device-out/shots
+cp -r app/build/outputs/connected_android_test_additional_output ../device-out/shots 2>/dev/null
 adb logcat -d > ../device-out/logcat.txt
 echo "===== LOGCAT (filtrado) ====="
 grep -E "AndroidRuntime|FATAL|LINGUA|lingua|TestRunner" ../device-out/logcat.txt | tail -150

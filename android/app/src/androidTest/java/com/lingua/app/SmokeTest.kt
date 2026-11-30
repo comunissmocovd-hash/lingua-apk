@@ -5,6 +5,7 @@ import androidx.compose.ui.graphics.asAndroidBitmap
 import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.captureToImage
 import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onFirst
@@ -58,8 +59,15 @@ class RepositoryTest {
 class UiSmokeTest {
     @get:Rule val rule = createAndroidComposeRule<MainActivity>()
 
+    // AGP recoge este directorio tras las pruebas (build/outputs/connected_android_test_additional_output)
     private val shots: File by lazy {
-        File(InstrumentationRegistry.getInstrumentation().targetContext.getExternalFilesDir(null), "shots").apply { mkdirs() }
+        val d = InstrumentationRegistry.getArguments().getString("additionalTestOutputDir")
+        (if (d != null) File(d) else File(InstrumentationRegistry.getInstrumentation().targetContext.getExternalFilesDir(null), "shots")).apply { mkdirs() }
+    }
+
+    private fun scrollListTo(text: String) {
+        rule.waitUntil(15_000) { rule.onAllNodes(hasTestTag("list")).fetchSemanticsNodes().isNotEmpty() }
+        rule.onNode(hasTestTag("list")).performScrollToNode(hasText(text))
     }
 
     private fun shot(name: String) {
@@ -88,7 +96,9 @@ class UiSmokeTest {
         shot("01_inicio")
 
         rule.onNodeWithTag("tab_lexicon").performClick()
-        waitText("άνθρωπος")
+        waitText("150 palabras")
+        shot("02a_lexico_inicio")
+        scrollListTo("άνθρωπος")
         shot("02_lexico_el")
         rule.onAllNodesWithText("άνθρωπος").onFirst().performClick()
         waitText("Declinación")
@@ -96,7 +106,8 @@ class UiSmokeTest {
         rule.onNodeWithTag("tab_lexicon").performClick()
 
         rule.onAllNodesWithText("Русский").onFirst().performClick()
-        waitText("челове́к")
+        waitText("Léxico · Ruso")
+        scrollListTo("челове́к")
         rule.onAllNodesWithText("челове́к").onFirst().performClick()
         waitText("Declinación")
         shot("04_ficha_chelovek")
@@ -122,7 +133,8 @@ class UiSmokeTest {
         rule.onAllNodesWithText("Français").onFirst().performClick()
         waitText("Lingua · Francés")
         rule.onNodeWithTag("tab_lexicon").performClick()
-        waitText("être")
+        waitText("Léxico · Francés")
+        scrollListTo("être")
         rule.onAllNodesWithText("être").onFirst().performClick()
         waitText("Presente")
         shot("08_ficha_etre_oscuro")

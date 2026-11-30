@@ -25,6 +25,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.lingua.app.AppViewModel
@@ -63,7 +64,7 @@ fun LexiconScreen(vm: AppViewModel, settings: Settings, nav: Nav, initialIrregul
     }
 
     ScreenScaffold(if (initialIrregular) "Irregulares · ${lang.label}" else "Léxico · ${lang.label}", settings, onBack = onBack) { pad ->
-        LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(top = pad.calculateTopPadding(), bottom = 24.dp)) {
+        LazyColumn(Modifier.fillMaxSize().testTag("list"), contentPadding = PaddingValues(top = pad.calculateTopPadding(), bottom = 24.dp)) {
             item {
                 Column(Modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     LangSwitcher(vm, settings)
