@@ -1,0 +1,183 @@
+# Bloque 1 (b): verbos frecuentes
+regarder|verb|mirar; ver|verbos_comunes|Je regarde la télé.|Veo la tele.|Transitivo: regarder quelque chose (sin preposición).
+laisser|verb|dejar|verbos_comunes|Laisse-moi tranquille.|Déjame en paz.|
+arriver|verb|llegar; pasar|verbos_comunes,viajes|Le train arrive à midi.|El tren llega a mediodía.|Auxiliar être. Qu'est-ce qui arrive ? = ¿Qué pasa?
+demander|verb|pedir; preguntar|verbos_comunes,comunicacion|Je vais demander le chemin.|Voy a preguntar el camino.|Falso amigo parcial: demandar en sentido judicial = poursuivre.
+arrêter|verb|parar; detener|verbos_comunes|Arrête de crier !|¡Deja de gritar!|
+sentir|verb|sentir; oler|verbos_comunes,emociones|Ça sent bon !|¡Qué bien huele!|Se sentir = sentirse.
+tenir|verb|sostener; mantener|verbos_comunes|Tiens ma main.|Coge mi mano.|Se conjuga como venir. Tiens ! = ¡toma! / ¡anda!
+chercher|verb|buscar|verbos_comunes|Je cherche mes clés.|Busco mis llaves.|Transitivo directo: chercher quelque chose.
+revenir|verb|volver|verbos_comunes,viajes|Je reviens tout de suite.|Vuelvo enseguida.|Auxiliar être.
+tuer|verb|matar|verbos_comunes|Le chat a tué une souris.|El gato ha matado un ratón.|
+rendre|verb|devolver; volver (+ adj.)|verbos_comunes|Rends-moi mon livre.|Devuélveme mi libro.|Se rendre = ir a; rendre heureux = hacer feliz.
+devenir|verb|llegar a ser; volverse|verbos_comunes|Il veut devenir médecin.|Quiere ser médico.|Auxiliar être.
+essayer|verb|intentar; probarse|verbos_comunes,ropa|J'essaie de comprendre.|Intento entender.|Dos formas: j'essaie / j'essaye.
+perdre|verb|perder|verbos_comunes|J'ai perdu mon portefeuille.|He perdido la cartera.|
+jouer|verb|jugar; tocar; actuar|verbos_comunes,tiempo_libre|Il joue au foot.|Juega al fútbol.|jouer à (juego) / jouer de (instrumento).
+tomber|verb|caer; caerse|verbos_comunes|Attention, tu vas tomber !|¡Cuidado, te vas a caer!|Auxiliar être. Tomber amoureux = enamorarse.
+entrer|verb|entrar|verbos_comunes|Entrez !|¡Pasen!|Auxiliar être.
+aider|verb|ayudar|verbos_comunes|Je peux vous aider ?|¿Puedo ayudarle?|Transitivo directo: aider quelqu'un.
+rentrer|verb|volver (a casa); entrar|verbos_comunes,casa|Je rentre tard ce soir.|Esta noche vuelvo tarde.|Auxiliar être.
+sembler|verb|parecer|verbos_comunes|Il semble fatigué.|Parece cansado.|
+tirer|verb|tirar (de); disparar|verbos_comunes|Tire la porte.|Tira de la puerta.|Falso amigo: tirar algo a la basura = jeter.
+porter|verb|llevar; llevar puesto|verbos_comunes,ropa|Elle porte une robe rouge.|Lleva un vestido rojo.|
+écouter|verb|escuchar|verbos_comunes,comunicacion|J'écoute de la musique.|Escucho música.|Transitivo directo.
+oublier|verb|olvidar|verbos_comunes|N'oublie pas ton parapluie.|No olvides el paraguas.|
+plaire|verb|gustar; agradar|verbos_comunes,emociones|Ce film me plaît.|Esta película me gusta.|S'il vous plaît = por favor.
+répondre|verb|responder|verbos_comunes,comunicacion|Réponds-moi !|¡Contéstame!|répondre à quelqu'un.
+retrouver|verb|encontrar (de nuevo); reunirse con|verbos_comunes|On se retrouve au café ?|¿Quedamos en el café?|
+marcher|verb|andar; funcionar|verbos_comunes|Ça ne marche pas.|No funciona.|
+monter|verb|subir|verbos_comunes|Monte dans la voiture.|Sube al coche.|Auxiliar être (intransitivo) / avoir (transitivo).
+changer|verb|cambiar|verbos_comunes|Rien n'a changé.|Nada ha cambiado.|nous changeons (e ante o).
+lever|verb|levantar|verbos_comunes|Lève la main.|Levanta la mano.|Se lever = levantarse; je me lève.
+montrer|verb|mostrar; enseñar|verbos_comunes|Montre-moi tes photos.|Enséñame tus fotos.|
+garder|verb|guardar; quedarse con; cuidar|verbos_comunes|Gardez la monnaie.|Quédese con el cambio.|
+quitter|verb|dejar; abandonar; salir de|verbos_comunes|Je quitte le bureau à six heures.|Salgo de la oficina a las seis.|Transitivo directo.
+occuper|verb|ocupar|verbos_comunes|Je m'occupe de tout.|Yo me encargo de todo.|S'occuper de = encargarse de.
+tourner|verb|girar; rodar|verbos_comunes,lugares|Tournez à gauche.|Gire a la izquierda.|
+paraître|verb|parecer|verbos_comunes|Il paraît que c'est vrai.|Parece que es verdad.|
+payer|verb|pagar|verbos_comunes,compras|C'est moi qui paie.|Pago yo.|
+continuer|verb|continuar|verbos_comunes|Continuez tout droit.|Siga recto.|
+descendre|verb|bajar|verbos_comunes|Je descends à la prochaine station.|Me bajo en la próxima estación.|Auxiliar être (intransitivo).
+retourner|verb|volver; dar la vuelta|verbos_comunes,viajes|Je retourne en Espagne.|Vuelvo a España.|Auxiliar être (intransitivo).
+souvenir|verb|acordarse (se souvenir)|verbos_comunes|Je me souviens de toi.|Me acuerdo de ti.|Pronominal: se souvenir de; se conjuga como venir.
+jeter|verb|tirar; echar|verbos_comunes|Jette ça à la poubelle.|Tira eso a la basura.|
+raconter|verb|contar; relatar|verbos_comunes,comunicacion|Raconte-moi une histoire.|Cuéntame una historia.|
+rappeler|verb|volver a llamar; recordar|verbos_comunes,comunicacion|Je te rappelle ce soir.|Te vuelvo a llamar esta noche.|
+gagner|verb|ganar|verbos_comunes,trabajo|Qui a gagné le match ?|¿Quién ganó el partido?|
+reprendre|verb|retomar; volver a tomar|verbos_comunes|On reprend demain.|Seguimos mañana.|
+excuser|verb|disculpar|verbos_comunes,comunicacion|Excusez-moi !|¡Disculpe!|
+rire|verb|reír|verbos_comunes,emociones|Pourquoi tu ris ?|¿Por qué te ríes?|Participio ri.
+toucher|verb|tocar|verbos_comunes|Ne touche pas !|¡No toques!|
+espérer|verb|esperar (tener esperanza)|verbos_comunes,emociones|J'espère que tu vas bien.|Espero que estés bien.|Alternancia é/è: j'espère.
+fermer|verb|cerrar|verbos_comunes,casa|Ferme la fenêtre.|Cierra la ventana.|
+imaginer|verb|imaginar|verbos_comunes|Imagine un peu !|¡Imagínate!|
+expliquer|verb|explicar|verbos_comunes,educacion|Explique-moi.|Explícamelo.|
+importer|verb|importar|verbos_comunes|Peu importe.|Da igual.|N'importe quoi = cualquier cosa / tonterías.
+compter|verb|contar|verbos_comunes,numeros|Compte jusqu'à dix.|Cuenta hasta diez.|La p no se pronuncia: [kɔ̃te].
+rencontrer|verb|encontrarse con; conocer|verbos_comunes,personas|J'ai rencontré ma femme à Paris.|Conocí a mi mujer en París.|
+décider|verb|decidir|verbos_comunes|C'est à toi de décider.|Te toca decidir.|
+prier|verb|rogar; rezar|verbos_comunes|Je vous en prie.|De nada; por favor.|
+agir|verb|actuar|verbos_comunes|Il faut agir vite.|Hay que actuar rápido.|Segundo grupo: nous agissons.
+pousser|verb|empujar; crecer|verbos_comunes|Poussez la porte.|Empuje la puerta.|
+valoir|verb|valer|verbos_comunes|Ça vaut la peine.|Vale la pena.|Il vaut mieux = más vale.
+offrir|verb|regalar; ofrecer|verbos_comunes|Je t'offre un café.|Te invito a un café.|Participio offert.
+suffire|verb|bastar|verbos_comunes|Ça suffit !|¡Basta!|
+cacher|verb|esconder|verbos_comunes|Où as-tu caché le cadeau ?|¿Dónde escondiste el regalo?|
+battre|verb|golpear; vencer|verbos_comunes|Le cœur bat vite.|El corazón late rápido.|
+coucher|verb|acostar|verbos_comunes,casa|Je me couche tôt.|Me acuesto temprano.|Se coucher = acostarse.
+emmener|verb|llevar (a alguien)|verbos_comunes|Je t'emmène à l'école.|Te llevo al colegio.|Alternancia e/è: j'emmène.
+reconnaître|verb|reconocer|verbos_comunes|Je ne t'ai pas reconnu.|No te reconocí.|Se conjuga como connaître.
+apporter|verb|traer|verbos_comunes|Apporte du pain.|Trae pan.|
+bouger|verb|moverse|verbos_comunes|Ne bouge pas !|¡No te muevas!|nous bougeons.
+permettre|verb|permitir|verbos_comunes|Vous permettez ?|¿Me permite?|Se conjuga como mettre.
+crier|verb|gritar|verbos_comunes,comunicacion|Ne crie pas.|No grites.|
+pleurer|verb|llorar|verbos_comunes,emociones|Le bébé pleure.|El bebé llora.|
+disparaître|verb|desaparecer|verbos_comunes|Mes clés ont disparu.|Mis llaves han desaparecido.|
+remettre|verb|volver a poner; aplazar|verbos_comunes|Remets ton manteau.|Vuelve a ponerte el abrigo.|
+sauver|verb|salvar|verbos_comunes|Il m'a sauvé la vie.|Me salvó la vida.|
+préparer|verb|preparar|verbos_comunes,comida|Je prépare le dîner.|Preparo la cena.|
+frapper|verb|golpear; llamar (a la puerta)|verbos_comunes|On frappe à la porte.|Llaman a la puerta.|
+voler|verb|volar; robar|verbos_comunes|On m'a volé mon sac.|Me han robado el bolso.|Dos sentidos.
+découvrir|verb|descubrir|verbos_comunes|J'ai découvert un bon restaurant.|He descubierto un buen restaurante.|Participio découvert.
+approcher|verb|acercar|verbos_comunes|Approche-toi.|Acércate.|
+préférer|verb|preferir|verbos_comunes|Je préfère le thé.|Prefiero el té.|Alternancia é/è: je préfère.
+accepter|verb|aceptar|verbos_comunes|J'accepte ton offre.|Acepto tu oferta.|
+ressembler|verb|parecerse|verbos_comunes|Tu ressembles à ta mère.|Te pareces a tu madre.|ressembler à.
+choisir|verb|elegir|verbos_comunes|Choisis une carte.|Elige una carta.|Segundo grupo.
+revoir|verb|volver a ver|verbos_comunes|Au revoir !|¡Adiós!|Se conjuga como voir.
+réveiller|verb|despertar|verbos_comunes,casa|Réveille-moi à sept heures.|Despiértame a las siete.|Se réveiller = despertarse.
+présenter|verb|presentar|verbos_comunes,personas|Je te présente Marie.|Te presento a Marie.|
+vendre|verb|vender|verbos_comunes,compras|Il vend sa voiture.|Vende su coche.|
+répéter|verb|repetir; ensayar|verbos_comunes,comunicacion|Répétez, s'il vous plaît.|Repita, por favor.|
+refuser|verb|rechazar|verbos_comunes|Il a refusé mon aide.|Rechazó mi ayuda.|
+couper|verb|cortar|verbos_comunes|Coupe le pain.|Corta el pan.|
+taire|verb|callar (se taire)|verbos_comunes|Tais-toi !|¡Cállate!|Pronominal: se taire.
+empêcher|verb|impedir|verbos_comunes|La pluie m'empêche de sortir.|La lluvia me impide salir.|
+chanter|verb|cantar|verbos_comunes,cultura|Elle chante bien.|Canta bien.|
+avancer|verb|avanzar|verbos_comunes|Avancez, s'il vous plaît.|Avancen, por favor.|nous avançons (ç).
+promettre|verb|prometer|verbos_comunes|Je te le promets.|Te lo prometo.|
+marier|verb|casar (se marier)|verbos_comunes,familia|Ils se sont mariés en juin.|Se casaron en junio.|Se marier avec = casarse con.
+exister|verb|existir|verbos_comunes|Ça n'existe pas.|Eso no existe.|
+amener|verb|traer (a alguien)|verbos_comunes|Amène ton ami.|Trae a tu amigo.|
+inquiéter|verb|preocupar|verbos_comunes,emociones|Ne t'inquiète pas.|No te preocupes.|S'inquiéter = preocuparse.
+embrasser|verb|besar; abrazar|verbos_comunes,emociones|Je t'embrasse.|Un beso (al despedirse).|
+traverser|verb|cruzar|verbos_comunes,ciudad|Traversez la rue.|Cruce la calle.|
+apercevoir|verb|divisar; darse cuenta|verbos_comunes|Je me suis aperçu de mon erreur.|Me di cuenta de mi error.|Se conjuga como recevoir.
+ignorer|verb|ignorar; desconocer|verbos_comunes|J'ignore la réponse.|No sé la respuesta.|
+ajouter|verb|añadir|verbos_comunes|Ajoute du sel.|Añade sal.|
+amuser|verb|divertir|verbos_comunes,tiempo_libre|Amusez-vous bien !|¡Divertíos!|S'amuser = divertirse.
+serrer|verb|apretar; estrechar|verbos_comunes|Il m'a serré la main.|Me estrechó la mano.|
+intéresser|verb|interesar|verbos_comunes|Ça m'intéresse.|Me interesa.|S'intéresser à.
+sauter|verb|saltar|verbos_comunes|Le chat saute sur la table.|El gato salta a la mesa.|
+réussir|verb|lograr; aprobar|verbos_comunes,educacion|J'ai réussi l'examen.|He aprobado el examen.|Segundo grupo.
+casser|verb|romper|verbos_comunes|J'ai cassé un verre.|He roto un vaso.|
+enlever|verb|quitar|verbos_comunes,ropa|Enlève tes chaussures.|Quítate los zapatos.|Alternancia e/è: j'enlève.
+rêver|verb|soñar|verbos_comunes,emociones|J'ai rêvé de toi.|He soñado contigo.|rêver de.
+tromper|verb|engañar|verbos_comunes|Je me suis trompé.|Me he equivocado.|Se tromper = equivocarse.
+cesser|verb|cesar; dejar de|verbos_comunes|Il ne cesse de pleuvoir.|No para de llover.|
+oser|verb|atreverse|verbos_comunes|Je n'ose pas.|No me atrevo.|
+terminer|verb|terminar|verbos_comunes|J'ai terminé mon travail.|He terminado mi trabajo.|
+habiter|verb|vivir; habitar|verbos_comunes,casa|J'habite à Madrid.|Vivo en Madrid.|H muda: j'habite.
+lancer|verb|lanzar|verbos_comunes|Lance la balle.|Lanza la pelota.|nous lançons.
+abandonner|verb|abandonar|verbos_comunes|N'abandonne pas !|¡No te rindas!|
+adorer|verb|encantar; adorar|verbos_comunes,emociones|J'adore le chocolat.|Me encanta el chocolate.|
+mener|verb|llevar; conducir|verbos_comunes|Ce chemin mène au village.|Este camino lleva al pueblo.|Alternancia e/è: je mène.
+mentir|verb|mentir|verbos_comunes|Ne mens pas !|¡No mientas!|Se conjuga como sentir.
+naître|verb|nacer|verbos_comunes,familia|Je suis né en 1990.|Nací en 1990.|Auxiliar être; participio né.
+souffrir|verb|sufrir|verbos_comunes,salud|Il souffre beaucoup.|Sufre mucho.|Participio souffert.
+installer|verb|instalar|verbos_comunes,casa|On s'installe à Lyon.|Nos instalamos en Lyon.|
+rejoindre|verb|reunirse con; unirse a|verbos_comunes|Je te rejoins au restaurant.|Me reúno contigo en el restaurante.|
+danser|verb|bailar|verbos_comunes,tiempo_libre|Tu veux danser ?|¿Quieres bailar?|
+utiliser|verb|utilizar|verbos_comunes|Tu peux utiliser mon ordinateur.|Puedes usar mi ordenador.|
+craindre|verb|temer|verbos_comunes,emociones|Je crains le pire.|Me temo lo peor.|Participio craint.
+remarquer|verb|notar; darse cuenta|verbos_comunes|Tu as remarqué ?|¿Te has dado cuenta?|
+couvrir|verb|cubrir|verbos_comunes|Couvre-toi, il fait froid.|Abrígate, hace frío.|Participio couvert.
+retenir|verb|retener; recordar|verbos_comunes|Je n'arrive pas à retenir son nom.|No consigo recordar su nombre.|
+accompagner|verb|acompañar|verbos_comunes|Je t'accompagne.|Te acompaño.|
+brûler|verb|quemar|verbos_comunes|Attention, ça brûle !|¡Cuidado, quema!|
+calmer|verb|calmar|verbos_comunes,emociones|Calme-toi !|¡Cálmate!|
+réfléchir|verb|reflexionar; pensar|verbos_comunes|Laisse-moi réfléchir.|Déjame pensarlo.|Segundo grupo.
+apparaître|verb|aparecer|verbos_comunes|Un message apparaît à l'écran.|Aparece un mensaje en la pantalla.|
+prévenir|verb|avisar; prevenir|verbos_comunes|Préviens-moi si tu es en retard.|Avísame si llegas tarde.|Falso amigo parcial: sobre todo «avisar».
+protéger|verb|proteger|verbos_comunes|Il protège sa famille.|Protege a su familia.|
+risquer|verb|arriesgar|verbos_comunes|Tu risques de tomber.|Te arriesgas a caerte.|
+inviter|verb|invitar|verbos_comunes,personas|Je t'invite à dîner.|Te invito a cenar.|
+éviter|verb|evitar|verbos_comunes|Évite de sortir tard.|Evita salir tarde.|
+proposer|verb|proponer|verbos_comunes|Je propose une promenade.|Propongo un paseo.|
+annoncer|verb|anunciar|verbos_comunes,comunicacion|Il a annoncé son départ.|Anunció su partida.|nous annonçons.
+atteindre|verb|alcanzar|verbos_comunes|Nous avons atteint le sommet.|Hemos alcanzado la cima.|Participio atteint.
+détester|verb|detestar|verbos_comunes,emociones|Je déteste le froid.|Odio el frío.|
+deviner|verb|adivinar|verbos_comunes|Devine qui est là !|¡Adivina quién está aquí!|
+pardonner|verb|perdonar|verbos_comunes,emociones|Pardonne-moi.|Perdóname.|
+fumer|verb|fumar|verbos_comunes,salud|Défense de fumer.|Prohibido fumar.|
+supposer|verb|suponer|verbos_comunes|Je suppose que oui.|Supongo que sí.|
+reposer|verb|descansar (se reposer)|verbos_comunes,salud|Repose-toi bien.|Descansa bien.|
+respirer|verb|respirar|verbos_comunes,salud|Respirez profondément.|Respire hondo.|
+détruire|verb|destruir|verbos_comunes|La tempête a détruit le pont.|La tormenta destruyó el puente.|Se conjuga como conduire.
+séparer|verb|separar|verbos_comunes|Ils se sont séparés.|Se separaron.|
+durer|verb|durar|verbos_comunes,tiempo|Le film dure deux heures.|La película dura dos horas.|
+allumer|verb|encender|verbos_comunes,casa|Allume la lumière.|Enciende la luz.|
+déranger|verb|molestar|verbos_comunes|Je ne vous dérange pas ?|¿No le molesto?|
+obtenir|verb|obtener|verbos_comunes|Il a obtenu son diplôme.|Obtuvo su título.|Se conjuga como tenir.
+remercier|verb|agradecer|verbos_comunes,comunicacion|Je vous remercie.|Se lo agradezco.|
+souhaiter|verb|desear|verbos_comunes,emociones|Je te souhaite bonne chance.|Te deseo buena suerte.|
+regretter|verb|lamentar; echar de menos|verbos_comunes,emociones|Je ne regrette rien.|No me arrepiento de nada.|
+partager|verb|compartir|verbos_comunes|On partage l'addition ?|¿Pagamos a medias?|nous partageons.
+profiter|verb|aprovechar; disfrutar|verbos_comunes,tiempo_libre|Profite bien de tes vacances !|¡Disfruta de tus vacaciones!|profiter de.
+discuter|verb|hablar; discutir|verbos_comunes,comunicacion|On discute de tout.|Hablamos de todo.|Más «charlar» que «pelear».
+signer|verb|firmar|verbos_comunes,trabajo|Signez ici.|Firme aquí.|
+vérifier|verb|comprobar|verbos_comunes|Vérifie l'adresse.|Comprueba la dirección.|
+habiller|verb|vestir (s'habiller)|verbos_comunes,ropa|Je m'habille vite.|Me visto rápido.|S'habiller = vestirse.
+laver|verb|lavar|verbos_comunes,casa|Je lave la vaisselle.|Friego los platos.|Se laver = lavarse.
+nager|verb|nadar|verbos_comunes,deporte|Tu sais nager ?|¿Sabes nadar?|nous nageons.
+cuisiner|verb|cocinar|verbos_comunes,comida|J'aime cuisiner.|Me gusta cocinar.|
+visiter|verb|visitar (un lugar)|verbos_comunes,viajes|On visite le musée.|Visitamos el museo.|A personas: rendre visite à.
+voyager|verb|viajar|verbos_comunes,viajes|J'adore voyager.|Me encanta viajar.|nous voyageons.
+louer|verb|alquilar|verbos_comunes,casa|On loue un appartement.|Alquilamos un piso.|
+étudier|verb|estudiar|verbos_comunes,educacion|J'étudie le droit.|Estudio Derecho.|
+apprendre|verb|aprender|verbos_comunes,educacion|J'apprends à conduire.|Aprendo a conducir.|
+enseigner|verb|enseñar|verbos_comunes,educacion|Elle enseigne le français.|Enseña francés.|
+envoyer|verb|enviar|verbos_comunes,comunicacion|Envoie-moi un message.|Mándame un mensaje.|
+attendre|verb|esperar|verbos_comunes|Attends-moi !|¡Espérame!|
+téléphoner|verb|llamar por teléfono|verbos_comunes,comunicacion|Je téléphone à ma mère.|Llamo a mi madre.|téléphoner à.

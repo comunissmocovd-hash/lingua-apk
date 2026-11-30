@@ -1,0 +1,78 @@
+# Bloque 1 (e)
+anniversaire|noun|cumpleaños; aniversario|cultura|Joyeux anniversaire !|¡Feliz cumpleaños!|
+cadeau|noun|regalo|cultura|Merci pour le cadeau.|Gracias por el regalo.|
+fleuve|noun|río (que desemboca en el mar)|naturaleza|La Seine est un fleuve.|El Sena es un río.|
+plat|noun|plato (comida)|comida|Le plat du jour.|El plato del día.|
+recette|noun|receta|comida|Une recette facile.|Una receta fácil.|
+boisson|noun|bebida|comida|Une boisson chaude.|Una bebida caliente.|
+sucre|noun|azúcar|comida|Un morceau de sucre.|Un terrón de azúcar.|
+citron|noun|limón|comida|Un thé au citron.|Un té con limón.|
+orange|noun|naranja|comida|Un jus d'orange.|Un zumo de naranja.|
+tomate|noun|tomate|comida|Une salade de tomates.|Una ensalada de tomate.|
+pomme de terre|noun|patata|comida|Des pommes de terre au four.|Patatas al horno.|
+riz|noun|arroz|comida|Du riz blanc.|Arroz blanco.|La z no se pronuncia.
+huile|noun|aceite|comida|De l'huile d'olive.|Aceite de oliva.|Femenino; h muda.
+beurre|noun|mantequilla|comida|Du pain et du beurre.|Pan con mantequilla.|
+soupe|noun|sopa|comida|Une soupe de légumes.|Una sopa de verduras.|
+salade|noun|ensalada; lechuga|comida|Une salade verte.|Una ensalada verde.|
+frigo|noun|nevera (coloquial)|casa,comida|Le lait est dans le frigo.|La leche está en la nevera.|Coloquial de réfrigérateur.
+lampe|noun|lámpara|casa|Allume la lampe.|Enciende la lámpara.|
+canapé|noun|sofá|casa|Assieds-toi sur le canapé.|Siéntate en el sofá.|
+toilettes|noun|aseo; servicio|casa,viajes|Où sont les toilettes ?|¿Dónde está el aseo?|Femenino plural.
+douche|noun|ducha|casa|Je prends une douche.|Me ducho.|
+miroir|noun|espejo|casa|Regarde-toi dans le miroir.|Mírate en el espejo.|
+étage|noun|planta; piso|casa|J'habite au troisième étage.|Vivo en el tercer piso.|Masculino.
+ascenseur|noun|ascensor|casa|L'ascenseur est en panne.|El ascensor está averiado.|
+clef|noun|llave|casa|La clef de la voiture.|La llave del coche.|Variante de clé; la f no se pronuncia.
+chapeau|noun|sombrero|ropa|Un chapeau de paille.|Un sombrero de paja.|Pl. chapeaux.
+jupe|noun|falda|ropa|Une jupe longue.|Una falda larga.|
+pull|noun|jersey|ropa|Un pull en laine.|Un jersey de lana.|
+lunettes|noun|gafas|ropa,salud|J'ai perdu mes lunettes.|He perdido las gafas.|Femenino plural.
+montre|noun|reloj (de pulsera)|ropa,tiempo|Ma montre est arrêtée.|Mi reloj se ha parado.|
+portable|noun|móvil|tecnologia|Mon portable n'a plus de batterie.|A mi móvil no le queda batería.|
+écran|noun|pantalla|tecnologia|L'écran est cassé.|La pantalla está rota.|
+internet|noun|internet|tecnologia|Il n'y a pas d'internet.|No hay internet.|
+radio|noun|radio|medios|J'écoute la radio.|Escucho la radio.|Femenino.
+télévision|noun|televisión|medios|Il regarde la télévision.|Ve la televisión.|Coloquial: la télé.
+nouvelle|noun|noticia|medios|Une bonne nouvelle.|Una buena noticia.|
+médecin|noun|médico|salud,trabajo|Le médecin arrive.|El médico llega.|
+infirmier|noun|enfermero|salud,trabajo|L'infirmière est gentille.|La enfermera es amable.|Fem. infirmière.
+hôpital|noun|hospital|salud|Il est à l'hôpital.|Está en el hospital.|
+douleur|noun|dolor|salud|Une douleur au dos.|Un dolor de espalda.|Femenino.
+rhume|noun|resfriado|salud|J'ai un rhume.|Estoy resfriado.|
+malade|noun|enfermo|salud|Le malade se repose.|El enfermo descansa.|
+policier|noun|policía (agente)|sociedad,trabajo|Un policier m'a aidé.|Un policía me ayudó.|
+vendeur|noun|vendedor; dependiente|trabajo,compras|Le vendeur est sympa.|El dependiente es majo.|Fem. vendeuse.
+serveur|noun|camarero|trabajo,comida|Le serveur apporte l'addition.|El camarero trae la cuenta.|Fem. serveuse.
+ingénieur|noun|ingeniero|trabajo|Mon frère est ingénieur.|Mi hermano es ingeniero.|
+acteur|noun|actor|cultura|Un acteur célèbre.|Un actor famoso.|Fem. actrice.
+écrivain|noun|escritor|cultura|Un écrivain français.|Un escritor francés.|
+artiste|noun|artista|cultura|C'est une grande artiste.|Es una gran artista.|
+université|noun|universidad|educacion|Elle va à l'université.|Va a la universidad.|
+examen|noun|examen|educacion|J'ai réussi mon examen.|He aprobado el examen.|
+leçon|noun|lección|educacion|La leçon numéro trois.|La lección número tres.|
+devoir|noun|deber; tarea|educacion|Les devoirs de maths.|Los deberes de matemáticas.|
+dictionnaire|noun|diccionario|educacion|Cherche dans le dictionnaire.|Búscalo en el diccionario.|
+stylo|noun|bolígrafo|educacion|Tu as un stylo ?|¿Tienes un boli?|
+cahier|noun|cuaderno|educacion|Un cahier bleu.|Un cuaderno azul.|
+carte postale|noun|postal|viajes,comunicacion|J'envoie une carte postale.|Envío una postal.|
+plage|noun|playa|viajes|Une plage de sable.|Una playa de arena.|
+touriste|noun|turista|viajes|Beaucoup de touristes.|Muchos turistas.|
+chauffeur|noun|conductor; chófer|transporte,trabajo|Le chauffeur de taxi.|El taxista.|
+taxi|noun|taxi|transporte|Appelle un taxi.|Llama a un taxi.|
+arrêt|noun|parada|transporte|L'arrêt de bus.|La parada de autobús.|
+ticket|noun|billete (metro, bus)|transporte|Un ticket de métro.|Un billete de metro.|
+voyage|noun|viaje|viajes|Un voyage en Italie.|Un viaje a Italia.|
+pays|noun|país|lugares|Les pays d'Europe.|Los países de Europa.|
+Espagne|noun|España|lugares|J'habite en Espagne.|Vivo en España.|
+France|noun|Francia|lugares|La France est grande.|Francia es grande.|
+Paris|noun|París|lugares|J'adore Paris.|Me encanta París.|
+nord|noun|norte|lugares|Au nord de la France.|En el norte de Francia.|
+sud|noun|sur|lugares|Dans le sud.|En el sur.|La d se pronuncia: [syd].
+est|noun|este|lugares|À l'est.|Al este.|La s y la t se pronuncian: [ɛst].
+ouest|noun|oeste|lugares|À l'ouest.|Al oeste.|
+fatigant|adj|cansado (que cansa)|adjetivos_comunes|Un voyage fatigant.|Un viaje agotador.|Distinto de fatigué (que está cansado).
+ennuyeux|adj|aburrido (que aburre)|adjetivos_comunes|Un film ennuyeux.|Una película aburrida.|
+chouette|adj|chulo; genial (coloquial)|adjetivos_comunes|C'est chouette !|¡Qué chulo!|Coloquial.
+poli|adj|educado|adjetivos_comunes,personas|Un enfant poli.|Un niño educado.|
+méchant|adj|malo; malvado|adjetivos_comunes,personas|Un chien méchant.|Un perro malo.|Attention, chien méchant = cuidado con el perro.

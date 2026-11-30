@@ -1,0 +1,199 @@
+# Bloque 1 (d): adjetivos y vocabulario cotidiano
+mauvais|adj|malo|adjetivos_comunes|Il fait mauvais.|Hace mal tiempo.|Comparativo: pire / plus mauvais.
+prêt|adj|listo; preparado|adjetivos_comunes|Je suis prêt.|Estoy listo.|Fem. prête.
+possible|adj|posible|adjetivos_comunes|C'est possible.|Es posible.|
+rouge|adj|rojo|adjetivos_comunes,colores|Une voiture rouge.|Un coche rojo.|
+bleu|adj|azul|adjetivos_comunes,colores|Le ciel bleu.|El cielo azul.|
+vert|adj|verde|adjetivos_comunes,colores|Une pomme verte.|Una manzana verde.|
+jaune|adj|amarillo|adjetivos_comunes,colores|Une fleur jaune.|Una flor amarilla.|
+gris|adj|gris|adjetivos_comunes,colores|Un ciel gris.|Un cielo gris.|
+propre|adj|limpio; propio|adjetivos_comunes|Les mains propres.|Las manos limpias.|Antepuesto = propio: ma propre maison.
+sale|adj|sucio|adjetivos_comunes|Tes chaussures sont sales.|Tus zapatos están sucios.|Falso amigo: no es «sale» de salir.
+pauvre|adj|pobre|adjetivos_comunes|Le pauvre homme !|¡Pobre hombre!|Antepuesto = desdichado; pospuesto = sin dinero.
+nouveau|adj|nuevo|adjetivos_comunes|Un nouveau film.|Una película nueva.|
+joli|adj|bonito|adjetivos_comunes|Une jolie maison.|Una casa bonita.|
+français|adj|francés|adjetivos_comunes,comunicacion|La cuisine française.|La cocina francesa.|Gentilicio en minúscula como adjetivo.
+dur|adj|duro; difícil|adjetivos_comunes|C'est dur.|Es difícil.|
+important|adj|importante|adjetivos_comunes|C'est très important.|Es muy importante.|
+meilleur|adj|mejor|adjetivos_comunes|Mon meilleur ami.|Mi mejor amigo.|Comparativo de bon.
+libre|adj|libre|adjetivos_comunes|Tu es libre ce soir ?|¿Estás libre esta noche?|
+désolé|adj|lo siento; apenado|adjetivos_comunes,comunicacion|Je suis désolé.|Lo siento.|
+simple|adj|sencillo; simple|adjetivos_comunes|C'est simple.|Es sencillo.|
+certain|adj|seguro; cierto|adjetivos_comunes|J'en suis certain.|Estoy seguro.|Antepuesto = cierto: un certain temps.
+pareil|adj|igual; parecido|adjetivos_comunes|C'est pareil.|Es lo mismo.|
+clair|adj|claro|adjetivos_comunes|C'est clair.|Está claro.|
+bas|adj|bajo|adjetivos_comunes|À voix basse.|En voz baja.|Fem. basse.
+haut|adj|alto|adjetivos_comunes|Une haute montagne.|Una montaña alta.|H aspirada: le haut.
+content|adj|contento|adjetivos_comunes,emociones|Je suis content de te voir.|Me alegro de verte.|
+gentil|adj|amable|adjetivos_comunes,personas|Tu es très gentil.|Eres muy amable.|Falso amigo parcial: no es «gentil» (pagano).
+drôle|adj|gracioso; raro|adjetivos_comunes|C'est drôle !|¡Qué gracioso!|
+grave|adj|grave|adjetivos_comunes|Ce n'est pas grave.|No pasa nada.|
+ancien|adj|antiguo; ex|adjetivos_comunes|Mon ancien professeur.|Mi antiguo profesor.|Antepuesto = ex; pospuesto = viejo.
+différent|adj|diferente|adjetivos_comunes|C'est différent.|Es diferente.|
+entier|adj|entero|adjetivos_comunes,cantidad|Le monde entier.|El mundo entero.|
+impossible|adj|imposible|adjetivos_comunes|C'est impossible !|¡Es imposible!|
+prochain|adj|próximo; siguiente|adjetivos_comunes,tiempo|La semaine prochaine.|La semana que viene.|
+humain|adj|humano|adjetivos_comunes|L'être humain.|El ser humano.|
+vivant|adj|vivo|adjetivos_comunes|Il est vivant !|¡Está vivo!|
+tranquille|adj|tranquilo|adjetivos_comunes|Laisse-moi tranquille.|Déjame en paz.|
+triste|adj|triste|adjetivos_comunes,emociones|Je suis triste.|Estoy triste.|
+vide|adj|vacío|adjetivos_comunes|Le verre est vide.|El vaso está vacío.|
+normal|adj|normal|adjetivos_comunes|C'est normal.|Es normal.|
+étrange|adj|extraño|adjetivos_comunes|C'est étrange.|Es extraño.|
+léger|adj|ligero|adjetivos_comunes|Un repas léger.|Una comida ligera.|Fem. légère.
+sec|adj|seco|adjetivos_comunes|Un temps sec.|Un tiempo seco.|Fem. sèche.
+bizarre|adj|raro|adjetivos_comunes|C'est bizarre.|Es raro.|Falso amigo: no es «valiente».
+sérieux|adj|serio|adjetivos_comunes|Tu es sérieux ?|¿Lo dices en serio?|Fem. sérieuse.
+terrible|adj|terrible; tremendo|adjetivos_comunes|C'est terrible !|¡Es terrible!|
+lourd|adj|pesado|adjetivos_comunes|Ce sac est lourd.|Esta bolsa pesa.|
+ouvert|adj|abierto|adjetivos_comunes|Le magasin est ouvert.|La tienda está abierta.|
+énorme|adj|enorme|adjetivos_comunes,cantidad|Un chien énorme.|Un perro enorme.|
+capable|adj|capaz|adjetivos_comunes|Tu en es capable.|Eres capaz.|
+pire|adj|peor|adjetivos_comunes|C'est pire.|Es peor.|
+frais|adj|fresco|adjetivos_comunes,comida|Du pain frais.|Pan fresco.|Fem. fraîche.
+sombre|adj|oscuro|adjetivos_comunes|Une pièce sombre.|Una habitación oscura.|
+dangereux|adj|peligroso|adjetivos_comunes|C'est dangereux.|Es peligroso.|Fem. dangereuse.
+court|adj|corto|adjetivos_comunes|Un film court.|Una película corta.|
+profond|adj|profundo|adjetivos_comunes|Une eau profonde.|Un agua profunda.|
+riche|adj|rico (adinerado)|adjetivos_comunes,economia|Un homme riche.|Un hombre rico.|Sabroso = bon / délicieux.
+fatigué|adj|cansado|adjetivos_comunes,salud|Je suis fatigué.|Estoy cansado.|
+occupé|adj|ocupado|adjetivos_comunes|Je suis occupé.|Estoy ocupado.|
+fermé|adj|cerrado|adjetivos_comunes|La porte est fermée.|La puerta está cerrada.|
+délicieux|adj|delicioso|adjetivos_comunes,comida|C'est délicieux !|¡Está delicioso!|
+intéressant|adj|interesante|adjetivos_comunes|Un livre intéressant.|Un libro interesante.|
+célèbre|adj|famoso|adjetivos_comunes|Un acteur célèbre.|Un actor famoso.|
+cher|adj|caro; querido|adjetivos_comunes|C'est trop cher.|Es demasiado caro.|
+rapide|adj|rápido|adjetivos_comunes|Un train rapide.|Un tren rápido.|
+lent|adj|lento|adjetivos_comunes|Internet est lent.|Internet va lento.|
+calme|adj|tranquilo|adjetivos_comunes|Un quartier calme.|Un barrio tranquilo.|
+chaud|adj|caliente|adjetivos_comunes|Un café chaud.|Un café caliente.|
+fort|adj|fuerte|adjetivos_comunes|Un café fort.|Un café cargado.|
+faible|adj|débil|adjetivos_comunes,salud|Je me sens faible.|Me siento débil.|
+heureux|adj|feliz|adjetivos_comunes,emociones|Un couple heureux.|Una pareja feliz.|
+malheureux|adj|infeliz; desgraciado|adjetivos_comunes,emociones|Il est malheureux.|Es infeliz.|
+amoureux|adj|enamorado|adjetivos_comunes,emociones|Il est amoureux d'elle.|Está enamorado de ella.|
+seul|adj|solo|adjetivos_comunes|Je suis seul.|Estoy solo.|
+gros|adj|gordo; grande|adjetivos_comunes|Un gros chien.|Un perro grande.|
+mince|adj|delgado|adjetivos_comunes,personas|Elle est mince.|Es delgada.|
+grand|adj|grande; alto|adjetivos_comunes|Un grand appartement.|Un piso grande.|
+petit|adj|pequeño|adjetivos_comunes|Un petit déjeuner.|Un desayuno pequeño.|
+vrai|adj|verdadero|adjetivos_comunes|C'est vrai ?|¿Es verdad?|
+faux|adj|falso|adjetivos_comunes|C'est faux.|Es falso.|Fem. fausse.
+juste|adj|justo; correcto|adjetivos_comunes|C'est juste.|Es correcto.|
+nécessaire|adj|necesario|adjetivos_comunes|C'est nécessaire.|Es necesario.|
+utile|adj|útil|adjetivos_comunes|Un conseil utile.|Un consejo útil.|
+inutile|adj|inútil|adjetivos_comunes|C'est inutile.|Es inútil.|
+public|adj|público|adjetivos_comunes,sociedad|Un jardin public.|Un parque público.|Fem. publique.
+proche|adj|cercano|adjetivos_comunes,lugares|La gare est proche.|La estación está cerca.|
+lointain|adj|lejano|adjetivos_comunes,lugares|Un pays lointain.|Un país lejano.|
+étranger|adj|extranjero|adjetivos_comunes|Une langue étrangère.|Una lengua extranjera.|
+espagnol|adj|español|adjetivos_comunes,comunicacion|Je suis espagnol.|Soy español.|
+anglais|adj|inglés|adjetivos_comunes,comunicacion|Tu parles anglais ?|¿Hablas inglés?|
+facile|adj|fácil|adjetivos_comunes|Ce n'est pas facile.|No es fácil.|
+beau|adj|bonito; guapo|adjetivos_comunes|Un beau garçon.|Un chico guapo.|
+moderne|adj|moderno|adjetivos_comunes|Un appartement moderne.|Un piso moderno.|
+parfait|adj|perfecto|adjetivos_comunes|C'est parfait !|¡Perfecto!|
+super|adj|genial|adjetivos_comunes|C'est super !|¡Es genial!|Invariable; coloquial.
+génial|adj|genial|adjetivos_comunes|Génial !|¡Genial!|
+sympa|adj|majo; simpático|adjetivos_comunes,personas|Il est sympa.|Es majo.|Coloquial de sympathique; invariable en género.
+dernier|adj|último|adjetivos_comunes|Le dernier jour.|El último día.|
+premier|adj|primero|adjetivos_comunes|Le premier jour.|El primer día.|
+cinéma|noun|cine|cultura,tiempo_libre|On va au cinéma ?|¿Vamos al cine?|
+livre|noun|libro|educacion|Un bon livre.|Un buen libro.|
+théâtre|noun|teatro|cultura|Une pièce de théâtre.|Una obra de teatro.|
+chanson|noun|canción|cultura|Une belle chanson.|Una canción bonita.|
+sport|noun|deporte|deporte|Je fais du sport.|Hago deporte.|
+football|noun|fútbol|deporte|Il joue au football.|Juega al fútbol.|Coloquial: foot.
+match|noun|partido|deporte|Un match de tennis.|Un partido de tenis.|
+semaine|noun|semana|tiempo|Une semaine de vacances.|Una semana de vacaciones.|
+heure|noun|hora|tiempo|À quelle heure ?|¿A qué hora?|
+après-midi|noun|tarde|tiempo|Cet après-midi.|Esta tarde.|Masculino o femenino; invariable.
+midi|noun|mediodía|tiempo|À midi.|A mediodía.|
+minuit|noun|medianoche|tiempo|À minuit.|A medianoche.|
+aujourd'hui|adv|hoy|adverbios,tiempo|Aujourd'hui il fait beau.|Hoy hace buen tiempo.|
+hier|adv|ayer|adverbios,tiempo|Hier soir.|Anoche.|
+demain|adv|mañana|adverbios,tiempo|À demain !|¡Hasta mañana!|
+janvier|noun|enero|tiempo|En janvier.|En enero.|Meses en minúscula.
+février|noun|febrero|tiempo|En février.|En febrero.|
+mars|noun|marzo|tiempo|Le premier mars.|El uno de marzo.|La s se pronuncia.
+avril|noun|abril|tiempo|En avril.|En abril.|
+mai|noun|mayo|tiempo|En mai.|En mayo.|
+juin|noun|junio|tiempo|En juin.|En junio.|
+juillet|noun|julio|tiempo|Le 14 juillet.|El 14 de julio.|
+août|noun|agosto|tiempo|En août.|En agosto.|Pronunciación [u] o [ut].
+septembre|noun|septiembre|tiempo|En septembre.|En septiembre.|
+octobre|noun|octubre|tiempo|En octobre.|En octubre.|
+novembre|noun|noviembre|tiempo|En novembre.|En noviembre.|
+décembre|noun|diciembre|tiempo|En décembre.|En diciembre.|
+saison|noun|estación (del año); temporada|tiempo|Quatre saisons.|Cuatro estaciones.|
+temps|noun|tiempo|tiempo|Il fait beau temps.|Hace buen tiempo.|
+famille|noun|familia|familia|Une grande famille.|Una familia grande.|
+sœur|noun|hermana|familia|Ma petite sœur.|Mi hermana pequeña.|
+femme|noun|mujer|personas|Une femme intelligente.|Una mujer inteligente.|
+fille|noun|hija; chica|familia|Ma fille a dix ans.|Mi hija tiene diez años.|
+enfant|noun|niño|familia|Un enfant sage.|Un niño bueno.|
+élève|noun|alumno|educacion|Un bon élève.|Un buen alumno.|
+étudiant|noun|estudiante|educacion|Je suis étudiant.|Soy estudiante.|
+voisin|noun|vecino|personas,casa|Mon voisin est gentil.|Mi vecino es amable.|
+ami|noun|amigo|personas|Un vieil ami.|Un viejo amigo.|
+pays|noun|país|lugares|Un beau pays.|Un país bonito.|
+ville|noun|ciudad|lugares|Une grande ville.|Una ciudad grande.|
+rue|noun|calle|ciudad|Une rue piétonne.|Una calle peatonal.|
+maison|noun|casa|casa|Une maison à la campagne.|Una casa en el campo.|
+chambre|noun|habitación|casa|Une chambre double.|Una habitación doble.|
+porte|noun|puerta|casa|Frappe à la porte.|Llama a la puerta.|
+voiture|noun|coche|transporte|Une voiture électrique.|Un coche eléctrico.|
+train|noun|tren|transporte|Le train de nuit.|El tren nocturno.|
+billet|noun|billete|viajes|Un billet de train.|Un billete de tren.|
+valise|noun|maleta|viajes|Ma valise est prête.|Mi maleta está lista.|
+passeport|noun|pasaporte|viajes|Mon passeport est expiré.|Mi pasaporte ha caducado.|
+aéroport|noun|aeropuerto|transporte,viajes|À l'aéroport.|En el aeropuerto.|
+argent|noun|dinero|economia|Je n'ai pas d'argent.|No tengo dinero.|
+euro|noun|euro|economia|Dix euros.|Diez euros.|Liaison: dix‿euros [diz‿øʁo].
+addition|noun|cuenta (restaurante)|comida,compras|L'addition, s'il vous plaît.|La cuenta, por favor.|
+menu|noun|menú|comida|Le menu du jour.|El menú del día.|
+viande|noun|carne|comida|De la viande rouge.|Carne roja.|
+pain|noun|pan|comida|Une baguette de pain.|Una barra de pan.|
+eau|noun|agua|comida|De l'eau gazeuse.|Agua con gas.|
+café|noun|café|comida|Un café crème.|Un café con leche.|
+lait|noun|leche|comida|Un verre de lait.|Un vaso de leche.|
+travail|noun|trabajo|trabajo|Je cherche du travail.|Busco trabajo.|
+métier|noun|oficio; profesión|trabajo|Quel est ton métier ?|¿A qué te dedicas?|
+entreprise|noun|empresa|trabajo,economia|Une grande entreprise.|Una gran empresa.|
+réunion|noun|reunión|trabajo|J'ai une réunion.|Tengo una reunión.|
+salaire|noun|sueldo|trabajo,economia|Un bon salaire.|Un buen sueldo.|
+question|noun|pregunta|comunicacion|Une bonne question.|Una buena pregunta.|
+idée|noun|idea|abstracto|J'ai une idée.|Tengo una idea.|
+problème|noun|problema|abstracto|Aucun problème.|Ningún problema.|
+mot|noun|palabra|comunicacion|Un mot difficile.|Una palabra difícil.|
+nom|noun|nombre|comunicacion|Mon nom est Martin.|Me apellido Martin.|
+lettre|noun|carta; letra|comunicacion|J'ai reçu une lettre.|He recibido una carta.|
+vie|noun|vida|abstracto|C'est la vie.|Así es la vida.|
+monde|noun|mundo|abstracto|Le tour du monde.|La vuelta al mundo.|
+homme|noun|hombre|personas|Un homme âgé.|Un hombre mayor.|
+chose|noun|cosa|abstracto|Une chose importante.|Una cosa importante.|
+jour|noun|día|tiempo|Un jour de pluie.|Un día de lluvia.|
+nuit|noun|noche|tiempo|Toute la nuit.|Toda la noche.|
+soir|noun|tarde; noche|tiempo|Ce soir.|Esta noche.|
+matin|noun|mañana|tiempo|Ce matin.|Esta mañana.|
+année|noun|año|tiempo|L'année dernière.|El año pasado.|
+mois|noun|mes|tiempo|Le mois prochain.|El mes que viene.|
+heureusement|adv|afortunadamente|adverbios|Heureusement, il va bien.|Afortunadamente, está bien.|
+malheureusement|adv|desafortunadamente|adverbios|Malheureusement, c'est fermé.|Por desgracia, está cerrado.|
+ensemble|adv|juntos|adverbios|Ensemble, c'est mieux.|Juntos es mejor.|
+souvent|adv|a menudo|adverbios,tiempo|Je viens souvent ici.|Vengo a menudo aquí.|
+toujours|adv|siempre; todavía|adverbios,tiempo|Je t'aime toujours.|Todavía te quiero.|
+jamais|adv|nunca|adverbios,tiempo|Jamais de la vie !|¡Ni en sueños!|
+déjà|adv|ya|adverbios,tiempo|Tu as déjà mangé ?|¿Ya has comido?|
+encore|adv|todavía; otra vez|adverbios,tiempo|Encore un café ?|¿Otro café?|
+maintenant|adv|ahora|adverbios,tiempo|Maintenant ou jamais.|Ahora o nunca.|
+ici|adv|aquí|adverbios,lugares|Viens ici.|Ven aquí.|
+là-bas|adv|allí|adverbios,lugares|Regarde là-bas !|¡Mira allí!|
+beaucoup|adv|mucho|adverbios,cantidad|Beaucoup de monde.|Mucha gente.|
+peu|adv|poco|adverbios,cantidad|Un peu de sucre.|Un poco de azúcar.|
+trop|adv|demasiado|adverbios,cantidad|Trop de travail.|Demasiado trabajo.|
+très|adv|muy|adverbios|Très bien.|Muy bien.|
+bien|adv|bien|adverbios|Tu vas bien ?|¿Estás bien?|
+vite|adv|rápido|adverbios|Viens vite !|¡Ven rápido!|
+bonsoir|noun|buenas tardes; buenas noches|comunicacion|Bonsoir, madame.|Buenas noches, señora.|Saludo de tarde/noche (no para despedirse al acostarse).
+au revoir|interj|adiós|comunicacion|Au revoir et merci !|¡Adiós y gracias!|

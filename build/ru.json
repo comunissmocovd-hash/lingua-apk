@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "lang": "ru",
- "generated_at": "2026-11-30T14:48:26+00:00",
+ "generated_at": "2026-11-30T14:48:57+00:00",
  "sources": [
   {
    "id": "claude",
@@ -26235,21 +26235,19 @@
    "usage_notes": "Se declina como sustantivo: + gen. pl.",
    "examples": [
     {
-     "text": "Э́то стоит ты́сячу рубле́й.",
+     "text": "Э́то сто́ит ты́сячу рубле́й.",
      "es": "Cuesta mil rublos.",
      "highlight": "тысячу",
-     "translit": "è́to stoit týsâču rubléj.",
+     "translit": "è́to stóit týsâču rubléj.",
      "provenance": {
-      "status": "pending",
+      "status": "ai_draft",
       "sources": [
        "claude"
       ],
       "checks": [
        "contiene una forma del lema",
-       "todas las palabras existen en el diccionario de control"
-      ],
-      "issues": [
-       "Acento no resuelto automáticamente: стоит (сто́ит / стои́т)"
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
       ]
      }
     }

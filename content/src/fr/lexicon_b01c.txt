@@ -1,0 +1,325 @@
+# Bloque 1 (c): sustantivos frecuentes
+fois|noun|vez|tiempo,cantidad|Encore une fois.|Una vez más.|
+coup|noun|golpe; vez|abstracto|Un coup de téléphone.|Una llamada.|Tout à coup = de repente.
+air|noun|aire; aspecto|naturaleza|Tu as l'air fatigué.|Pareces cansado.|Avoir l'air = parecer.
+moment|noun|momento|tiempo|Un moment, s'il vous plaît.|Un momento, por favor.|
+monsieur|noun|señor|personas|Bonjour, monsieur.|Buenos días, señor.|Pronunciación irregular [məsjø]; pl. messieurs.
+madame|noun|señora|personas|Merci, madame.|Gracias, señora.|Pl. mesdames.
+besoin|noun|necesidad|abstracto|J'ai besoin d'aide.|Necesito ayuda.|Avoir besoin de = necesitar.
+gens|noun|gente|personas|Les gens sont gentils ici.|La gente es amable aquí.|Plural en francés: les gens sont.
+mort|noun|muerte|salud,abstracto|La mort de son père.|La muerte de su padre.|
+accord|noun|acuerdo|comunicacion|D'accord !|¡De acuerdo!|
+peur|noun|miedo|emociones|J'ai peur du noir.|Tengo miedo a la oscuridad.|Avoir peur de.
+amour|noun|amor|emociones|L'amour est aveugle.|El amor es ciego.|Masculino (femenino plural poético).
+côté|noun|lado|lugares|À côté de la gare.|Al lado de la estación.|
+raison|noun|razón|abstracto|Tu as raison.|Tienes razón.|Avoir raison.
+place|noun|plaza; sitio|ciudad,lugares|Il y a de la place ?|¿Hay sitio?|
+fait|noun|hecho|abstracto|En fait, je ne sais pas.|En realidad, no lo sé.|La t suele pronunciarse: [fɛt].
+terre|noun|tierra|naturaleza|La Terre est ronde.|La Tierra es redonda.|
+voix|noun|voz|cuerpo,comunicacion|Parle à voix basse.|Habla en voz baja.|Invariable en plural.
+histoire|noun|historia; cuento|cultura|Raconte-moi une histoire.|Cuéntame un cuento.|H muda: l'histoire.
+visage|noun|cara; rostro|cuerpo|Un visage souriant.|Una cara sonriente.|Masculino.
+affaire|noun|asunto; negocio|trabajo|C'est mon affaire.|Es asunto mío.|
+bras|noun|brazo|cuerpo|Il s'est cassé le bras.|Se ha roto el brazo.|Invariable en plural.
+part|noun|parte|cantidad|Une part de gâteau.|Un trozo de pastel.|Quelque part = en algún sitio.
+bonjour|noun|buenos días; hola|comunicacion|Bonjour, ça va ?|Hola, ¿qué tal?|
+peine|noun|pena; esfuerzo|emociones|Ce n'est pas la peine.|No vale la pena.|À peine = apenas.
+guerre|noun|guerra|sociedad|La guerre est finie.|La guerra ha terminado.|
+suite|noun|continuación|tiempo|Tout de suite.|Enseguida.|
+point|noun|punto|abstracto|C'est un bon point.|Es un buen punto.|
+minute|noun|minuto|tiempo|J'arrive dans une minute.|Llego en un minuto.|
+instant|noun|instante|tiempo|Un instant !|¡Un momento!|
+fin|noun|fin; final|tiempo|À la fin du film.|Al final de la película.|Femenino.
+bout|noun|extremo; trozo|abstracto|Au bout de la rue.|Al final de la calle.|
+lit|noun|cama|casa|Je vais au lit.|Me voy a la cama.|La t no se pronuncia.
+type|noun|tipo|abstracto,personas|C'est un type bien.|Es un buen tipo.|
+garçon|noun|chico; niño|personas|Un petit garçon.|Un niño pequeño.|
+sang|noun|sangre|cuerpo,salud|Une goutte de sang.|Una gota de sangre.|La g no se pronuncia: [sɑ̃].
+façon|noun|manera; forma|abstracto|De toute façon.|De todas formas.|
+tour|noun|vuelta; turno|abstracto|C'est ton tour.|Te toca.|Une tour (femenino) = una torre.
+table|noun|mesa|casa|À table !|¡A la mesa!|
+cas|noun|caso|abstracto|En cas de problème.|En caso de problema.|
+chance|noun|suerte; oportunidad|abstracto|Bonne chance !|¡Buena suerte!|Falso amigo parcial: no es «chance» del español rioplatense.
+force|noun|fuerza|abstracto|Je n'ai plus de force.|Ya no tengo fuerzas.|
+fond|noun|fondo|lugares|Au fond du couloir.|Al fondo del pasillo.|
+regard|noun|mirada|cuerpo,emociones|Un regard tendre.|Una mirada tierna.|
+envie|noun|ganas; envidia|emociones|J'ai envie de dormir.|Tengo ganas de dormir.|Avoir envie de.
+feu|noun|fuego; semáforo|naturaleza,ciudad|Le feu est rouge.|El semáforo está en rojo.|Pl. feux.
+truc|noun|cosa; truco (coloquial)|abstracto|C'est quoi, ce truc ?|¿Qué es este chisme?|Coloquial.
+doute|noun|duda|abstracto|Sans doute.|Probablemente.|Sans aucun doute = sin ninguna duda.
+soleil|noun|sol|naturaleza|Il y a du soleil.|Hace sol.|
+route|noun|carretera; camino|transporte|Bonne route !|¡Buen viaje!|
+ordre|noun|orden|abstracto|Tout est en ordre.|Todo está en orden.|
+lieu|noun|lugar|lugares|Le lieu du rendez-vous.|El lugar de la cita.|Avoir lieu = tener lugar. Pl. lieux.
+ciel|noun|cielo|naturaleza|Le ciel est bleu.|El cielo está azul.|Pl. cieux (poético).
+silence|noun|silencio|abstracto|Silence, s'il vous plaît !|¡Silencio, por favor!|Masculino.
+pièce|noun|habitación; pieza; moneda; obra de teatro|casa,cultura|Un appartement de trois pièces.|Un piso de tres habitaciones.|
+sorte|noun|tipo; clase|abstracto|Quelle sorte de musique ?|¿Qué tipo de música?|
+plaisir|noun|placer; gusto|emociones|Avec plaisir !|¡Con mucho gusto!|
+cause|noun|causa|abstracto|À cause de la pluie.|A causa de la lluvia.|
+bois|noun|madera; bosque|naturaleza|Une table en bois.|Una mesa de madera.|Invariable.
+chef|noun|jefe; chef|trabajo|C'est mon chef.|Es mi jefe.|
+lumière|noun|luz|casa,naturaleza|Éteins la lumière.|Apaga la luz.|
+chien|noun|perro|naturaleza,casa|J'ai un chien.|Tengo un perro.|
+mur|noun|pared; muro|casa|Une photo au mur.|Una foto en la pared.|
+verre|noun|vaso; vidrio; copa|casa,comida|Un verre d'eau.|Un vaso de agua.|
+partie|noun|parte; partida|abstracto|Une partie du travail.|Parte del trabajo.|
+cheveu|noun|pelo (un cabello)|cuerpo|Elle a les cheveux longs.|Tiene el pelo largo.|Casi siempre en plural: les cheveux.
+mari|noun|marido|familia|Mon mari est français.|Mi marido es francés.|
+reste|noun|resto|cantidad|Le reste du temps.|El resto del tiempo.|
+bruit|noun|ruido|abstracto|Quel bruit !|¡Qué ruido!|
+bouche|noun|boca|cuerpo|Ouvre la bouche.|Abre la boca.|
+esprit|noun|espíritu; mente; ingenio|abstracto|Ça m'est venu à l'esprit.|Se me ocurrió.|
+droit|noun|derecho|sociedad|Tu as le droit de dire non.|Tienes derecho a decir que no.|
+fenêtre|noun|ventana|casa|Ouvre la fenêtre.|Abre la ventana.|
+âge|noun|edad|personas|Quel âge as-tu ?|¿Cuántos años tienes?|Masculino.
+compte|noun|cuenta|economia|Un compte en banque.|Una cuenta bancaria.|
+mer|noun|mar|naturaleza,viajes|On va à la mer.|Vamos al mar.|Femenino.
+état|noun|estado|abstracto,sociedad|En bon état.|En buen estado.|
+jeu|noun|juego|tiempo_libre|Un jeu de cartes.|Una baraja de cartas.|Pl. jeux.
+police|noun|policía|sociedad|Appelez la police !|¡Llamen a la policía!|
+chemin|noun|camino|lugares|Je connais le chemin.|Conozco el camino.|
+endroit|noun|sitio; lugar|lugares|Un bel endroit.|Un sitio bonito.|
+journée|noun|día (duración)|tiempo|Bonne journée !|¡Que tengas un buen día!|
+doigt|noun|dedo|cuerpo|Je me suis coupé le doigt.|Me he cortado el dedo.|La g y la t no se pronuncian: [dwa].
+papa|noun|papá|familia|Papa travaille.|Papá trabaja.|
+sens|noun|sentido|abstracto|Ça n'a pas de sens.|No tiene sentido.|La s final se pronuncia: [sɑ̃s].
+jambe|noun|pierna|cuerpo|J'ai mal à la jambe.|Me duele la pierna.|
+parent|noun|padre o madre; pariente|familia|Mes parents habitent à Lyon.|Mis padres viven en Lyon.|Les parents = los padres.
+vérité|noun|verdad|abstracto|Dis-moi la vérité.|Dime la verdad.|
+salle|noun|sala|casa|La salle de bains.|El cuarto de baño.|
+arme|noun|arma|sociedad|Il a une arme.|Tiene un arma.|
+service|noun|servicio; favor|trabajo|Tu peux me rendre un service ?|¿Me puedes hacer un favor?|
+film|noun|película|cultura,tiempo_libre|On regarde un film ?|¿Vemos una película?|
+milieu|noun|medio; centro|lugares|Au milieu de la nuit.|En mitad de la noche.|
+papier|noun|papel|educacion|Une feuille de papier.|Una hoja de papel.|
+docteur|noun|doctor; médico|salud|Il faut appeler le docteur.|Hay que llamar al médico.|
+épaule|noun|hombro|cuerpo|J'ai mal à l'épaule.|Me duele el hombro.|
+cours|noun|clase; curso|educacion|J'ai cours à neuf heures.|Tengo clase a las nueve.|Invariable.
+bureau|noun|oficina; escritorio|trabajo|Je suis au bureau.|Estoy en la oficina.|Pl. bureaux.
+dos|noun|espalda|cuerpo|J'ai mal au dos.|Me duele la espalda.|Invariable; la s no se pronuncia.
+geste|noun|gesto|abstracto|Un beau geste.|Un bonito gesto.|
+effet|noun|efecto|abstracto|En effet.|Efectivamente.|
+journal|noun|periódico; diario|medios|Je lis le journal.|Leo el periódico.|Pl. journaux.
+cheval|noun|caballo|naturaleza|Il monte à cheval.|Monta a caballo.|Pl. chevaux.
+bord|noun|borde; orilla|lugares|Au bord de la mer.|A orillas del mar.|
+photo|noun|foto|cultura,tecnologia|Je prends une photo.|Saco una foto.|
+sac|noun|bolso; bolsa|compras,ropa|Mon sac est lourd.|Mi bolso pesa.|
+coin|noun|rincón; esquina|lugares|Au coin de la rue.|En la esquina de la calle.|
+vent|noun|viento|naturaleza|Il y a du vent.|Hace viento.|
+retour|noun|vuelta; regreso|viajes|Un billet aller-retour.|Un billete de ida y vuelta.|
+âme|noun|alma|abstracto,emociones|Une âme sœur.|Un alma gemela.|
+arbre|noun|árbol|naturaleza|Un grand arbre.|Un árbol grande.|
+rêve|noun|sueño (lo soñado)|emociones|Un beau rêve.|Un bonito sueño.|Sommeil = ganas de dormir.
+musique|noun|música|cultura|J'aime la musique.|Me encanta la música.|
+attention|noun|atención; cuidado|abstracto|Attention à la marche !|¡Cuidado con el escalón!|
+parole|noun|palabra (hablada)|comunicacion|Je te donne ma parole.|Te doy mi palabra.|
+couleur|noun|color|colores|Quelle couleur préfères-tu ?|¿Qué color prefieres?|Femenino.
+maître|noun|maestro; amo|educacion|Le maître d'école.|El maestro de escuela.|
+ombre|noun|sombra|naturaleza|À l'ombre.|A la sombra.|Femenino.
+roi|noun|rey|sociedad|Le roi de France.|El rey de Francia.|
+peau|noun|piel|cuerpo|Une peau douce.|Una piel suave.|Pl. peaux.
+patron|noun|jefe; dueño|trabajo|Le patron du restaurant.|El dueño del restaurante.|Falso amigo parcial.
+hôtel|noun|hotel|viajes|Un hôtel près de la plage.|Un hotel cerca de la playa.|H muda: l'hôtel.
+image|noun|imagen|cultura|Une belle image.|Una imagen bonita.|Femenino.
+rapport|noun|relación; informe|abstracto,trabajo|Quel rapport ?|¿Qué tiene que ver?|
+forme|noun|forma|abstracto,salud|Je suis en forme.|Estoy en forma.|
+oreille|noun|oreja; oído|cuerpo|J'ai mal à l'oreille.|Me duele el oído.|
+faute|noun|culpa; falta; error|abstracto|C'est ma faute.|Es culpa mía.|
+fleur|noun|flor|naturaleza|Un bouquet de fleurs.|Un ramo de flores.|Femenino.
+dame|noun|señora; dama|personas|Une vieille dame.|Una señora mayor.|
+copain|noun|amigo; novio (coloquial)|personas|Mon copain s'appelle Paul.|Mi novio se llama Paul.|Fem. copine.
+souvenir|noun|recuerdo|emociones|Un bon souvenir.|Un buen recuerdo.|
+lèvre|noun|labio|cuerpo|Les lèvres rouges.|Los labios rojos.|
+téléphone|noun|teléfono|tecnologia|Ton téléphone sonne.|Te suena el teléfono.|
+pierre|noun|piedra|naturaleza|Une maison en pierre.|Una casa de piedra.|
+carte|noun|tarjeta; mapa; carta (menú)|viajes,compras|La carte, s'il vous plaît.|La carta, por favor.|
+début|noun|comienzo|tiempo|Au début.|Al principio.|
+confiance|noun|confianza|emociones|J'ai confiance en toi.|Confío en ti.|
+oncle|noun|tío|familia|Mon oncle habite à Nice.|Mi tío vive en Niza.|
+nez|noun|nariz|cuerpo|J'ai le nez qui coule.|Me moquea la nariz.|Masculino; invariable.
+habitude|noun|costumbre|abstracto|Comme d'habitude.|Como de costumbre.|Femenino; h muda.
+ligne|noun|línea|abstracto,transporte|La ligne de métro.|La línea de metro.|
+sourire|noun|sonrisa|emociones|Un beau sourire.|Una bonita sonrisa.|Masculino.
+fête|noun|fiesta|cultura,tiempo_libre|Bonne fête !|¡Feliz santo / fiesta!|
+paix|noun|paz|sociedad|Laisse-moi en paix.|Déjame en paz.|
+armée|noun|ejército|sociedad|Il est dans l'armée.|Está en el ejército.|
+mariage|noun|boda; matrimonio|familia|Un mariage en été.|Una boda en verano.|
+seconde|noun|segundo|tiempo|Une seconde !|¡Un segundo!|La c se pronuncia [g].
+jardin|noun|jardín|casa,naturaleza|Les enfants jouent dans le jardin.|Los niños juegan en el jardín.|
+odeur|noun|olor|abstracto|Une bonne odeur.|Un buen olor.|Femenino.
+signe|noun|señal; signo|comunicacion|Fais-moi signe.|Avísame.|
+numéro|noun|número|numeros|Mon numéro de téléphone.|Mi número de teléfono.|
+bonheur|noun|felicidad|emociones|Je te souhaite beaucoup de bonheur.|Te deseo mucha felicidad.|
+village|noun|pueblo|lugares|Un petit village.|Un pueblo pequeño.|
+boulot|noun|curro; trabajo (coloquial)|trabajo|Je vais au boulot.|Voy al curro.|Coloquial.
+soldat|noun|soldado|sociedad|Un soldat français.|Un soldado francés.|
+bébé|noun|bebé|familia|Le bébé dort.|El bebé duerme.|Masculino aunque sea niña.
+plan|noun|plan; plano|abstracto,ciudad|Un plan de la ville.|Un plano de la ciudad.|
+prix|noun|precio; premio|compras|Quel est le prix ?|¿Cuál es el precio?|Invariable.
+sentiment|noun|sentimiento|emociones|J'ai le sentiment que…|Tengo la sensación de que…|
+robe|noun|vestido|ropa|Une robe d'été.|Un vestido de verano.|
+vue|noun|vista|abstracto|Une belle vue.|Una vista bonita.|
+aide|noun|ayuda|abstracto|Merci pour ton aide.|Gracias por tu ayuda.|
+manière|noun|manera|abstracto|De cette manière.|De esta manera.|
+honneur|noun|honor|sociedad|C'est un honneur.|Es un honor.|Masculino; h muda.
+groupe|noun|grupo|sociedad|Un groupe d'amis.|Un grupo de amigos.|
+sujet|noun|tema; sujeto|comunicacion|Changeons de sujet.|Cambiemos de tema.|
+intérieur|noun|interior|lugares|À l'intérieur.|Dentro.|
+joie|noun|alegría|emociones|Quelle joie !|¡Qué alegría!|
+chat|noun|gato|naturaleza,casa|Le chat dort sur le lit.|El gato duerme en la cama.|La t no se pronuncia.
+cuisine|noun|cocina|casa,comida|La cuisine française.|La cocina francesa.|
+mouvement|noun|movimiento|abstracto|Un mouvement brusque.|Un movimiento brusco.|
+président|noun|presidente|sociedad|Le président de la République.|El presidente de la República.|
+scène|noun|escena; escenario|cultura|Sur scène.|En el escenario.|
+boîte|noun|caja; discoteca|casa|Une boîte de chocolats.|Una caja de bombones.|
+cour|noun|patio; corte|casa|Les enfants jouent dans la cour.|Los niños juegan en el patio.|
+prison|noun|cárcel|sociedad|Il est en prison.|Está en la cárcel.|Femenino.
+exemple|noun|ejemplo|educacion|Par exemple.|Por ejemplo.|
+peuple|noun|pueblo|sociedad|Le peuple français.|El pueblo francés.|
+balle|noun|pelota; bala|deporte|Lance la balle.|Lanza la pelota.|
+situation|noun|situación|abstracto|Une situation difficile.|Una situación difícil.|
+église|noun|iglesia|ciudad,cultura|Une vieille église.|Una iglesia antigua.|
+pensée|noun|pensamiento|abstracto|Une pensée pour toi.|Un pensamiento para ti.|
+bateau|noun|barco|transporte|On prend le bateau.|Cogemos el barco.|Pl. bateaux.
+époque|noun|época|tiempo|À cette époque.|En aquella época.|
+avion|noun|avión|transporte,viajes|Je prends l'avion.|Cojo el avión.|Masculino.
+gauche|noun|izquierda|lugares|À gauche.|A la izquierda.|
+droite|noun|derecha|lugares|À droite.|A la derecha.|
+avis|noun|opinión|comunicacion|À mon avis.|En mi opinión.|Invariable.
+ennemi|noun|enemigo|sociedad|Un ennemi dangereux.|Un enemigo peligroso.|
+faim|noun|hambre|comida|J'ai faim.|Tengo hambre.|Avoir faim. Femenino.
+soif|noun|sed|comida|J'ai soif.|Tengo sed.|Avoir soif.
+dent|noun|diente|cuerpo,salud|J'ai mal aux dents.|Me duelen las muelas.|Femenino.
+goût|noun|gusto; sabor|comida|Ça a un goût bizarre.|Tiene un sabor raro.|
+secret|noun|secreto|abstracto|C'est un secret.|Es un secreto.|
+visite|noun|visita|viajes|Une visite guidée.|Una visita guiada.|
+trou|noun|agujero|abstracto|Un trou dans le mur.|Un agujero en la pared.|
+sol|noun|suelo|casa|Par terre, sur le sol.|En el suelo.|
+vin|noun|vino|comida|Un verre de vin rouge.|Una copa de vino tinto.|
+réponse|noun|respuesta|comunicacion|La bonne réponse.|La respuesta correcta.|
+poche|noun|bolsillo|ropa|Dans ma poche.|En mi bolsillo.|
+langue|noun|lengua; idioma|comunicacion,cuerpo|Tu parles quelles langues ?|¿Qué idiomas hablas?|
+tante|noun|tía|familia|Ma tante est infirmière.|Mi tía es enfermera.|
+gouvernement|noun|gobierno|sociedad|Le nouveau gouvernement.|El nuevo gobierno.|
+client|noun|cliente|compras,trabajo|Le client est roi.|El cliente siempre tiene razón.|
+été|noun|verano|tiempo,naturaleza|En été, il fait chaud.|En verano hace calor.|Masculino; en été.
+hiver|noun|invierno|tiempo,naturaleza|En hiver, il neige.|En invierno nieva.|Masculino; en hiver.
+printemps|noun|primavera|tiempo,naturaleza|Au printemps.|En primavera.|Masculino; au printemps.
+automne|noun|otoño|tiempo,naturaleza|En automne.|En otoño.|La m no se pronuncia: [otɔn].
+départ|noun|salida; partida|viajes|L'heure du départ.|La hora de salida.|
+oiseau|noun|pájaro|naturaleza|Un oiseau chante.|Un pájaro canta.|Pl. oiseaux.
+moyen|noun|medio|abstracto|Un moyen de transport.|Un medio de transporte.|
+classe|noun|clase|educacion|Une classe de vingt élèves.|Una clase de veinte alumnos.|
+honte|noun|vergüenza|emociones|J'ai honte.|Me da vergüenza.|H aspirada: la honte.
+avenir|noun|futuro|tiempo|Dans l'avenir.|En el futuro.|
+loi|noun|ley|sociedad|C'est la loi.|Es la ley.|
+genou|noun|rodilla|cuerpo|Je me suis fait mal au genou.|Me he hecho daño en la rodilla.|Pl. genoux.
+escalier|noun|escalera|casa|Prends l'escalier.|Coge las escaleras.|
+cigarette|noun|cigarrillo|salud|Une cigarette ?|¿Un cigarrillo?|
+effort|noun|esfuerzo|abstracto|Fais un effort.|Haz un esfuerzo.|
+larme|noun|lágrima|emociones|Des larmes de joie.|Lágrimas de alegría.|
+soirée|noun|tarde-noche; velada; fiesta|tiempo,tiempo_libre|Bonne soirée !|¡Buenas noches! (que pases buena velada)|
+million|noun|millón|numeros|Un million d'euros.|Un millón de euros.|
+siècle|noun|siglo|tiempo|Au XXe siècle.|En el siglo XX.|
+lendemain|noun|día siguiente|tiempo|Le lendemain matin.|A la mañana siguiente.|
+intérêt|noun|interés|abstracto|Ça n'a aucun intérêt.|No tiene ningún interés.|
+quartier|noun|barrio|ciudad|Un quartier calme.|Un barrio tranquilo.|
+passé|noun|pasado|tiempo|Oublie le passé.|Olvida el pasado.|
+liberté|noun|libertad|sociedad|Liberté, égalité, fraternité.|Libertad, igualdad, fraternidad.|
+cadeau|noun|regalo|cultura,compras|Un cadeau d'anniversaire.|Un regalo de cumpleaños.|Pl. cadeaux.
+erreur|noun|error|abstracto|C'est une erreur.|Es un error.|Femenino.
+appartement|noun|piso; apartamento|casa|Un appartement au centre.|Un piso en el centro.|
+appel|noun|llamada|comunicacion|Un appel téléphonique.|Una llamada telefónica.|
+mètre|noun|metro (medida)|cantidad|Deux mètres.|Dos metros.|
+retard|noun|retraso|tiempo|Je suis en retard.|Llego tarde.|
+grand-père|noun|abuelo|familia|Mon grand-père a soixante-dix ans.|Mi abuelo tiene setenta años.|
+grand-mère|noun|abuela|familia|Ma grand-mère fait des gâteaux.|Mi abuela hace pasteles.|
+mémoire|noun|memoria|abstracto|J'ai une mauvaise mémoire.|Tengo mala memoria.|Femenino.
+conseil|noun|consejo|comunicacion|Un bon conseil.|Un buen consejo.|
+pluie|noun|lluvia|naturaleza|Sous la pluie.|Bajo la lluvia.|
+clé|noun|llave|casa|J'ai perdu mes clés.|He perdido las llaves.|También clef.
+île|noun|isla|naturaleza,viajes|Une île déserte.|Una isla desierta.|
+dimanche|noun|domingo|tiempo|Le dimanche, je me repose.|Los domingos descanso.|
+lundi|noun|lunes|tiempo|À lundi !|¡Hasta el lunes!|
+mardi|noun|martes|tiempo|Mardi prochain.|El martes que viene.|
+mercredi|noun|miércoles|tiempo|Le mercredi après-midi.|Los miércoles por la tarde.|
+jeudi|noun|jueves|tiempo|Jeudi soir.|El jueves por la noche.|
+vendredi|noun|viernes|tiempo|Vendredi, c'est la fête !|¡El viernes hay fiesta!|
+samedi|noun|sábado|tiempo|Samedi matin.|El sábado por la mañana.|
+choix|noun|elección|abstracto|Tu n'as pas le choix.|No tienes elección.|Invariable.
+équipe|noun|equipo|deporte,trabajo|Notre équipe a gagné.|Nuestro equipo ganó.|
+morceau|noun|trozo|cantidad,comida|Un morceau de pain.|Un trozo de pan.|Pl. morceaux.
+cousin|noun|primo|familia|Mon cousin est sympa.|Mi primo es majo.|Fem. cousine.
+animal|noun|animal|naturaleza|Un animal domestique.|Un animal doméstico.|Pl. animaux.
+phrase|noun|frase; oración|comunicacion,educacion|Répète la phrase.|Repite la frase.|
+professeur|noun|profesor|educacion,trabajo|Mon professeur de français.|Mi profesor de francés.|
+bouteille|noun|botella|comida|Une bouteille d'eau.|Una botella de agua.|
+surprise|noun|sorpresa|emociones|Quelle surprise !|¡Qué sorpresa!|
+message|noun|mensaje|comunicacion,tecnologia|Laisse un message.|Deja un mensaje.|
+sommeil|noun|sueño (ganas de dormir)|salud|J'ai sommeil.|Tengo sueño.|Avoir sommeil.
+campagne|noun|campo; campaña|lugares,naturaleza|On habite à la campagne.|Vivimos en el campo.|
+chaise|noun|silla|casa|Prends une chaise.|Coge una silla.|
+glace|noun|hielo; helado; espejo|comida|Une glace à la vanille.|Un helado de vainilla.|
+bain|noun|baño|casa|Je prends un bain.|Me doy un baño.|
+conversation|noun|conversación|comunicacion|Une longue conversation.|Una conversación larga.|
+dîner|noun|cena|comida|Le dîner est prêt.|La cena está lista.|
+déjeuner|noun|comida (mediodía)|comida|Le déjeuner est à midi.|La comida es a mediodía.|Petit-déjeuner = desayuno.
+petit-déjeuner|noun|desayuno|comida|Le petit-déjeuner est servi.|El desayuno está servido.|
+nature|noun|naturaleza|naturaleza|J'aime la nature.|Me encanta la naturaleza.|
+page|noun|página|educacion|Page dix.|Página diez.|Femenino.
+course|noun|carrera; recado|deporte,compras|Je fais les courses.|Hago la compra.|Faire les courses = hacer la compra.
+direction|noun|dirección|lugares|Dans quelle direction ?|¿En qué dirección?|
+accident|noun|accidente|transporte|Un accident de voiture.|Un accidente de coche.|
+machine|noun|máquina|tecnologia|La machine à laver.|La lavadora.|
+sécurité|noun|seguridad|sociedad|La ceinture de sécurité.|El cinturón de seguridad.|
+vêtement|noun|prenda; (pl.) ropa|ropa|Des vêtements chauds.|Ropa de abrigo.|
+vacances|noun|vacaciones|tiempo_libre,viajes|Bonnes vacances !|¡Buenas vacaciones!|Femenino plural.
+avocat|noun|abogado; aguacate|trabajo,comida|Il est avocat.|Es abogado.|Dos sentidos.
+crime|noun|crimen|sociedad|Un crime horrible.|Un crimen horrible.|
+forêt|noun|bosque|naturaleza|Une promenade en forêt.|Un paseo por el bosque.|
+côte|noun|costa; costilla|naturaleza,viajes|La côte atlantique.|La costa atlántica.|
+pont|noun|puente|ciudad|Le pont sur la Seine.|El puente sobre el Sena.|
+détail|noun|detalle|abstracto|Un petit détail.|Un pequeño detalle.|
+école|noun|escuela|educacion|Les enfants vont à l'école.|Los niños van al colegio.|
+gare|noun|estación (de tren)|transporte,ciudad|À la gare.|En la estación.|
+métro|noun|metro|transporte,ciudad|Je prends le métro.|Cojo el metro.|
+bus|noun|autobús|transporte,ciudad|J'attends le bus.|Espero el autobús.|La s se pronuncia: [bys].
+vélo|noun|bicicleta|transporte,deporte|Je vais au travail à vélo.|Voy al trabajo en bici.|
+magasin|noun|tienda|compras|Le magasin ferme à vingt heures.|La tienda cierra a las ocho de la tarde.|Falso amigo: no es «almacén».
+marché|noun|mercado|compras|Le marché du samedi.|El mercado del sábado.|
+pharmacie|noun|farmacia|salud,ciudad|La pharmacie est fermée.|La farmacia está cerrada.|
+restaurant|noun|restaurante|comida,ciudad|On mange au restaurant ?|¿Comemos en un restaurante?|
+musée|noun|museo|cultura,ciudad|Le musée du Louvre.|El museo del Louvre.|Masculino.
+plage|noun|playa|viajes,naturaleza|On va à la plage.|Vamos a la playa.|
+montagne|noun|montaña|naturaleza|À la montagne.|En la montaña.|
+rivière|noun|río (afluente)|naturaleza|Une petite rivière.|Un riachuelo.|Fleuve = río que desemboca en el mar.
+neige|noun|nieve|naturaleza|Il y a de la neige.|Hay nieve.|
+chaleur|noun|calor|naturaleza|Quelle chaleur !|¡Qué calor!|Femenino.
+froid|noun|frío|naturaleza|J'ai froid.|Tengo frío.|
+fruit|noun|fruta|comida|Je mange des fruits.|Como fruta.|
+légume|noun|verdura|comida|Des légumes frais.|Verdura fresca.|Masculino.
+pomme|noun|manzana|comida|Une tarte aux pommes.|Una tarta de manzana.|Pomme de terre = patata.
+fromage|noun|queso|comida|Du fromage français.|Queso francés.|
+sucre|noun|azúcar|comida|Sans sucre.|Sin azúcar.|Masculino.
+sel|noun|sal|comida|Passe-moi le sel.|Pásame la sal.|Masculino.
+poisson|noun|pescado; pez|comida,naturaleza|Du poisson grillé.|Pescado a la parrilla.|
+poulet|noun|pollo|comida|Du poulet rôti.|Pollo asado.|
+œuf|noun|huevo|comida|Des œufs au plat.|Huevos fritos.|Pl. œufs [ø].
+thé|noun|té|comida|Un thé au citron.|Un té con limón.|
+bière|noun|cerveza|comida|Une bière fraîche.|Una cerveza fresca.|
+gâteau|noun|pastel; tarta|comida|Un gâteau au chocolat.|Un pastel de chocolate.|Pl. gâteaux.
+assiette|noun|plato|casa,comida|Une assiette de soupe.|Un plato de sopa.|
+couteau|noun|cuchillo|casa,comida|Un couteau bien aiguisé.|Un cuchillo bien afilado.|Pl. couteaux.
+tasse|noun|taza|casa,comida|Une tasse de café.|Una taza de café.|
+chaussure|noun|zapato|ropa|Des chaussures neuves.|Zapatos nuevos.|
+manteau|noun|abrigo|ropa|Mets ton manteau.|Ponte el abrigo.|Pl. manteaux.
+chemise|noun|camisa|ropa|Une chemise blanche.|Una camisa blanca.|
+pantalon|noun|pantalón|ropa|Un pantalon noir.|Un pantalón negro.|Singular en francés.
+ordinateur|noun|ordenador|tecnologia|Mon ordinateur est lent.|Mi ordenador va lento.|
+santé|noun|salud|salud|Bonne santé !|¡Que tengas buena salud!|
+fièvre|noun|fiebre|salud|J'ai de la fièvre.|Tengo fiebre.|
+médicament|noun|medicamento|salud|Prends ton médicament.|Tómate el medicamento.|
+ventre|noun|vientre; barriga|cuerpo,salud|J'ai mal au ventre.|Me duele la barriga.|
+cou|noun|cuello|cuerpo|J'ai mal au cou.|Me duele el cuello.|
+pied|noun|pie|cuerpo|À pied.|A pie.|

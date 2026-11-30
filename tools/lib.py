@@ -178,6 +178,6 @@ def lexique_to_ipa(p: str) -> str:
 
 def ipa_norm(p: str) -> str:
     """Normaliza IPA para comparar fuentes (quita barras, ˈ, ., ‿ y variantes de r)."""
-    p = p.strip().strip("/").replace("ˈ", "").replace(".", "").replace("ː", "").replace("‿", "")
+    p = p.strip().strip("/").replace("ˈ", "").replace(".", "").replace("ː", "").replace("‿", "").replace("ʼ", "").replace("'", "")
     p = p.replace("r", "ʁ").replace("ɑ̃", "ɑ̃").replace("ɑ", "a").replace("ɡ", "g")
     return ud.normalize("NFC", p)

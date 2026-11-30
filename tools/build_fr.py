@@ -11,6 +11,9 @@ FORM = collections.defaultdict(list)
 for r in csv.reader(io.open(f"{EXT}/Lexique383_v2/Lexique383_v2.csv", encoding="cp1252"), delimiter=";"):
     if r[0] == "1_ortho":
         continue
+    # Lexique383_v2 pasó por una hoja de cálculo que convirtió «vrai»/«faux» en TRUE/FALSE: se restauran.
+    r[0] = {"TRUE": "vrai", "FALSE": "faux"}.get(r[0], r[0]) if r[0] in ("TRUE", "FALSE") else r[0].replace("TRUE", "vrai")
+    r[2] = {"TRUE": "vrai", "FALSE": "faux"}.get(r[2], r[2])
     row = {"ortho": nfc(r[0]), "phon": r[1], "lemme": nfc(r[2]), "cgram": r[3], "genre": r[4], "nombre": r[5],
            "freq": float((r[8] or "0").replace(",", ".")) + float((r[9] or "0").replace(",", ".")), "infover": r[10]}
     LEX[row["lemme"]].append(row)
@@ -75,9 +78,9 @@ def conjugate(lemma):
     if pp.get("Participe Présent"):
         out.append((["V.PTCP", "PRS"], root + pp["Participe Présent"], "par:pre"))
     if pp.get("Participe Passé"):
-        f = pp["Participe Passé"][0][1]
-        if f:
-            out.append((["V.PTCP", "PST"], root + f, "par:pas"))
+        for (i, f), tg in zip(pp["Participe Passé"], (["MASC", "SG"], ["MASC", "PL"], ["FEM", "SG"], ["FEM", "PL"])):
+            if f:
+                out.append((["V.PTCP", "PST"] + ([] if tg == ["MASC", "SG"] else tg), root + f, "par:pas"))
     return out
 
 
@@ -122,7 +125,10 @@ for lemma, pos, gl, cats, ex, ex_es, note in rows:
             extra["gender"] = gg if len(g) == 1 else "mf"
         sg = next((r for r in lrows if r["ortho"] == lx(lemma)), None)
         pl = [r for r in lrows if r["nombre"] == "p" and r["ortho"] != lx(lemma)] or [r for r in lrows if r["nombre"] == "p"]
-        forms.append({"form": lemma, "tags": ["N", "SG"], "ipa": lexique_to_ipa(sg["phon"]) if sg else ipa, "ok": bool(sg)})
+        fsg = {"form": lemma, "tags": ["N", "SG"], "ok": bool(sg)}
+        if sg or ipa:
+            fsg["ipa"] = lexique_to_ipa(sg["phon"]) if sg else ipa.strip("/")
+        forms.append(fsg)
         if pl:
             p = max(pl, key=lambda r: r["freq"])
             pf = p["ortho"].replace("oe", "œ") if "œ" in lemma else p["ortho"]
@@ -150,6 +156,7 @@ for lemma, pos, gl, cats, ex, ex_es, note in rows:
         srcs.append("mlconjug3")
         um = UMF.get(lemma, {})
         n_lx = n_um = n_umbad = n_single = 0
+        variants_merged = 0
         for tags, f, lxtag in conj:
             ph = lex_phon(f, lemma, lxtag) or lex_phon(f, lemma)
             u = um.get(frozenset(tags))
@@ -161,9 +168,16 @@ for lemma, pos, gl, cats, ex, ex_es, note in rows:
                 fo["ipa"] = ph
             forms.append(fo)
             if uok is False:
-                issues.append(f"Verbiste «{f}» ≠ UniMorph «{', '.join(sorted(u))}» ({';'.join(tags)})")
+                alt = sorted(u)[0]
+                if f.replace("é", "è") == alt.replace("é", "è") or f.replace("ai", "ay") == alt.replace("ai", "ay"):
+                    fo["form"] = f"{f}, {alt}"; fo["ok"] = True; fo.pop("ipa", None)
+                    variants_merged += 1
+                else:
+                    issues.append(f"Verbiste «{f}» ≠ UniMorph «{', '.join(sorted(u))}» ({';'.join(tags)})")
             if not ok:
                 n_single += 1  # forma regular de plantilla Verbiste sin atestación en corpus (sobre todo tiempos literarios)
+        if variants_merged:
+            checks.append(f"{variants_merged} formas con doble grafía admitida (ortografía reformada de 1990 o -ay-/-ai-); se muestran ambas")
         if um:
             srcs.append("unimorph_fra")
         checks.append(f"formas con pronunciación en Lexique: {n_lx}/{len(conj)}; coincidencias UniMorph: {n_um} (difieren {n_umbad}); solo Verbiste: {n_single}")
@@ -191,6 +205,9 @@ for lemma, pos, gl, cats, ex, ex_es, note in rows:
     if res.get("_add"):
         checks.append("Revisado: " + res["_add_why"])
         issues[:] = [i for i in issues if not any(";".join(t) in i for t, _, _ in res["_add"])]
+    if res.get("_accept"):
+        issues[:] = [i for i in issues if not (i.startswith("Lema no encontrado") or i.startswith("IPA solo") or i.endswith("(sin entrada)"))]
+        checks.append("Revisado: " + res["_accept"])
     if res.get("_ipa"):
         ipa = res["_ipa"]; issues[:] = [i for i in issues if not i.startswith("IPA")]; checks.append("Revisado: " + res["_ipa_why"])
     for i in list(issues):

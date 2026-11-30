@@ -1,0 +1,155 @@
+# Bloque 1 (a): palabras gramaticales
+de|prep|de; desde|gramatical|C'est le livre de Paul.|Es el libro de Paul.|Se contrae: de + le = du, de + les = des. Elisión ante vocal: d'.
+le|det|el (artículo)|gramatical|Le chat dort.|El gato duerme.|Femenino la; plural les; ante vocal l'.
+un|det|un; uno|gramatical|J'ai un frère.|Tengo un hermano.|Femenino une; plural des.
+je|pron|yo|gramatical,personas|Je suis content.|Estoy contento.|Elisión ante vocal: j'ai.
+tu|pron|tú|gramatical,personas|Tu viens ?|¿Vienes?|Trato informal.
+il|pron|él|gramatical,personas|Il est grand.|Es alto.|También sujeto impersonal: il pleut.
+elle|pron|ella|gramatical,personas|Elle est médecin.|Es médica.|
+nous|pron|nosotros|gramatical,personas|Nous sommes amis.|Somos amigos.|Liaison: nous‿avons [nuz‿avɔ̃].
+vous|pron|vosotros; usted|gramatical,personas|Vous parlez espagnol ?|¿Habla usted español?|Cortesía; liaison: vous‿êtes.
+ils|pron|ellos|gramatical,personas|Ils habitent à Lyon.|Viven en Lyon.|
+on|pron|se; uno; nosotros (coloquial)|gramatical|On y va ?|¿Nos vamos?|Verbo en 3.ª singular.
+ce|pron|esto; ello|gramatical|C'est vrai.|Es verdad.|Ce + être: c'est.
+ça|pron|eso; esto|gramatical|Ça va ?|¿Qué tal?|Forma coloquial de cela.
+cela|pron|eso|gramatical|Cela dépend.|Depende.|Registro cuidado.
+qui|pron|quién; que|gramatical|Qui est là ?|¿Quién está ahí?|Relativo sujeto: l'homme qui parle.
+que|pron|qué; que|gramatical|Que fais-tu ?|¿Qué haces?|Relativo complemento: le livre que je lis.
+quoi|pron|qué|gramatical|C'est quoi ?|¿Qué es?|Forma tónica: tras preposición o al final.
+où|pron|dónde; donde|gramatical,lugares|Où est la gare ?|¿Dónde está la estación?|
+dont|pron|cuyo; del que|gramatical|C'est le livre dont je parle.|Es el libro del que hablo.|Sustituye a de + complemento.
+y|pron|allí; en ello|gramatical,lugares|J'y vais.|Voy (allí).|
+en|pron|de ello; de allí|gramatical|J'en ai deux.|Tengo dos (de ellos).|
+se|pron|se|gramatical|Il se lave.|Se lava.|Elisión: s'.
+me|pron|me|gramatical|Il me regarde.|Me mira.|Elisión: m'.
+te|pron|te|gramatical|Je te remercie.|Te lo agradezco.|Elisión: t'.
+lui|pron|él; le|gramatical|Je lui parle.|Le hablo.|Complemento indirecto y forma tónica masculina.
+leur|pron|les (a ellos)|gramatical|Je leur écris.|Les escribo.|Invariable como pronombre.
+moi|pron|yo; mí|gramatical,personas|C'est moi.|Soy yo.|Forma tónica.
+toi|pron|tú; ti|gramatical,personas|Et toi ?|¿Y tú?|Forma tónica.
+eux|pron|ellos (forma tónica)|gramatical|Je pense à eux.|Pienso en ellos.|
+rien|pron|nada|gramatical|Je ne vois rien.|No veo nada.|Con ne: ne… rien.
+personne|pron|nadie|gramatical|Il n'y a personne.|No hay nadie.|Con ne: ne… personne.
+quelqu'un|pron|alguien|gramatical|Quelqu'un a appelé.|Ha llamado alguien.|
+chacun|pron|cada uno|gramatical|Chacun son tour.|Cada uno a su turno.|
+celui|pron|el que; aquel|gramatical|Celui qui gagne.|El que gana.|Fem. celle; pl. ceux, celles.
+lequel|pron|cuál; el cual|gramatical|Lequel tu préfères ?|¿Cuál prefieres?|
+mon|det|mi|gramatical|Mon père.|Mi padre.|Fem. ma (mon ante vocal); pl. mes.
+ton|det|tu|gramatical|Ton livre.|Tu libro.|Fem. ta; pl. tes.
+son|det|su (de él/ella)|gramatical|Son ami.|Su amigo.|Concuerda con lo poseído, no con el poseedor.
+notre|det|nuestro|gramatical|Notre maison.|Nuestra casa.|Pl. nos.
+votre|det|vuestro; su (de usted)|gramatical|Votre passeport, s'il vous plaît.|Su pasaporte, por favor.|Pl. vos.
+leur|det|su (de ellos)|gramatical|Leur voiture.|Su coche.|Pl. leurs.
+ce|det|este; ese|gramatical|Ce livre est bon.|Este libro es bueno.|Fem. cette; masc. ante vocal cet; pl. ces.
+quel|det|qué; cuál|gramatical|Quel âge as-tu ?|¿Cuántos años tienes?|Fem. quelle; pl. quels, quelles.
+tout|det|todo|gramatical,cantidad|Tout le monde.|Todo el mundo.|Fem. toute; pl. tous, toutes.
+chaque|det|cada|gramatical,cantidad|Chaque jour.|Cada día.|
+quelque|det|algún|gramatical,cantidad|Quelques minutes.|Unos minutos.|Pl. quelques = algunos.
+aucun|det|ningún|gramatical|Aucun problème.|Ningún problema.|Con ne.
+plusieurs|det|varios|gramatical,cantidad|Plusieurs fois.|Varias veces.|Invariable.
+autre|adj|otro|adjetivos_comunes|Une autre fois.|Otra vez.|
+même|adj|mismo|adjetivos_comunes|La même chose.|Lo mismo.|Adverbio: incluso.
+à|prep|a; en|gramatical,lugares|Je vais à Paris.|Voy a París.|Se contrae: à + le = au; à + les = aux.
+en|prep|en|gramatical,lugares|Je vais en France.|Voy a Francia.|Con países femeninos, meses y medios de transporte.
+dans|prep|en; dentro de|gramatical,lugares|Le chat est dans la boîte.|El gato está dentro de la caja.|
+pour|prep|para; por|gramatical|C'est pour toi.|Es para ti.|
+par|prep|por|gramatical|Par ici.|Por aquí.|Agente de la pasiva y medio.
+sur|prep|sobre; en|gramatical,lugares|Le livre est sur la table.|El libro está sobre la mesa.|
+sous|prep|debajo de|gramatical,lugares|Sous le lit.|Debajo de la cama.|
+avec|prep|con|gramatical|Avec plaisir !|¡Con mucho gusto!|
+sans|prep|sin|gramatical|Café sans sucre.|Café sin azúcar.|
+chez|prep|en casa de|gramatical,lugares|Je suis chez moi.|Estoy en mi casa.|
+entre|prep|entre|gramatical|Entre nous.|Entre nosotros.|
+vers|prep|hacia|gramatical,lugares|Vers midi.|Hacia el mediodía.|
+avant|prep|antes de|gramatical,tiempo|Avant le dîner.|Antes de la cena.|
+après|prep|después de|gramatical,tiempo|Après le travail.|Después del trabajo.|
+pendant|prep|durante|gramatical,tiempo|Pendant les vacances.|Durante las vacaciones.|
+depuis|prep|desde; desde hace|gramatical,tiempo|Depuis hier.|Desde ayer.|
+devant|prep|delante de|gramatical,lugares|Devant la porte.|Delante de la puerta.|
+derrière|prep|detrás de|gramatical,lugares|Derrière la maison.|Detrás de la casa.|
+contre|prep|contra|gramatical|Contre le mur.|Contra la pared.|
+près|adv|cerca|adverbios,lugares|La gare est tout près.|La estación está muy cerca.|près de + sustantivo.
+parmi|prep|entre (varios)|gramatical|Parmi mes amis.|Entre mis amigos.|
+malgré|prep|a pesar de|gramatical|Malgré la pluie.|A pesar de la lluvia.|
+selon|prep|según|gramatical|Selon moi.|Según yo.|
+sauf|prep|salvo; excepto|gramatical|Tous sauf lui.|Todos menos él.|
+et|conj|y|gramatical|Toi et moi.|Tú y yo.|Nunca hay liaison tras et.
+ou|conj|o|gramatical|Thé ou café ?|¿Té o café?|Sin acento: o; où con acento: dónde.
+mais|conj|pero|gramatical|C'est cher, mais bon.|Es caro, pero bueno.|
+donc|conj|así que; por tanto|gramatical|Je pense, donc je suis.|Pienso, luego existo.|
+car|conj|pues; ya que|gramatical|Je reste, car il pleut.|Me quedo, porque llueve.|Registro escrito.
+ni|conj|ni|gramatical|Ni oui ni non.|Ni sí ni no.|
+si|conj|si|gramatical|Si tu veux.|Si quieres.|Elisión solo ante il/ils: s'il.
+quand|conj|cuando|gramatical,tiempo|Quand il pleut, je reste chez moi.|Cuando llueve, me quedo en casa.|
+comme|conj|como|gramatical|Comme tu veux.|Como quieras.|
+lorsque|conj|cuando (formal)|gramatical,tiempo|Lorsque je suis arrivé, il dormait.|Cuando llegué, dormía.|
+puisque|conj|ya que|gramatical|Puisque tu insistes.|Ya que insistes.|
+parce que|conj|porque|gramatical|Je reste parce que je suis malade.|Me quedo porque estoy enfermo.|
+pourtant|adv|sin embargo|adverbios|Il est riche, et pourtant malheureux.|Es rico y, sin embargo, infeliz.|
+cependant|adv|sin embargo|adverbios|Cependant, il faut partir.|Sin embargo, hay que irse.|
+ne|adv|no (partícula negativa)|gramatical|Je ne sais pas.|No lo sé.|Con pas, rien, jamais, personne… Se omite a menudo al hablar.
+pas|adv|no (con ne)|gramatical|Je ne veux pas.|No quiero.|
+plus|adv|más; ya no (con ne)|adverbios,cantidad|Je n'ai plus faim.|Ya no tengo hambre.|
+moins|adv|menos|adverbios,cantidad|Moins cher.|Más barato.|
+aussi|adv|también; tan|adverbios|Moi aussi.|Yo también.|
+oui|adv|sí|comunicacion|Oui, bien sûr.|Sí, claro.|
+non|adv|no|comunicacion|Non, merci.|No, gracias.|
+si|adv|sí (tras negación); tan|comunicacion|Tu ne viens pas ? — Si !|¿No vienes? — ¡Sí!|Contradice una pregunta negativa.
+là|adv|ahí; allí|adverbios,lugares|Je suis là.|Estoy aquí.|
+voici|prep|he aquí|gramatical|Voici mon frère.|Este es mi hermano.|
+voilà|prep|ahí está; ya está|gramatical|Voilà !|¡Ya está!|
+alors|adv|entonces|adverbios|Alors, on y va ?|Entonces, ¿vamos?|
+puis|adv|luego|adverbios,tiempo|Et puis ?|¿Y luego?|
+ensuite|adv|después; luego|adverbios,tiempo|Ensuite, on mange.|Después comemos.|
+enfin|adv|por fin; en fin|adverbios,tiempo|Enfin !|¡Por fin!|
+comment|adv|cómo|adverbios,comunicacion|Comment ça va ?|¿Cómo va?|
+pourquoi|adv|por qué|adverbios,comunicacion|Pourquoi pas ?|¿Por qué no?|
+combien|adv|cuánto|adverbios,cantidad|Combien ça coûte ?|¿Cuánto cuesta?|
+peut-être|adv|quizá|adverbios|Peut-être demain.|Quizá mañana.|
+vraiment|adv|realmente|adverbios|C'est vraiment bien.|Está realmente bien.|
+assez|adv|bastante; suficiente|adverbios,cantidad|J'en ai assez !|¡Ya estoy harto!|
+tant|adv|tanto|adverbios,cantidad|Tant mieux.|Mejor así.|
+tellement|adv|tanto; tan|adverbios,cantidad|Je t'aime tellement.|Te quiero tanto.|
+presque|adv|casi|adverbios|Presque fini.|Casi terminado.|
+seulement|adv|solamente|adverbios|Seulement deux euros.|Solo dos euros.|
+ainsi|adv|así|adverbios|C'est ainsi.|Es así.|
+mieux|adv|mejor|adverbios|Ça va mieux.|Va mejor.|Comparativo de bien.
+mal|adv|mal|adverbios|J'ai mal dormi.|He dormido mal.|
+juste|adv|justo; solo|adverbios|Juste un peu.|Solo un poco.|
+loin|adv|lejos|adverbios,lugares|C'est loin ?|¿Está lejos?|
+tard|adv|tarde|adverbios,tiempo|Il est tard.|Es tarde.|
+tôt|adv|temprano|adverbios,tiempo|Je me lève tôt.|Me levanto temprano.|
+bientôt|adv|pronto|adverbios,tiempo|À bientôt !|¡Hasta pronto!|
+longtemps|adv|mucho tiempo|adverbios,tiempo|Il y a longtemps.|Hace mucho tiempo.|
+parfois|adv|a veces|adverbios,tiempo|Parfois je cuisine.|A veces cocino.|
+surtout|adv|sobre todo|adverbios|Surtout pas !|¡Ni hablar!|
+plutôt|adv|más bien|adverbios|Plutôt bien.|Bastante bien.|
+autour|adv|alrededor|adverbios,lugares|Tout autour.|Todo alrededor.|
+ailleurs|adv|en otra parte|adverbios,lugares|Allons ailleurs.|Vámonos a otro sitio.|
+partout|adv|en todas partes|adverbios,lugares|Il y a du monde partout.|Hay gente por todas partes.|
+dehors|adv|fuera|adverbios,lugares|Il fait froid dehors.|Fuera hace frío.|
+debout|adv|de pie|adverbios|Je suis debout depuis six heures.|Estoy en pie desde las seis.|
+d'abord|adv|primero|adverbios,tiempo|D'abord, lave-toi les mains.|Primero, lávate las manos.|
+exactement|adv|exactamente|adverbios|Exactement !|¡Exacto!|
+doucement|adv|suavemente; despacio|adverbios|Parle doucement.|Habla bajo.|
+lentement|adv|lentamente|adverbios|Il marche lentement.|Camina despacio.|
+simplement|adv|simplemente|adverbios|Tout simplement.|Simplemente.|
+absolument|adv|absolutamente|adverbios|Absolument pas.|En absoluto.|
+complètement|adv|completamente|adverbios|J'ai complètement oublié.|Lo he olvidado por completo.|
+soudain|adv|de repente|adverbios,tiempo|Soudain, il a crié.|De repente, gritó.|
+sûrement|adv|seguramente|adverbios|Il viendra sûrement.|Seguramente vendrá.|
+deux|num|dos|numeros|Deux cafés, s'il vous plaît.|Dos cafés, por favor.|Liaison: deux‿enfants [døz‿ɑ̃fɑ̃].
+trois|num|tres|numeros|Trois jours.|Tres días.|
+quatre|num|cuatro|numeros|Quatre saisons.|Cuatro estaciones.|
+cinq|num|cinco|numeros|Cinq minutes.|Cinco minutos.|Ante consonante, la q final se pronuncia cada vez menos.
+six|num|seis|numeros|Six heures.|Las seis.|[sis] solo; [si] ante consonante; [siz] ante vocal.
+sept|num|siete|numeros|Sept jours.|Siete días.|La p no se pronuncia: [sɛt].
+huit|num|ocho|numeros|Huit heures.|Las ocho.|H aspirada: le huit.
+neuf|num|nueve|numeros|Neuf ans.|Nueve años.|Liaison especial: neuf‿ans [nœv‿ɑ̃].
+dix|num|diez|numeros|Dix euros.|Diez euros.|
+vingt|num|veinte|numeros|Vingt ans.|Veinte años.|[vɛ̃]; la t suena en 21-29.
+cent|num|cien|numeros|Cent euros.|Cien euros.|
+mille|num|mil|numeros|Mille mercis !|¡Mil gracias!|Invariable.
+merci|interj|gracias|comunicacion|Merci beaucoup !|¡Muchas gracias!|
+pardon|interj|perdón|comunicacion|Pardon, madame.|Perdón, señora.|
+salut|interj|hola; adiós (informal)|comunicacion|Salut, ça va ?|Hola, ¿qué tal?|
