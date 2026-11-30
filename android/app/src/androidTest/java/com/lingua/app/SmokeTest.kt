@@ -6,6 +6,7 @@ import androidx.compose.ui.test.ExperimentalTestApi
 import androidx.compose.ui.test.captureToImage
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.hasTestTag
+import androidx.compose.ui.test.hasClickAction
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onFirst
@@ -133,7 +134,9 @@ class UiSmokeTest {
         rule.onAllNodes(hasSetTextAction()).onFirst().performTextClearance()
         rule.onAllNodes(hasSetTextAction()).onFirst().performTextInput("γράφω")
         waitText("escribir")
-        rule.onAllNodesWithText("escribir", substring = true).onFirst().performClick()
+        rule.waitForIdle()
+        Thread.sleep(500)
+        rule.onAllNodes(hasText("escribir", substring = true) and hasClickAction()).onFirst().performClick()
         waitText("Aoristo")
         rule.onAllNodesWithText("Aoristo (pasado puntual)").onFirst().performScrollTo()
         shot("06b_grafo_aoristo")
