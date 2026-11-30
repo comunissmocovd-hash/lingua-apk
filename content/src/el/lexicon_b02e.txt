@@ -1,0 +1,91 @@
+# Bloque 2 (e): adverbios, pronombres, conjunciones, preposiciones e interjecciones
+πλέον|adv|indecl||ya (no); más|adverbios,tiempo|Δεν μένει πλέον εδώ.|Ya no vive aquí.|Formal; coloquial: πια.
+μόλις|adv|indecl||apenas; acabar de; en cuanto|adverbios,tiempo|Μόλις ήρθα.|Acabo de llegar.|Μόλις + verbo = en cuanto: μόλις φτάσεις, πάρε με.
+τουλάχιστον|adv|indecl||al menos|adverbios,cantidad|Περίμενε τουλάχιστον δέκα λεπτά.|Espera al menos diez minutos.|
+κυρίως|adv|indecl||sobre todo; principalmente|adverbios|Τρώω κυρίως λαχανικά.|Como sobre todo verdura.|
+σχετικά|adv|indecl||relativamente; respecto a|adverbios|Είναι σχετικά εύκολο.|Es relativamente fácil.|Σχετικά με = en relación con.
+πραγματικά|adv|indecl||realmente; de verdad|adverbios|Είναι πραγματικά ωραίο.|Es realmente bonito.|
+καλύτερα|adv|indecl||mejor|adverbios|Νιώθω καλύτερα σήμερα.|Hoy me siento mejor.|
+πρώην|adj|indecl||ex; antiguo|personas|Ο πρώην σύζυγός της.|Su exmarido.|Invariable.
+επιπλέον|adv|indecl||además; adicional|adverbios|Επιπλέον, είναι φτηνό.|Además, es barato.|
+αλλιώς|adv|indecl||de otro modo; si no|adverbios|Βιάσου, αλλιώς θα αργήσουμε.|Date prisa, si no llegaremos tarde.|
+απλώς|adv|indecl||simplemente; solo|adverbios|Απλώς ήθελα να σε δω.|Solo quería verte.|También απλά.
+πάντως|adv|indecl||de todos modos; en cualquier caso|adverbios|Πάντως, σε ευχαριστώ.|De todos modos, gracias.|
+παραπάνω|adv|indecl||más; arriba (en un texto)|adverbios,cantidad|Πλήρωσα δέκα ευρώ παραπάνω.|Pagué diez euros de más.|
+γενικά|adv|indecl||en general|adverbios|Γενικά είμαι ευχαριστημένος.|En general estoy contento.|
+ειδικά|adv|indecl||especialmente|adverbios|Μου αρέσουν τα φρούτα, ειδικά τα σταφύλια.|Me gusta la fruta, sobre todo las uvas.|
+κάποτε|adv|indecl||una vez; en otro tiempo; alguna vez|adverbios,tiempo|Κάποτε ζούσε εδώ ένας βασιλιάς.|Érase una vez un rey que vivía aquí.|
+δωρεάν|adv|indecl||gratis|adverbios,compras|Η είσοδος είναι δωρεάν.|La entrada es gratis.|
+εντελώς|adv|indecl||completamente|adverbios|Το ξέχασα εντελώς.|Lo olvidé por completo.|
+προφανώς|adv|indecl||evidentemente|adverbios|Προφανώς δεν ήξερε.|Evidentemente no lo sabía.|
+ιδιαίτερα|adv|indecl||especialmente; en particular|adverbios|Ήταν ιδιαίτερα ζεστά.|Hacía especialmente calor.|
+συνολικά|adv|indecl||en total|adverbios,cantidad|Συνολικά κοστίζει πενήντα ευρώ.|En total cuesta cincuenta euros.|
+έπειτα|adv|indecl||después; luego|adverbios,tiempo|Έπειτα πήγαμε για φαγητό.|Después fuimos a comer.|
+ύστερα|adv|indecl||después; luego|adverbios,tiempo|Ύστερα από δύο ώρες.|Al cabo de dos horas.|
+κάπως|adv|indecl||algo; un poco; de algún modo|adverbios|Νιώθω κάπως κουρασμένος.|Me siento algo cansado.|
+πέρα|adv|indecl||más allá; allá|adverbios,lugares|Πέρα από το βουνό.|Más allá de la montaña.|
+μέσω|prep|indecl||a través de; vía|gramatical|Ταξιδέψαμε μέσω Ρώμης.|Viajamos vía Roma.|Rige genitivo.
+λόγω|prep|indecl||debido a|gramatical|Λόγω της βροχής, ακυρώθηκε.|Debido a la lluvia, se canceló.|Rige genitivo.
+όπως|conj|indecl||como|gramatical|Κάνε όπως θέλεις.|Haz como quieras.|
+όπου|adv|indecl||donde|gramatical,lugares|Πήγαινε όπου θέλεις.|Ve adonde quieras.|
+όσο|adv|indecl||cuanto; mientras|gramatical,cantidad|Όσο πιο νωρίς, τόσο καλύτερα.|Cuanto antes, mejor.|
+πιο|adv|indecl||más (comparativo)|gramatical|Είναι πιο ψηλός από μένα.|Es más alto que yo.|
+μη|part|indecl||no (con subjuntivo e imperativo)|gramatical|Μη φεύγεις!|¡No te vayas!|Μη(ν) se usa con να y en prohibiciones; δεν con el indicativo.
+ως|prep|indecl||como (en calidad de); hasta|gramatical|Δουλεύει ως δάσκαλος.|Trabaja como profesor.|
+παρά|prep|indecl||a pesar de; menos (en la hora); que (comparación)|gramatical,tiempo|Είναι δέκα παρά πέντε.|Son las diez menos cinco.|Παρά το ότι = a pesar de que.
+αντί|prep|indecl||en lugar de|gramatical|Πάρε τσάι αντί για καφέ.|Toma té en lugar de café.|Αντί για + acusativo; αντί να + verbo.
+σαν|prep|indecl||como (semejanza)|gramatical|Τρέχει σαν άνεμος.|Corre como el viento.|
+άρα|conj|indecl||por tanto; entonces|gramatical|Σκέφτομαι, άρα υπάρχω.|Pienso, luego existo.|
+επομένως|conj|indecl||por consiguiente|gramatical|Βρέχει, επομένως θα μείνουμε σπίτι.|Llueve, así que nos quedaremos en casa.|
+εξάλλου|adv|indecl||además; por otra parte|adverbios|Εξάλλου, δεν έχω χρόνο.|Además, no tengo tiempo.|
+άλλωστε|adv|indecl||al fin y al cabo; además|adverbios|Άλλωστε, είναι φίλος μου.|Al fin y al cabo, es mi amigo.|
+είτε|conj|indecl||o (bien); ya sea|gramatical|Είτε σήμερα είτε αύριο.|O hoy o mañana.|
+ώστε|conj|indecl||de modo que; para que|gramatical|Μίλα δυνατά, ώστε να σε ακούσουν.|Habla alto para que te oigan.|Έτσι ώστε = de manera que.
+ώσπου|conj|indecl||hasta que|gramatical,tiempo|Περίμενε ώσπου να έρθω.|Espera hasta que llegue.|
+εάν|conj|indecl||si (condicional)|gramatical|Εάν θέλεις, έλα.|Si quieres, ven.|Más formal que αν.
+πιθανώς|adv|indecl||probablemente|adverbios|Πιθανώς θα βρέξει.|Probablemente lloverá.|
+σπάνια|adv|indecl||raramente|adverbios,tiempo|Σπάνια βγαίνει.|Rara vez sale.|
+καθημερινά|adv|indecl||a diario|adverbios,tiempo|Διαβάζω καθημερινά.|Leo a diario.|
+χώρια|adv|indecl||por separado; aparte|adverbios|Μένουν χώρια.|Viven separados.|
+ψηλά|adv|indecl||arriba; alto|adverbios,lugares|Το σπίτι είναι ψηλά στον λόφο.|La casa está en lo alto de la colina.|
+χαμηλά|adv|indecl||abajo; bajo|adverbios,lugares|Μίλα πιο χαμηλά.|Habla más bajo.|
+βαθιά|adv|indecl||profundamente; hondo|adverbios|Ανάπνευσε βαθιά.|Respira hondo.|
+ίσια|adv|indecl||recto; todo recto|adverbios,lugares|Πήγαινε ίσια.|Sigue todo recto.|
+ειλικρινά|adv|indecl||sinceramente|adverbios|Ειλικρινά, δεν ξέρω.|Sinceramente, no lo sé.|
+τελείως|adv|indecl||completamente|adverbios|Είναι τελείως διαφορετικό.|Es completamente distinto.|
+μάταια|adv|indecl||en vano|adverbios|Τον περιμέναμε μάταια.|Lo esperamos en vano.|
+οπωσδήποτε|adv|indecl||sin falta; a toda costa|adverbios|Έλα οπωσδήποτε!|¡Ven sin falta!|
+εκείνος|pron|a-os-i-o||aquel; él|gramatical|Εκείνο το σπίτι είναι δικό μου.|Aquella casa es mía.|
+τέτοιος|pron|a-os-a-o||tal; semejante|gramatical|Δεν έχω δει ποτέ τέτοιο πράγμα.|Nunca he visto una cosa así.|
+τόσος|pron|a-os-i-o||tanto|gramatical,cantidad|Γιατί τόση βιασύνη;|¿Por qué tanta prisa?|
+πόσος|pron|a-os-i-o||cuánto|gramatical,cantidad|Πόσα χρόνια είσαι;|¿Cuántos años tienes?|
+οποίος|pron|a-os-a-o||el cual; que|gramatical|Ο φίλος, ο οποίος ζει στην Αθήνα.|El amigo, el cual vive en Atenas.|Relativo formal; coloquial που.
+όποιος|pron|a-os-a-o||quien; quienquiera que|gramatical|Όποιος θέλει, ας έρθει.|Quien quiera, que venga.|
+δικός|pron|a-os-i-o||propio; mío/tuyo… (posesivo enfático)|gramatical|Αυτό το βιβλίο είναι δικό μου.|Este libro es mío.|Va con pronombre átono: δικός μου, δική σου.
+κάμποσος|pron|a-os-i-o||bastante; unos cuantos|gramatical,cantidad|Έμεινα κάμποσες μέρες.|Me quedé unos cuantos días.|Coloquial.
+εαυτός|noun|||uno mismo|gramatical,personas|Πρόσεχε τον εαυτό σου.|Cuídate.|Siempre con posesivo: ο εαυτός μου.
+μπράβο|interj|indecl||¡bravo!; ¡muy bien!|comunicacion|Μπράβο σου!|¡Muy bien!|
+άντε|interj|indecl||¡venga!; ¡vamos!|comunicacion|Άντε, πάμε!|¡Venga, vamos!|Coloquial.
+ορίστε|interj|indecl||aquí tiene; ¿perdón?; ¿diga?|comunicacion|Ορίστε τα ρέστα σας.|Aquí tiene el cambio.|Al teléfono: ¿diga?; para pedir repetición: ¿cómo?
+αχ|interj|indecl||¡ay!|comunicacion|Αχ, τι ωραία!|¡Ay, qué bonito!|
+ωχ|interj|indecl||¡uy!; ¡ay! (dolor, susto)|comunicacion|Ωχ, ξέχασα το πορτοφόλι!|¡Uy, me olvidé la cartera!|
+ουφ|interj|indecl||¡uf!|comunicacion|Ουφ, τελείωσα!|¡Uf, he terminado!|
+όπα|interj|indecl||¡epa!; ¡ojo!|comunicacion|Όπα, πρόσεχε!|¡Epa, cuidado!|
+εμπρός|interj|indecl||¿diga? (al teléfono); ¡adelante!|comunicacion|Εμπρός; Ποιος είναι;|¿Diga? ¿Quién es?|
+υπέρ|prep|indecl||a favor de; por|gramatical|Είμαι υπέρ της πρότασης.|Estoy a favor de la propuesta.|Rige genitivo. Τα υπέρ και τα κατά = los pros y los contras.
+περί|prep|indecl||acerca de; alrededor de|gramatical|Περί τίνος πρόκειται;|¿De qué se trata?|Culto. Περίπου = aproximadamente.
+χάρη σε|prep|indecl||gracias a|gramatical|Χάρη σε σένα τα κατάφερα.|Gracias a ti lo logré.|
+δίχως|prep|indecl||sin|gramatical|Δίχως αμφιβολία.|Sin duda.|Sinónimo literario de χωρίς.
+μεταξύ μας|adv|indecl||entre nosotros|comunicacion|Μεταξύ μας, δεν μου αρέσει.|Entre nosotros, no me gusta.|
+μέχρι τώρα|adv|indecl||hasta ahora|tiempo|Μέχρι τώρα όλα καλά.|Hasta ahora todo bien.|
+από τότε|adv|indecl||desde entonces|tiempo|Από τότε δεν τον ξαναείδα.|Desde entonces no lo he vuelto a ver.|
+προχτές|adv|indecl||anteayer|tiempo|Ήρθε προχτές.|Vino anteayer.|Variante de προχθές.
+τωρινός|adj|||actual; de ahora|tiempo|Η τωρινή κατάσταση.|La situación actual.|
+πάνω από|prep|indecl||encima de; más de|gramatical,lugares|Πάνω από εκατό άτομα.|Más de cien personas.|
+κάτω από|prep|indecl||debajo de; menos de|gramatical,lugares|Η γάτα είναι κάτω από το τραπέζι.|El gato está debajo de la mesa.|
+μπροστά από|prep|indecl||delante de|gramatical,lugares|Σε περιμένω μπροστά από το σινεμά.|Te espero delante del cine.|
+πίσω από|prep|indecl||detrás de|gramatical,lugares|Πίσω από το σπίτι υπάρχει κήπος.|Detrás de la casa hay un jardín.|
+μακριά από|prep|indecl||lejos de|gramatical,lugares|Μακριά από την πόλη.|Lejos de la ciudad.|
+γύρω από|prep|indecl||alrededor de|gramatical,lugares|Γύρω από το τραπέζι.|Alrededor de la mesa.|
+έξω από|prep|indecl||fuera de|gramatical,lugares|Περιμένω έξω από την πόρτα.|Espero fuera de la puerta.|
+μέσα σε|prep|indecl||dentro de; en (plazo)|gramatical,lugares|Μέσα σε μία ώρα.|En una hora.|

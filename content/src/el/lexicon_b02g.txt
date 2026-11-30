@@ -1,0 +1,115 @@
+# Bloque 2 (g): profesiones, familia, escuela y trabajo
+μολύβι|noun|||lápiz|educacion|Γράψε με μολύβι.|Escribe a lápiz.|
+γόμα|noun|||goma de borrar|educacion|Μου δανείζεις τη γόμα σου;|¿Me prestas tu goma?|
+πίνακας|noun|||pizarra; cuadro; tabla|educacion,cultura|Ο δάσκαλος γράφει στον πίνακα.|El profesor escribe en la pizarra.|
+διάλειμμα|noun|||recreo; descanso; pausa|educacion,trabajo|Κάνουμε διάλειμμα δέκα λεπτών.|Hacemos una pausa de diez minutos.|
+άσκηση|noun|||ejercicio|educacion,deporte|Κάνε την άσκηση στη σελίδα δέκα.|Haz el ejercicio de la página diez.|
+διαγώνισμα|noun|||examen (escolar)|educacion|Αύριο έχουμε διαγώνισμα.|Mañana tenemos examen.|
+πτυχίο|noun|||título (universitario); licenciatura|educacion|Πήρε το πτυχίο του φέτος.|Se ha licenciado este año.|
+υποτροφία|noun|||beca|educacion|Κέρδισε υποτροφία.|Ganó una beca.|
+υπάλληλος|noun|||empleado|trabajo|Δημόσιος υπάλληλος.|Funcionario.|Común en cuanto al género.
+εργάτης|noun|||obrero; trabajador|trabajo|Οι εργάτες χτίζουν το σπίτι.|Los obreros construyen la casa.|
+αγρότης|noun|||agricultor|trabajo|Ο αγρότης μαζεύει τις ελιές.|El agricultor recoge las aceitunas.|
+ψαράς|noun|||pescador|trabajo|Οι ψαράδες γυρίζουν το πρωί.|Los pescadores vuelven por la mañana.|Plural ψαράδες.
+πιλότος|noun|||piloto|trabajo,transporte|Ο πιλότος μίλησε στους επιβάτες.|El piloto habló a los pasajeros.|
+ταμίας|noun|||cajero|trabajo,compras|Πληρώστε στον ταμία.|Paguen en caja.|
+λογιστής|noun|||contable|trabajo|Ο λογιστής κάνει τη φορολογική δήλωση.|El contable hace la declaración de la renta.|
+αρχιτέκτονας|noun|||arquitecto|trabajo|Ο αρχιτέκτονας σχεδίασε το κτίριο.|El arquitecto diseñó el edificio.|
+δικαστής|noun|||juez|trabajo,sociedad|Ο δικαστής ανακοίνωσε την απόφαση.|El juez anunció la sentencia.|
+πυροσβέστης|noun|||bombero|trabajo|Οι πυροσβέστες έσβησαν τη φωτιά.|Los bomberos apagaron el fuego.|
+ποιητής|noun|||poeta|cultura|Ο Καβάφης είναι μεγάλος ποιητής.|Cavafis es un gran poeta.|
+φωτογράφος|noun|||fotógrafo|trabajo|Ο φωτογράφος του γάμου.|El fotógrafo de la boda.|Común en cuanto al género.
+υδραυλικός|noun|||fontanero|trabajo,casa|Πρέπει να φωνάξουμε υδραυλικό.|Tenemos que llamar a un fontanero.|
+ηλεκτρολόγος|noun|||electricista|trabajo,casa|Ο ηλεκτρολόγος επισκεύασε τα φώτα.|El electricista arregló las luces.|
+γραμματέας|noun|IRR||secretario|trabajo|Μιλήστε με τη γραμματέα.|Hable con la secretaria.|Común en cuanto al género.
+οδοντίατρος|noun|||dentista|salud,trabajo|Έχω ραντεβού στον οδοντίατρο.|Tengo cita con el dentista.|Común en cuanto al género.
+κτηνίατρος|noun|||veterinario|salud,trabajo|Πήγαμε τη γάτα στον κτηνίατρο.|Llevamos al gato al veterinario.|
+φαρμακοποιός|noun|||farmacéutico|salud,trabajo|Ρώτα τον φαρμακοποιό.|Pregunta al farmacéutico.|
+προγραμματιστής|noun|||programador|tecnologia,trabajo|Δουλεύει ως προγραμματιστής.|Trabaja de programador.|
+επιχειρηματίας|noun|||empresario|economia,trabajo|Ένας επιτυχημένος επιχειρηματίας.|Un empresario de éxito.|
+απεργία|noun|||huelga|trabajo,sociedad|Σήμερα έχει απεργία στα μέσα μεταφοράς.|Hoy hay huelga en el transporte.|
+ανεργία|noun|||paro; desempleo|trabajo,economia|Η ανεργία είναι υψηλή.|El paro es alto.|
+συνέδριο|noun|||congreso|trabajo|Ένα διεθνές συνέδριο.|Un congreso internacional.|
+προθεσμία|noun|||plazo|trabajo|Η προθεσμία λήγει αύριο.|El plazo vence mañana.|
+βάρδια|noun|||turno|trabajo|Δουλεύει νυχτερινή βάρδια.|Trabaja en el turno de noche.|
+αρραβωνιαστικός|noun|||prometido; novio formal|familia|Ο αρραβωνιαστικός της είναι γιατρός.|Su prometido es médico.|
+ανιψιός|noun|||sobrino|familia|Ο ανιψιός μου είναι πέντε χρονών.|Mi sobrino tiene cinco años.|
+ανιψιά|noun|||sobrina|familia|Η ανιψιά μου σπουδάζει.|Mi sobrina estudia.|
+πεθερός|noun|||suegro|familia|Ο πεθερός μου είναι συνταξιούχος.|Mi suegro está jubilado.|
+πεθερά|noun|||suegra|familia|Η πεθερά μου μαγειρεύει τέλεια.|Mi suegra cocina de maravilla.|
+νύφη|noun|||novia (en la boda); nuera; cuñada|familia|Η νύφη φοράει άσπρο φόρεμα.|La novia lleva vestido blanco.|
+γαμπρός|noun|||novio (en la boda); yerno; cuñado|familia|Ο γαμπρός άργησε.|El novio llegó tarde.|
+κουνιάδος|noun|||cuñado|familia|Ο κουνιάδος μου μένει στην Πάτρα.|Mi cuñado vive en Patras.|
+εγγονός|noun|||nieto|familia|Ο παππούς παίζει με τον εγγονό του.|El abuelo juega con su nieto.|
+νονός|noun|||padrino (de bautismo)|familia,cultura|Ο νονός φέρνει τη λαμπάδα το Πάσχα.|El padrino trae la vela en Pascua.|
+νονά|noun|||madrina|familia,cultura|Η νονά μου μένει στην Κρήτη.|Mi madrina vive en Creta.|
+έφηβος|noun|||adolescente|personas|Οι έφηβοι αγαπούν τη μουσική.|A los adolescentes les encanta la música.|
+ενήλικας|noun|||adulto|personas|Εισιτήριο για δύο ενήλικες.|Entrada para dos adultos.|
+γέρος|noun|IRR||viejo; anciano|personas|Ένας γέρος κάθεται στο παγκάκι.|Un anciano está sentado en el banco.|
+γριά|noun|||vieja; anciana|personas|Μια γριά πουλάει λουλούδια.|Una anciana vende flores.|
+χήρα|noun|||viuda|familia|Έμεινε χήρα νέα.|Se quedó viuda joven.|
+ορφανό|noun|||huérfano|familia|Ένα σπίτι για ορφανά.|Un hogar para huérfanos.|
+πεθαμένος|adj|||muerto|salud|Βρήκαν ένα πεθαμένο πουλί.|Encontraron un pájaro muerto.|
+κηδεία|noun|||funeral; entierro|cultura|Πήγαμε στην κηδεία του.|Fuimos a su funeral.|
+βάφτιση|noun|||bautizo|cultura,familia|Η βάφτιση του μωρού.|El bautizo del bebé.|
+αρραβώνας|noun|||compromiso (de boda)|familia|Ο αρραβώνας τους κράτησε έναν χρόνο.|Su compromiso duró un año.|
+διαζύγιο|noun|||divorcio|familia|Πήραν διαζύγιο.|Se divorciaron.|
+νιάτα|noun|IRR||juventud|personas|Στα νιάτα του ταξίδευε πολύ.|En su juventud viajaba mucho.|Plural.
+γηρατειά|noun|IRR||vejez|personas|Τα γηρατειά έχουν τη δική τους ομορφιά.|La vejez tiene su propia belleza.|Plural.
+χαρακτηριστικό|noun|||característica; rasgo|abstracto|Ένα βασικό χαρακτηριστικό.|Una característica básica.|
+συνήθεια|noun|||costumbre; hábito|abstracto|Είναι κακή συνήθεια.|Es una mala costumbre.|
+έθιμο|noun|||costumbre (tradición)|cultura|Ένα παλιό έθιμο του Πάσχα.|Una vieja costumbre de Pascua.|
+πανηγύρι|noun|||fiesta patronal; verbena|cultura|Το καλοκαίρι έχει πανηγύρια στα χωριά.|En verano hay fiestas en los pueblos.|
+λογοτεχνία|noun|||literatura|cultura|Η νεοελληνική λογοτεχνία.|La literatura griega moderna.|
+ποίηση|noun|||poesía|cultura|Μου αρέσει η ποίηση του Σεφέρη.|Me gusta la poesía de Seferis.|
+ποίημα|noun|||poema|cultura|Έγραψε ένα ποίημα.|Escribió un poema.|
+μυθιστόρημα|noun|||novela|cultura|Διαβάζω ένα μυθιστόρημα.|Leo una novela.|
+διήγημα|noun|||relato; cuento|cultura|Μια συλλογή διηγημάτων.|Una colección de relatos.|
+παραμύθι|noun|||cuento (de hadas)|cultura|Η γιαγιά λέει παραμύθια.|La abuela cuenta cuentos.|
+μύθος|noun|||mito; fábula|cultura|Οι ελληνικοί μύθοι.|Los mitos griegos.|
+ήρωας|noun|||héroe; protagonista|cultura|Ο ήρωας του βιβλίου.|El protagonista del libro.|
+ζωγραφική|noun|||pintura (arte)|cultura|Μαθήματα ζωγραφικής.|Clases de pintura.|
+γλυπτό|noun|||escultura|cultura|Ένα αρχαίο γλυπτό.|Una escultura antigua.|
+άγαλμα|noun|||estatua|cultura|Το άγαλμα στην πλατεία.|La estatua de la plaza.|
+συγκρότημα|noun|||grupo (musical); complejo|cultura|Ένα ροκ συγκρότημα.|Un grupo de rock.|
+χορωδία|noun|||coro|cultura|Τραγουδάει σε χορωδία.|Canta en un coro.|
+ορχήστρα|noun|||orquesta|cultura|Η ορχήστρα παίζει Θεοδωράκη.|La orquesta toca Theodorakis.|
+κιθάρα|noun|||guitarra|cultura|Παίζει κιθάρα.|Toca la guitarra.|
+πιάνο|noun|||piano|cultura|Μαθαίνει πιάνο.|Aprende piano.|
+μπουζούκι|noun|||buzuki|cultura|Ο ήχος του μπουζουκιού.|El sonido del buzuki.|
+θεατής|noun|||espectador|cultura|Οι θεατές χειροκρότησαν.|Los espectadores aplaudieron.|
+κοινό|noun|||público|cultura|Το κοινό ενθουσιάστηκε.|El público se entusiasmó.|
+χειροκρότημα|noun|||aplauso|cultura|Θερμό χειροκρότημα.|Un cálido aplauso.|
+διαφήμιση|noun|||anuncio; publicidad|medios|Πολλές διαφημίσεις στην τηλεόραση.|Muchos anuncios en la televisión.|
+ραδιόφωνο|noun|||radio|medios|Ακούω ραδιόφωνο στο αυτοκίνητο.|Escucho la radio en el coche.|
+οθόνη|noun|||pantalla|tecnologia|Η οθόνη του κινητού έσπασε.|Se rompió la pantalla del móvil.|
+πληκτρολόγιο|noun|||teclado|tecnologia|Ένα ελληνικό πληκτρολόγιο.|Un teclado griego.|
+κωδικός|noun|||código; contraseña|tecnologia|Ξέχασα τον κωδικό μου.|Olvidé mi contraseña.|
+μπαταρία|noun|||batería; pila|tecnologia|Η μπαταρία τελείωσε.|Se acabó la batería.|
+φορτιστής|noun|||cargador|tecnologia|Έχεις φορτιστή;|¿Tienes cargador?|
+λογισμικό|noun|||software|tecnologia|Νέο λογισμικό.|Software nuevo.|
+διαδίκτυο|noun|||internet|tecnologia|Βρήκα την πληροφορία στο διαδίκτυο.|Encontré la información en internet.|Coloquial: ίντερνετ.
+ίντερνετ|noun|indecl||internet|tecnologia|Δεν έχω ίντερνετ.|No tengo internet.|
+φόρος|noun|||impuesto|economia|Πληρώνουμε πολλούς φόρους.|Pagamos muchos impuestos.|
+δάνειο|noun|||préstamo; crédito|economia|Πήρε δάνειο για το σπίτι.|Pidió un préstamo para la casa.|
+κέρμα|noun|||moneda|economia|Έχεις κέρματα για το περίπτερο;|¿Tienes monedas para el quiosco?|
+χαρτονόμισμα|noun|||billete (de dinero)|economia|Ένα χαρτονόμισμα των είκοσι ευρώ.|Un billete de veinte euros.|
+ρέστα|noun|IRR||cambio (dinero devuelto)|compras|Κρατήστε τα ρέστα.|Quédese con el cambio.|Plural.
+έκπτωση|noun|||descuento; rebaja|compras|Έκπτωση δέκα τοις εκατό.|Un descuento del diez por ciento.|Οι εκπτώσεις = las rebajas.
+ταμείο|noun|||caja|compras|Πληρώστε στο ταμείο.|Paguen en caja.|
+πελάτισσα|noun|||clienta|compras|Η πελάτισσα ζήτησε έκπτωση.|La clienta pidió un descuento.|
+ποιότητα|noun|||calidad|compras|Καλή ποιότητα.|Buena calidad.|
+ποσότητα|noun|||cantidad|cantidad|Μεγάλη ποσότητα νερού.|Gran cantidad de agua.|
+κόστος|noun|||coste|economia|Το κόστος ζωής ανέβηκε.|El coste de la vida ha subido.|
+κέρδος|noun|||ganancia; beneficio|economia|Η εταιρεία είχε κέρδη.|La empresa tuvo beneficios.|
+ζημιά|noun|||daño; pérdida; avería|economia|Η καταιγίδα έκανε ζημιά.|La tormenta causó daños.|
+μπάσκετ|noun|indecl||baloncesto|deporte|Παίζουμε μπάσκετ.|Jugamos al baloncesto.|
+τένις|noun|indecl||tenis|deporte|Παίζεις τένις;|¿Juegas al tenis?|
+κολύμβηση|noun|||natación|deporte|Η κολύμβηση είναι καλή άσκηση.|La natación es un buen ejercicio.|
+πεζοπορία|noun|||senderismo|deporte,tiempo_libre|Κάνουμε πεζοπορία στα βουνά.|Hacemos senderismo en la montaña.|
+ποδηλασία|noun|||ciclismo|deporte|Η ποδηλασία στην πόλη.|El ciclismo en la ciudad.|
+νικητής|noun|||ganador|deporte|Ο νικητής του αγώνα.|El ganador de la carrera.|
+οπαδός|noun|||hincha; seguidor|deporte|Οι οπαδοί της ομάδας.|Los hinchas del equipo.|
+διαιτητής|noun|||árbitro|deporte|Ο διαιτητής σφύριξε πέναλτι.|El árbitro pitó penalti.|
+μετάλλιο|noun|||medalla|deporte|Χρυσό μετάλλιο.|Medalla de oro.|
+βόλεϊ|noun|indecl||voleibol|deporte|Παίζουμε βόλεϊ στην παραλία.|Jugamos al voleibol en la playa.|

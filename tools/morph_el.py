@@ -300,10 +300,10 @@ def verb(lemma: str, cls: str, pp: dict):
         imp_ip = []
         ger = _acc(st + "ώντας", 2)
         pst = st
-    elif cls in ("DEP", "DEP-ame"):
+    elif cls in ("DEP", "DEP-ame", "DEP-oume", "DEP-ieme"):
         pres = impf = imp_ip = []
         ger = None
-        pst = p[:-4] if cls == "DEP" else p[:-4]
+        pst = p[:-4] if cls in ("DEP", "DEP-ame") else p[:-5]
     else:
         raise ValueError(cls)
     for t, f in zip(P, pres):
@@ -318,11 +318,13 @@ def verb(lemma: str, cls: str, pp: dict):
         add("V.CVB;PRS;ACT", ger)
     # --- aoristo activo y formas perfectivas
     d_st = gr_strip(pp["dep_stem"]) if pp.get("dep_stem") else a_st
-    if a_st and (cls not in ("DEP", "DEP-ame") or pp.get("aor")):
+    if a_st and (not cls.startswith("DEP") or pp.get("aor")):
         aor_ends = ["α", "ες", "ε", "αμε", "ατε", "αν"]
         aug = pp.get("aor_aug", pp["aor"].startswith("έ") if pp.get("aor") else True)
         aor = pp.get("aor_forms") or _past(a_st, aor_ends, augment=aug)
-        if pp.get("dep_stem") and gr_strip(pp["dep_stem"]) != a_st and gr_strip(pp["dep_stem"])[:2] != a_st[:2] and not pp.get("aor_forms"):
+        _ds = gr_strip(pp["dep_stem"]) if pp.get("dep_stem") else None
+        _int_aug = bool(_ds) and _ds != a_st and (_ds[:2] != a_st[:2] or (len(_ds) == len(a_st) and sum(x != y for x, y in zip(_ds, a_st)) <= 2))
+        if _int_aug and not pp.get("aor_forms"):
             ds = gr_strip(pp["dep_stem"])
             aor = aor[:3] + [_antepen(ds + "αμε"), _antepen(ds + "ατε")] + aor[5:]
         for t, f in zip(P, aor):
@@ -338,7 +340,7 @@ def verb(lemma: str, cls: str, pp: dict):
                                     gr_put_accent(d_st + e2, gr_nsyl(d_st + e2) - n_st + 1)]
         add("V;IMP;PFV;ACT;2;SG", im2[0]); add("V;IMP;PFV;ACT;2;PL", im2[1])
     # --- medio-pasiva
-    if pp.get("pres_pass") or cls in ("DEP", "DEP-ame"):
+    if pp.get("pres_pass") or cls.startswith("DEP"):
         if cls in ("A", "DEP"):
             pl = gr_strip(pp.get("pass_lemma", L if cls == "DEP" else None) or (p[:-1] + "ομαι"))
             st = pl[:-4]
@@ -350,12 +352,12 @@ def verb(lemma: str, cls: str, pp: dict):
             st = p[:-4]
             pres_p = [_acc(st + "άμαι", 2), _acc(st + "άσαι", 2), _acc(st + "άται", 2), _acc(st + "όμαστε", 3), _acc(st + "άστε", 2), _acc(st + "ούνται", 2)]
             impf_p = [_acc(st + e, 2) for e in ("όμουν", "όσουν", "όταν")] + [_acc(st + e, 3) for e in ("όμασταν", "όσασταν")] + [_acc(st + "όντουσαν", 3)]
-        elif cls == "B1":
-            st = p[:-1]
+        elif cls in ("B1", "DEP-ieme"):  # αγαπιέμαι; αναρωτιέμαι, βαριέμαι
+            st = p[:-1] if cls == "B1" else p[:-5]
             pres_p = [_acc(st + e, 2) for e in ("ιέμαι", "ιέσαι", "ιέται")] + [_acc(st + "ιόμαστε", 3), _acc(st + "ιέστε", 2), _acc(st + "ιούνται", 2)]
             impf_p = [_acc(st + e, 2) for e in ("ιόμουν", "ιόσουν", "ιόταν")] + [_acc(st + e, 3) for e in ("ιόμασταν", "ιόσασταν")] + [_acc(st + "ιούνταν", 2)]
-        elif cls == "B2":
-            st = p[:-1]
+        elif cls in ("B2", "DEP-oume"):  # θεωρούμαι; ασχολούμαι, αρνούμαι
+            st = p[:-1] if cls == "B2" else p[:-5]
             pres_p = [_acc(st + e, 2) for e in ("ούμαι", "είσαι", "είται")] + [_acc(st + "ούμαστε", 3), _acc(st + "είστε", 2), _acc(st + "ούνται", 2)]
             impf_p = [_acc(st + e, 2) for e in ("ούμουν", "ούσουν", "ούνταν")] + [_acc(st + e, 3) for e in ("ούμασταν", "ούσασταν")] + [_acc(st + "ούνταν", 2)]
         for t, f in zip(P, pres_pp := pp.get("pres_pass_forms") or pres_p):

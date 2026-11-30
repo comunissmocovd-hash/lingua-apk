@@ -1,0 +1,172 @@
+# Bloque 2 (d): adjetivos (clase deducida automáticamente)
+αληθινός|adj|||verdadero; real|adjetivos_comunes|Είναι μια αληθινή ιστορία.|Es una historia real.|
+έντονος|adj|||intenso; fuerte|adjetivos_comunes|Ένας έντονος πόνος.|Un dolor intenso.|
+κρατικός|adj|||estatal; público|sociedad|Ένα κρατικό νοσοκομείο.|Un hospital público.|
+τελικός|adj|||final|adjetivos_comunes|Το τελικό αποτέλεσμα.|El resultado final.|Ο τελικός (sust.) = la final.
+επιστημονικός|adj|||científico|educacion|Ένα επιστημονικό άρθρο.|Un artículo científico.|
+τηλεοπτικός|adj|||televisivo|medios|Μια τηλεοπτική σειρά.|Una serie de televisión.|
+δημοτικός|adj|||municipal; popular (tradicional)|sociedad,cultura|Δημοτικό σχολείο.|Escuela primaria.|Δημοτική = lengua demótica; δημοτικό τραγούδι = canción popular.
+ορισμένος|adj|||determinado; cierto|gramatical|Ορισμένοι άνθρωποι δεν συμφωνούν.|Algunas personas no están de acuerdo.|
+σημερινός|adj|||de hoy; actual|tiempo|Η σημερινή εφημερίδα.|El periódico de hoy.|
+αθλητικός|adj|||deportivo|deporte|Αθλητικά παπούτσια.|Zapatillas de deporte.|
+χαρακτηριστικός|adj|||característico; típico|adjetivos_comunes|Ένα χαρακτηριστικό παράδειγμα.|Un ejemplo característico.|
+παιδικός|adj|||infantil; de niños|familia|Ένας παιδικός σταθμός.|Una guardería.|
+σκληρός|adj|||duro; cruel|adjetivos_comunes|Το ψωμί είναι σκληρό.|El pan está duro.|
+εμπορικός|adj|||comercial|economia|Ένα εμπορικό κέντρο.|Un centro comercial.|
+ανεξάρτητος|adj|||independiente|sociedad|Είναι πολύ ανεξάρτητη.|Es muy independiente.|
+απαραίτητος|adj|||necesario; imprescindible|adjetivos_comunes|Το διαβατήριο είναι απαραίτητο.|El pasaporte es imprescindible.|
+περίεργος|adj|||curioso; raro|adjetivos_comunes|Τι περίεργο!|¡Qué raro!|
+παράλληλος|adj|||paralelo|abstracto|Δύο παράλληλοι δρόμοι.|Dos calles paralelas.|
+δημοκρατικός|adj|||democrático|sociedad|Ένα δημοκρατικό κράτος.|Un Estado democrático.|
+στρατιωτικός|adj|||militar|sociedad|Στρατιωτική θητεία.|Servicio militar.|
+αντίστοιχος|adj|||correspondiente; equivalente|abstracto|Η αντίστοιχη λέξη στα ισπανικά.|La palabra correspondiente en español.|
+χαμένος|adj|||perdido|adjetivos_comunes|Βρήκα το χαμένο κλειδί.|Encontré la llave perdida.|
+διάσημος|adj|||famoso|personas|Ένας διάσημος ηθοποιός.|Un actor famoso.|
+ιερός|adj|||sagrado|cultura|Ένας ιερός χώρος.|Un lugar sagrado.|
+διαθέσιμος|adj|||disponible|adjetivos_comunes|Είστε διαθέσιμος αύριο;|¿Está usted disponible mañana?|
+πολιτιστικός|adj|||cultural|cultura|Πολιτιστικές εκδηλώσεις.|Actos culturales.|
+γυναικείος|adj|||femenino; de mujer|personas,ropa|Γυναικεία ρούχα.|Ropa de mujer.|
+κοινός|adj|||común|adjetivos_comunes|Έχουμε κοινούς φίλους.|Tenemos amigos en común.|
+απόλυτος|adj|||absoluto|abstracto|Έχεις απόλυτο δίκιο.|Tienes toda la razón.|
+γερμανικός|adj|||alemán|lugares|Ένα γερμανικό αυτοκίνητο.|Un coche alemán.|Τα γερμανικά = el alemán (idioma).
+αμερικανικός|adj|||estadounidense; americano|lugares|Αμερικανικός καφές.|Café americano.|
+γαλλικός|adj|||francés|lugares|Γαλλική κουζίνα.|Cocina francesa.|Τα γαλλικά = el francés (idioma).
+ρωσικός|adj|||ruso|lugares|Ρωσική λογοτεχνία.|Literatura rusa.|Τα ρωσικά = el ruso (idioma).
+ιταλικός|adj|||italiano|lugares|Ιταλικό φαγητό.|Comida italiana.|
+μουσικός|adj|||musical|cultura|Ένα μουσικό όργανο.|Un instrumento musical.|Ο μουσικός (sust.) = el músico.
+φυσικός|adj|||natural; físico|naturaleza|Φυσικός χυμός πορτοκάλι.|Zumo natural de naranja.|
+ιδιωτικός|adj|||privado|sociedad|Ιδιωτικό σχολείο.|Colegio privado.|
+ηλεκτρικός|adj|||eléctrico|tecnologia|Ηλεκτρικό αυτοκίνητο.|Coche eléctrico.|Ο Ηλεκτρικός = la línea 1 del metro de Atenas.
+ηλεκτρονικός|adj|||electrónico|tecnologia|Ηλεκτρονικό ταχυδρομείο.|Correo electrónico.|
+ψηφιακός|adj|||digital|tecnologia|Ψηφιακή φωτογραφία.|Fotografía digital.|
+πρακτικός|adj|||práctico|adjetivos_comunes|Είναι μια πρακτική λύση.|Es una solución práctica.|
+θετικός|adj|||positivo|emociones|Μια θετική σκέψη.|Un pensamiento positivo.|
+αρνητικός|adj|||negativo|emociones|Η απάντηση ήταν αρνητική.|La respuesta fue negativa.|
+λογικός|adj|||lógico; razonable|adjetivos_comunes|Είναι λογικό.|Es lógico.|
+τρελός|adj|||loco|personas|Είσαι τρελός;|¿Estás loco?|
+χαζός|adj|||tonto|personas|Μη λες χαζά.|No digas tonterías.|Coloquial.
+ήρεμος|adj|||tranquilo; sereno|emociones|Μείνε ήρεμος.|Mantén la calma.|
+νευρικός|adj|||nervioso|emociones|Είναι νευρικός πριν από τις εξετάσεις.|Está nervioso antes de los exámenes.|
+περήφανος|adj|||orgulloso|emociones|Είμαι περήφανος για σένα.|Estoy orgulloso de ti.|
+ντροπαλός|adj|||tímido|personas|Το παιδί είναι ντροπαλό.|El niño es tímido.|
+γενναίος|adj|||valiente|personas|Ένας γενναίος στρατιώτης.|Un soldado valiente.|
+τίμιος|adj|||honrado|personas|Είναι τίμιος άνθρωπος.|Es una persona honrada.|
+δίκαιος|adj|||justo|sociedad|Δεν είναι δίκαιο!|¡No es justo!|
+άδικος|adj|||injusto|sociedad|Μια άδικη απόφαση.|Una decisión injusta.|
+άχρηστος|adj|||inútil|adjetivos_comunes|Αυτό το μηχάνημα είναι άχρηστο.|Esta máquina es inútil.|
+βολικός|adj|||cómodo; práctico|adjetivos_comunes|Η ώρα είναι βολική για μένα.|La hora me viene bien.|
+άνετος|adj|||cómodo; holgado|casa,ropa|Ένας άνετος καναπές.|Un sofá cómodo.|
+στενός|adj|||estrecho; ajustado|adjetivos_comunes|Ένας στενός δρόμος.|Una calle estrecha.|
+πλατύς|adj|||ancho|adjetivos_comunes|Ένας πλατύς δρόμος.|Una calle ancha.|
+παχύς|adj|||grueso; gordo|cuerpo|Ένα παχύ στρώμα χιονιού.|Una gruesa capa de nieve.|
+βρεγμένος|adj|||mojado|tiempo|Τα ρούχα μου είναι βρεγμένα.|Mi ropa está mojada.|
+στεγνός|adj|||seco|casa|Τα ρούχα είναι στεγνά.|La ropa está seca.|
+υγρός|adj|||húmedo; líquido|tiempo|Ο καιρός είναι υγρός.|El tiempo es húmedo.|
+ξερός|adj|||seco|naturaleza,comida|Ξερά φύλλα.|Hojas secas.|Ξεροί καρποί = frutos secos.
+πικρός|adj|||amargo|comida|Ο καφές είναι πικρός.|El café está amargo.|
+ξινός|adj|||ácido; agrio|comida|Το γάλα έγινε ξινό.|La leche se ha agriado.|
+καυτός|adj|||muy caliente; ardiente|comida|Πρόσεχε, η σούπα είναι καυτή.|Cuidado, la sopa está ardiendo.|
+δροσερός|adj|||fresco|tiempo|Ένα δροσερό βράδυ.|Una noche fresca.|
+σκοτεινός|adj|||oscuro|casa|Το δωμάτιο είναι σκοτεινό.|La habitación está oscura.|
+φωτεινός|adj|||luminoso|casa|Ένα φωτεινό διαμέρισμα.|Un piso luminoso.|
+μαλακός|adj|||blando; suave|adjetivos_comunes|Ένα μαλακό μαξιλάρι.|Una almohada blanda.|
+απότομος|adj|||brusco; empinado|adjetivos_comunes|Ένας απότομος δρόμος.|Una cuesta empinada.|
+ίσιος|adj|||recto; liso|adjetivos_comunes|Μια ίσια γραμμή.|Una línea recta.|Ίσια = todo recto.
+στρογγυλός|adj|||redondo|adjetivos_comunes|Ένα στρογγυλό τραπέζι.|Una mesa redonda.|
+τετράγωνος|adj|||cuadrado|adjetivos_comunes|Ένα τετράγωνο κουτί.|Una caja cuadrada.|
+ώριμος|adj|||maduro|comida,personas|Οι ντομάτες είναι ώριμες.|Los tomates están maduros.|
+άγριος|adj|||salvaje; feroz|naturaleza|Άγρια ζώα.|Animales salvajes.|
+ζωηρός|adj|||vivo; vivaz; travieso|personas|Ένα ζωηρό παιδί.|Un niño muy movido.|
+πεινασμένος|adj|||hambriento|comida|Είμαι πολύ πεινασμένος.|Tengo mucha hambre.|
+διψασμένος|adj|||sediento|comida|Τα παιδιά είναι διψασμένα.|Los niños tienen sed.|
+μεθυσμένος|adj|||borracho|tiempo_libre|Ήταν μεθυσμένος.|Estaba borracho.|
+τυχερός|adj|||afortunado; con suerte|emociones|Είσαι τυχερός!|¡Tienes suerte!|
+άτυχος|adj|||desafortunado|emociones|Ήταν μια άτυχη μέρα.|Fue un día desafortunado.|
+άγνωστος|adj|||desconocido|personas|Ένας άγνωστος μου μίλησε.|Un desconocido me habló.|
+ντόπιος|adj|||local; autóctono|lugares|Ντόπια προϊόντα.|Productos locales.|Οι ντόπιοι = la gente del lugar.
+αστικός|adj|||urbano|ciudad|Αστικές συγκοινωνίες.|Transporte urbano.|
+αγροτικός|adj|||agrícola; rural|naturaleza|Αγροτικές περιοχές.|Zonas rurales.|
+θαλάσσιος|adj|||marino; marítimo|naturaleza|Θαλάσσια χελώνα.|Tortuga marina.|
+ορεινός|adj|||montañoso; de montaña|naturaleza|Ένα ορεινό χωριό.|Un pueblo de montaña.|
+ιδανικός|adj|||ideal|adjetivos_comunes|Ο ιδανικός σύντροφος.|La pareja ideal.|
+εξαιρετικός|adj|||excelente; excepcional|adjetivos_comunes|Το φαγητό ήταν εξαιρετικό.|La comida era excelente.|
+φανταστικός|adj|||fantástico|adjetivos_comunes|Μια φανταστική θέα.|Una vista fantástica.|
+καταπληκτικός|adj|||estupendo; asombroso|adjetivos_comunes|Ήταν καταπληκτικό!|¡Fue estupendo!|
+απαίσιος|adj|||horrible|adjetivos_comunes|Απαίσιος καιρός.|Un tiempo horrible.|
+φοβερός|adj|||terrible; (coloq.) genial|adjetivos_comunes|Ήταν φοβερή ταινία!|¡Fue una película genial!|Coloquialmente suele ser positivo.
+τρομερός|adj|||tremendo; terrible|adjetivos_comunes|Έκανε τρομερή ζέστη.|Hacía un calor tremendo.|
+αστείος|adj|||gracioso|emociones|Ένα αστείο ανέκδοτο.|Un chiste gracioso.|Το αστείο = la broma.
+βαρετός|adj|||aburrido (que aburre)|emociones|Η ταινία ήταν βαρετή.|La película era aburrida.|
+συναρπαστικός|adj|||apasionante|emociones|Ένα συναρπαστικό βιβλίο.|Un libro apasionante.|
+περίπλοκος|adj|||complicado|abstracto|Η κατάσταση είναι περίπλοκη.|La situación es complicada.|
+σύνθετος|adj|||compuesto; complejo|abstracto|Μια σύνθετη λέξη.|Una palabra compuesta.|
+γενικός|adj|||general|abstracto|Γενικές πληροφορίες.|Información general.|
+ιδιαίτερος|adj|||especial; particular|adjetivos_comunes|Έχει ιδιαίτερο χαρακτήρα.|Tiene un carácter especial.|Ιδιαίτερα = especialmente.
+συνηθισμένος|adj|||habitual; corriente|adjetivos_comunes|Μια συνηθισμένη μέρα.|Un día corriente.|
+σπάνιος|adj|||raro; poco común|adjetivos_comunes|Ένα σπάνιο φυτό.|Una planta rara.|
+συχνός|adj|||frecuente|tiempo|Συχνές ερωτήσεις.|Preguntas frecuentes.|
+τακτικός|adj|||regular; ordenado|tiempo|Τακτικός πελάτης.|Cliente habitual.|
+προσωρινός|adj|||provisional; temporal|tiempo|Μια προσωρινή λύση.|Una solución provisional.|
+προηγούμενος|adj|||anterior|tiempo|Την προηγούμενη εβδομάδα.|La semana anterior.|
+μοντέρνος|adj|||moderno|adjetivos_comunes|Ένα μοντέρνο κτίριο.|Un edificio moderno.|
+νεαρός|adj|||joven|personas|Ένας νεαρός άντρας.|Un hombre joven.|Ο νεαρός (sust.) = el joven.
+ηλικιωμένος|adj|||anciano; mayor|personas|Βοηθάει τους ηλικιωμένους.|Ayuda a las personas mayores.|
+ρηχός|adj|||poco profundo|naturaleza|Τα νερά εδώ είναι ρηχά.|El agua aquí cubre poco.|
+μακρινός|adj|||lejano|lugares|Μια μακρινή χώρα.|Un país lejano.|
+κοντινός|adj|||cercano|lugares|Το κοντινό φαρμακείο είναι κλειστό.|La farmacia cercana está cerrada.|
+γειτονικός|adj|||vecino|lugares|Το γειτονικό χωριό.|El pueblo vecino.|
+οικογενειακός|adj|||familiar|familia|Οικογενειακή επιχείρηση.|Empresa familiar.|
+ισπανικός|adj|||español|lugares|Ισπανική ομελέτα.|Tortilla española.|
+χημικός|adj|||químico|educacion|Χημικές ουσίες.|Sustancias químicas.|
+βιολογικός|adj|||biológico; ecológico|comida,educacion|Βιολογικά λαχανικά.|Verduras ecológicas.|
+ιατρικός|adj|||médico (adj.)|salud|Ιατρική εξέταση.|Examen médico.|Η ιατρική = la medicina.
+νομικός|adj|||jurídico; legal|sociedad|Νομικά προβλήματα.|Problemas legales.|Η Νομική = la facultad de Derecho.
+θρησκευτικός|adj|||religioso|cultura|Θρησκευτική γιορτή.|Fiesta religiosa.|
+ορθόδοξος|adj|||ortodoxo|cultura|Η ορθόδοξη εκκλησία.|La Iglesia ortodoxa.|
+μεσαίος|adj|||mediano; medio|adjetivos_comunes|Μεσαίο μέγεθος.|Talla mediana.|
+παντρεμένος|adj|||casado|familia|Είναι παντρεμένος με δύο παιδιά.|Está casado y tiene dos hijos.|
+ανύπαντρος|adj|||soltero|familia|Είναι ακόμα ανύπαντρη.|Todavía está soltera.|
+χωρισμένος|adj|||separado; divorciado|familia|Οι γονείς του είναι χωρισμένοι.|Sus padres están separados.|
+τραυματισμένος|adj|||herido|salud|Δύο τραυματισμένοι στο ατύχημα.|Dos heridos en el accidente.|
+τυφλός|adj|||ciego|salud|Ο σκύλος οδηγεί τον τυφλό.|El perro guía al ciego.|
+ανήσυχος|adj|||inquieto; preocupado|emociones|Είμαι ανήσυχος για εκείνον.|Estoy preocupado por él.|
+αγχωμένος|adj|||estresado; agobiado|emociones|Είναι αγχωμένη με τη δουλειά.|Está agobiada con el trabajo.|
+ευχαριστημένος|adj|||satisfecho; contento|emociones|Είμαι ευχαριστημένος με το αποτέλεσμα.|Estoy satisfecho con el resultado.|
+απογοητευμένος|adj|||decepcionado|emociones|Έμεινα απογοητευμένος.|Me quedé decepcionado.|
+βέβαιος|adj|||seguro; cierto|adjetivos_comunes|Είμαι βέβαιος.|Estoy seguro.|
+πιθανός|adj|||probable; posible|abstracto|Είναι πιθανό να βρέξει.|Es probable que llueva.|
+υποχρεωτικός|adj|||obligatorio|sociedad|Η ζώνη είναι υποχρεωτική.|El cinturón es obligatorio.|
+νόμιμος|adj|||legal|sociedad|Είναι νόμιμο;|¿Es legal?|
+παράνομος|adj|||ilegal|sociedad|Η στάθμευση εδώ είναι παράνομη.|Aparcar aquí es ilegal.|
+λανθασμένος|adj|||erróneo; equivocado|adjetivos_comunes|Μια λανθασμένη απάντηση.|Una respuesta errónea.|
+άσχημος|adj|||feo; malo|adjetivos_comunes|Άσχημος καιρός.|Mal tiempo.|
+χαριτωμένος|adj|||mono; gracioso|personas|Τι χαριτωμένο μωρό!|¡Qué bebé tan mono!|
+κομψός|adj|||elegante|ropa|Ένα κομψό φόρεμα.|Un vestido elegante.|
+γυμνός|adj|||desnudo|cuerpo|Γυμνά πόδια.|Pies descalzos.|
+ξανθός|adj|||rubio|cuerpo,colores|Έχει ξανθά μαλλιά.|Tiene el pelo rubio.|
+καστανός|adj|||castaño|cuerpo,colores|Καστανά μάτια.|Ojos castaños.|
+ροζ|adj|indecl||rosa|colores|Ροζ τριαντάφυλλα.|Rosas rosas.|Invariable.
+πορτοκαλί|adj|indecl||naranja (color)|colores|Ένα πορτοκαλί πουκάμισο.|Una camisa naranja.|Invariable.
+καφέ|adj|indecl||marrón|colores|Καφέ παπούτσια.|Zapatos marrones.|Invariable.
+υγιής|adj|||sano|salud|Ένας υγιής οργανισμός.|Un organismo sano.|Adjetivo en -ής: υγιής, υγιής, υγιές.
+σαφής|adj|||claro; evidente|comunicacion|Μια σαφής απάντηση.|Una respuesta clara.|Adjetivo en -ής.
+δημοφιλής|adj|||popular|cultura|Ένα δημοφιλές τραγούδι.|Una canción popular.|Adjetivo en -ής.
+ειλικρινής|adj|||sincero|personas|Θα είμαι ειλικρινής μαζί σου.|Voy a ser sincero contigo.|Adjetivo en -ής.
+συνεχής|adj|||continuo|tiempo|Συνεχής βροχή.|Lluvia continua.|Adjetivo en -ής.
+επιτυχημένος|adj|||exitoso; logrado|trabajo|Μια επιτυχημένη επιχείρηση.|Un negocio de éxito.|
+ήπιος|adj|||suave; moderado|tiempo|Ήπιος χειμώνας.|Invierno suave.|
+μελαχρινός|adj|||moreno|cuerpo|Ένας ψηλός μελαχρινός άντρας.|Un hombre alto y moreno.|
+ευρύς|adj|||amplio|abstracto|Ένα ευρύ κοινό.|Un público amplio.|Culto.
+ανοιχτόχρωμος|adj|||de color claro|colores|Ανοιχτόχρωμα ρούχα.|Ropa de colores claros.|
+σκούρος|adj|||oscuro (color)|colores|Σκούρο μπλε.|Azul oscuro.|
+χρωματιστός|adj|||de colores|colores|Χρωματιστά μολύβια.|Lápices de colores.|
+λαϊκός|adj|||popular; del pueblo|cultura|Λαϊκή μουσική.|Música popular.|
+κλασικός|adj|||clásico|cultura|Κλασική μουσική.|Música clásica.|
+ρομαντικός|adj|||romántico|emociones|Ένα ρομαντικό δείπνο.|Una cena romántica.|
+δημιουργικός|adj|||creativo|trabajo|Μια δημιουργική δουλειά.|Un trabajo creativo.|
+επαγγελματικός|adj|||profesional|trabajo|Επαγγελματική εμπειρία.|Experiencia profesional.|
+τουριστικός|adj|||turístico|viajes|Μια τουριστική περιοχή.|Una zona turística.|
+ακίνητος|adj|||inmóvil|adjetivos_comunes|Έμεινε ακίνητος.|Se quedó inmóvil.|Τα ακίνητα = los bienes inmuebles.
+σταθερός|adj|||estable; fijo|adjetivos_comunes|Σταθερό τηλέφωνο.|Teléfono fijo.|
+ελάχιστος|adj|||mínimo; muy poco|cantidad|Ελάχιστοι ήρθαν.|Vinieron muy pocos.|
+μέγιστος|adj|||máximo|cantidad|Η μέγιστη ταχύτητα.|La velocidad máxima.|

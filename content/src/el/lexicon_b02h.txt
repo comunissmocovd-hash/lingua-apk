@@ -1,0 +1,47 @@
+# Bloque 2 (h): complementos varios
+απαίτηση|noun|||exigencia; requisito|abstracto|Οι απαιτήσεις της δουλειάς.|Las exigencias del trabajo.|
+αρχιτεκτονική|noun|||arquitectura|cultura|Η βυζαντινή αρχιτεκτονική.|La arquitectura bizantina.|
+αστείο|noun|||broma; chiste|tiempo_libre|Ήταν απλώς ένα αστείο.|Solo era una broma.|
+ατύχημα|noun|||accidente|salud,transporte|Είχε ένα ατύχημα με το μηχανάκι.|Tuvo un accidente con la moto.|
+αφίσα|noun|||cartel; póster|cultura|Μια αφίσα της ταινίας.|Un cartel de la película.|
+βιασύνη|noun|||prisa|tiempo|Γιατί τόση βιασύνη;|¿Por qué tanta prisa?|
+γεύση|noun|||sabor; gusto|comida|Έχει υπέροχη γεύση.|Tiene un sabor estupendo.|
+δυσκολία|noun|||dificultad|abstracto|Είχαμε δυσκολίες στην αρχή.|Tuvimos dificultades al principio.|
+εντύπωση|noun|||impresión|emociones|Μου έκανε καλή εντύπωση.|Me causó buena impresión.|
+επίδραση|noun|||efecto; influencia|abstracto|Η επίδραση του κλίματος.|La influencia del clima.|
+ερωτηματολόγιο|noun|||cuestionario|educacion|Συμπλήρωσε το ερωτηματολόγιο.|Rellena el cuestionario.|
+ευκολία|noun|||facilidad; comodidad|abstracto|Το έκανε με ευκολία.|Lo hizo con facilidad.|
+θάρρος|noun|||valor; valentía|emociones|Χρειάζεται θάρρος.|Hace falta valor.|
+θόρυβος|noun|||ruido|ciudad|Πολύς θόρυβος στον δρόμο.|Mucho ruido en la calle.|
+ησυχία|noun|||tranquilidad; silencio|emociones|Θέλω λίγη ησυχία.|Quiero un poco de tranquilidad.|
+καθήκον|noun|IRR||deber|abstracto|Είναι καθήκον μου.|Es mi deber.|Neutro en -ον: του καθήκοντος, τα καθήκοντα.
+καπνός|noun|||humo; tabaco|naturaleza|Βγαίνει καπνός από την καμινάδα.|Sale humo de la chimenea.|
+κίνδυνος|noun|||peligro; riesgo|abstracto|Κίνδυνος! Μην πλησιάζετε.|¡Peligro! No se acerquen.|
+λάσπη|noun|||barro|naturaleza|Τα παπούτσια μου γέμισαν λάσπη.|Mis zapatos se llenaron de barro.|
+μεταφορά|noun|||transporte; traslado; metáfora|transporte|Τα μέσα μαζικής μεταφοράς.|El transporte público.|
+μυρωδιά|noun|||olor|cuerpo|Τι ωραία μυρωδιά!|¡Qué buen olor!|
+ντροπή|noun|||vergüenza|emociones|Ντροπή σου!|¡Qué vergüenza!|
+ξεκούραση|noun|||descanso|salud|Χρειάζομαι ξεκούραση.|Necesito descanso.|
+οδηγία|noun|||instrucción|comunicacion|Διάβασε τις οδηγίες.|Lee las instrucciones.|
+ορισμός|noun|||definición|educacion|Ο ορισμός της λέξης.|La definición de la palabra.|
+παράπονο|noun|||queja|comunicacion|Έχω ένα παράπονο.|Tengo una queja.|
+παρέα|noun|||compañía; grupo de amigos|tiempo_libre|Βγαίνω με την παρέα μου.|Salgo con mi grupo de amigos.|Κάνω παρέα = hacer compañía, salir con alguien.
+περιέργεια|noun|||curiosidad|emociones|Από περιέργεια ρώτησα.|Pregunté por curiosidad.|
+πλεονέκτημα|noun|||ventaja|abstracto|Τα πλεονεκτήματα της ζωής στο χωριό.|Las ventajas de vivir en el pueblo.|
+μειονέκτημα|noun|||desventaja; inconveniente|abstracto|Το μόνο μειονέκτημα είναι η τιμή.|El único inconveniente es el precio.|
+πρόοδος|noun|||progreso|abstracto|Έκανες μεγάλη πρόοδο.|Has hecho grandes progresos.|Femenino en -ος: η πρόοδος.
+ρόδι|noun|||granada (fruta)|comida,cultura|Σπάμε ρόδι την Πρωτοχρονιά.|Rompemos una granada en Año Nuevo.|
+σιωπή|noun|||silencio|comunicacion|Επικράτησε σιωπή.|Se hizo el silencio.|
+σκιά|noun|||sombra|naturaleza|Καθίσαμε στη σκιά.|Nos sentamos a la sombra.|
+συμβουλή|noun|||consejo|comunicacion|Θέλω τη συμβουλή σου.|Quiero tu consejo.|
+συμφέρον|noun|IRR||interés (beneficio)|economia|Δεν είναι προς το συμφέρον μας.|No es en nuestro interés.|Neutro en -ον: του συμφέροντος, τα συμφέροντα.
+ταλέντο|noun|||talento|personas|Έχει ταλέντο στη μουσική.|Tiene talento para la música.|
+τιμωρία|noun|||castigo|sociedad|Η τιμωρία ήταν αυστηρή.|El castigo fue severo.|
+φαντασία|noun|||imaginación; fantasía|abstracto|Έχει πολλή φαντασία.|Tiene mucha imaginación.|
+φροντίδα|noun|||cuidado|salud|Χρειάζεται ιατρική φροντίδα.|Necesita atención médica.|
+χιούμορ|noun|indecl||humor|emociones|Έχει καλό χιούμορ.|Tiene buen sentido del humor.|
+ψυχαγωγία|noun|||entretenimiento; ocio|tiempo_libre|Χώροι ψυχαγωγίας.|Lugares de ocio.|
+ώθηση|noun|||impulso|abstracto|Μια ώθηση στην οικονομία.|Un impulso a la economía.|
+ανακαινίζω|verb|||reformar; renovar|casa|Ανακαινίσαμε την κουζίνα.|Reformamos la cocina.|
+ανακαλώ|verb||aor=ανακάλεσα;dep_stem=ανακαλέσ;noinfer=1|retirar; revocar|comunicacion|Ανακάλεσε τη δήλωσή του.|Retiró su declaración.|
+ενοχλώ|verb|||molestar|emociones|Σε ενοχλεί η μουσική;|¿Te molesta la música?|

@@ -136,8 +136,11 @@ for lemma, pos, cls, params, gl, cats, ex, ex_es, note in rows:
         pp["override"] = IRR.VERBS.get(lemma, {})
         if pp.get("aor_pass") is not None or pp.get("pres_pass"):
             pass
-        for t, f in verb(lemma, cls, pp):
-            forms.append({"form": f, "tags": t.split(";")})
+        try:
+            for t, f in verb(lemma, cls, pp):
+                forms.append({"form": f, "tags": t.split(";")})
+        except ValueError:
+            issues.append("No se pudo deducir la clase flexiva del verbo")
     # --- validación de formas
     n_ok = n_bad = n_um_ok = n_um_bad = 0
     unconf = []

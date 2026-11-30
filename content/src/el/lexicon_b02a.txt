@@ -1,0 +1,200 @@
+# Bloque 2 (a): sustantivos de sociedad, política e instituciones (clase deducida automáticamente)
+δήμος|noun|||municipio; ayuntamiento|sociedad,ciudad|Ο δήμος καθάρισε την πλατεία.|El ayuntamiento limpió la plaza.|
+συμμετοχή|noun|||participación|sociedad|Η συμμετοχή στις εκλογές ήταν χαμηλή.|La participación en las elecciones fue baja.|
+επιτροπή|noun|||comisión; comité|sociedad|Η επιτροπή θα αποφασίσει αύριο.|La comisión decidirá mañana.|
+τίτλος|noun|||título|cultura|Ποιος είναι ο τίτλος του βιβλίου;|¿Cuál es el título del libro?|
+πρωθυπουργός|noun|||primer ministro|sociedad|Ο πρωθυπουργός μίλησε στη Βουλή.|El primer ministro habló en el Parlamento.|Común en cuanto al género: ο/η πρωθυπουργός.
+παραγωγή|noun|||producción|economia|Η παραγωγή λαδιού αυξήθηκε.|La producción de aceite aumentó.|
+βαθμός|noun|||grado; nota (escolar)|educacion|Πήρα καλό βαθμό στο διαγώνισμα.|Saqué buena nota en el examen.|
+ένωση|noun|||unión; asociación|sociedad|Η Ευρωπαϊκή Ένωση έχει πολλά μέλη.|La Unión Europea tiene muchos miembros.|
+προϊόν|noun|IRR||producto|economia,compras|Αυτό το προϊόν είναι ελληνικό.|Este producto es griego.|Neutro en -όν: προϊόντος, προϊόντα.
+διάστημα|noun|||espacio; intervalo; periodo|tiempo,abstracto|Για ένα διάστημα έμενα στην Αθήνα.|Durante un tiempo viví en Atenas.|
+λειτουργία|noun|||funcionamiento; función; misa|abstracto|Η λειτουργία του μηχανήματος είναι απλή.|El funcionamiento de la máquina es sencillo.|
+ενέργεια|noun|||energía; acción|naturaleza,abstracto|Χρειαζόμαστε φθηνή ενέργεια.|Necesitamos energía barata.|
+δράση|noun|||acción|abstracto|Η ταινία έχει πολλή δράση.|La película tiene mucha acción.|
+έκδοση|noun|||edición; versión; expedición (de documento)|cultura|Κυκλοφόρησε νέα έκδοση του λεξικού.|Ha salido una nueva edición del diccionario.|
+αποστολή|noun|||envío; misión|comunicacion,trabajo|Η αποστολή του δέματος κοστίζει πέντε ευρώ.|El envío del paquete cuesta cinco euros.|
+αναφορά|noun|||referencia; mención; informe|comunicacion|Δεν έγινε καμία αναφορά στο θέμα.|No se hizo ninguna mención al asunto.|
+βουλευτής|noun|||diputado|sociedad|Ο βουλευτής απάντησε στις ερωτήσεις.|El diputado respondió a las preguntas.|
+πράξη|noun|||acto; acción; operación (matemática)|abstracto|Οι πράξεις μετράνε περισσότερο από τα λόγια.|Los actos cuentan más que las palabras.|
+πορεία|noun|||trayectoria; rumbo; manifestación (marcha)|sociedad,abstracto|Η πορεία ξεκίνησε από το Σύνταγμα.|La manifestación salió de Síntagma.|
+υπουργείο|noun|||ministerio|sociedad|Δουλεύει στο υπουργείο Παιδείας.|Trabaja en el Ministerio de Educación.|
+διαδικασία|noun|||procedimiento; proceso|abstracto|Η διαδικασία είναι πολύ αργή.|El procedimiento es muy lento.|
+συνεργασία|noun|||cooperación; colaboración|trabajo|Ευχαριστούμε για τη συνεργασία.|Gracias por la colaboración.|
+προσπάθεια|noun|||esfuerzo; intento|abstracto|Έκανε μεγάλη προσπάθεια.|Hizo un gran esfuerzo.|
+κίνηση|noun|||movimiento; tráfico|transporte,abstracto|Έχει πολλή κίνηση στον δρόμο.|Hay mucho tráfico en la calle.|
+δημιουργία|noun|||creación|abstracto|Η δημιουργία νέων θέσεων εργασίας είναι σημαντική.|La creación de nuevos puestos de trabajo es importante.|
+άποψη|noun|||opinión; punto de vista; vista|comunicacion|Ποια είναι η άποψή σου;|¿Cuál es tu opinión?|
+πρωτάθλημα|noun|||campeonato; liga|deporte|Η ομάδα κέρδισε το πρωτάθλημα.|El equipo ganó el campeonato.|
+εξέλιξη|noun|||evolución; desarrollo|abstracto|Περιμένουμε τις εξελίξεις.|Esperamos los acontecimientos.|En plural: novedades, acontecimientos.
+μελέτη|noun|||estudio|educacion|Η μελέτη δείχνει ενδιαφέροντα αποτελέσματα.|El estudio muestra resultados interesantes.|
+κατασκευή|noun|||construcción|trabajo|Η κατασκευή της γέφυρας κράτησε δύο χρόνια.|La construcción del puente duró dos años.|
+τέχνη|noun|||arte|cultura|Η τέχνη είναι η ζωή του.|El arte es su vida.|
+ευθύνη|noun|||responsabilidad|abstracto|Έχω την ευθύνη για το παιδί.|Tengo la responsabilidad del niño.|
+εκατομμύριο|noun|||millón|numeros|Η πόλη έχει ένα εκατομμύριο κατοίκους.|La ciudad tiene un millón de habitantes.|Va con genitivo o con nominativo plural: δύο εκατομμύρια άνθρωποι.
+οργανισμός|noun|||organismo; organización|sociedad,salud|Ο οργανισμός χρειάζεται νερό.|El organismo necesita agua.|
+παίκτης|noun|||jugador|deporte|Είναι ο καλύτερος παίκτης της ομάδας.|Es el mejor jugador del equipo.|
+φάση|noun|||fase; jugada; situación|abstracto|Περνάει μια δύσκολη φάση.|Pasa por una fase difícil.|Coloquial: τι φάση; = ¿qué pasa?, ¿de qué va esto?
+βίντεο|noun|indecl||vídeo|tecnologia,medios|Είδα ένα αστείο βίντεο.|Vi un vídeo gracioso.|
+πραγματικότητα|noun|||realidad|abstracto|Στην πραγματικότητα δεν ήξερε τίποτα.|En realidad no sabía nada.|
+εκλογή|noun|||elección|sociedad|Οι εκλογές θα γίνουν τον Μάιο.|Las elecciones serán en mayo.|Suele usarse en plural: εκλογές.
+πολιτισμός|noun|||civilización; cultura|cultura|Ο αρχαίος ελληνικός πολιτισμός.|La civilización griega antigua.|
+αρχηγός|noun|||jefe; líder|sociedad|Ο αρχηγός του κόμματος παραιτήθηκε.|El líder del partido dimitió.|
+περιφέρεια|noun|||región (administrativa); periferia|lugares|Η περιφέρεια Αττικής.|La región de Ática.|
+εφαρμογή|noun|||aplicación|tecnologia|Κατέβασα μια νέα εφαρμογή.|Me he descargado una aplicación nueva.|
+διαγωνισμός|noun|||concurso; certamen|educacion,trabajo|Πέρασε στον διαγωνισμό του Δημοσίου.|Aprobó la oposición del Estado.|
+παρουσία|noun|||presencia|abstracto|Ευχαριστούμε για την παρουσία σας.|Gracias por su presencia.|
+χιλιάδα|noun|||millar|numeros|Χιλιάδες άνθρωποι ήρθαν στη συναυλία.|Miles de personas vinieron al concierto.|
+έκθεση|noun|||exposición; redacción; informe|cultura,educacion|Πήγαμε σε μια έκθεση ζωγραφικής.|Fuimos a una exposición de pintura.|
+επεισόδιο|noun|||episodio; incidente|medios|Είδα το τελευταίο επεισόδιο της σειράς.|Vi el último episodio de la serie.|
+επαφή|noun|||contacto|comunicacion|Κρατάμε επαφή με μηνύματα.|Mantenemos el contacto por mensajes.|
+προστασία|noun|||protección|sociedad|Η προστασία του περιβάλλοντος.|La protección del medio ambiente.|
+δραστηριότητα|noun|||actividad|tiempo_libre|Το σχολείο έχει πολλές δραστηριότητες.|El colegio tiene muchas actividades.|
+δημοσιογράφος|noun|||periodista|trabajo,medios|Η δημοσιογράφος έκανε μια ερώτηση.|La periodista hizo una pregunta.|Común en cuanto al género.
+αρχείο|noun|||archivo; fichero|tecnologia,trabajo|Στείλε μου το αρχείο.|Envíame el archivo.|
+δεκαετία|noun|||década|tiempo|Τη δεκαετία του '80.|En la década de los 80.|
+συνθήκη|noun|||tratado; condición|sociedad|Οι συνθήκες εργασίας είναι δύσκολες.|Las condiciones de trabajo son difíciles.|En plural: condiciones, circunstancias.
+δικαστήριο|noun|||tribunal; juzgado|sociedad|Η υπόθεση πήγε στο δικαστήριο.|El caso fue a los tribunales.|
+εξουσία|noun|||poder; autoridad|sociedad|Το κόμμα ήρθε στην εξουσία.|El partido llegó al poder.|
+επιστροφή|noun|||regreso; devolución|viajes,compras|Το εισιτήριο επιστροφής.|El billete de vuelta.|
+οργάνωση|noun|||organización|sociedad|Μια μη κυβερνητική οργάνωση.|Una organización no gubernamental.|
+μονάδα|noun|||unidad|abstracto,numeros|Η μονάδα μέτρησης είναι το μέτρο.|La unidad de medida es el metro.|
+χρέος|noun|||deuda; deber|economia|Η χώρα έχει μεγάλο χρέος.|El país tiene una gran deuda.|
+θύμα|noun|||víctima|sociedad|Τα θύματα του σεισμού.|Las víctimas del terremoto.|
+έδαφος|noun|||suelo; terreno; territorio|naturaleza|Έπεσε στο έδαφος.|Cayó al suelo.|
+όμιλος|noun|||grupo (empresarial); club|economia,sociedad|Ένας μεγάλος τραπεζικός όμιλος.|Un gran grupo bancario.|
+προσφορά|noun|||oferta|compras|Τα παπούτσια είναι σε προσφορά.|Los zapatos están de oferta.|
+γκολ|noun|indecl||gol|deporte|Έβαλε δύο γκολ.|Marcó dos goles.|
+πλάκα|noun|||losa; placa; broma (coloq.)|casa,tiempo_libre|Κάνω πλάκα!|¡Estoy de broma!|Coloquial: έχει πλάκα = tiene gracia.
+ιστοσελίδα|noun|||página web|tecnologia|Η ιστοσελίδα του μουσείου.|La página web del museo.|
+πίεση|noun|||presión; tensión (arterial)|salud,abstracto|Έχει υψηλή πίεση.|Tiene la tensión alta.|
+καταστροφή|noun|||destrucción; catástrofe|naturaleza|Η φωτιά προκάλεσε μεγάλη καταστροφή.|El incendio causó una gran destrucción.|
+αύξηση|noun|||aumento; subida|economia|Ζήτησε αύξηση μισθού.|Pidió un aumento de sueldo.|
+πεδίο|noun|||campo; ámbito|abstracto|Είναι ειδικός στο πεδίο του.|Es experto en su campo.|
+διοίκηση|noun|||administración; dirección|trabajo|Η διοίκηση της εταιρείας άλλαξε.|La dirección de la empresa cambió.|
+κοινότητα|noun|||comunidad|sociedad|Η ελληνική κοινότητα της Μελβούρνης.|La comunidad griega de Melbourne.|
+φυλακή|noun|||cárcel|sociedad|Πήγε φυλακή για τρία χρόνια.|Fue a la cárcel tres años.|
+θεραπεία|noun|||tratamiento; terapia; cura|salud|Η θεραπεία κράτησε έναν μήνα.|El tratamiento duró un mes.|
+ποσοστό|noun|||porcentaje|numeros,economia|Το ποσοστό ανεργίας μειώθηκε.|El porcentaje de paro disminuyó.|
+δολάριο|noun|||dólar|economia|Κοστίζει δέκα δολάρια.|Cuesta diez dólares.|
+παράσταση|noun|||representación; función (teatro)|cultura|Η παράσταση αρχίζει στις εννιά.|La función empieza a las nueve.|
+όργανο|noun|||órgano; instrumento (musical)|cultura,cuerpo|Παίζεις κάποιο όργανο;|¿Tocas algún instrumento?|
+επιστήμη|noun|||ciencia|educacion|Η επιστήμη προχωράει γρήγορα.|La ciencia avanza deprisa.|
+πολιτεία|noun|||Estado; estado (federado)|sociedad|Η πολιτεία πρέπει να βοηθήσει.|El Estado debe ayudar.|
+συμπεριφορά|noun|||comportamiento|personas|Η συμπεριφορά του ήταν απαράδεκτη.|Su comportamiento fue inaceptable.|
+δήλωση|noun|||declaración|comunicacion,sociedad|Έκανε δήλωση στους δημοσιογράφους.|Hizo una declaración a los periodistas.|
+πλαίσιο|noun|||marco|abstracto|Στο πλαίσιο του προγράμματος.|En el marco del programa.|
+δυνατότητα|noun|||posibilidad; capacidad|abstracto|Έχουμε τη δυνατότητα να επιλέξουμε.|Tenemos la posibilidad de elegir.|
+συλλογή|noun|||colección; recogida|cultura,tiempo_libre|Έχει μεγάλη συλλογή γραμματοσήμων.|Tiene una gran colección de sellos.|
+είσοδος|noun|||entrada|casa,lugares|Η είσοδος είναι δωρεάν.|La entrada es gratuita.|Femenino en -ος: η είσοδος.
+μείωση|noun|||reducción; descenso|economia|Μείωση των τιμών.|Reducción de los precios.|
+ζώνη|noun|||cinturón; zona|ropa,lugares|Φόρεσε τη ζώνη ασφαλείας.|Ponte el cinturón de seguridad.|
+έδρα|noun|||sede; escaño; cátedra|sociedad|Η έδρα της εταιρείας είναι στην Αθήνα.|La sede de la empresa está en Atenas.|
+πλανήτης|noun|||planeta|naturaleza|Ο πλανήτης μας.|Nuestro planeta.|
+ενημέρωση|noun|||información; actualización|medios,tecnologia|Η ενημέρωση του λογισμικού.|La actualización del software.|
+χρυσός|noun|||oro|naturaleza,economia|Ένα δαχτυλίδι από χρυσό.|Un anillo de oro.|También adjetivo: χρυσός, -ή, -ό «dorado, de oro».
+εντολή|noun|||orden; mandato|trabajo|Πήρε εντολή να φύγει.|Recibió la orden de irse.|
+ίδρυμα|noun|||fundación; institución|sociedad|Ένα ίδρυμα για παιδιά.|Una fundación para niños.|
+γνώμη|noun|||opinión|comunicacion|Κατά τη γνώμη μου, έχεις δίκιο.|En mi opinión, tienes razón.|
+τεχνολογία|noun|||tecnología|tecnologia|Η νέα τεχνολογία αλλάζει τη ζωή μας.|La nueva tecnología cambia nuestra vida.|
+ανακοίνωση|noun|||anuncio; comunicado|comunicacion|Διαβάστε την ανακοίνωση.|Lean el comunicado.|
+θεωρία|noun|||teoría|educacion,abstracto|Στη θεωρία είναι εύκολο.|En teoría es fácil.|
+αίθουσα|noun|||sala; aula|educacion,lugares|Η αίθουσα είναι γεμάτη.|La sala está llena.|
+υποστήριξη|noun|||apoyo; soporte|abstracto|Ευχαριστώ για την υποστήριξη.|Gracias por el apoyo.|
+παιδεία|noun|||educación; formación|educacion|Το υπουργείο Παιδείας.|El Ministerio de Educación.|
+συνέντευξη|noun|||entrevista|trabajo,medios|Έχω συνέντευξη για δουλειά.|Tengo una entrevista de trabajo.|
+γήπεδο|noun|||campo (de deporte); estadio|deporte|Πάμε στο γήπεδο την Κυριακή.|Vamos al campo el domingo.|
+διεύθυνση|noun|||dirección (postal y de empresa)|comunicacion,trabajo|Ποια είναι η διεύθυνσή σου;|¿Cuál es tu dirección?|
+έγκλημα|noun|||crimen; delito|sociedad|Ένα φοβερό έγκλημα.|Un crimen horrible.|
+πιθανότητα|noun|||probabilidad|abstracto|Υπάρχει μεγάλη πιθανότητα να βρέξει.|Hay mucha probabilidad de que llueva.|
+βραβείο|noun|||premio|cultura|Κέρδισε το πρώτο βραβείο.|Ganó el primer premio.|
+παράδοση|noun|||tradición; entrega|cultura|Είναι μια παλιά παράδοση.|Es una vieja tradición.|
+ουσία|noun|||sustancia; esencia|abstracto|Στην ουσία έχεις δίκιο.|En el fondo tienes razón.|
+αντίδραση|noun|||reacción|abstracto|Η αντίδρασή του ήταν απότομη.|Su reacción fue brusca.|
+μήκος|noun|||longitud|numeros|Το μήκος του δρόμου είναι δύο χιλιόμετρα.|La longitud de la calle es de dos kilómetros.|
+τόπος|noun|||lugar; sitio|lugares|Ο τόπος γέννησης.|El lugar de nacimiento.|
+έννοια|noun|||concepto; sentido; preocupación|abstracto|Δεν καταλαβαίνω την έννοια της λέξης.|No entiendo el sentido de la palabra.|Coloquial: έννοια σου = no te preocupes.
+φαινόμενο|noun|||fenómeno|naturaleza,abstracto|Ένα φυσικό φαινόμενο.|Un fenómeno natural.|
+δικαιοσύνη|noun|||justicia|sociedad|Ζητάμε δικαιοσύνη.|Pedimos justicia.|
+ήχος|noun|||sonido|tecnologia|Ο ήχος είναι πολύ δυνατός.|El sonido está muy alto.|
+ικανότητα|noun|||capacidad; habilidad|abstracto|Έχει ικανότητα στις γλώσσες.|Tiene facilidad para los idiomas.|
+φεστιβάλ|noun|indecl||festival|cultura|Το φεστιβάλ Αθηνών.|El Festival de Atenas.|
+στάδιο|noun|||estadio; etapa|deporte|Το Ολυμπιακό Στάδιο.|El Estadio Olímpico.|
+επικοινωνία|noun|||comunicación|comunicacion|Η επικοινωνία μας είναι καλή.|Nuestra comunicación es buena.|
+σχήμα|noun|||forma; figura|abstracto|Τι σχήμα έχει;|¿Qué forma tiene?|
+σύνταξη|noun|||pensión (de jubilación); sintaxis; redacción|economia|Βγήκε στη σύνταξη.|Se jubiló.|
+μάχη|noun|||batalla; lucha|sociedad|Η μάχη του Μαραθώνα.|La batalla de Maratón.|
+εγκατάσταση|noun|||instalación|casa,tecnologia|Η εγκατάσταση του προγράμματος.|La instalación del programa.|
+πληθυσμός|noun|||población|sociedad|Ο πληθυσμός της Ελλάδας.|La población de Grecia.|
+ανάλυση|noun|||análisis|educacion|Μια προσεκτική ανάλυση.|Un análisis cuidadoso.|
+καθεστώς|noun|IRR||régimen; estatus|sociedad|Το καθεστώς άλλαξε.|El régimen cambió.|Neutro en -ώς: του καθεστώτος, τα καθεστώτα.
+διάθεση|noun|||humor; disposición|emociones|Δεν έχω διάθεση για βόλτα.|No tengo ganas de dar un paseo.|
+κατάστημα|noun|||tienda; establecimiento|compras,ciudad|Το κατάστημα κλείνει στις εννιά.|La tienda cierra a las nueve.|
+εμπειρία|noun|||experiencia|trabajo|Έχει εμπειρία στις πωλήσεις.|Tiene experiencia en ventas.|
+κριτική|noun|||crítica|cultura|Η ταινία πήρε καλές κριτικές.|La película recibió buenas críticas.|
+επιστολή|noun|||carta (formal)|comunicacion|Στείλαμε επιστολή στο υπουργείο.|Enviamos una carta al ministerio.|Más formal que γράμμα.
+ζήτημα|noun|||cuestión; asunto|abstracto|Είναι ζήτημα χρόνου.|Es cuestión de tiempo.|
+πρόσβαση|noun|||acceso|tecnologia,lugares|Δεν έχω πρόσβαση στο ίντερνετ.|No tengo acceso a internet.|
+πνεύμα|noun|||espíritu; ingenio|abstracto|Έχει χιουμοριστικό πνεύμα.|Tiene un espíritu humorístico.|
+πίστη|noun|||fe; fidelidad; crédito|abstracto|Η πίστη του είναι δυνατή.|Su fe es fuerte.|Πιστωτική κάρτα = tarjeta de crédito.
+πτήση|noun|||vuelo|viajes,transporte|Η πτήση καθυστέρησε μία ώρα.|El vuelo se retrasó una hora.|
+σήμα|noun|||señal; marca; logotipo|comunicacion|Δεν έχει σήμα το κινητό.|El móvil no tiene cobertura.|
+τάση|noun|||tendencia; tensión (eléctrica)|abstracto|Υπάρχει τάση για αύξηση.|Hay una tendencia al alza.|
+συναίσθημα|noun|||sentimiento; emoción|emociones|Δεν δείχνει τα συναισθήματά του.|No muestra sus sentimientos.|
+συγκέντρωση|noun|||concentración; reunión; mitin|sociedad|Δεν έχω συγκέντρωση σήμερα.|Hoy no me concentro.|
+γενιά|noun|||generación|sociedad,familia|Η νέα γενιά.|La nueva generación.|
+κορυφή|noun|||cumbre; cima|naturaleza|Ανεβήκαμε στην κορυφή του βουνού.|Subimos a la cima de la montaña.|
+άδεια|noun|||permiso; licencia|trabajo|Πήρα άδεια από τη δουλειά.|Me he cogido unos días libres.|Άδεια οδήγησης = permiso de conducir. No confundir con άδεια «vacías» (adj. pl.).
+σχόλιο|noun|||comentario|comunicacion|Άφησε ένα σχόλιο.|Dejó un comentario.|
+χάρη|noun|||favor; gracia|comunicacion|Μου κάνεις μια χάρη;|¿Me haces un favor?|Χάρη σε = gracias a.
+διακοπή|noun|||interrupción; corte|abstracto|Διακοπή ρεύματος.|Corte de luz.|En plural (διακοπές): vacaciones.
+σύνολο|noun|||conjunto; total|numeros|Στο σύνολο ήρθαν εκατό άτομα.|En total vinieron cien personas.|
+προσωπικό|noun|||personal; plantilla|trabajo|Το προσωπικό του ξενοδοχείου.|El personal del hotel.|
+υλικό|noun|||material|trabajo|Το υλικό του μαθήματος.|El material de la clase.|
+βία|noun|||violencia; prisa|sociedad|Είμαστε κατά της βίας.|Estamos contra la violencia.|Coloquial: έχω βία = tengo prisa.
+σοφία|noun|||sabiduría|abstracto|Η σοφία έρχεται με τα χρόνια.|La sabiduría llega con los años.|
+αθλητής|noun|||deportista; atleta|deporte|Είναι επαγγελματίας αθλητής.|Es deportista profesional.|
+μετανάστης|noun|||emigrante; inmigrante|sociedad|Ο παππούς μου ήταν μετανάστης στη Γερμανία.|Mi abuelo fue emigrante en Alemania.|
+περιοδικό|noun|||revista|medios|Διαβάζω ένα περιοδικό.|Leo una revista.|
+πτώση|noun|||caída; (gram.) caso|abstracto|Πτώση των τιμών.|Caída de los precios.|
+έναρξη|noun|||comienzo; inauguración|tiempo|Η έναρξη των μαθημάτων.|El comienzo de las clases.|
+γνώση|noun|||conocimiento|educacion|Έχει καλές γνώσεις αγγλικών.|Tiene buenos conocimientos de inglés.|
+δίσκος|noun|||disco; bandeja|cultura|Ο νέος δίσκος του τραγουδιστή.|El nuevo disco del cantante.|
+συνεργάτης|noun|||colaborador|trabajo|Είναι στενός συνεργάτης του.|Es un estrecho colaborador suyo.|
+στρατιώτης|noun|||soldado|sociedad|Ο στρατιώτης φυλάει τη σκοπιά.|El soldado hace guardia.|
+ηγέτης|noun|||líder; dirigente|sociedad|Ένας δυνατός ηγέτης.|Un líder fuerte.|
+απόδειξη|noun|||recibo; prueba|compras|Μπορώ να έχω την απόδειξη;|¿Me puede dar el recibo?|
+κυκλοφορία|noun|||circulación; tráfico|transporte|Η κυκλοφορία είναι αυξημένη.|El tráfico es intenso.|
+εχθρός|noun|||enemigo|sociedad|Δεν έχει εχθρούς.|No tiene enemigos.|
+δίκη|noun|||juicio (proceso)|sociedad|Η δίκη θα αρχίσει τη Δευτέρα.|El juicio empezará el lunes.|
+δίκιο|noun|||razón|comunicacion|Έχεις δίκιο.|Tienes razón.|
+επίσκεψη|noun|||visita|tiempo_libre|Ήρθε για επίσκεψη.|Vino de visita.|
+μυστικό|noun|||secreto|comunicacion|Θα σου πω ένα μυστικό.|Te voy a contar un secreto.|
+ρυθμός|noun|||ritmo|cultura|Ο ρυθμός της μουσικής.|El ritmo de la música.|
+προπονητής|noun|||entrenador|deporte|Ο προπονητής της ομάδας.|El entrenador del equipo.|
+κιλό|noun|||kilo|numeros,compras|Ένα κιλό ντομάτες, παρακαλώ.|Un kilo de tomates, por favor.|
+συσκευή|noun|||aparato; dispositivo|tecnologia|Η συσκευή δεν λειτουργεί.|El aparato no funciona.|
+συνέπεια|noun|||consecuencia; coherencia|abstracto|Θα υποστείς τις συνέπειες.|Sufrirás las consecuencias.|
+διαδρομή|noun|||recorrido; trayecto|viajes,transporte|Η διαδρομή κρατάει μία ώρα.|El trayecto dura una hora.|
+ρεύμα|noun|||corriente; electricidad|casa,naturaleza|Κόπηκε το ρεύμα.|Se ha ido la luz.|
+κώδικας|noun|||código|tecnologia|Ο ταχυδρομικός κώδικας.|El código postal.|
+ραντεβού|noun|indecl||cita|tiempo_libre,salud|Έχω ραντεβού με τον γιατρό.|Tengo cita con el médico.|
+σύνταγμα|noun|||constitución; regimiento|sociedad|Το Σύνταγμα της Ελλάδας.|La Constitución de Grecia.|Con mayúscula: plaza Síntagma de Atenas.
+ενδιαφέρον|noun|IRR||interés|abstracto|Δείχνει ενδιαφέρον για την ιστορία.|Muestra interés por la historia.|Neutro en -ον: του ενδιαφέροντος, τα ενδιαφέροντα.
+ομορφιά|noun|||belleza|abstracto|Η ομορφιά της φύσης.|La belleza de la naturaleza.|
+μετάφραση|noun|||traducción|comunicacion|Η μετάφραση είναι πολύ καλή.|La traducción es muy buena.|
+αιτία|noun|||causa|abstracto|Η αιτία του ατυχήματος.|La causa del accidente.|
+χιλιόμετρο|noun|||kilómetro|numeros,transporte|Απέχει δέκα χιλιόμετρα.|Está a diez kilómetros.|
+κάμερα|noun|||cámara|tecnologia|Η κάμερα του κινητού.|La cámara del móvil.|
+όχημα|noun|||vehículo|transporte|Απαγορεύεται η είσοδος οχημάτων.|Prohibida la entrada de vehículos.|
+φυτό|noun|||planta|naturaleza,casa|Ποτίζω τα φυτά.|Riego las plantas.|
+μέλλον|noun|IRR||futuro|tiempo|Στο μέλλον θα ζήσω στην Ελλάδα.|En el futuro viviré en Grecia.|Neutro en -ον: του μέλλοντος.
+πάρκο|noun|||parque|ciudad|Πάμε βόλτα στο πάρκο.|Vamos de paseo al parque.|
+μέγεθος|noun|IRR||tamaño; talla|compras,numeros|Τι μέγεθος φοράς;|¿Qué talla usas?|
+αίσθηση|noun|||sensación; sentido|emociones,cuerpo|Έχω την αίσθηση ότι κάποιος μας κοιτάει.|Tengo la sensación de que alguien nos mira.|
+έθνος|noun|||nación|sociedad|Το έθνος γιορτάζει σήμερα.|La nación está de fiesta hoy.|
+σενάριο|noun|||guion; escenario|cultura|Έγραψε το σενάριο της ταινίας.|Escribió el guion de la película.|
+πώληση|noun|||venta|economia,compras|Το σπίτι είναι προς πώληση.|La casa está en venta.|
+εργαστήριο|noun|||taller; laboratorio|trabajo,educacion|Το εργαστήριο χημείας.|El laboratorio de química.|
+εισαγωγή|noun|||introducción; importación; ingreso|economia,educacion|Η εισαγωγή του βιβλίου.|La introducción del libro.|
+απώλεια|noun|||pérdida|abstracto|Μεγάλη απώλεια για την οικογένεια.|Una gran pérdida para la familia.|

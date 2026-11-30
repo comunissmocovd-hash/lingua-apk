@@ -1,0 +1,122 @@
+# Bloque 2 (c): verbos (II)
+αναρωτιέμαι|verb|DEP-ieme|aor_pass=αναρωτήθηκα|preguntarse|comunicacion|Αναρωτιέμαι τι θα κάνει.|Me pregunto qué hará.|
+απαγορεύω|verb|||prohibir|sociedad|Απαγορεύεται το κάπνισμα.|Prohibido fumar.|
+αποκτώ|verb|B1|aor=απέκτησα;dep_stem=αποκτήσ|adquirir; obtener|economia|Απέκτησε μεγάλη εμπειρία.|Adquirió mucha experiencia.|Aoristo απέκτησα.
+βελτιώνω|verb||aor=βελτίωσα;dep_stem=βελτιώσ|mejorar|verbos_comunes|Θέλω να βελτιώσω τα ελληνικά μου.|Quiero mejorar mi griego.|
+βράζω|verb|||hervir|comida|Βράσε το νερό για τα μακαρόνια.|Hierve el agua para la pasta.|
+γλιτώνω|verb|||librarse; salvarse; ahorrar|verbos_comunes|Γλιτώσαμε από τη βροχή.|Nos libramos de la lluvia.|
+γυμνάζομαι|verb|||hacer ejercicio; entrenar|deporte,salud|Γυμνάζομαι τρεις φορές την εβδομάδα.|Hago ejercicio tres veces por semana.|
+δαγκώνω|verb|||morder|naturaleza|Ο σκύλος δεν δαγκώνει.|El perro no muerde.|
+διαλέγω|verb||aor=διάλεξα;dep_stem=διαλέξ;aor_pass=διαλέχτηκα;part=διαλεγμένος|elegir; escoger|verbos_comunes|Διάλεξε αυτό που θέλεις.|Elige lo que quieras.|
+διασκεδάζω|verb|||divertirse; entretener|tiempo_libre|Διασκεδάσαμε πολύ στο πάρτι.|Nos divertimos mucho en la fiesta.|
+διορθώνω|verb|||corregir; arreglar|educacion|Ο δάσκαλος διορθώνει τα γραπτά.|El profesor corrige los exámenes.|
+διώχνω|verb|||echar; expulsar|verbos_comunes|Τον έδιωξαν από τη δουλειά.|Lo echaron del trabajo.|
+εκφράζω|verb|||expresar|comunicacion|Δεν μπορώ να εκφράσω τη χαρά μου.|No puedo expresar mi alegría.|
+εμποδίζω|verb|||impedir; estorbar|verbos_comunes|Ο θόρυβος με εμποδίζει να κοιμηθώ.|El ruido me impide dormir.|
+επηρεάζω|verb|||influir; afectar|verbos_comunes|Ο καιρός επηρεάζει τη διάθεσή μου.|El tiempo influye en mi humor.|
+επιμένω|verb|A|aor=επέμεινα;dep_stem=επιμείν;noinfer=1|insistir|comunicacion|Αφού επιμένεις, θα έρθω.|Ya que insistes, vendré.|Aumento interno: επέμεινα.
+ζηλεύω|verb|||tener celos; envidiar|emociones|Ζηλεύει τον αδερφό του.|Tiene celos de su hermano.|
+θαυμάζω|verb|||admirar|emociones|Θαυμάζω το θάρρος σου.|Admiro tu valentía.|
+καθυστερώ|verb|||retrasar(se)|tiempo,transporte|Το τρένο καθυστέρησε.|El tren se retrasó.|
+καπνίζω|verb|||fumar|salud|Δεν καπνίζω.|No fumo.|
+καταλήγω|verb|A|aor=κατέληξα;dep_stem=καταλήξ;noinfer=1|acabar; llegar a (una conclusión)|verbos_comunes|Καταλήξαμε σε μια συμφωνία.|Llegamos a un acuerdo.|Aumento interno: κατέληξα.
+καταστρέφω|verb|A|aor=κατέστρεψα;dep_stem=καταστρέψ;aor_pass=καταστράφηκα;part=κατεστραμμένος;noinfer=1|destruir|verbos_comunes|Η φωτιά κατέστρεψε το δάσος.|El fuego destruyó el bosque.|Aumento interno: κατέστρεψα.
+κατηγορώ|verb|||acusar; culpar|sociedad|Τον κατηγόρησαν για κλοπή.|Lo acusaron de robo.|
+κερνώ|verb|B1|aor=κέρασα;dep_stem=κεράσ|invitar (a una consumición)|tiempo_libre,comida|Κερνάω εγώ!|¡Invito yo!|También κερνάω; aoristo κέρασα.
+κινδυνεύω|verb|||correr peligro|verbos_comunes|Η ζωή του κινδυνεύει.|Su vida corre peligro.|
+λυπάμαι|verb|DEP-ame|aor_pass=λυπήθηκα|sentir; lamentar; compadecer|emociones|Λυπάμαι πολύ.|Lo siento mucho.|
+μεγαλώνω|verb|||crecer; criar|familia|Μεγάλωσα σε ένα χωριό.|Crecí en un pueblo.|
+μετανιώνω|verb|||arrepentirse|emociones|Δεν μετανιώνω για τίποτα.|No me arrepiento de nada.|
+μοιράζω|verb|||repartir; compartir|verbos_comunes|Μοίρασε τα γλυκά στα παιδιά.|Repartió los dulces entre los niños.|
+μπερδεύω|verb|||confundir; liar|verbos_comunes|Πάντα μπερδεύω τα ονόματα.|Siempre confundo los nombres.|
+ξαπλώνω|verb|||tumbarse; acostarse|casa|Ξάπλωσε λίγο στον καναπέ.|Túmbate un rato en el sofá.|
+οφείλω|verb|A|noinfer=1;noaor=1|deber|economia|Οφείλω να σου πω την αλήθεια.|Te debo decir la verdad.|Formal; pasado: όφειλα.
+παραγγέλνω|verb|A|aor=παρήγγειλα;dep_stem=παραγγείλ;noinfer=1|pedir (en un restaurante); encargar|comida,compras|Τι θα παραγγείλετε;|¿Qué van a pedir?|Aumento interno: παρήγγειλα.
+παραδέχομαι|verb|DEP||admitir; reconocer|comunicacion|Παραδέχομαι ότι έκανα λάθος.|Admito que me equivoqué.|
+παρκάρω|verb|A|aor=πάρκαρα;dep_stem=παρκάρ;noinfer=1|aparcar|transporte|Πού μπορώ να παρκάρω;|¿Dónde puedo aparcar?|
+πείθω|verb|||convencer|comunicacion|Με έπεισε να έρθω.|Me convenció de venir.|
+ποτίζω|verb|||regar|naturaleza,casa|Πότισε τα λουλούδια.|Riega las flores.|
+προλαβαίνω|verb|A|aor=πρόλαβα;dep_stem=προλάβ;noinfer=1|llegar a tiempo; alcanzar|tiempo|Δεν πρόλαβα το τρένο.|No llegué a tiempo al tren.|
+προστατεύω|verb|A|aor=προστάτευσα;dep_stem=προστατεύσ;aor_pass=προστατεύτηκα|proteger|sociedad|Πρέπει να προστατεύσουμε τη φύση.|Debemos proteger la naturaleza.|
+σιδερώνω|verb|||planchar|casa,ropa|Σιδέρωσα τα πουκάμισα.|Planché las camisas.|
+σκουπίζω|verb|||barrer; secar; limpiar|casa|Σκούπισε τα χέρια σου.|Sécate las manos.|
+στρίβω|verb|||girar (en un cruce)|transporte|Στρίψε δεξιά στο φανάρι.|Gira a la derecha en el semáforo.|
+συγκρίνω|verb|A|aor=σύγκρινα;dep_stem=συγκρίν;noinfer=1|comparar|verbos_comunes|Μη συγκρίνεις τον εαυτό σου με τους άλλους.|No te compares con los demás.|
+συμβουλεύω|verb|||aconsejar|comunicacion|Σε συμβουλεύω να ξεκουραστείς.|Te aconsejo que descanses.|
+συνδέω|verb|A|aor=συνέδεσα;dep_stem=συνδέσ;aor_pass=συνδέθηκα;part=συνδεδεμένος;noinfer=1|conectar; unir|tecnologia|Σύνδεσε τον υπολογιστή στο δίκτυο.|Conecta el ordenador a la red.|Aumento interno: συνέδεσα.
+συνηθίζω|verb|||acostumbrar(se); soler|verbos_comunes|Συνήθισα στο κρύο.|Me acostumbré al frío.|Συνηθίζω να = suelo.
+συστήνω|verb|A|aor=σύστησα;dep_stem=συστήσ;noinfer=1|presentar (a alguien); recomendar|personas|Να σου συστήσω τη Μαρία.|Te presento a María.|
+τηλεφωνώ|verb|||llamar por teléfono|comunicacion|Θα σου τηλεφωνήσω αύριο.|Te llamaré mañana.|
+τολμώ|verb|||atreverse|emociones|Δεν τόλμησε να μιλήσει.|No se atrevió a hablar.|
+τρομάζω|verb|||asustar(se)|emociones|Με τρόμαξες!|¡Me has asustado!|
+υποφέρω|verb|A|aor=υπέφερα;dep_stem=υποφέρ;noinfer=1|sufrir|salud,emociones|Υποφέρει από πονοκέφαλους.|Sufre de dolores de cabeza.|Aumento interno: υπέφερα.
+υποθέτω|verb|A|aor=υπέθεσα;dep_stem=υποθέσ;noinfer=1|suponer|comunicacion|Υποθέτω ότι έχεις δίκιο.|Supongo que tienes razón.|
+υποστηρίζω|verb|||apoyar; sostener (una opinión)|comunicacion|Υποστηρίζει ότι είναι αθώος.|Sostiene que es inocente.|
+φιλοξενώ|verb|||alojar; acoger|viajes|Μας φιλοξένησαν για μια εβδομάδα.|Nos alojaron durante una semana.|
+φυσώ|verb|||soplar|tiempo,naturaleza|Φυσάει πολύ σήμερα.|Hoy hace mucho viento.|También φυσάει (impersonal: hace viento).
+φυτεύω|verb|||plantar|naturaleza|Φυτέψαμε ένα δέντρο.|Plantamos un árbol.|
+φωτογραφίζω|verb|||fotografiar|tiempo_libre|Φωτογράφισε το ηλιοβασίλεμα.|Fotografió la puesta de sol.|
+χαιρετώ|verb|||saludar|comunicacion|Χαιρέτα τη μητέρα σου.|Saluda a tu madre.|También χαιρετάω.
+χτίζω|verb|||construir|casa|Έχτισαν ένα καινούργιο σπίτι.|Construyeron una casa nueva.|
+ψήνω|verb|||asar; hornear|comida|Ψήνουμε ψάρια στα κάρβουνα.|Asamos pescado a la brasa.|
+ψηφίζω|verb|||votar|sociedad|Ψηφίζω κάθε φορά.|Voto cada vez.|
+αναπνέω|verb|A|aor=ανέπνευσα;dep_stem=αναπνεύσ;noinfer=1|respirar|salud,cuerpo|Ανάπνευσε βαθιά.|Respira hondo.|Aumento interno: ανέπνευσα.
+ανεβάζω|verb|||subir (algo); colgar (en internet)|tecnologia|Ανέβασε τις φωτογραφίες.|Subió las fotos.|
+κατεβάζω|verb|||bajar (algo); descargar|tecnologia|Κατέβασα την εφαρμογή.|Me descargué la aplicación.|
+αρπάζω|verb|||arrebatar; agarrar|verbos_comunes|Άρπαξε την τσάντα και έφυγε.|Agarró el bolso y se fue.|
+βαριέμαι|verb|DEP-ieme|aor_pass=βαρέθηκα|aburrirse; tener pereza|emociones|Βαριέμαι να μαγειρέψω.|Me da pereza cocinar.|
+δένω|verb||aor=έδεσα;dep_stem=δέσ;aor_pass=δέθηκα;part=δεμένος|atar|verbos_comunes|Δέσε τα κορδόνια σου.|Átate los cordones.|
+εκτιμώ|verb|||apreciar; estimar|emociones|Εκτιμώ τη βοήθειά σου.|Aprecio tu ayuda.|
+εξασφαλίζω|verb|||asegurar; garantizar|verbos_comunes|Εξασφάλισε μια θέση στο πανεπιστήμιο.|Se aseguró una plaza en la universidad.|
+κατοικώ|verb|||residir; habitar|casa|Κατοικεί στη Θεσσαλονίκη.|Reside en Salónica.|
+κυνηγώ|verb|||perseguir; cazar|naturaleza|Η γάτα κυνηγάει το ποντίκι.|El gato persigue al ratón.|También κυνηγάω.
+λάμπω|verb|A|noinfer=1;aor=έλαμψα;dep_stem=λάμψ|brillar|naturaleza|Ο ήλιος λάμπει.|El sol brilla.|
+λιώνω|verb|||derretir(se)|naturaleza|Το χιόνι έλιωσε.|La nieve se derritió.|
+μαλώνω|verb|||pelearse; reñir|emociones,familia|Τα παιδιά μαλώνουν συνέχεια.|Los niños se pelean todo el rato.|
+μεταφέρω|verb|A|aor=μετέφερα;dep_stem=μεταφέρ;aor_pass=μεταφέρθηκα;part=μεταφερμένος;noinfer=1|transportar; trasladar|transporte|Μετέφεραν τα έπιπλα με φορτηγό.|Trasladaron los muebles en camión.|Aumento interno: μετέφερα.
+μεταφράζω|verb|||traducir|comunicacion|Μπορείς να μου το μεταφράσεις;|¿Me lo puedes traducir?|
+μυρίζω|verb|||oler|cuerpo,comida|Μυρίζει ωραία το φαγητό.|La comida huele bien.|
+ξεπερνώ|verb|B1|aor=ξεπέρασα;dep_stem=ξεπεράσ;noinfer=1|superar|verbos_comunes|Ξεπέρασε τον φόβο του.|Superó su miedo.|
+παρατηρώ|verb|||observar; notar|verbos_comunes|Παρατήρησες κάτι παράξενο;|¿Notaste algo raro?|
+περιγράφω|verb|A|aor=περιέγραψα;dep_stem=περιγράψ;impf=περιέγραφα;noinfer=1|describir|comunicacion|Περίγραψέ μου το σπίτι σου.|Descríbeme tu casa.|Aumento interno: περιέγραψα.
+πνίγομαι|verb|||ahogarse|salud|Παραλίγο να πνιγεί.|Casi se ahoga.|
+προβλέπω|verb|A|aor=προέβλεψα;dep_stem=προβλέψ;noinfer=1|prever|verbos_comunes|Ο νόμος προβλέπει πρόστιμο.|La ley prevé una multa.|
+ρυθμίζω|verb|||regular; ajustar|tecnologia|Ρύθμισε την ένταση.|Ajusta el volumen.|
+σέβομαι|verb|DEP||respetar|emociones|Σέβομαι τη γνώμη σου.|Respeto tu opinión.|
+σκοπεύω|verb||aor=σκόπευσα;dep_stem=σκοπεύσ|tener intención de|verbos_comunes|Σκοπεύω να σπουδάσω στο εξωτερικό.|Tengo intención de estudiar en el extranjero.|
+στολίζω|verb|||decorar; adornar|casa,cultura|Στολίσαμε το δέντρο.|Adornamos el árbol.|
+συμπληρώνω|verb|||completar; rellenar|educacion|Συμπλήρωσε την αίτηση.|Rellena la solicitud.|
+συνεργάζομαι|verb|DEP||colaborar|trabajo|Συνεργαζόμαστε με μια ελληνική εταιρεία.|Colaboramos con una empresa griega.|
+σχεδιάζω|verb||aor=σχεδίασα;dep_stem=σχεδιάσ;aor_pass=σχεδιάστηκα;part=σχεδιασμένος|diseñar; planear; dibujar|trabajo|Σχεδιάζουμε ένα ταξίδι.|Planeamos un viaje.|
+τοποθετώ|verb|||colocar; situar|verbos_comunes|Τοποθέτησε τα βιβλία στο ράφι.|Colocó los libros en la estantería.|
+τυπώνω|verb|||imprimir|tecnologia|Τύπωσε το εισιτήριο.|Imprime el billete.|
+φορτώνω|verb|||cargar|transporte|Φορτώσαμε το αυτοκίνητο.|Cargamos el coche.|
+ψιθυρίζω|verb|||susurrar|comunicacion|Μου ψιθύρισε κάτι στο αυτί.|Me susurró algo al oído.|
+ανακοινώνω|verb|||anunciar; comunicar|comunicacion|Ανακοίνωσαν τα αποτελέσματα.|Anunciaron los resultados.|
+αναλαμβάνω|verb|A|aor=ανέλαβα;dep_stem=αναλάβ;noinfer=1|asumir; encargarse de|trabajo|Ανέλαβε τη διεύθυνση.|Asumió la dirección.|Aumento interno: ανέλαβα.
+αναπτύσσω|verb|A|aor=ανέπτυξα;dep_stem=αναπτύξ;aor_pass=αναπτύχθηκα;noinfer=1|desarrollar|economia|Η εταιρεία ανέπτυξε μια νέα εφαρμογή.|La empresa desarrolló una nueva aplicación.|Aumento interno: ανέπτυξα.
+επισκέπτομαι|verb|DEP|aor_pass=επισκέφτηκα|visitar|viajes|Επισκεφτήκαμε την Ακρόπολη.|Visitamos la Acrópolis.|
+επικοινωνώ|verb|||comunicarse; ponerse en contacto|comunicacion|Επικοινωνήστε μαζί μας.|Póngase en contacto con nosotros.|
+εφαρμόζω|verb|||aplicar|verbos_comunes|Εφαρμόζουμε τους κανόνες.|Aplicamos las normas.|
+κατασκευάζω|verb|||fabricar; construir|trabajo|Η εταιρεία κατασκευάζει έπιπλα.|La empresa fabrica muebles.|
+μελετώ|verb|||estudiar; examinar|educacion|Μελετάμε το πρόβλημα.|Estudiamos el problema.|
+ολοκληρώνω|verb|||completar; terminar|trabajo|Ολοκληρώσαμε το έργο.|Terminamos el proyecto.|
+πραγματοποιώ|verb|||realizar; llevar a cabo|trabajo|Πραγματοποίησε το όνειρό του.|Realizó su sueño.|
+χαρακτηρίζω|verb|||caracterizar; calificar|comunicacion|Τον χαρακτήρισαν ήρωα.|Lo calificaron de héroe.|
+ιδρύω|verb|A|aor=ίδρυσα;dep_stem=ιδρύσ;aor_pass=ιδρύθηκα;noinfer=1|fundar|sociedad|Η πόλη ιδρύθηκε από τον Μέγα Αλέξανδρο.|La ciudad fue fundada por Alejandro Magno.|
+επενδύω|verb|A|aor=επένδυσα;dep_stem=επενδύσ;noinfer=1|invertir|economia|Επένδυσε τα λεφτά του σε ακίνητα.|Invirtió su dinero en inmuebles.|
+αποδεικνύω|verb|A|aor=απέδειξα;dep_stem=αποδείξ;aor_pass=αποδείχτηκα;noinfer=1|demostrar|comunicacion|Απέδειξε ότι είχε δίκιο.|Demostró que tenía razón.|Aumento interno: απέδειξα.
+ανταλλάσσω|verb|A|aor=αντάλλαξα;dep_stem=ανταλλάξ;noinfer=1|intercambiar|comunicacion|Ανταλλάξαμε τηλέφωνα.|Intercambiamos teléfonos.|También ανταλλάζω.
+απευθύνομαι|verb|DEP||dirigirse (a)|comunicacion|Απευθυνθείτε στη ρεσεψιόν.|Diríjanse a recepción.|
+ετοιμάζομαι|verb|||prepararse; arreglarse|casa|Ετοιμάζομαι να βγω.|Me estoy arreglando para salir.|
+ονομάζω|verb|||nombrar; llamar|personas|Τον ονόμασαν Γιώργο.|Lo llamaron Yorgos.|
+προετοιμάζω|verb|||preparar|educacion|Προετοιμάζει τους μαθητές για τις εξετάσεις.|Prepara a los alumnos para los exámenes.|
+συγκεντρώνω|verb|||reunir; concentrar|verbos_comunes|Συγκεντρώσαμε χρήματα για τον σύλλογο.|Reunimos dinero para la asociación.|
+τακτοποιώ|verb|||ordenar; arreglar|casa|Τακτοποίησε το δωμάτιό σου.|Ordena tu habitación.|
+χωνεύω|verb|||digerir; tragar (soportar)|salud|Δεν τον χωνεύω.|No lo trago.|Coloquial: no soportar a alguien.
+αποχωρώ|verb|||retirarse; abandonar|sociedad|Αποχώρησε από την ομάδα.|Se retiró del equipo.|
+αποδέχομαι|verb|DEP||aceptar|comunicacion|Αποδέχτηκε την πρόσκληση.|Aceptó la invitación.|
+παράγω|verb|A|aor=παρήγαγα;dep_stem=παραγάγ;aor_pass=παράχθηκα;noinfer=1|producir|economia|Η περιοχή παράγει κρασί.|La región produce vino.|Aumento interno: παρήγαγα.
+επιβάλλω|verb|A|aor=επέβαλα;dep_stem=επιβάλ;aor_pass=επιβλήθηκα;noinfer=1|imponer|sociedad|Επέβαλαν νέους φόρους.|Impusieron nuevos impuestos.|Aumento interno: επέβαλα.
+εγκαταλείπω|verb|A|aor=εγκατέλειψα;dep_stem=εγκαταλείψ;noinfer=1|abandonar|verbos_comunes|Εγκατέλειψε τις σπουδές του.|Abandonó sus estudios.|Aumento interno: εγκατέλειψα.
+εκλέγω|verb|A|aor=εξέλεξα;dep_stem=εκλέξ;aor_pass=εκλέχτηκα;part=εκλεγμένος;noinfer=1|elegir (por votación)|sociedad|Τον εξέλεξαν δήμαρχο.|Lo eligieron alcalde.|Aoristo pasivo culto: εξελέγη.

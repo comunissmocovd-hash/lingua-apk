@@ -1,0 +1,68 @@
+# Bloque 2 (b): verbos (clase, aoristo y pasiva deducidos salvo indicación)
+αποτελώ|verb|||constituir; ser|verbos_comunes|Η ομάδα αποτελείται από δέκα άτομα.|El equipo está formado por diez personas.|Pasiva αποτελούμαι = estar compuesto de.
+σημαίνω|verb|A|aor=σήμανα;noinfer=1|significar|verbos_comunes,comunicacion|Τι σημαίνει αυτή η λέξη;|¿Qué significa esta palabra?|Uso habitual en 3.ª persona: σημαίνει.
+αναφέρω|verb||aor=ανέφερα;dep_stem=αναφέρ;aor_pass=αναφέρθηκα;part=αναφερμένος|mencionar; informar|comunicacion|Ανέφερε το όνομά σου.|Mencionó tu nombre.|Aumento interno: ανέφερα. Pasiva αναφέρομαι = referirse a.
+δηλώνω|verb|||declarar|comunicacion,sociedad|Δήλωσε ότι θα παραιτηθεί.|Declaró que dimitiría.|
+δημιουργώ|verb|||crear|verbos_comunes|Δημιούργησε μια νέα εταιρεία.|Creó una nueva empresa.|
+αφορώ|verb|||concernir; tratarse de|verbos_comunes|Αυτό δεν σε αφορά.|Esto no te concierne.|Casi solo en presente/imperfecto.
+λειτουργώ|verb|B2|aor=λειτούργησα;dep_stem=λειτουργήσ|funcionar|tecnologia|Το ασανσέρ δεν λειτουργεί.|El ascensor no funciona.|
+ακούγομαι|verb|DEP||oírse; sonar|comunicacion|Δεν ακούγεσαι καλά.|No se te oye bien.|
+εννοώ|verb||aor=εννόησα|querer decir; referirse a|comunicacion|Τι εννοείς;|¿Qué quieres decir?|
+περιλαμβάνω|verb|A|aor=περιέλαβα;dep_stem=περιλάβ;noinfer=1|incluir|verbos_comunes|Η τιμή περιλαμβάνει πρωινό.|El precio incluye desayuno.|Aumento interno: περιέλαβα.
+παρακολουθώ|verb|||seguir; asistir a; vigilar|educacion|Παρακολουθώ μαθήματα ελληνικών.|Asisto a clases de griego.|
+ασχολούμαι|verb|DEP-oume|aor_pass=ασχολήθηκα|ocuparse de; dedicarse a|trabajo|Με τι ασχολείσαι;|¿A qué te dedicas?|
+αντιμετωπίζω|verb|||afrontar; hacer frente a|verbos_comunes|Αντιμετωπίζουμε ένα σοβαρό πρόβλημα.|Afrontamos un problema serio.|
+μοιάζω|verb||aor=έμοιασα;dep_stem=μοιάσ|parecerse|personas|Μοιάζεις στη μητέρα σου.|Te pareces a tu madre.|Μοιάζω σε + acusativo.
+χάνομαι|verb|DEP|aor_pass=χάθηκα|perderse; desaparecer|viajes|Χάθηκα στην Πλάκα.|Me perdí en Plaka.|Pasiva de χάνω.
+διαθέτω|verb|A|aor=διέθεσα;dep_stem=διαθέσ;noinfer=1|disponer de|economia|Το ξενοδοχείο διαθέτει πισίνα.|El hotel dispone de piscina.|Aumento interno: διέθεσα.
+κυκλοφορώ|verb|||circular; salir (a la venta)|transporte,medios|Το βιβλίο κυκλοφόρησε χθες.|El libro salió ayer.|
+προκαλώ|verb|||provocar; causar|verbos_comunes|Το κάπνισμα προκαλεί καρκίνο.|El tabaco provoca cáncer.|
+περιέχω|verb|A|noaor=1;noinfer=1|contener|verbos_comunes|Το μπουκάλι περιέχει νερό.|La botella contiene agua.|Aoristo περιείχα (imperfecto); sin aoristo propio habitual.
+διατηρώ|verb|||mantener; conservar|verbos_comunes|Διατηρεί καλή φυσική κατάσταση.|Mantiene una buena forma física.|
+συμβαίνω|verb|IRR||ocurrir; pasar|verbos_comunes|Τι συμβαίνει;|¿Qué pasa?|Casi solo en 3.ª persona: συμβαίνει, συνέβη.
+απαιτώ|verb|||exigir; requerir|verbos_comunes|Η δουλειά απαιτεί υπομονή.|El trabajo requiere paciencia.|
+συμμετέχω|verb|A|noaor=1;noinfer=1|participar|sociedad|Συμμετέχω σε μια χορωδία.|Participo en un coro.|Pasado: συμμετείχα (sin aoristo distinto).
+θυμίζω|verb|||recordar (a alguien); evocar|verbos_comunes|Μου θυμίζεις τον αδερφό σου.|Me recuerdas a tu hermano.|
+ισχύω|verb|A|noaor=1;noinfer=1|ser válido; regir|sociedad|Η προσφορά ισχύει μέχρι την Κυριακή.|La oferta es válida hasta el domingo.|Pasado: ίσχυε.
+αρκώ|verb|B2|aor=άρκεσα;dep_stem=αρκέσ;noinfer=1|bastar|verbos_comunes|Αρκεί να έρθεις.|Basta con que vengas.|Casi solo impersonal: αρκεί, αρκετός.
+ονομάζομαι|verb|||llamarse|personas|Πώς ονομάζεσαι;|¿Cómo te llamas?|Más formal que λέγομαι.
+κινούμαι|verb|DEP-oume|aor_pass=κινήθηκα|moverse|verbos_comunes|Η γη κινείται γύρω από τον ήλιο.|La Tierra se mueve alrededor del Sol.|
+αποκαλύπτω|verb|||revelar; descubrir|comunicacion|Αποκάλυψε το μυστικό.|Reveló el secreto.|
+αρνούμαι|verb|DEP-oume|aor_pass=αρνήθηκα|negarse; negar|comunicacion|Αρνήθηκε να απαντήσει.|Se negó a responder.|
+προέρχομαι|verb|DEP||proceder; provenir|verbos_comunes|Η λέξη προέρχεται από τα αρχαία.|La palabra procede del griego antiguo.|
+επιλέγω|verb|A|aor=επέλεξα;dep_stem=επιλέξ;aor_pass=επιλέχτηκα;part=επιλεγμένος;noinfer=1|elegir; seleccionar|verbos_comunes|Επίλεξε μια απάντηση.|Elige una respuesta.|Aumento interno: επέλεξα.
+οργανώνω|verb|||organizar|trabajo|Οργανώνουμε ένα πάρτι.|Organizamos una fiesta.|
+αυξάνω|verb||aor=αύξησα;dep_stem=αυξήσ;aor_pass=αυξήθηκα;part=αυξημένος|aumentar|economia|Οι τιμές αυξήθηκαν.|Los precios aumentaron.|
+μειώνω|verb|||reducir; disminuir|economia|Πρέπει να μειώσεις τη ζάχαρη.|Tienes que reducir el azúcar.|
+στηρίζω|verb|||apoyar; sostener|verbos_comunes|Σε στηρίζω πάντα.|Siempre te apoyo.|
+απλώνω|verb|||extender; tender (la ropa)|casa|Άπλωσα τα ρούχα.|Tendí la ropa.|
+γεννιέμαι|verb|DEP-ieme|aor_pass=γεννήθηκα;part=γεννημένος|nacer|personas|Γεννήθηκα στη Μαδρίτη.|Nací en Madrid.|
+χωρίζω|verb|||separar; separarse; divorciarse|familia|Χώρισαν πριν από δύο χρόνια.|Se separaron hace dos años.|
+ξεκουράζομαι|verb|DEP|aor_pass=ξεκουράστηκα;imp_pass_sg=ξεκουράσου|descansar|salud,tiempo_libre|Ξεκουράσου λίγο.|Descansa un poco.|
+κλέβω|verb|||robar|sociedad|Μου έκλεψαν το πορτοφόλι.|Me robaron la cartera.|
+δανείζω|verb|||prestar|economia|Μου δάνεισες το βιβλίο;|¿Me prestaste el libro?|Δανείζομαι = pedir prestado.
+ζωγραφίζω|verb|||pintar; dibujar|cultura|Ζωγραφίζει τοπία.|Pinta paisajes.|
+βάφω|verb|||pintar; teñir|casa|Βάψαμε τον τοίχο άσπρο.|Pintamos la pared de blanco.|
+επισκευάζω|verb|||reparar|casa|Επισκεύασαν το αυτοκίνητο.|Repararon el coche.|
+αδειάζω|verb||aor=άδειασα;dep_stem=αδειάσ;synizesis=1|vaciar|casa|Άδειασε το καλάθι.|Vacía la papelera.|
+κρυώνω|verb|||tener frío; enfriarse|salud,tiempo|Κρυώνω, κλείσε το παράθυρο.|Tengo frío, cierra la ventana.|
+πονώ|verb|||doler|salud|Με πονάει το κεφάλι μου.|Me duele la cabeza.|También πονάω. Construcción: με πονάει + parte del cuerpo.
+αρρωσταίνω|verb|A|aor=αρρώστησα;dep_stem=αρρωστήσ;noinfer=1|enfermar|salud|Αρρώστησε τον χειμώνα.|Enfermó en invierno.|
+θεραπεύω|verb|A|aor=θεράπευσα;dep_stem=θεραπεύσ;aor_pass=θεραπεύτηκα|curar; tratar|salud|Ο γιατρός τον θεράπευσε.|El médico lo curó.|
+κλαίω|verb|IRR||llorar|emociones|Μην κλαις.|No llores.|
+χαμογελώ|verb|||sonreír|emociones|Χαμογέλα!|¡Sonríe!|También χαμογελάω.
+θυμώνω|verb|||enfadarse|emociones|Θύμωσε μαζί μου.|Se enfadó conmigo.|
+εμπιστεύομαι|verb|DEP||confiar en|emociones|Σε εμπιστεύομαι.|Confío en ti.|
+συγχωρώ|verb|B2|aor=συγχώρεσα;dep_stem=συγχωρέσ;aor_pass=συγχωρέθηκα|perdonar|comunicacion|Συγχώρεσέ με.|Perdóname.|Με συγχωρείτε = perdone.
+προσκαλώ|verb|A|aor=προσκάλεσα;dep_stem=προσκαλέσ;noinfer=1|invitar|comunicacion|Σε προσκαλώ στο πάρτι μου.|Te invito a mi fiesta.|
+προτιμώ|verb|||preferir|emociones|Προτιμώ τον καφέ από το τσάι.|Prefiero el café al té.|
+αγγίζω|verb|||tocar|cuerpo|Μην αγγίζεις τίποτα.|No toques nada.|
+αμφιβάλλω|verb|A|noinfer=1;aor=αμφέβαλα;noaor=1|dudar|comunicacion|Αμφιβάλλω αν θα έρθει.|Dudo que venga.|
+υπόσχομαι|verb|IRR||prometer|comunicacion|Σου υπόσχομαι να γυρίσω.|Te prometo volver.|
+διδάσκω|verb|A|aor=δίδαξα;dep_stem=διδάξ;aor_pass=διδάχτηκα;noinfer=1|enseñar (una materia)|educacion|Διδάσκει μαθηματικά.|Enseña matemáticas.|
+σπουδάζω|verb|||estudiar (una carrera)|educacion|Σπουδάζει ιατρική.|Estudia medicina.|
+αποτυγχάνω|verb|A|aor=απέτυχα;dep_stem=αποτύχ;noinfer=1|fracasar; suspender|educacion|Απέτυχε στις εξετάσεις.|Suspendió los exámenes.|Aumento interno: απέτυχα.
+ετοιμάζω|verb|||preparar|verbos_comunes|Ετοιμάζω τη βαλίτσα.|Preparo la maleta.|
+κανονίζω|verb|||arreglar; quedar (en algo)|tiempo_libre|Κανονίσαμε να βρεθούμε στις οκτώ.|Quedamos en vernos a las ocho.|
+μισώ|verb|||odiar|emociones|Μισώ το κρύο.|Odio el frío.|
+αγκαλιάζω|verb|||abrazar|emociones|Με αγκάλιασε σφιχτά.|Me abrazó fuerte.|
