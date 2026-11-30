@@ -7,9 +7,11 @@ import org.json.JSONArray
 import org.json.JSONObject
 import java.io.File
 import java.text.Normalizer
+import java.util.zip.GZIPInputStream
 
 /**
- * Acceso de solo lectura al contenido empaquetado (assets/content.db).
+ * Acceso de solo lectura al contenido empaquetado (assets/content.db.gz, descomprimido en el primer arranque
+ * y cada vez que cambia content.version).
  * Se usa SQLite directamente (sin Room) para no depender de la validación de esquema de Room
  * con una base de datos generada fuera de Android.
  */
@@ -25,7 +27,7 @@ class ContentRepository(private val context: Context) {
         val installed = if (verFile.exists()) verFile.readText().trim() else ""
         if (!dbFile.exists() || installed != assetVersion) {
             val tmp = File(dir, "content.db.tmp")
-            context.assets.open("content.db").use { input -> tmp.outputStream().use { input.copyTo(it) } }
+            GZIPInputStream(context.assets.open("content.db.gz").buffered(1 shl 16)).use { input -> tmp.outputStream().use { input.copyTo(it, 1 shl 16) } }
             if (dbFile.exists()) dbFile.delete()
             tmp.renameTo(dbFile)
             verFile.writeText(assetVersion)

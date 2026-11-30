@@ -1,5 +1,7 @@
 from gram_common import *
 
+EXTRA = ["grammar_el_a"]  # módulos de la fase 4, por nivel
+
 C = ["Singular", "Plural"]
 NROWS = [("Nominativo", [["N", "NOM", "SG"], ["N", "NOM", "PL"]]), ("Genitivo", [["N", "GEN", "SG"], ["N", "GEN", "PL"]]),
          ("Acusativo", [["N", "ACC", "SG"], ["N", "ACC", "PL"]]), ("Vocativo", [["N", "VOC", "SG"], ["N", "VOC", "PL"]])]
@@ -130,4 +132,7 @@ Muchas «preposiciones» compuestas son en realidad adverbios + σε / από: *
         prep("el", "μεταξύ", "genitivo", "entre", [("Μεταξύ μας.", "Entre nosotros.")]),
         prep("el", "εναντίον", "genitivo", "contra", [("Ψήφισε εναντίον του νόμου.", "Votó contra la ley.")]),
     ]
+    for mod in EXTRA:
+        g, t, pr = __import__(mod).build(L)
+        G += g; T += t; PR += pr
     return G, T, PR

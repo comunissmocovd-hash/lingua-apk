@@ -55,7 +55,8 @@ class RepositoryTest {
         val lx = repo.lexeme(id)!!
         assertTrue(lx.forms.any { it.form == "ма́терью" })
         val topics = repo.topics(Lang.EL)
-        assertEquals(3, topics.size)
+        assertTrue(topics.size >= 19)
+        assertTrue(Lang.entries.all { repo.topics(it).count { t -> t.isDifficulty } >= 6 })
         assertTrue(repo.topic(topics.first().id)!!.tables.isNotEmpty())
     }
 }
@@ -126,9 +127,9 @@ class UiSmokeTest {
 
         rule.onNodeWithTag("tab_grammar").performClick()
         waitText("Gramática · Ruso")
-        rule.onAllNodesWithText("aspecto", substring = true).onFirst().performClick()
+        rule.onAllNodesWithText("Alfabeto cirílico", substring = true).onFirst().performClick()
         waitText("Errores frecuentes", 15_000)
-        shot("05_tema_aspecto")
+        shot("05_tema_alfabeto")
 
         rule.onNodeWithTag("tab_search").performClick()
         rule.onAllNodes(hasSetTextAction()).onFirst().performTextInput("hermana")

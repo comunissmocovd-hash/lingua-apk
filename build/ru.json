@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "lang": "ru",
- "generated_at": "2026-11-30T20:25:57+00:00",
+ "generated_at": "2026-11-30T22:40:23+00:00",
  "sources": [
   {
    "id": "claude",
@@ -909819,6 +909819,1321 @@
     ],
     "issues": []
    }
+  },
+  {
+   "id": "ru:gram:alphabet-reading",
+   "lang": "ru",
+   "title": "Alfabeto cirílico y reglas de lectura",
+   "cefr": "A1",
+   "skills": [
+    "Leer cirílico",
+    "Aplicar la reducción vocálica",
+    "Aplicar el ensordecimiento final"
+   ],
+   "is_difficulty": true,
+   "body_md": "El alfabeto ruso tiene 33 letras. Las vocales van en parejas **dura / blanda**: а/я, э/е, ы/и, о/ё, у/ю. La vocal blanda **palataliza** la consonante anterior; el **signo blando ь** también, y el **signo duro ъ** separa una consonante de la vocal siguiente (подъе́зд).\n\n**El acento** es libre y móvil y no se escribe en los textos normales; en esta app se marca siempre (кни́га). Determina la pronunciación de las vocales:\n\n- **Аканье**: la **о** átona suena [a] o [ə]: *молоко́* [məlʌˈko].\n- **Иканье**: **е** y **я** átonas suenan [ɪ]: *река́* [rʲɪˈka], *язы́к* [jɪˈzɨk].\n- **ё** siempre es tónica: *ещё, мёд*.\n\n**Ensordecimiento final**: las sonoras al final de palabra se pronuncian sordas: *хлеб* [xlʲep], *друг* [druk], *глаз* [glas]. Y por asimilación ante sorda: *ло́дка* [ˈlotkə].\n\n**г** se lee [v] en la terminación -ого / -его: *его́* [jɪˈvo], *ничего́*.",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "молоко [moloko]",
+     "right": "молоко́ [məlʌˈko]",
+     "why": "La о átona se reduce."
+    },
+    {
+     "wrong": "его [jego]",
+     "right": "его́ [jɪˈvo]",
+     "why": "г se lee [v] en -ого/-его."
+    },
+    {
+     "wrong": "хлеб [xleb]",
+     "right": "хлеб [xlʲep]",
+     "why": "Ensordecimiento final de la б."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Я пью молоко́.",
+     "es": "Bebo leche.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Э́то мой друг.",
+     "es": "Este es mi amigo.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:молоко:noun:1",
+    "ru:хлеб:noun:1",
+    "ru:друг:noun:1"
+   ],
+   "exam_competences": [
+    "TORFL Элементарный (A1): lectura y comprensión oral"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 1-10",
+    "Аванесов, Русское литературное произношение (1984)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:gender-plural",
+   "lang": "ru",
+   "title": "Género y plural de los sustantivos",
+   "cefr": "A1",
+   "skills": [
+    "Reconocer el género",
+    "Formar el plural nominativo",
+    "Aplicar la regla ortográfica"
+   ],
+   "is_difficulty": false,
+   "body_md": "El ruso tiene **tres géneros**, que se reconocen casi siempre por la terminación del nominativo singular:\n\n- **Masculino**: consonante (стол), **-й** (музе́й), algunos en **-ь** (слова́рь).\n- **Femenino**: **-а / -я** (кни́га, неде́ля), muchos en **-ь** (тетра́дь, ночь).\n- **Neutro**: **-о / -е / -ё** (окно́, зда́ние), y los diez en **-мя** (и́мя, вре́мя).\n\nLos terminados en **-ь** deben aprenderse con su género. Los masculinos «naturales» en -а (па́па, дя́дя, мужчи́на) son masculinos y concuerdan como tales.\n\n**Plural** (nominativo): masc. y fem. → **-ы / -и** (столы́, кни́ги); neutros → **-а / -я** (о́кна, зда́ния). Tras **г, к, х, ж, ш, щ, ч** se escribe **и**, nunca ы (regla ortográfica). Muchos masculinos hacen el plural tónico en **-а́** (дома́, города́, глаза́).",
+   "tables": [
+    "ru:table:spelling-rules",
+    "ru:table:decl-книга",
+    "ru:table:decl-стол",
+    "ru:table:decl-окно",
+    "ru:table:decl-музей",
+    "ru:table:decl-здание",
+    "ru:table:decl-тетрадь",
+    "ru:table:decl-словарь"
+   ],
+   "common_errors": [
+    {
+     "wrong": "книгы",
+     "right": "кни́ги",
+     "why": "Tras к se escribe и."
+    },
+    {
+     "wrong": "мой папа хорошая",
+     "right": "мой па́па хоро́ший",
+     "why": "па́па es masculino."
+    },
+    {
+     "wrong": "домы",
+     "right": "дома́",
+     "why": "Plural irregular en -а́."
+    },
+    {
+     "wrong": "моя словарь",
+     "right": "мой слова́рь",
+     "why": "слова́рь es masculino."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Э́то но́вый слова́рь.",
+     "es": "Este es un diccionario nuevo.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "На столе́ лежа́т кни́ги.",
+     "es": "Sobre la mesa hay libros.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:книга:noun:1",
+    "ru:стол:noun:1",
+    "ru:окно:noun:1",
+    "ru:музей:noun:1",
+    "ru:здание:noun:1",
+    "ru:тетрадь:noun:1",
+    "ru:словарь:noun:1",
+    "ru:папа:noun:1"
+   ],
+   "exam_competences": [
+    "TORFL Элементарный: gramática nominal básica"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 21-60",
+    "Шведова (ред.), Русская грамматика (АН СССР, 1980), §§ 1130-1160"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:prepositional",
+   "lang": "ru",
+   "title": "El caso preposicional: lugar y tema",
+   "cefr": "A1",
+   "skills": [
+    "Formar el preposicional",
+    "Elegir entre в y на",
+    "Usar el locativo en -у́"
+   ],
+   "is_difficulty": true,
+   "body_md": "El **preposicional** solo aparece tras preposición:\n\n- **в / на + prep.**: lugar (¿dónde?). *в Москве́, на рабо́те*.\n- **о (об, обо) + prep.**: tema (sobre). *Мы говори́м о кни́ге. Об э́том. Обо мне.*\n- **при + prep.**: en presencia de, bajo (culto).\n\n**Terminaciones:** casi siempre **-е** (в столе́, о кни́ге, в окне́). Pero **-и** en femeninos en -ь (в тетра́ди) y en los sustantivos en -ия / -ие / -ий (в Испа́нии, в зда́нии, о ге́нии); los demás en -й hacen -е (о музе́е). Plural: **-ах / -ях** (в города́х).\n\nUn grupo de masculinos tiene un **locativo en -у́ tónica** tras в / на: *в саду́, на полу́, в лесу́, на берегу́, в аэропорту́* (frente a *о са́де*).\n\n**¿в o на?** Es la duda más frecuente: ver la tabla.",
+   "tables": [
+    "ru:table:na-v"
+   ],
+   "common_errors": [
+    {
+     "wrong": "в Испание",
+     "right": "в Испа́нии",
+     "why": "Los sustantivos en -ия hacen -ии."
+    },
+    {
+     "wrong": "в работе (lugar de trabajo)",
+     "right": "на рабо́те",
+     "why": "рабо́та va con на."
+    },
+    {
+     "wrong": "в лесе",
+     "right": "в лесу́",
+     "why": "Locativo en -у́ tónica."
+    },
+    {
+     "wrong": "о мной",
+     "right": "обо мне",
+     "why": "Ante мне la preposición es обо."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Я живу́ в Москве́.",
+     "es": "Vivo en Moscú.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Мы говори́ли о рабо́те.",
+     "es": "Hablamos del trabajo.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Де́ти гуля́ют в лесу́.",
+     "es": "Los niños pasean por el bosque.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:работа:noun:1",
+    "ru:лес:noun:1",
+    "ru:сад:noun:1",
+    "ru:пол:noun:1",
+    "ru:почта:noun:1",
+    "ru:вокзал:noun:1"
+   ],
+   "exam_competences": [
+    "TORFL Элементарный: localización"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 86-90",
+    "Шведова (ред.), Русская грамматика (АН СССР, 1980), §§ 1180-1190"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:accusative",
+   "lang": "ru",
+   "title": "El acusativo y la animación",
+   "cefr": "A1",
+   "skills": [
+    "Formar el acusativo",
+    "Aplicar la regla de animación"
+   ],
+   "is_difficulty": false,
+   "body_md": "El **acusativo** marca el complemento directo y la dirección tras **в / на** (*иду́ в шко́лу*).\n\n- **Femeninos en -а / -я** → **-у / -ю**: *кни́гу, неде́лю*. Femeninos en -ь no cambian: *тетра́дь*.\n- **Neutros** no cambian: *окно́, зда́ние*.\n- **Masculinos inanimados** = nominativo: *Я ви́жу стол.*\n- **Masculinos animados** = **genitivo**: *Я ви́жу бра́та, студе́нта.*\n\nEn **plural**, el acusativo de **todos** los animados (masc., fem. y neutros) es igual al genitivo: *Я ви́жу студе́нток, бра́тьев.* Los inanimados = nominativo.\n\nEl adjetivo sigue al sustantivo: *Я ви́жу но́вый стол / но́вого студе́нта.*",
+   "tables": [
+    "ru:table:decl-студент",
+    "ru:table:decl-книга"
+   ],
+   "common_errors": [
+    {
+     "wrong": "Я вижу брат.",
+     "right": "Я ви́жу бра́та.",
+     "why": "Masculino animado: acusativo = genitivo."
+    },
+    {
+     "wrong": "Я читаю книга.",
+     "right": "Я чита́ю кни́гу.",
+     "why": "Femenino en -а → -у."
+    },
+    {
+     "wrong": "Я люблю собаки (pl.)",
+     "right": "Я люблю́ соба́к",
+     "why": "Animado plural: acusativo = genitivo."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Я зна́ю э́того студе́нта.",
+     "es": "Conozco a este estudiante.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Мы идём в шко́лу.",
+     "es": "Vamos al colegio.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:брат:noun:1",
+    "ru:студент:noun:1",
+    "ru:книга:noun:1",
+    "ru:собака:noun:1"
+   ],
+   "exam_competences": [
+    "TORFL Элементарный"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 66-70"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:genitive",
+   "lang": "ru",
+   "title": "El genitivo: posesión, ausencia y cantidad",
+   "cefr": "A2",
+   "skills": [
+    "Usar у + gen. para la posesión",
+    "Usar нет + gen.",
+    "Formar el genitivo plural"
+   ],
+   "is_difficulty": true,
+   "body_md": "El **genitivo** es el caso más frecuente del ruso después del nominativo. Usos básicos:\n\n- **Posesión y pertenencia**: *кни́га бра́та* (el libro del hermano), *центр го́рода*.\n- **Tener**: **у + genitivo + (есть)**: *У меня́ есть маши́на.* En pasado y futuro se conjuga быть: *У меня́ была́ / бу́дет маши́на.*\n- **Ausencia**: **нет / не́ было / не бу́дет + genitivo**: *У меня́ нет маши́ны. Его́ нет до́ма.*\n- **Cantidad**: *мно́го, ма́ло, ско́лько, не́сколько* + genitivo plural (o singular para incontables): *мно́го книг, мно́го воды́*.\n- **Preposiciones**: из, от, до, без, для, у, по́сле, о́коло, кро́ме…\n\n**Terminaciones del singular:** masc./neutros **-а / -я**; femeninos **-ы / -и**. El **genitivo plural** es el más irregular: masc. **-ов / -ев / -ей** (столо́в, музе́ев, слова́рей); fem. y neutros en -а/-о **sin terminación** (книг, окон, с vocal móvil); en -ь **-ей** (тетра́дей).",
+   "tables": [
+    "ru:table:decl-музей",
+    "ru:table:decl-тетрадь"
+   ],
+   "common_errors": [
+    {
+     "wrong": "У меня нет машина.",
+     "right": "У меня́ нет маши́ны.",
+     "why": "Tras нет, genitivo."
+    },
+    {
+     "wrong": "Я имею брата (habla corriente).",
+     "right": "У меня́ есть брат.",
+     "why": "La posesión se expresa con у + genitivo."
+    },
+    {
+     "wrong": "много книгов",
+     "right": "мно́го книг",
+     "why": "Femenino en -а: genitivo plural sin terminación."
+    },
+    {
+     "wrong": "Вчера не было его.",
+     "right": "Вчера́ его́ не́ было.",
+     "why": "No había: не́ было + gen., en neutro."
+    }
+   ],
+   "examples": [
+    {
+     "text": "У меня́ есть брат.",
+     "es": "Tengo un hermano.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Сего́дня его́ нет на рабо́те.",
+     "es": "Hoy no está en el trabajo.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "В го́роде мно́го музе́ев.",
+     "es": "En la ciudad hay muchos museos.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:нет:part:1",
+    "ru:много:adv:1",
+    "ru:мало:adv:1",
+    "ru:сколько:adv:1"
+   ],
+   "exam_competences": [
+    "TORFL Базовый (A2): posesión, ausencia, cantidad"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 91-110",
+    "Шведова (ред.), Русская грамматика (АН СССР, 1980), §§ 2290-2320"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:dative",
+   "lang": "ru",
+   "title": "El dativo",
+   "cefr": "A2",
+   "skills": [
+    "Formar el dativo",
+    "Construir frases impersonales con dativo"
+   ],
+   "is_difficulty": false,
+   "body_md": "El **dativo** marca al destinatario (*Я дал кни́гу бра́ту*) y aparece en muchas construcciones **impersonales**, donde el español usa sujeto:\n\n- **gustar**: *Мне нра́вится э́тот фильм* (me gusta esta película). El objeto gustado es el sujeto gramatical: *Мне нра́вятся э́ти фи́льмы*.\n- **necesidad**: *Мне ну́жно / на́до рабо́тать.* *Мне нужна́ по́мощь.*\n- **edad**: *Мне два́дцать лет.*\n- **estados**: *Мне хо́лодно, ему́ ску́чно, нам ве́село.*\n- **preposiciones**: **к** (hacia, a casa de: *к врачу́*), **по** (por, según: *по у́лице, по телефо́ну*).\n\n**Terminaciones:** masc./neutros **-у / -ю**; femeninos **-е** (-и en -ь y en -ия): *бра́ту, кни́ге, тетра́ди, Мари́и*; plural **-ам / -ям**.",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Я нравлюсь этот фильм.",
+     "right": "Мне нра́вится э́тот фильм.",
+     "why": "La persona que siente va en dativo."
+    },
+    {
+     "wrong": "Мне нравится эти книги.",
+     "right": "Мне нра́вятся э́ти кни́ги.",
+     "why": "El verbo concuerda con lo que gusta."
+    },
+    {
+     "wrong": "Я двадцать лет.",
+     "right": "Мне два́дцать лет.",
+     "why": "La edad se expresa con dativo."
+    },
+    {
+     "wrong": "Я иду к врач.",
+     "right": "Я иду́ к врачу́.",
+     "why": "к rige dativo."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Мне нра́вится э́тот го́род.",
+     "es": "Me gusta esta ciudad.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Мне ну́жно позвони́ть ма́ме.",
+     "es": "Tengo que llamar a mamá.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Ско́лько тебе́ лет?",
+     "es": "¿Cuántos años tienes?",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:нравиться:verb:1",
+    "ru:нужно:adv:1",
+    "ru:надо:adv:1",
+    "ru:холодно:adv:1"
+   ],
+   "exam_competences": [
+    "TORFL Базовый: expresar gustos y necesidades"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 111-120"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:instrumental",
+   "lang": "ru",
+   "title": "El instrumental",
+   "cefr": "A2",
+   "skills": [
+    "Formar el instrumental",
+    "Usar el instrumental predicativo",
+    "Usar с + instrumental"
+   ],
+   "is_difficulty": false,
+   "body_md": "Usos principales del **instrumental**:\n\n- **Instrumento o medio**: *писа́ть ру́чкой, е́хать по́ездом*.\n- **Compañía con с**: *ко́фе с молоко́м, я гуля́ю с дру́гом*.\n- **Predicativo** con **быть** (pasado/futuro), **стать, рабо́тать, явля́ться**: *Он был студе́нтом. Она́ рабо́тает врачо́м. Я хочу́ стать инжене́ром.* En presente no hay verbo y va en nominativo: *Он врач.*\n- **Interés** con **занима́ться, интересова́ться, увлека́ться**: *Я занима́юсь спо́ртом.*\n- **Lugar** con **над, под, пе́ред, за, ме́жду**: *над столо́м, за до́мом*.\n\n**Terminaciones:** masc./neutros **-ом / -ем (-ём)**; femeninos **-ой / -ей** (-ью en -ь: тетра́дью); plural **-ами / -ями**.",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Он работает врач.",
+     "right": "Он рабо́тает врачо́м.",
+     "why": "Profesión con рабо́тать: instrumental."
+    },
+    {
+     "wrong": "Я занимаюсь спорт.",
+     "right": "Я занима́юсь спо́ртом.",
+     "why": "занима́ться rige instrumental."
+    },
+    {
+     "wrong": "кофе с молоко",
+     "right": "ко́фе с молоко́м",
+     "why": "с de compañía: instrumental."
+    },
+    {
+     "wrong": "Он есть студентом.",
+     "right": "Он студе́нт.",
+     "why": "En presente no hay verbo y va en nominativo."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Я пишу́ ру́чкой.",
+     "es": "Escribo con bolígrafo.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Мой брат рабо́тает учи́телем.",
+     "es": "Mi hermano trabaja de profesor.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Мы гуля́ли с соба́кой.",
+     "es": "Paseamos con el perro.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:работать:verb:1",
+    "ru:заниматься:verb:1",
+    "ru:стать:verb:1",
+    "ru:ручка:noun:1"
+   ],
+   "exam_competences": [
+    "TORFL Базовый: profesión, aficiones"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 121-135"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:personal-pronouns",
+   "lang": "ru",
+   "title": "Pronombres personales",
+   "cefr": "A1",
+   "skills": [
+    "Declinar pronombres personales",
+    "Aplicar la н- tras preposición"
+   ],
+   "is_difficulty": false,
+   "body_md": "Los pronombres personales se declinan en los seis casos (ver tabla). Puntos clave:\n\n- Tras preposición, **он, она́, оно́, они́** añaden **н-**: *у него́, к ней, с ни́ми, о них*. Los **posesivos** его́, её, их **no** cambian: *у его́ бра́та*.\n- **Я** + preposición: algunas preposiciones añaden -о: *ко мне, со мной, обо мне*.\n- **вы** de cortesía se escribe a veces **Вы** en cartas y concuerda en plural incluso con una sola persona: *Вы бы́ли пра́вы*.\n\nEl pronombre sujeto **no se omite** normalmente en ruso (a diferencia del español): *Я зна́ю, ты зна́ешь*.",
+   "tables": [
+    "ru:table:pronouns"
+   ],
+   "common_errors": [
+    {
+     "wrong": "у его",
+     "right": "у него́",
+     "why": "Pronombre tras preposición: н-."
+    },
+    {
+     "wrong": "с я",
+     "right": "со мной",
+     "why": "Instrumental de я: мной; preposición со."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Я дал ему́ кни́гу.",
+     "es": "Le di el libro.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Пойдёшь со мной?",
+     "es": "¿Vienes conmigo?",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "У неё есть ко́шка.",
+     "es": "Ella tiene una gata.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:я:pron:1",
+    "ru:ты:pron:1",
+    "ru:он:pron:1",
+    "ru:она:pron:1",
+    "ru:мы:pron:1",
+    "ru:вы:pron:1",
+    "ru:они:pron:1"
+   ],
+   "exam_competences": [
+    "TORFL Элементарный"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 140-150"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:present-conjugation",
+   "lang": "ru",
+   "title": "El presente: primera y segunda conjugación",
+   "cefr": "A1",
+   "skills": [
+    "Identificar la conjugación",
+    "Aplicar alternancias consonánticas",
+    "Situar el acento móvil"
+   ],
+   "is_difficulty": true,
+   "body_md": "**Primera conjugación** (-е-/-ё-): *чита́ть* → чита́ю, чита́ешь, чита́ет, чита́ем, чита́ете, чита́ют. Si la terminación es tónica aparece **ё**: *идти́* → иду́, идёшь, идёт…\n\n**Segunda conjugación** (-и-): la mayoría de verbos en **-ить** y algunos en -еть / -ать: *говори́ть* → говорю́, говори́шь, говори́т, говори́м, говори́те, говоря́т.\n\n**Alternancias**: muchos verbos cambian la consonante final de la raíz:\n- 1.ª conj., en todas las personas: *писа́ть* → пишу́, пи́шешь… пи́шут.\n- 2.ª conj., solo en la 1.ª sg.: *ви́деть* → ви́жу, ви́дишь; *люби́ть* → люблю́, лю́бишь.\n\n**Acento móvil**: en *писа́ть* y *мочь* el acento pasa de la terminación (1.ª sg.) a la raíz (demás personas): пишу́ / пи́шешь; могу́ / мо́жешь.\n\n**хоте́ть** es mixto: хочу́, хо́чешь, хо́чет (1.ª), хоти́м, хоти́те, хотя́т (2.ª).",
+   "tables": [
+    "ru:table:conj-читать",
+    "ru:table:conj-говорить",
+    "ru:table:conj-писать",
+    "ru:table:conj-жить",
+    "ru:table:conj-мочь",
+    "ru:table:conj-хотеть"
+   ],
+   "common_errors": [
+    {
+     "wrong": "я писаю",
+     "right": "я пишу́",
+     "why": "Alternancia с → ш en todas las personas."
+    },
+    {
+     "wrong": "они хочут",
+     "right": "они́ хотя́т",
+     "why": "хоте́ть: plural de 2.ª conjugación."
+    },
+    {
+     "wrong": "я видю",
+     "right": "я ви́жу",
+     "why": "Alternancia д → ж en la 1.ª sg."
+    },
+    {
+     "wrong": "ты говорешь",
+     "right": "ты говори́шь",
+     "why": "2.ª conjugación: -ишь."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Что ты чита́ешь?",
+     "es": "¿Qué lees?",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Я пишу́ письмо́.",
+     "es": "Escribo una carta.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Мы хоти́м есть.",
+     "es": "Tenemos hambre.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:читать:verb:1",
+    "ru:говорить:verb:1",
+    "ru:писать:verb:1",
+    "ru:жить:verb:1",
+    "ru:мочь:verb:1",
+    "ru:хотеть:verb:1",
+    "ru:видеть:verb:1",
+    "ru:любить:verb:1"
+   ],
+   "exam_competences": [
+    "TORFL Элементарный"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 260-290"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:past-tense",
+   "lang": "ru",
+   "title": "El pasado",
+   "cefr": "A1",
+   "skills": [
+    "Formar el pasado",
+    "Concordar en género",
+    "Situar el acento del femenino"
+   ],
+   "is_difficulty": false,
+   "body_md": "El pasado se forma con la raíz del infinitivo + **-л** y **concuerda en género y número** con el sujeto (no en persona):\n\n- *он чита́л, она́ чита́ла, оно́ чита́ло, они́ чита́ли*.\n- *я чита́л* (hablante hombre) / *я чита́ла* (hablante mujer).\n\nCon **вы** de cortesía el verbo va en plural: *Вы бы́ли пра́вы*.\n\n**Irregulares frecuentes**: *идти́* → шёл, шла, шло, шли; *мочь* → мог, могла́; *есть* → ел, е́ла; *нести́* → нёс, несла́.\n\n**Acento**: en verbos monosilábicos el femenino suele llevar el acento al final: *был, была́, бы́ло, бы́ли; жил, жила́; взял, взяла́*.",
+   "tables": [
+    "ru:table:conj-читать",
+    "ru:table:conj-жить",
+    "ru:table:conj-идти",
+    "ru:table:conj-мочь"
+   ],
+   "common_errors": [
+    {
+     "wrong": "Она читал.",
+     "right": "Она́ чита́ла.",
+     "why": "Concordancia con el sujeto femenino."
+    },
+    {
+     "wrong": "Я идтил.",
+     "right": "Я шёл.",
+     "why": "Pasado irregular de идти́."
+    },
+    {
+     "wrong": "она была (con acento en la raíz)",
+     "right": "она́ была́",
+     "why": "Femenino de быть: acento final."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Вчера́ я был до́ма.",
+     "es": "Ayer estuve en casa.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Она́ жила́ в Москве́.",
+     "es": "Ella vivía en Moscú.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Мы шли по у́лице.",
+     "es": "Íbamos por la calle.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:быть:verb:1",
+    "ru:жить:verb:1",
+    "ru:идти:verb:1"
+   ],
+   "exam_competences": [
+    "TORFL Элементарный"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 300-305"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:motion-verbs",
+   "lang": "ru",
+   "title": "Verbos de movimiento: идти́ / ходи́ть, е́хать / е́здить",
+   "cefr": "A2",
+   "skills": [
+    "Elegir verbo unidireccional o multidireccional",
+    "Distinguir a pie / en vehículo"
+   ],
+   "is_difficulty": true,
+   "body_md": "Los verbos de movimiento forman **parejas imperfectivas**: uno **unidireccional** (movimiento en una dirección, en curso) y otro **multidireccional** (ida y vuelta, habitual, sin dirección).\n\n| A pie | En vehículo |\n|---|---|\n| идти́ — ходи́ть | е́хать — е́здить |\n\n- **Unidireccional**: *Я иду́ в магази́н* (ahora voy a la tienda). *Когда́ я шёл домо́й, начался́ дождь.*\n- **Multidireccional**: hábito (*Я ча́сто хожу́ в кино́*), ida y vuelta en pasado (*Вчера́ я ходи́л в кино́* = fui y volví), movimiento sin rumbo (*Он хо́дит по ко́мнате*), capacidad (*Ребёнок уже́ хо́дит*).\n\n**¿A pie o en vehículo?** El ruso lo distingue siempre: para ir a otra ciudad se usa е́хать / е́здить: *За́втра я е́ду в Петербу́рг.*\n\nCon prefijos (при-, у-, в-, вы-…) se forman pares aspectuales: прийти́ / приходи́ть. Se verá en B1.",
+   "tables": [
+    "ru:table:conj-идти",
+    "ru:table:conj-ходить",
+    "ru:table:conj-ехать",
+    "ru:table:conj-ездить"
+   ],
+   "common_errors": [
+    {
+     "wrong": "Вчера я шёл в кино (y volví).",
+     "right": "Вчера́ я ходи́л в кино́.",
+     "why": "Ida y vuelta en pasado: multidireccional."
+    },
+    {
+     "wrong": "Завтра я иду в Москву (en tren).",
+     "right": "За́втра я е́ду в Москву́.",
+     "why": "Viaje a otra ciudad: е́хать."
+    },
+    {
+     "wrong": "Я часто иду в бассейн.",
+     "right": "Я ча́сто хожу́ в бассе́йн.",
+     "why": "Hábito: multidireccional."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Куда́ ты идёшь?",
+     "es": "¿Adónde vas?",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Ка́ждый день я хожу́ на рабо́ту пешко́м.",
+     "es": "Cada día voy al trabajo a pie.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Ле́том мы е́здили на мо́ре.",
+     "es": "En verano fuimos al mar.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:идти:verb:1",
+    "ru:ходить:verb:1",
+    "ru:ехать:verb:1",
+    "ru:ездить:verb:1"
+   ],
+   "exam_competences": [
+    "TORFL Базовый: desplazamientos"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 390-410",
+    "Muravyova, Verbs of Motion in Russian (Russky Yazyk)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:svoj",
+   "lang": "ru",
+   "title": "Posesivos y el reflexivo свой",
+   "cefr": "A2",
+   "skills": [
+    "Declinar los posesivos",
+    "Usar свой para el sujeto"
+   ],
+   "is_difficulty": true,
+   "body_md": "Los posesivos **мой, твой, наш, ваш** se declinan como adjetivos y concuerdan con lo poseído. **его́, её, их** son invariables.\n\n**свой** («su propio») se refiere siempre al **sujeto de la oración**. Es obligatorio en 3.ª persona cuando el poseedor es el sujeto, porque **его́ / её / их** indicarían a otra persona:\n\n- *Ива́н лю́бит свою́ жену́.* (Iván quiere a su propia mujer)\n- *Ива́н лю́бит его́ жену́.* (Iván quiere a la mujer de otro)\n\nEn 1.ª y 2.ª persona **свой** es opcional: *Я взял мою́ / свою́ кни́гу.*\n\n**свой no se usa en el sujeto**: *Его́ жена́ рабо́тает* (no «своя́ жена́»).",
+   "tables": [
+    "ru:table:adj-мой",
+    "ru:table:adj-свой"
+   ],
+   "common_errors": [
+    {
+     "wrong": "Он читает его книгу (la suya propia).",
+     "right": "Он чита́ет свою́ кни́гу.",
+     "why": "Poseedor = sujeto: свой."
+    },
+    {
+     "wrong": "Своя мама работает.",
+     "right": "Его́ ма́ма рабо́тает.",
+     "why": "свой no va en el sujeto."
+    },
+    {
+     "wrong": "в ихней машине",
+     "right": "в их маши́не",
+     "why": "их es invariable; «и́хний» es vulgar."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Она́ рассказа́ла о свое́й семье́.",
+     "es": "Ella habló de su familia.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Э́то наш дом.",
+     "es": "Esta es nuestra casa.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:свой:pron:1",
+    "ru:мой:pron:1",
+    "ru:твой:pron:1",
+    "ru:наш:pron:1",
+    "ru:ваш:pron:1"
+   ],
+   "exam_competences": [
+    "TORFL Базовый"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 160-165",
+    "Шведова (ред.), Русская грамматика (АН СССР, 1980), § 1323"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:adjectives",
+   "lang": "ru",
+   "title": "Adjetivos: declinación y formas cortas",
+   "cefr": "A2",
+   "skills": [
+    "Declinar adjetivos duros y mixtos",
+    "Usar formas cortas predicativas"
+   ],
+   "is_difficulty": false,
+   "body_md": "Los adjetivos concuerdan con el sustantivo en **género, número y caso**. Hay terminaciones **duras** (но́вый), **blandas** (си́ний) y **mixtas** por las reglas ortográficas (хоро́ший, большо́й, ру́сский).\n\n- Acento en la raíz: **-ый** (но́вый); acento en la terminación: **-о́й** (большо́й, молодо́й).\n- Tras г, к, х se escribe -ий: *ру́сский*; tras ж, ш, ч, щ la -о átona pasa a -е: *хоро́шего*.\n\n**Formas cortas** (predicativas): *нов, нова́, но́во, но́вы*. Se usan solo como predicado y expresan a menudo un estado temporal o relativo: *Он бо́лен* (está enfermo), *Э́то пла́тье мне мало́* (este vestido me queda pequeño). Algunas son obligatorias: *рад, до́лжен, гото́в, согла́сен*.",
+   "tables": [
+    "ru:table:adj-новый",
+    "ru:table:adj-хороший",
+    "ru:table:adj-большой"
+   ],
+   "common_errors": [
+    {
+     "wrong": "хорошый",
+     "right": "хоро́ший",
+     "why": "Tras ш se escribe и."
+    },
+    {
+     "wrong": "Я рада видеть тебя (dicho por un hombre).",
+     "right": "Я рад тебя́ ви́деть.",
+     "why": "рад concuerda con el hablante."
+    },
+    {
+     "wrong": "Он должный работать.",
+     "right": "Он до́лжен рабо́тать.",
+     "why": "до́лжен solo tiene forma corta."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Э́то большо́й го́род.",
+     "es": "Es una ciudad grande.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Я рад тебя́ ви́деть.",
+     "es": "Me alegro de verte.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:новый:adj:1",
+    "ru:хороший:adj:1",
+    "ru:большой:adj:1",
+    "ru:рад:adj:1",
+    "ru:должен:adj:1"
+   ],
+   "exam_competences": [
+    "TORFL Базовый"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 170-200"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:numerals-cases",
+   "lang": "ru",
+   "title": "Números y caso del sustantivo",
+   "cefr": "A2",
+   "skills": [
+    "Concordar número y sustantivo",
+    "Usar лет y челове́к tras número"
+   ],
+   "is_difficulty": true,
+   "body_md": "El número **rige** el caso del sustantivo cuando está en nominativo o acusativo:\n\n- **1** (y 21, 31…): nominativo singular, y **оди́н** concuerda: *оди́н год, одна́ неде́ля, одно́ окно́*.\n- **2, 3, 4** (22, 23, 24…): **genitivo singular**: *два го́да, три неде́ли*. **два** tiene femenino **две**: *две кни́ги*.\n- **5–20** y decenas: **genitivo plural**: *пять лет, два́дцать книг*.\n\n**год** hace **лет** en genitivo plural: *пять лет*. **челове́к** se mantiene tras número: *пять челове́к*.\n\nLos adjetivos entre **2–4** y el sustantivo van en **genitivo plural** (masc./neutro) o nominativo plural (fem.): *два больши́х до́ма, две но́вые кни́ги*.",
+   "tables": [
+    "ru:table:numerals-nouns"
+   ],
+   "common_errors": [
+    {
+     "wrong": "пять годов",
+     "right": "пять лет",
+     "why": "Genitivo plural de год: лет."
+    },
+    {
+     "wrong": "два книги",
+     "right": "две кни́ги",
+     "why": "Femenino: две."
+    },
+    {
+     "wrong": "три рубли",
+     "right": "три рубля́",
+     "why": "2–4: genitivo singular."
+    },
+    {
+     "wrong": "пять людей",
+     "right": "пять челове́к",
+     "why": "Tras número: челове́к."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Мне два́дцать оди́н год.",
+     "es": "Tengo veintiún años.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "У меня́ две сестры́.",
+     "es": "Tengo dos hermanas.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Э́то сто́ит пять рубле́й.",
+     "es": "Cuesta cinco rublos.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:один:num:1",
+    "ru:два:num:1",
+    "ru:год:noun:1",
+    "ru:рубль:noun:1",
+    "ru:человек:noun:1"
+   ],
+   "exam_competences": [
+    "TORFL Элементарный-Базовый: números, precios, edad"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 210-240"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:negation-questions",
+   "lang": "ru",
+   "title": "Negación y preguntas",
+   "cefr": "A1",
+   "skills": [
+    "Negar con не y нет",
+    "Usar la doble negación",
+    "Distinguir где / куда́"
+   ],
+   "is_difficulty": false,
+   "body_md": "**не** se coloca **justo delante** de lo que niega: *Я не зна́ю. Не я э́то сде́лал.* **нет** es «no» como respuesta y el verbo de ausencia (+ genitivo).\n\nLa **doble negación** es obligatoria con *никто́, ничего́, никогда́, нигде́, никуда́*: *Я никого́ не ви́жу. Он никогда́ не опа́здывает.*\n\n**Preguntas totales**: no cambian el orden; la entonación sube sobre la palabra preguntada: *Ты был в Москве́?* Con **ли** (más formal): *Был ли ты в Москве́?*\n\n**Interrogativos**: кто, что, где, куда́, отку́да, когда́, почему́, заче́м, как, ско́лько, чей. Distinguir **где** (dónde, sin movimiento) y **куда́** (adónde): *Где ты живёшь? Куда́ ты идёшь?*",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Я вижу никого.",
+     "right": "Я никого́ не ви́жу.",
+     "why": "Doble negación obligatoria."
+    },
+    {
+     "wrong": "Где ты идёшь?",
+     "right": "Куда́ ты идёшь?",
+     "why": "Dirección: куда́."
+    },
+    {
+     "wrong": "Я не нет денег.",
+     "right": "У меня́ нет де́нег.",
+     "why": "нет + genitivo expresa la ausencia."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Я ничего́ не понима́ю.",
+     "es": "No entiendo nada.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Куда́ ты идёшь?",
+     "es": "¿Adónde vas?",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Почему́ ты не пришёл?",
+     "es": "¿Por qué no viniste?",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:не:part:1",
+    "ru:нет:part:1",
+    "ru:никто:pron:1",
+    "ru:никогда:adv:1",
+    "ru:где:adv:1",
+    "ru:куда:adv:1"
+   ],
+   "exam_competences": [
+    "TORFL Элементарный"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 520-530"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
   }
  ],
  "tables": [
@@ -914566,6 +915881,2178 @@
     ],
     "checks": [
      "tomado del campo «partner» de OpenRussian"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:decl-книга",
+   "lang": "ru",
+   "title": "Declinación de кни́га",
+   "model_lexeme": "ru:книга:noun:1",
+   "columns": [
+    "Singular",
+    "Plural"
+   ],
+   "rows": [
+    {
+     "label": "Nominativo",
+     "cells": [
+      "кни́га",
+      "кни́ги"
+     ]
+    },
+    {
+     "label": "Genitivo",
+     "cells": [
+      "кни́ги",
+      "книг"
+     ]
+    },
+    {
+     "label": "Dativo",
+     "cells": [
+      "кни́ге",
+      "кни́гам"
+     ]
+    },
+    {
+     "label": "Acusativo",
+     "cells": [
+      "кни́гу",
+      "кни́ги"
+     ]
+    },
+    {
+     "label": "Instrumental",
+     "cells": [
+      "кни́гой, кни́гою",
+      "кни́гами"
+     ]
+    },
+    {
+     "label": "Preposicional",
+     "cells": [
+      "кни́ге",
+      "кни́гах"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:decl-стол",
+   "lang": "ru",
+   "title": "Declinación de стол",
+   "model_lexeme": "ru:стол:noun:1",
+   "columns": [
+    "Singular",
+    "Plural"
+   ],
+   "rows": [
+    {
+     "label": "Nominativo",
+     "cells": [
+      "стол",
+      "столы́"
+     ]
+    },
+    {
+     "label": "Genitivo",
+     "cells": [
+      "стола́",
+      "столо́в"
+     ]
+    },
+    {
+     "label": "Dativo",
+     "cells": [
+      "столу́",
+      "стола́м"
+     ]
+    },
+    {
+     "label": "Acusativo",
+     "cells": [
+      "стол",
+      "столы́"
+     ]
+    },
+    {
+     "label": "Instrumental",
+     "cells": [
+      "столо́м",
+      "стола́ми"
+     ]
+    },
+    {
+     "label": "Preposicional",
+     "cells": [
+      "столе́",
+      "стола́х"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:decl-окно",
+   "lang": "ru",
+   "title": "Declinación de окно́",
+   "model_lexeme": "ru:окно:noun:1",
+   "columns": [
+    "Singular",
+    "Plural"
+   ],
+   "rows": [
+    {
+     "label": "Nominativo",
+     "cells": [
+      "окно́",
+      "о́кна"
+     ]
+    },
+    {
+     "label": "Genitivo",
+     "cells": [
+      "окна́",
+      "о́кон"
+     ]
+    },
+    {
+     "label": "Dativo",
+     "cells": [
+      "окну́",
+      "о́кнам"
+     ]
+    },
+    {
+     "label": "Acusativo",
+     "cells": [
+      "окно́",
+      "о́кна"
+     ]
+    },
+    {
+     "label": "Instrumental",
+     "cells": [
+      "окно́м",
+      "о́кнами"
+     ]
+    },
+    {
+     "label": "Preposicional",
+     "cells": [
+      "окне́",
+      "о́кнах"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:decl-музей",
+   "lang": "ru",
+   "title": "Declinación de музе́й",
+   "model_lexeme": "ru:музей:noun:1",
+   "columns": [
+    "Singular",
+    "Plural"
+   ],
+   "rows": [
+    {
+     "label": "Nominativo",
+     "cells": [
+      "музе́й",
+      "музе́и"
+     ]
+    },
+    {
+     "label": "Genitivo",
+     "cells": [
+      "музе́я",
+      "музе́ев"
+     ]
+    },
+    {
+     "label": "Dativo",
+     "cells": [
+      "музе́ю",
+      "музе́ям"
+     ]
+    },
+    {
+     "label": "Acusativo",
+     "cells": [
+      "музе́й",
+      "музе́и"
+     ]
+    },
+    {
+     "label": "Instrumental",
+     "cells": [
+      "музе́ем",
+      "музе́ями"
+     ]
+    },
+    {
+     "label": "Preposicional",
+     "cells": [
+      "музе́е",
+      "музе́ях"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:decl-здание",
+   "lang": "ru",
+   "title": "Declinación de зда́ние",
+   "model_lexeme": "ru:здание:noun:1",
+   "columns": [
+    "Singular",
+    "Plural"
+   ],
+   "rows": [
+    {
+     "label": "Nominativo",
+     "cells": [
+      "зда́ние",
+      "зда́ния"
+     ]
+    },
+    {
+     "label": "Genitivo",
+     "cells": [
+      "зда́ния",
+      "зда́ний"
+     ]
+    },
+    {
+     "label": "Dativo",
+     "cells": [
+      "зда́нию",
+      "зда́ниям"
+     ]
+    },
+    {
+     "label": "Acusativo",
+     "cells": [
+      "зда́ние",
+      "зда́ния"
+     ]
+    },
+    {
+     "label": "Instrumental",
+     "cells": [
+      "зда́нием",
+      "зда́ниями"
+     ]
+    },
+    {
+     "label": "Preposicional",
+     "cells": [
+      "зда́нии",
+      "зда́ниях"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:decl-тетрадь",
+   "lang": "ru",
+   "title": "Declinación de тетра́дь",
+   "model_lexeme": "ru:тетрадь:noun:1",
+   "columns": [
+    "Singular",
+    "Plural"
+   ],
+   "rows": [
+    {
+     "label": "Nominativo",
+     "cells": [
+      "тетра́дь",
+      "тетра́ди"
+     ]
+    },
+    {
+     "label": "Genitivo",
+     "cells": [
+      "тетра́ди",
+      "тетра́дей"
+     ]
+    },
+    {
+     "label": "Dativo",
+     "cells": [
+      "тетра́ди",
+      "тетра́дям"
+     ]
+    },
+    {
+     "label": "Acusativo",
+     "cells": [
+      "тетра́дь",
+      "тетра́ди"
+     ]
+    },
+    {
+     "label": "Instrumental",
+     "cells": [
+      "тетра́дью",
+      "тетра́дями"
+     ]
+    },
+    {
+     "label": "Preposicional",
+     "cells": [
+      "тетра́ди",
+      "тетра́дях"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:decl-словарь",
+   "lang": "ru",
+   "title": "Declinación de слова́рь",
+   "model_lexeme": "ru:словарь:noun:1",
+   "columns": [
+    "Singular",
+    "Plural"
+   ],
+   "rows": [
+    {
+     "label": "Nominativo",
+     "cells": [
+      "слова́рь",
+      "словари́"
+     ]
+    },
+    {
+     "label": "Genitivo",
+     "cells": [
+      "словаря́",
+      "словаре́й"
+     ]
+    },
+    {
+     "label": "Dativo",
+     "cells": [
+      "словарю́",
+      "словаря́м"
+     ]
+    },
+    {
+     "label": "Acusativo",
+     "cells": [
+      "слова́рь",
+      "словари́"
+     ]
+    },
+    {
+     "label": "Instrumental",
+     "cells": [
+      "словарём",
+      "словаря́ми"
+     ]
+    },
+    {
+     "label": "Preposicional",
+     "cells": [
+      "словаре́",
+      "словаря́х"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:decl-студент",
+   "lang": "ru",
+   "title": "Declinación de студе́нт",
+   "model_lexeme": "ru:студент:noun:1",
+   "columns": [
+    "Singular",
+    "Plural"
+   ],
+   "rows": [
+    {
+     "label": "Nominativo",
+     "cells": [
+      "студе́нт",
+      "студе́нты"
+     ]
+    },
+    {
+     "label": "Genitivo",
+     "cells": [
+      "студе́нта",
+      "студе́нтов"
+     ]
+    },
+    {
+     "label": "Dativo",
+     "cells": [
+      "студе́нту",
+      "студе́нтам"
+     ]
+    },
+    {
+     "label": "Acusativo",
+     "cells": [
+      "студе́нта",
+      "студе́нтов"
+     ]
+    },
+    {
+     "label": "Instrumental",
+     "cells": [
+      "студе́нтом",
+      "студе́нтами"
+     ]
+    },
+    {
+     "label": "Preposicional",
+     "cells": [
+      "студе́нте",
+      "студе́нтах"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:adj-новый",
+   "lang": "ru",
+   "title": "но́вый — declinación",
+   "model_lexeme": "ru:новый:adj:1",
+   "columns": [
+    "Masc.",
+    "Fem.",
+    "Neutro",
+    "Plural"
+   ],
+   "rows": [
+    {
+     "label": "Nominativo",
+     "cells": [
+      "но́вый",
+      "но́вая",
+      "но́вое",
+      "но́вые"
+     ]
+    },
+    {
+     "label": "Genitivo",
+     "cells": [
+      "но́вого",
+      "но́вой",
+      "но́вого",
+      "но́вых"
+     ]
+    },
+    {
+     "label": "Dativo",
+     "cells": [
+      "но́вому",
+      "но́вой",
+      "но́вому",
+      "но́вым"
+     ]
+    },
+    {
+     "label": "Acusativo",
+     "cells": [
+      "но́вый, но́вого",
+      "но́вую",
+      "но́вое, но́вого",
+      "но́вые, но́вых"
+     ]
+    },
+    {
+     "label": "Instrumental",
+     "cells": [
+      "но́вым",
+      "но́вой, но́вою",
+      "но́вым",
+      "но́выми"
+     ]
+    },
+    {
+     "label": "Preposicional",
+     "cells": [
+      "но́вом",
+      "но́вой",
+      "но́вом",
+      "но́вых"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:adj-хороший",
+   "lang": "ru",
+   "title": "хоро́ший — declinación",
+   "model_lexeme": "ru:хороший:adj:1",
+   "columns": [
+    "Masc.",
+    "Fem.",
+    "Neutro",
+    "Plural"
+   ],
+   "rows": [
+    {
+     "label": "Nominativo",
+     "cells": [
+      "хоро́ший",
+      "хоро́шая",
+      "хоро́шее",
+      "хоро́шие"
+     ]
+    },
+    {
+     "label": "Genitivo",
+     "cells": [
+      "хоро́шего",
+      "хоро́шей",
+      "хоро́шего",
+      "хоро́ших"
+     ]
+    },
+    {
+     "label": "Dativo",
+     "cells": [
+      "хоро́шему",
+      "хоро́шей",
+      "хоро́шему",
+      "хоро́шим"
+     ]
+    },
+    {
+     "label": "Acusativo",
+     "cells": [
+      "хоро́шего, хоро́ший",
+      "хоро́шую",
+      "хоро́шее",
+      "хоро́ших, хоро́шие"
+     ]
+    },
+    {
+     "label": "Instrumental",
+     "cells": [
+      "хоро́шим",
+      "хоро́шей, хоро́шею",
+      "хоро́шим",
+      "хоро́шими"
+     ]
+    },
+    {
+     "label": "Preposicional",
+     "cells": [
+      "хоро́шем",
+      "хоро́шей",
+      "хоро́шем",
+      "хоро́ших"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:adj-большой",
+   "lang": "ru",
+   "title": "большо́й — declinación",
+   "model_lexeme": "ru:большой:adj:1",
+   "columns": [
+    "Masc.",
+    "Fem.",
+    "Neutro",
+    "Plural"
+   ],
+   "rows": [
+    {
+     "label": "Nominativo",
+     "cells": [
+      "большо́й",
+      "больша́я",
+      "большо́е",
+      "больши́е"
+     ]
+    },
+    {
+     "label": "Genitivo",
+     "cells": [
+      "большо́го",
+      "большо́й",
+      "большо́го",
+      "больши́х"
+     ]
+    },
+    {
+     "label": "Dativo",
+     "cells": [
+      "большо́му",
+      "большо́й",
+      "большо́му",
+      "больши́м"
+     ]
+    },
+    {
+     "label": "Acusativo",
+     "cells": [
+      "большо́го, большо́й",
+      "большу́ю",
+      "большо́е",
+      "больши́х, больши́е"
+     ]
+    },
+    {
+     "label": "Instrumental",
+     "cells": [
+      "больши́м",
+      "большо́й, большо́ю",
+      "больши́м",
+      "больши́ми"
+     ]
+    },
+    {
+     "label": "Preposicional",
+     "cells": [
+      "большо́м",
+      "большо́й",
+      "большо́м",
+      "больши́х"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:adj-мой",
+   "lang": "ru",
+   "title": "мой — declinación",
+   "model_lexeme": "ru:мой:pron:1",
+   "columns": [
+    "Masc.",
+    "Fem.",
+    "Neutro",
+    "Plural"
+   ],
+   "rows": [
+    {
+     "label": "Nominativo",
+     "cells": [
+      "мой",
+      "моя́",
+      "моё",
+      "мои́"
+     ]
+    },
+    {
+     "label": "Genitivo",
+     "cells": [
+      "моего́",
+      "мое́й",
+      "моего́",
+      "мои́х"
+     ]
+    },
+    {
+     "label": "Dativo",
+     "cells": [
+      "моему́",
+      "мое́й",
+      "моему́",
+      "мои́м"
+     ]
+    },
+    {
+     "label": "Acusativo",
+     "cells": [
+      "мой, моего́",
+      "мою́",
+      "моё",
+      "мои́, мои́х"
+     ]
+    },
+    {
+     "label": "Instrumental",
+     "cells": [
+      "мои́м",
+      "мое́й, мое́ю",
+      "мои́м",
+      "мои́ми"
+     ]
+    },
+    {
+     "label": "Preposicional",
+     "cells": [
+      "моём",
+      "мое́й",
+      "моём",
+      "мои́х"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:adj-свой",
+   "lang": "ru",
+   "title": "свой — declinación",
+   "model_lexeme": "ru:свой:pron:1",
+   "columns": [
+    "Masc.",
+    "Fem.",
+    "Neutro",
+    "Plural"
+   ],
+   "rows": [
+    {
+     "label": "Nominativo",
+     "cells": [
+      "свой",
+      "своя́",
+      "своё",
+      "свои́"
+     ]
+    },
+    {
+     "label": "Genitivo",
+     "cells": [
+      "своего́",
+      "свое́й",
+      "своего́",
+      "свои́х"
+     ]
+    },
+    {
+     "label": "Dativo",
+     "cells": [
+      "своему́",
+      "свое́й",
+      "своему́",
+      "свои́м"
+     ]
+    },
+    {
+     "label": "Acusativo",
+     "cells": [
+      "свой, своего́",
+      "свою́",
+      "своё",
+      "свои́, свои́х"
+     ]
+    },
+    {
+     "label": "Instrumental",
+     "cells": [
+      "свои́м",
+      "свое́й, свое́ю",
+      "свои́м",
+      "свои́ми"
+     ]
+    },
+    {
+     "label": "Preposicional",
+     "cells": [
+      "своём",
+      "свое́й",
+      "своём",
+      "свои́х"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:adj-этот",
+   "lang": "ru",
+   "title": "э́тот — declinación",
+   "model_lexeme": "ru:этот:pron:1",
+   "columns": [
+    "Masc.",
+    "Fem.",
+    "Neutro",
+    "Plural"
+   ],
+   "rows": [
+    {
+     "label": "Nominativo",
+     "cells": [
+      "э́тот",
+      "э́та",
+      "э́то",
+      "э́ти"
+     ]
+    },
+    {
+     "label": "Genitivo",
+     "cells": [
+      "э́того",
+      "э́той",
+      "э́того",
+      "э́тих"
+     ]
+    },
+    {
+     "label": "Dativo",
+     "cells": [
+      "э́тому",
+      "э́той",
+      "э́тому",
+      "э́тим"
+     ]
+    },
+    {
+     "label": "Acusativo",
+     "cells": [
+      "э́тот, э́того",
+      "э́ту",
+      "э́то",
+      "э́ти, э́тих"
+     ]
+    },
+    {
+     "label": "Instrumental",
+     "cells": [
+      "э́тим",
+      "э́той, э́тою",
+      "э́тим",
+      "э́тими"
+     ]
+    },
+    {
+     "label": "Preposicional",
+     "cells": [
+      "э́том",
+      "э́той",
+      "э́том",
+      "э́тих"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:conj-читать",
+   "lang": "ru",
+   "title": "чита́ть — presente, pasado e imperativo",
+   "model_lexeme": "ru:читать:verb:1",
+   "columns": [
+    "Forma"
+   ],
+   "rows": [
+    {
+     "label": "я",
+     "cells": [
+      "чита́ю"
+     ]
+    },
+    {
+     "label": "ты",
+     "cells": [
+      "чита́ешь"
+     ]
+    },
+    {
+     "label": "он / она́",
+     "cells": [
+      "чита́ет"
+     ]
+    },
+    {
+     "label": "мы",
+     "cells": [
+      "чита́ем"
+     ]
+    },
+    {
+     "label": "вы",
+     "cells": [
+      "чита́ете"
+     ]
+    },
+    {
+     "label": "они́",
+     "cells": [
+      "чита́ют"
+     ]
+    },
+    {
+     "label": "pasado m.",
+     "cells": [
+      "чита́л"
+     ]
+    },
+    {
+     "label": "pasado f.",
+     "cells": [
+      "чита́ла"
+     ]
+    },
+    {
+     "label": "pasado n.",
+     "cells": [
+      "чита́ло"
+     ]
+    },
+    {
+     "label": "pasado pl.",
+     "cells": [
+      "чита́ли"
+     ]
+    },
+    {
+     "label": "imperativo",
+     "cells": [
+      "чита́й"
+     ]
+    },
+    {
+     "label": "imperativo (vos.)",
+     "cells": [
+      "чита́йте"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:conj-говорить",
+   "lang": "ru",
+   "title": "говори́ть — presente, pasado e imperativo",
+   "model_lexeme": "ru:говорить:verb:1",
+   "columns": [
+    "Forma"
+   ],
+   "rows": [
+    {
+     "label": "я",
+     "cells": [
+      "говорю́"
+     ]
+    },
+    {
+     "label": "ты",
+     "cells": [
+      "говори́шь"
+     ]
+    },
+    {
+     "label": "он / она́",
+     "cells": [
+      "говори́т"
+     ]
+    },
+    {
+     "label": "мы",
+     "cells": [
+      "говори́м"
+     ]
+    },
+    {
+     "label": "вы",
+     "cells": [
+      "говори́те"
+     ]
+    },
+    {
+     "label": "они́",
+     "cells": [
+      "говоря́т"
+     ]
+    },
+    {
+     "label": "pasado m.",
+     "cells": [
+      "говори́л"
+     ]
+    },
+    {
+     "label": "pasado f.",
+     "cells": [
+      "говори́ла"
+     ]
+    },
+    {
+     "label": "pasado n.",
+     "cells": [
+      "говори́ло"
+     ]
+    },
+    {
+     "label": "pasado pl.",
+     "cells": [
+      "говори́ли"
+     ]
+    },
+    {
+     "label": "imperativo",
+     "cells": [
+      "говори́"
+     ]
+    },
+    {
+     "label": "imperativo (vos.)",
+     "cells": [
+      "говори́те"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:conj-писать",
+   "lang": "ru",
+   "title": "писа́ть — presente, pasado e imperativo",
+   "model_lexeme": "ru:писать:verb:1",
+   "columns": [
+    "Forma"
+   ],
+   "rows": [
+    {
+     "label": "я",
+     "cells": [
+      "пишу́"
+     ]
+    },
+    {
+     "label": "ты",
+     "cells": [
+      "пи́шешь"
+     ]
+    },
+    {
+     "label": "он / она́",
+     "cells": [
+      "пи́шет"
+     ]
+    },
+    {
+     "label": "мы",
+     "cells": [
+      "пи́шем"
+     ]
+    },
+    {
+     "label": "вы",
+     "cells": [
+      "пи́шете"
+     ]
+    },
+    {
+     "label": "они́",
+     "cells": [
+      "пи́шут"
+     ]
+    },
+    {
+     "label": "pasado m.",
+     "cells": [
+      "писа́л"
+     ]
+    },
+    {
+     "label": "pasado f.",
+     "cells": [
+      "писа́ла"
+     ]
+    },
+    {
+     "label": "pasado n.",
+     "cells": [
+      "писа́ло"
+     ]
+    },
+    {
+     "label": "pasado pl.",
+     "cells": [
+      "писа́ли"
+     ]
+    },
+    {
+     "label": "imperativo",
+     "cells": [
+      "пиши́"
+     ]
+    },
+    {
+     "label": "imperativo (vos.)",
+     "cells": [
+      "пиши́те"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:conj-жить",
+   "lang": "ru",
+   "title": "жить — presente, pasado e imperativo",
+   "model_lexeme": "ru:жить:verb:1",
+   "columns": [
+    "Forma"
+   ],
+   "rows": [
+    {
+     "label": "я",
+     "cells": [
+      "живу́"
+     ]
+    },
+    {
+     "label": "ты",
+     "cells": [
+      "живёшь"
+     ]
+    },
+    {
+     "label": "он / она́",
+     "cells": [
+      "живёт"
+     ]
+    },
+    {
+     "label": "мы",
+     "cells": [
+      "живём"
+     ]
+    },
+    {
+     "label": "вы",
+     "cells": [
+      "живёте"
+     ]
+    },
+    {
+     "label": "они́",
+     "cells": [
+      "живу́т"
+     ]
+    },
+    {
+     "label": "pasado m.",
+     "cells": [
+      "жил"
+     ]
+    },
+    {
+     "label": "pasado f.",
+     "cells": [
+      "жила́"
+     ]
+    },
+    {
+     "label": "pasado n.",
+     "cells": [
+      "жи́ло, жило́"
+     ]
+    },
+    {
+     "label": "pasado pl.",
+     "cells": [
+      "жи́ли"
+     ]
+    },
+    {
+     "label": "imperativo",
+     "cells": [
+      "живи́"
+     ]
+    },
+    {
+     "label": "imperativo (vos.)",
+     "cells": [
+      "живи́те"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:conj-мочь",
+   "lang": "ru",
+   "title": "мочь — presente, pasado e imperativo",
+   "model_lexeme": "ru:мочь:verb:1",
+   "columns": [
+    "Forma"
+   ],
+   "rows": [
+    {
+     "label": "я",
+     "cells": [
+      "могу́"
+     ]
+    },
+    {
+     "label": "ты",
+     "cells": [
+      "мо́жешь"
+     ]
+    },
+    {
+     "label": "он / она́",
+     "cells": [
+      "мо́жет"
+     ]
+    },
+    {
+     "label": "мы",
+     "cells": [
+      "мо́жем"
+     ]
+    },
+    {
+     "label": "вы",
+     "cells": [
+      "мо́жете"
+     ]
+    },
+    {
+     "label": "они́",
+     "cells": [
+      "мо́гут"
+     ]
+    },
+    {
+     "label": "pasado m.",
+     "cells": [
+      "мог"
+     ]
+    },
+    {
+     "label": "pasado f.",
+     "cells": [
+      "могла́"
+     ]
+    },
+    {
+     "label": "pasado n.",
+     "cells": [
+      "могло́"
+     ]
+    },
+    {
+     "label": "pasado pl.",
+     "cells": [
+      "могли́"
+     ]
+    },
+    {
+     "label": "imperativo",
+     "cells": [
+      "моги́"
+     ]
+    },
+    {
+     "label": "imperativo (vos.)",
+     "cells": [
+      "моги́те"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:conj-хотеть",
+   "lang": "ru",
+   "title": "хоте́ть — presente, pasado e imperativo",
+   "model_lexeme": "ru:хотеть:verb:1",
+   "columns": [
+    "Forma"
+   ],
+   "rows": [
+    {
+     "label": "я",
+     "cells": [
+      "хочу́"
+     ]
+    },
+    {
+     "label": "ты",
+     "cells": [
+      "хо́чешь"
+     ]
+    },
+    {
+     "label": "он / она́",
+     "cells": [
+      "хо́чет"
+     ]
+    },
+    {
+     "label": "мы",
+     "cells": [
+      "хоти́м"
+     ]
+    },
+    {
+     "label": "вы",
+     "cells": [
+      "хоти́те"
+     ]
+    },
+    {
+     "label": "они́",
+     "cells": [
+      "хотя́т"
+     ]
+    },
+    {
+     "label": "pasado m.",
+     "cells": [
+      "хоте́л"
+     ]
+    },
+    {
+     "label": "pasado f.",
+     "cells": [
+      "хоте́ла"
+     ]
+    },
+    {
+     "label": "pasado n.",
+     "cells": [
+      "хоте́ло"
+     ]
+    },
+    {
+     "label": "pasado pl.",
+     "cells": [
+      "хоте́ли"
+     ]
+    },
+    {
+     "label": "imperativo",
+     "cells": [
+      "хоти́"
+     ]
+    },
+    {
+     "label": "imperativo (vos.)",
+     "cells": [
+      "хоти́те"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:conj-идти",
+   "lang": "ru",
+   "title": "идти́ — presente, pasado e imperativo",
+   "model_lexeme": "ru:идти:verb:1",
+   "columns": [
+    "Forma"
+   ],
+   "rows": [
+    {
+     "label": "я",
+     "cells": [
+      "иду́"
+     ]
+    },
+    {
+     "label": "ты",
+     "cells": [
+      "идёшь"
+     ]
+    },
+    {
+     "label": "он / она́",
+     "cells": [
+      "идёт"
+     ]
+    },
+    {
+     "label": "мы",
+     "cells": [
+      "идём"
+     ]
+    },
+    {
+     "label": "вы",
+     "cells": [
+      "идёте"
+     ]
+    },
+    {
+     "label": "они́",
+     "cells": [
+      "иду́т"
+     ]
+    },
+    {
+     "label": "pasado m.",
+     "cells": [
+      "шёл"
+     ]
+    },
+    {
+     "label": "pasado f.",
+     "cells": [
+      "шла"
+     ]
+    },
+    {
+     "label": "pasado n.",
+     "cells": [
+      "шло"
+     ]
+    },
+    {
+     "label": "pasado pl.",
+     "cells": [
+      "шли"
+     ]
+    },
+    {
+     "label": "imperativo",
+     "cells": [
+      "иди́"
+     ]
+    },
+    {
+     "label": "imperativo (vos.)",
+     "cells": [
+      "иди́те"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:conj-ходить",
+   "lang": "ru",
+   "title": "ходи́ть — presente, pasado e imperativo",
+   "model_lexeme": "ru:ходить:verb:1",
+   "columns": [
+    "Forma"
+   ],
+   "rows": [
+    {
+     "label": "я",
+     "cells": [
+      "хожу́"
+     ]
+    },
+    {
+     "label": "ты",
+     "cells": [
+      "хо́дишь"
+     ]
+    },
+    {
+     "label": "он / она́",
+     "cells": [
+      "хо́дит"
+     ]
+    },
+    {
+     "label": "мы",
+     "cells": [
+      "хо́дим"
+     ]
+    },
+    {
+     "label": "вы",
+     "cells": [
+      "хо́дите"
+     ]
+    },
+    {
+     "label": "они́",
+     "cells": [
+      "хо́дят"
+     ]
+    },
+    {
+     "label": "pasado m.",
+     "cells": [
+      "ходи́л"
+     ]
+    },
+    {
+     "label": "pasado f.",
+     "cells": [
+      "ходи́ла"
+     ]
+    },
+    {
+     "label": "pasado n.",
+     "cells": [
+      "ходи́ло"
+     ]
+    },
+    {
+     "label": "pasado pl.",
+     "cells": [
+      "ходи́ли"
+     ]
+    },
+    {
+     "label": "imperativo",
+     "cells": [
+      "ходи́"
+     ]
+    },
+    {
+     "label": "imperativo (vos.)",
+     "cells": [
+      "ходи́те"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:conj-ехать",
+   "lang": "ru",
+   "title": "е́хать — presente, pasado e imperativo",
+   "model_lexeme": "ru:ехать:verb:1",
+   "columns": [
+    "Forma"
+   ],
+   "rows": [
+    {
+     "label": "я",
+     "cells": [
+      "е́ду"
+     ]
+    },
+    {
+     "label": "ты",
+     "cells": [
+      "е́дешь"
+     ]
+    },
+    {
+     "label": "он / она́",
+     "cells": [
+      "е́дет"
+     ]
+    },
+    {
+     "label": "мы",
+     "cells": [
+      "е́дем"
+     ]
+    },
+    {
+     "label": "вы",
+     "cells": [
+      "е́дете"
+     ]
+    },
+    {
+     "label": "они́",
+     "cells": [
+      "е́дут"
+     ]
+    },
+    {
+     "label": "pasado m.",
+     "cells": [
+      "е́хал"
+     ]
+    },
+    {
+     "label": "pasado f.",
+     "cells": [
+      "е́хала"
+     ]
+    },
+    {
+     "label": "pasado n.",
+     "cells": [
+      "е́хало"
+     ]
+    },
+    {
+     "label": "pasado pl.",
+     "cells": [
+      "е́хали"
+     ]
+    },
+    {
+     "label": "imperativo",
+     "cells": [
+      "езжа́й"
+     ]
+    },
+    {
+     "label": "imperativo (vos.)",
+     "cells": [
+      "езжа́йте"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:conj-ездить",
+   "lang": "ru",
+   "title": "е́здить — presente, pasado e imperativo",
+   "model_lexeme": "ru:ездить:verb:1",
+   "columns": [
+    "Forma"
+   ],
+   "rows": [
+    {
+     "label": "я",
+     "cells": [
+      "е́зжу"
+     ]
+    },
+    {
+     "label": "ты",
+     "cells": [
+      "е́здишь"
+     ]
+    },
+    {
+     "label": "он / она́",
+     "cells": [
+      "е́здит"
+     ]
+    },
+    {
+     "label": "мы",
+     "cells": [
+      "е́здим"
+     ]
+    },
+    {
+     "label": "вы",
+     "cells": [
+      "е́здите"
+     ]
+    },
+    {
+     "label": "они́",
+     "cells": [
+      "е́здят"
+     ]
+    },
+    {
+     "label": "pasado m.",
+     "cells": [
+      "е́здил"
+     ]
+    },
+    {
+     "label": "pasado f.",
+     "cells": [
+      "е́здила"
+     ]
+    },
+    {
+     "label": "pasado n.",
+     "cells": [
+      "е́здило"
+     ]
+    },
+    {
+     "label": "pasado pl.",
+     "cells": [
+      "е́здили"
+     ]
+    },
+    {
+     "label": "imperativo",
+     "cells": [
+      "е́зди"
+     ]
+    },
+    {
+     "label": "imperativo (vos.)",
+     "cells": [
+      "е́здите"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:spelling-rules",
+   "lang": "ru",
+   "title": "Reglas ortográficas tras г, к, х, ж, ш, щ, ч, ц",
+   "columns": [
+    "Se escribe",
+    "En lugar de",
+    "Ejemplos"
+   ],
+   "rows": [
+    {
+     "label": "г, к, х, ж, ш, щ, ч",
+     "cells": [
+      "и",
+      "ы",
+      "кни́ги, ноги́, карандаши́"
+     ]
+    },
+    {
+     "label": "ж, ш, щ, ч, ц",
+     "cells": [
+      "а, у",
+      "я, ю",
+      "слы́шат, лежа́т, хочу́"
+     ]
+    },
+    {
+     "label": "ж, ш, щ, ч, ц (átona)",
+     "cells": [
+      "е",
+      "о",
+      "хоро́шего, с му́жем, о́тцем (pero: большо́го, с отцо́м)"
+     ]
+    }
+   ],
+   "note": "Son reglas puramente gráficas heredadas: la pronunciación de ж, ш, ц es siempre dura.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "tabla redactada; ejemplos comprobados contra el léxico"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:pronouns",
+   "lang": "ru",
+   "title": "Pronombres personales",
+   "columns": [
+    "Nom.",
+    "Gen./Ac.",
+    "Dat.",
+    "Instr.",
+    "Prep."
+   ],
+   "rows": [
+    {
+     "label": "1.ª sg.",
+     "cells": [
+      "я",
+      "меня́",
+      "мне",
+      "мной",
+      "обо мне"
+     ]
+    },
+    {
+     "label": "2.ª sg.",
+     "cells": [
+      "ты",
+      "тебя́",
+      "тебе́",
+      "тобо́й",
+      "о тебе́"
+     ]
+    },
+    {
+     "label": "3.ª sg. m./n.",
+     "cells": [
+      "он / оно́",
+      "его́",
+      "ему́",
+      "им",
+      "о нём"
+     ]
+    },
+    {
+     "label": "3.ª sg. f.",
+     "cells": [
+      "она́",
+      "её",
+      "ей",
+      "ей (е́ю)",
+      "о ней"
+     ]
+    },
+    {
+     "label": "1.ª pl.",
+     "cells": [
+      "мы",
+      "нас",
+      "нам",
+      "на́ми",
+      "о нас"
+     ]
+    },
+    {
+     "label": "2.ª pl.",
+     "cells": [
+      "вы",
+      "вас",
+      "вам",
+      "ва́ми",
+      "о вас"
+     ]
+    },
+    {
+     "label": "3.ª pl.",
+     "cells": [
+      "они́",
+      "их",
+      "им",
+      "и́ми",
+      "о них"
+     ]
+    }
+   ],
+   "note": "Tras preposición, los pronombres de 3.ª persona añaden н-: у него́, к ней, с ни́ми. Excepción: los posesivos его́, её, их nunca la llevan.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "tabla redactada; ejemplos comprobados contra el léxico"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:numerals-nouns",
+   "lang": "ru",
+   "title": "Número + sustantivo",
+   "columns": [
+    "Caso del sustantivo",
+    "Ejemplos"
+   ],
+   "rows": [
+    {
+     "label": "1, 21, 31…",
+     "cells": [
+      "nominativo singular",
+      "оди́н год, два́дцать оди́н рубль"
+     ]
+    },
+    {
+     "label": "2, 3, 4 (22, 23, 24…)",
+     "cells": [
+      "genitivo singular",
+      "два го́да, три рубля́, четы́ре часа́"
+     ]
+    },
+    {
+     "label": "5–20, 25–30…; ско́лько, мно́го",
+     "cells": [
+      "genitivo plural",
+      "пять лет, десять рубле́й, мно́го часо́в"
+     ]
+    }
+   ],
+   "note": "Rige con el número en nominativo o acusativo inanimado. En los demás casos, número y sustantivo concuerdan: с пятью́ рубля́ми.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "tabla redactada; ejemplos comprobados contra el léxico"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:na-v",
+   "lang": "ru",
+   "title": "в o на + preposicional (lugar)",
+   "columns": [
+    "Preposición",
+    "Ejemplos"
+   ],
+   "rows": [
+    {
+     "label": "Espacios cerrados, ciudades, países",
+     "cells": [
+      "в",
+      "в шко́ле, в Москве́, в Испа́нии"
+     ]
+    },
+    {
+     "label": "Superficies, espacios abiertos",
+     "cells": [
+      "на",
+      "на столе́, на у́лице, на пло́щади"
+     ]
+    },
+    {
+     "label": "Actos y eventos",
+     "cells": [
+      "на",
+      "на конце́рте, на уро́ке, на рабо́те"
+     ]
+    },
+    {
+     "label": "Puntos cardinales, islas, montes",
+     "cells": [
+      "на",
+      "на се́вере, на Ку́бе, на Кавка́зе"
+     ]
+    },
+    {
+     "label": "Excepciones lexicalizadas",
+     "cells": [
+      "на",
+      "на по́чте, на вокза́ле, на заво́де, на ка́федре"
+     ]
+    }
+   ],
+   "note": "Para la dirección (¿adónde?) se usan las mismas preposiciones con acusativo: в шко́лу, на рабо́ту. Desde dónde: из / с + genitivo.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "tabla redactada; ejemplos comprobados contra el léxico"
     ]
    }
   }

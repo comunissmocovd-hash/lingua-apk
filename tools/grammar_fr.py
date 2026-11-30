@@ -1,5 +1,7 @@
 from gram_common import *
 
+EXTRA = ["grammar_fr_a"]  # módulos de la fase 4, por nivel
+
 P = [("je", "1", "SG"), ("tu", "2", "SG"), ("il/elle", "3", "SG"), ("nous", "1", "PL"), ("vous", "2", "PL"), ("ils/elles", "3", "PL")]
 
 
@@ -101,4 +103,7 @@ Para hispanohablantes es una fuente constante de errores: el español no tiene p
         ("pendant", "duración", "durante", [("J'ai dormi pendant le film.", "Dormí durante la película.")]),
         ("dans", "plazo futuro / interior", "dentro de; en", [("Le train part dans cinq minutes.", "El tren sale dentro de cinco minutos.")]),
     ]]
+    for mod in EXTRA:
+        g, t, pr = __import__(mod).build(L)
+        G += g; T += t; PR += pr
     return G, T, PR

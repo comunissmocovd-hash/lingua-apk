@@ -8,3 +8,4 @@ android/local.properties
 .idea/
 __pycache__/
 build/content.db
+android/app/src/main/assets/content.db

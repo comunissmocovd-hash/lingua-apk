@@ -234,9 +234,20 @@ def finalize(lang, grammar_mod=None):
     # --- validación de ejemplos de gramática y preposiciones
     gbad = 0
     from lib import ru_count_stress
+    if lang == "ru":  # acentuación automática también en las formas correctas de los errores frecuentes
+        for item in grammar:
+            for er in item.get("common_errors", []):
+                if "\u0301" not in er["right"]:
+                    t, a = ru_stress_example(er["right"], aux, extra)
+                    if not a:
+                        er["right"] = t
     for item in list(grammar) + list(preps):
         for ex in item.get("examples", []):
+            amb = []
+            if lang == "ru" and "\u0301" not in ex["text"]:
+                ex["text"], amb = ru_stress_example(ex["text"], aux, extra)
             bad = tokens_ok(lang, ex["text"], aux if lang != "ru" else None)
+            bad += amb
             if lang == "ru":
                 bad += [w for w in re.findall(r"[А-Яа-яЁё\u0301]+", ex["text"]) if ru_vowels(w) > 1 and ru_count_stress(w) != 1]
             if bad:

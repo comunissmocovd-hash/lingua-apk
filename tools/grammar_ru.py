@@ -1,5 +1,7 @@
 from gram_common import *
 
+EXTRA = ["grammar_ru_a"]  # módulos de la fase 4, por nivel
+
 C = ["Singular", "Plural"]
 CASES = [("Nominativo", "NOM"), ("Genitivo", "GEN"), ("Dativo", "DAT"), ("Acusativo", "ACC"), ("Instrumental", "INS"), ("Preposicional", "ESS")]
 NROWS = [(l, [["N", t, "SG"], ["N", t, "PL"]]) for l, t in CASES]
@@ -108,4 +110,7 @@ En ruso cada preposición exige un caso concreto, y algunas cambian de significa
         ("за", "instrumental", "detrás de; a por", [("За до́мом.", "Detrás de la casa.")], None),
         ("ме́жду", "instrumental", "entre", [("Ме́жду на́ми.", "Entre nosotros.")], None),
     ]]
+    for mod in EXTRA:
+        g, t, pr = __import__(mod).build(L)
+        G += g; T += t; PR += pr
     return G, T, PR

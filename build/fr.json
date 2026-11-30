@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "lang": "fr",
- "generated_at": "2026-11-30T20:26:05+00:00",
+ "generated_at": "2026-11-30T22:40:28+00:00",
  "sources": [
   {
    "id": "claude",
@@ -1053805,6 +1053805,1442 @@
     ],
     "issues": []
    }
+  },
+  {
+   "id": "fr:gram:pronunciation",
+   "lang": "fr",
+   "title": "Pronunciación: e muda, nasales y consonantes finales",
+   "cefr": "A1",
+   "skills": [
+    "Reconocer letras mudas",
+    "Pronunciar vocales nasales",
+    "Distinguir [y] y [u]"
+   ],
+   "is_difficulty": true,
+   "body_md": "La ortografía francesa tiene muchas letras que **no se pronuncian**:\n\n- **Consonantes finales** casi siempre mudas: *petit, grand, temps, trop, nous*. Se suelen pronunciar **c, r, f, l** («CaReFuL»): *sac, mer, neuf, sel* (pero no la -r de los infinitivos en -er: *parler* [paʁle]).\n- La **-e final** es muda (*table, porte*) y hace sonar la consonante anterior: *petit* [pəti] / *petite* [pətit].\n- Las terminaciones verbales **-es, -ent** del presente son mudas: *ils parlent* [ilpaʁl].\n\n**La e caduca** [ə] puede caer en el habla: *samedi* [samdi], *je ne sais pas* [ʒənsepa].\n\n**Vocales nasales** (ver tabla) y vocales sin equivalente en español: **u** [y] (*tu*), **eu** [ø]/[œ] (*deux, peur*), **ou** [u] (*tout*). **Distinguir u / ou** cambia el significado: *dessus / dessous, rue / roue*.\n\n**Enchaînement y liaison**: las palabras se encadenan dentro del grupo rítmico. La liaison se estudia en su propio tema.",
+   "tables": [
+    "fr:table:nasals"
+   ],
+   "common_errors": [
+    {
+     "wrong": "parlent [paʁlɑ̃]",
+     "right": "parlent [paʁl]",
+     "why": "La terminación -ent verbal es muda."
+    },
+    {
+     "wrong": "petit [petit]",
+     "right": "petit [pəti]",
+     "why": "La -t final es muda en masculino."
+    },
+    {
+     "wrong": "bonne [bɔ̃n]",
+     "right": "bonne [bɔn]",
+     "why": "nn ante vocal: no hay nasal."
+    },
+    {
+     "wrong": "dessus = dessous",
+     "right": "dessus [dəsy] ≠ dessous [dəsu]",
+     "why": "u [y] y ou [u] distinguen palabras."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Ils parlent trop vite.",
+     "es": "Hablan demasiado rápido.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "C'est une petite rue.",
+     "es": "Es una calle pequeña.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Mon enfant a un bon vin.",
+     "es": "Mi hijo tiene un buen vino.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:petit:adj:1",
+    "fr:rue:noun:1",
+    "fr:roue:noun:1",
+    "fr:dessus:adv:1",
+    "fr:dessous:adv:1",
+    "fr:vin:noun:1"
+   ],
+   "exam_competences": [
+    "DELF A1: compréhension de l'oral"
+   ],
+   "references": [
+    "Léon, Phonétisme et prononciations du français (Armand Colin)",
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 20-40"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:articles",
+   "lang": "fr",
+   "title": "Artículos definidos, indefinidos y contracciones",
+   "cefr": "A1",
+   "skills": [
+    "Elegir artículo",
+    "Aplicar elisión y contracción",
+    "Usar des en plural"
+   ],
+   "is_difficulty": false,
+   "body_md": "El francés usa el artículo **más que el español**: casi ningún sustantivo aparece sin determinante.\n\n- **Definido**: le, la, l', les. Se usa también para gustos y generalidades: *J'aime le café. Les enfants aiment jouer.*\n- **Indefinido**: un, une, **des** (plural obligatorio: *J'ai des amis*, «tengo amigos»).\n- **Partitivo** para cantidades indeterminadas de algo incontable: *du pain, de la soupe* (tema aparte).\n\n**Elisión**: le / la → **l'** ante vocal o h muda: *l'ami, l'hôtel* (pero *le héros*, h aspirada).\n\n**Contracción** con à y de: *au cinéma, aux États-Unis, le livre du professeur, la fin des vacances*.\n\nCon **países**: *la France, le Portugal, les États-Unis*; con **días** para el hábito: *le lundi* (los lunes) frente a *lundi* (este lunes).",
+   "tables": [
+    "fr:table:articles"
+   ],
+   "common_errors": [
+    {
+     "wrong": "J'ai amis.",
+     "right": "J'ai des amis.",
+     "why": "El plural indefinido exige des."
+    },
+    {
+     "wrong": "à le cinéma",
+     "right": "au cinéma",
+     "why": "à + le = au."
+    },
+    {
+     "wrong": "le livre de le professeur",
+     "right": "le livre du professeur",
+     "why": "de + le = du."
+    },
+    {
+     "wrong": "J'aime café.",
+     "right": "J'aime le café.",
+     "why": "Gustos generales: artículo definido."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Je vais au marché le samedi.",
+     "es": "Voy al mercado los sábados.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "C'est la voiture des voisins.",
+     "es": "Es el coche de los vecinos.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:le:det:1",
+    "fr:un:det:1",
+    "fr:marché:noun:1",
+    "fr:voisin:noun:1"
+   ],
+   "exam_competences": [
+    "DELF A1"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 581-590",
+    "Riegel, Pellat, Rioul, Grammaire méthodique du français (PUF, 7.ª ed.), cap. VII"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:gender-plural",
+   "lang": "fr",
+   "title": "Género y número: sustantivos y adjetivos",
+   "cefr": "A1",
+   "skills": [
+    "Formar el femenino de adjetivos",
+    "Formar el plural",
+    "Reconocer el número por el determinante"
+   ],
+   "is_difficulty": false,
+   "body_md": "**Femenino de los adjetivos** (y de muchos sustantivos de persona): se añade **-e**, que a menudo hace sonar la consonante final: *grand / grande, petit / petite*. Otros patrones:\n\n- -e → invariable: *jeune, rouge*.\n- -er → **-ère**: *cher / chère*; -eux → **-euse**: *heureux / heureuse*; -if → **-ive**: *sportif / sportive*.\n- Duplicación: *bon / bonne, gentil / gentille, européen / européenne*.\n- Irregulares: *blanc / blanche, frais / fraîche, long / longue, beau / belle, nouveau / nouvelle, vieux / vieille*.\n\n**Plural**: se añade **-s** (mudo). -s, -x, -z no cambian (*gris, heureux*). **-al → -aux** (*national / nationaux*), **-eau → -eaux** (*beau / beaux*). Sustantivos: *journal / journaux, bateau / bateaux, œil / yeux*.\n\nComo el plural no se oye, la marca oral está en el **determinante**: *le livre / les livres* [lə / le].",
+   "tables": [
+    "fr:table:adj-grand",
+    "fr:table:adj-blanc",
+    "fr:table:adj-heureux"
+   ],
+   "common_errors": [
+    {
+     "wrong": "une grand maison",
+     "right": "une grande maison",
+     "why": "Concordancia en femenino."
+    },
+    {
+     "wrong": "des journals",
+     "right": "des journaux",
+     "why": "-al → -aux."
+    },
+    {
+     "wrong": "une femme heureuxe",
+     "right": "une femme heureuse",
+     "why": "-eux → -euse."
+    },
+    {
+     "wrong": "des yeuxs",
+     "right": "des yeux",
+     "why": "œil tiene plural irregular."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Elle est très heureuse.",
+     "es": "Ella es muy feliz.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Les journaux sont sur la table.",
+     "es": "Los periódicos están en la mesa.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:grand:adj:1",
+    "fr:blanc:adj:1",
+    "fr:heureux:adj:1",
+    "fr:journal:noun:1",
+    "fr:œil:noun:1"
+   ],
+   "exam_competences": [
+    "DELF A1"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 527-545",
+    "Riegel, Pellat, Rioul, Grammaire méthodique du français (PUF, 7.ª ed.), cap. XI"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:adjective-position",
+   "lang": "fr",
+   "title": "Posición del adjetivo; beau, nouveau, vieux",
+   "cefr": "A2",
+   "skills": [
+    "Colocar el adjetivo",
+    "Usar bel, nouvel, vieil",
+    "Distinguir los cambios de sentido"
+   ],
+   "is_difficulty": true,
+   "body_md": "La mayoría de los adjetivos van **detrás** del sustantivo: *une voiture rouge, un livre intéressant*.\n\nUn grupo breve y muy frecuente va **delante** (regla «BAGS»: *beauté, âge, bonté, size*): **beau, joli, jeune, vieux, nouveau, bon, mauvais, grand, petit, gros, long**, y los ordinales: *une belle maison, un petit village, le premier jour*.\n\n**beau, nouveau, vieux** tienen una forma especial **ante vocal o h muda** en masculino singular: **bel, nouvel, vieil**: *un bel homme, un nouvel ami, un vieil hôtel*.\n\nAlgunos adjetivos **cambian de sentido** según la posición: *un grand homme* (un gran hombre) / *un homme grand* (un hombre alto); *mon ancien professeur* (mi antiguo profesor) / *un meuble ancien* (un mueble antiguo); *un pauvre homme* (desgraciado) / *un homme pauvre* (sin dinero); *ma propre voiture* / *une voiture propre* (limpia).\n\n**des → de** ante adjetivo antepuesto en registro cuidado: *de beaux jardins*.",
+   "tables": [
+    "fr:table:adj-beau",
+    "fr:table:adj-nouveau",
+    "fr:table:adj-vieux"
+   ],
+   "common_errors": [
+    {
+     "wrong": "un beau homme",
+     "right": "un bel homme",
+     "why": "beau → bel ante vocal / h muda."
+    },
+    {
+     "wrong": "une rouge voiture",
+     "right": "une voiture rouge",
+     "why": "Los colores van detrás."
+    },
+    {
+     "wrong": "un nouveau ami",
+     "right": "un nouvel ami",
+     "why": "nouveau → nouvel ante vocal."
+    },
+    {
+     "wrong": "des beaux jardins (escrito cuidado)",
+     "right": "de beaux jardins",
+     "why": "des → de ante adjetivo antepuesto."
+    }
+   ],
+   "examples": [
+    {
+     "text": "C'est un vieil ami.",
+     "es": "Es un viejo amigo.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Ils ont acheté une belle maison.",
+     "es": "Han comprado una casa bonita.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Victor Hugo était un grand homme.",
+     "es": "Victor Hugo fue un gran hombre.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:beau:adj:1",
+    "fr:nouveau:adj:1",
+    "fr:vieux:adj:1",
+    "fr:ancien:adj:1",
+    "fr:pauvre:adj:1",
+    "fr:propre:adj:1"
+   ],
+   "exam_competences": [
+    "DELF A2: describir"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 330-335",
+    "Riegel, Pellat, Rioul, Grammaire méthodique du français (PUF, 7.ª ed.), cap. XI § 3"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:present-regular",
+   "lang": "fr",
+   "title": "El presente de los verbos regulares y sus cambios ortográficos",
+   "cefr": "A1",
+   "skills": [
+    "Conjugar -er e -ir",
+    "Aplicar los cambios ortográficos"
+   ],
+   "is_difficulty": false,
+   "body_md": "**Verbos en -er** (90 % de los verbos): *je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent*. Oralmente, cuatro personas suenan igual [paʁl].\n\n**Verbos en -ir con -iss-** (finir, choisir, réussir): *je finis, nous finissons, ils finissent*.\n\n**Cambios ortográficos** en verbos en -er:\n- **-ger / -cer**: se mantiene el sonido suave ante a / o: *nous mangeons, nous commençons*.\n- **e / é + consonante + er** abren la vocal en las formas con terminación muda: *je lève, j'achète, je préfère* (pero *nous levons*).\n- **-eler / -eter**: duplican la consonante (*j'appelle, je jette*) salvo excepciones (*j'achète, je gèle*).\n- **-yer**: y → i ante e muda: *je paie / paye, j'envoie*.",
+   "tables": [
+    "fr:table:prs-parler",
+    "fr:table:prs-finir",
+    "fr:table:prs-manger",
+    "fr:table:prs-lever",
+    "fr:table:prs-appeler",
+    "fr:table:prs-acheter"
+   ],
+   "common_errors": [
+    {
+     "wrong": "nous mangons",
+     "right": "nous mangeons",
+     "why": "-ger mantiene la e ante o."
+    },
+    {
+     "wrong": "je leve",
+     "right": "je lève",
+     "why": "e → è ante sílaba muda."
+    },
+    {
+     "wrong": "j'appele",
+     "right": "j'appelle",
+     "why": "-eler duplica la l."
+    },
+    {
+     "wrong": "nous finons",
+     "right": "nous finissons",
+     "why": "Verbos en -ir del 2.º grupo: -iss-."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Nous mangeons à midi.",
+     "es": "Comemos a mediodía.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Je m'appelle Pierre.",
+     "es": "Me llamo Pierre.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Ils finissent à six heures.",
+     "es": "Terminan a las seis.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:parler:verb:1",
+    "fr:finir:verb:1",
+    "fr:manger:verb:1",
+    "fr:lever:verb:1",
+    "fr:appeler:verb:1",
+    "fr:acheter:verb:1"
+   ],
+   "exam_competences": [
+    "DELF A1"
+   ],
+   "references": [
+    "Bescherelle, La conjugaison pour tous (Hatier)",
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 791-805"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:negation",
+   "lang": "fr",
+   "title": "La negación",
+   "cefr": "A1",
+   "skills": [
+    "Formar la negación",
+    "Situar la negación en tiempos compuestos",
+    "Usar si"
+   ],
+   "is_difficulty": false,
+   "body_md": "La negación tiene **dos partes** que rodean el verbo conjugado: **ne … pas**. *Je ne sais pas.* Ante vocal: **n'**: *Il n'aime pas.*\n\nOtras negaciones: **ne … plus** (ya no), **ne … jamais** (nunca), **ne … rien** (nada), **ne … personne** (nadie), **ne … que** (solo, restrictiva), **ne … ni … ni** (ni… ni).\n\n**Posición**: en tiempos compuestos rodea el **auxiliar**: *Je n'ai pas mangé.* Pero *personne* va detrás del participio: *Je n'ai vu personne.* Con infinitivo, las dos partes van juntas delante: *Je préfère ne pas venir.*\n\n**En el habla** el *ne* suele omitirse: *Je sais pas* [ʃɛpa]. En la escritura y en los exámenes debe mantenerse.\n\n**si** responde afirmativamente a una pregunta negativa: *Tu ne viens pas ? — Si !*",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Je ne ai pas faim.",
+     "right": "Je n'ai pas faim.",
+     "why": "Elisión: n'."
+    },
+    {
+     "wrong": "Je n'ai mangé pas.",
+     "right": "Je n'ai pas mangé.",
+     "why": "pas va tras el auxiliar."
+    },
+    {
+     "wrong": "Je n'ai pas vu personne.",
+     "right": "Je n'ai vu personne.",
+     "why": "No se combinan pas y personne."
+    },
+    {
+     "wrong": "Tu ne viens pas ? — Oui !",
+     "right": "Tu ne viens pas ? — Si !",
+     "why": "Respuesta afirmativa a pregunta negativa: si."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Je ne fume plus.",
+     "es": "Ya no fumo.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Il ne mange jamais de viande.",
+     "es": "Nunca come carne.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Je n'ai que dix euros.",
+     "es": "Solo tengo diez euros.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:ne:adv:1",
+    "fr:pas:adv:1",
+    "fr:plus:adv:1",
+    "fr:jamais:adv:1",
+    "fr:rien:pron:1",
+    "fr:personne:pron:1",
+    "fr:si:conj:1"
+   ],
+   "exam_competences": [
+    "DELF A1"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 1014-1030"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:questions",
+   "lang": "fr",
+   "title": "La interrogación",
+   "cefr": "A1",
+   "skills": [
+    "Formular preguntas en tres registros",
+    "Usar quel y qu'est-ce que/qui"
+   ],
+   "is_difficulty": false,
+   "body_md": "Tres maneras de preguntar, de menos a más formal:\n\n1. **Entonación**: *Tu viens ?* (oral).\n2. **Est-ce que**: *Est-ce que tu viens ? Où est-ce que tu habites ?* (neutra).\n3. **Inversión** sujeto-verbo: *Viens-tu ? Où habitez-vous ?* (escrita y formal). Con 3.ª sg. terminada en vocal se intercala **-t-**: *A-t-il faim ? Parle-t-elle français ?* Con sujeto nominal se repite el pronombre: *Marie vient-elle ?*\n\n**Interrogativos**: qui, que / quoi, où, quand, comment, pourquoi, combien, **quel / quelle / quels / quelles** (concuerda): *Quelle heure est-il ?*\n\n**Qu'est-ce que** (¿qué?, objeto) frente a **qu'est-ce qui** (¿qué?, sujeto): *Qu'est-ce que tu fais ? Qu'est-ce qui se passe ?*",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "A il faim ?",
+     "right": "A-t-il faim ?",
+     "why": "Inversión con -t- entre vocales."
+    },
+    {
+     "wrong": "Qu'est-ce que se passe ?",
+     "right": "Qu'est-ce qui se passe ?",
+     "why": "Sujeto: qu'est-ce qui."
+    },
+    {
+     "wrong": "Quel heure est-il ?",
+     "right": "Quelle heure est-il ?",
+     "why": "quel concuerda con heure (fem.)."
+    },
+    {
+     "wrong": "Où tu habites est-ce que ?",
+     "right": "Où est-ce que tu habites ?",
+     "why": "est-ce que va tras el interrogativo."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Comment vous appelez-vous ?",
+     "es": "¿Cómo se llama usted?",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Qu'est-ce que tu veux manger ?",
+     "es": "¿Qué quieres comer?",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Quelle heure est-il ?",
+     "es": "¿Qué hora es?",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:quel:det:1",
+    "fr:comment:adv:1",
+    "fr:pourquoi:adv:1",
+    "fr:combien:adv:1",
+    "fr:où:pron:1"
+   ],
+   "exam_competences": [
+    "DELF A1: pedir información"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 395-400",
+    "Riegel, Pellat, Rioul, Grammaire méthodique du français (PUF, 7.ª ed.), cap. XIV"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:passe-compose",
+   "lang": "fr",
+   "title": "El passé composé y la concordancia del participio",
+   "cefr": "A2",
+   "skills": [
+    "Elegir avoir o être",
+    "Concordar el participio"
+   ],
+   "is_difficulty": true,
+   "body_md": "El **passé composé** = **avoir / être** en presente + **participio pasado**. Es el tiempo normal del pasado en la lengua hablada y en la escritura corriente (equivale al indefinido español y al pretérito perfecto).\n\n**Con être**: los verbos de movimiento y cambio de estado de la tabla y **todos los pronominales**. El participio **concuerda con el sujeto**: *Elle est partie. Ils se sont levés.*\n\n**Con avoir**: todos los demás. El participio **no concuerda** con el sujeto, pero sí con el **complemento directo si va delante**: *J'ai vu les filles* → *Je les ai vues. Les lettres que j'ai écrites.*\n\n**Participios irregulares** frecuentes: *été, eu, fait, dit, pris, mis, vu, lu, bu, su, pu, voulu, dû, ouvert, écrit, venu, né, mort*.",
+   "tables": [
+    "fr:table:etre-verbs"
+   ],
+   "common_errors": [
+    {
+     "wrong": "J'ai allé à Paris.",
+     "right": "Je suis allé(e) à Paris.",
+     "why": "aller va con être."
+    },
+    {
+     "wrong": "Elle est parti.",
+     "right": "Elle est partie.",
+     "why": "Con être el participio concuerda con el sujeto."
+    },
+    {
+     "wrong": "Les photos que j'ai pris.",
+     "right": "Les photos que j'ai prises.",
+     "why": "CD antepuesto (que = les photos): concordancia."
+    },
+    {
+     "wrong": "Ils se sont lavé.",
+     "right": "Ils se sont lavés.",
+     "why": "Pronominal con CD = se: concordancia."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Hier, je suis allé au cinéma.",
+     "es": "Ayer fui al cine.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Elle a fini son travail.",
+     "es": "Ella ha terminado su trabajo.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Nous nous sommes levés tôt.",
+     "es": "Nos levantamos temprano.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:aller:verb:1",
+    "fr:partir:verb:1",
+    "fr:venir:verb:1",
+    "fr:naître:verb:1",
+    "fr:mourir:verb:1",
+    "fr:tomber:verb:1",
+    "fr:rester:verb:1"
+   ],
+   "exam_competences": [
+    "DELF A2: relatar experiencias"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 939-958 (accord du participe)",
+    "Bescherelle"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:imparfait-vs-pc",
+   "lang": "fr",
+   "title": "Imparfait frente a passé composé",
+   "cefr": "A2",
+   "skills": [
+    "Elegir imparfait o passé composé",
+    "Formar el imparfait"
+   ],
+   "is_difficulty": true,
+   "body_md": "El reparto es muy parecido al del español entre **imperfecto** e **indefinido / perfecto**:\n\n- **Imparfait**: descripción, fondo, hábito en el pasado, acción en curso interrumpida. *Il faisait beau. Quand j'étais petit, je jouais au foot.*\n- **Passé composé**: acción puntual, completa, que hace avanzar el relato. *Soudain, le téléphone a sonné.*\n\n**Formación del imparfait**: raíz de la 1.ª pl. del presente (*nous parl-ons*) + **-ais, -ais, -ait, -ions, -iez, -aient**. Única excepción: **être** → *j'étais*.\n\n**Diferencia con el español**: el francés **no tiene** un pasado simple oral equivalente al indefinido; el *passé simple* (*il parla*) es literario. Por eso «ayer comí» = *hier j'ai mangé*.\n\nExpresiones útiles: **être en train de** + infinitivo (*j'étais en train de lire*) para la acción en curso; **venir de** + infinitivo para el pasado inmediato (*je viens de manger*).",
+   "tables": [
+    "fr:table:prs-parler",
+    "fr:table:prs-finir"
+   ],
+   "common_errors": [
+    {
+     "wrong": "Quand j'ai été petit, je jouais au foot.",
+     "right": "Quand j'étais petit, je jouais au foot.",
+     "why": "Descripción de una etapa: imparfait."
+    },
+    {
+     "wrong": "Hier je mangeais une pizza (y la terminé).",
+     "right": "Hier j'ai mangé une pizza.",
+     "why": "Acción completa: passé composé."
+    },
+    {
+     "wrong": "nous étaions",
+     "right": "nous étions",
+     "why": "Imparfait de être: ét- + -ions."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Je lisais quand tu as appelé.",
+     "es": "Estaba leyendo cuando llamaste.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Il faisait froid et il pleuvait.",
+     "es": "Hacía frío y llovía.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Je viens de finir.",
+     "es": "Acabo de terminar.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:être:verb:1",
+    "fr:faire:verb:1",
+    "fr:pleuvoir:verb:1"
+   ],
+   "exam_competences": [
+    "DELF A2: relatar un recuerdo"
+   ],
+   "references": [
+    "Riegel, Pellat, Rioul, Grammaire méthodique du français (PUF, 7.ª ed.), cap. X",
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 886-890"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:object-pronouns",
+   "lang": "fr",
+   "title": "Pronombres complemento directo e indirecto",
+   "cefr": "A2",
+   "skills": [
+    "Sustituir complementos por pronombres",
+    "Ordenar dos pronombres",
+    "Usar lui / leur"
+   ],
+   "is_difficulty": true,
+   "body_md": "**Directos (COD)**: me, te, **le, la, les**, nous, vous. **Indirectos (COI)** con à + persona: me, te, **lui, leur**, nous, vous.\n\nVan **delante del verbo conjugado** (o del auxiliar): *Je le vois. Je lui parle. Je l'ai vu.* Con infinitivo, delante del infinitivo: *Je vais le faire.*\n\n**lui** sirve para masculino y femenino: *Je parle à Marie → Je lui parle.* **leur** (plural) no lleva -s: *Je leur écris.*\n\nCuando hay dos, el orden es fijo (ver tabla): *Il me le donne. Je le lui ai dit.*\n\n**Atención**: verbos con régimen distinto del español: *aider quelqu'un* (directo: *je l'aide*), *téléphoner à quelqu'un* (indirecto: *je lui téléphone*), *écouter, attendre, chercher, regarder* son directos.",
+   "tables": [
+    "fr:table:object-pronouns"
+   ],
+   "common_errors": [
+    {
+     "wrong": "Je la parle.",
+     "right": "Je lui parle.",
+     "why": "parler à: indirecto."
+    },
+    {
+     "wrong": "Je lui aide.",
+     "right": "Je l'aide.",
+     "why": "aider es transitivo directo."
+    },
+    {
+     "wrong": "Je leurs écris.",
+     "right": "Je leur écris.",
+     "why": "leur pronombre es invariable."
+    },
+    {
+     "wrong": "Il le me donne.",
+     "right": "Il me le donne.",
+     "why": "me antes que le."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Tu as vu Paul ? — Oui, je l'ai vu hier.",
+     "es": "¿Has visto a Paul? — Sí, lo vi ayer.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Je lui ai téléphoné ce matin.",
+     "es": "La llamé esta mañana.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Donne-le-moi !",
+     "es": "¡Dámelo!",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:aider:verb:1",
+    "fr:téléphoner:verb:1",
+    "fr:attendre:verb:1",
+    "fr:écouter:verb:1",
+    "fr:chercher:verb:1"
+   ],
+   "exam_competences": [
+    "DELF A2"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 678-685",
+    "Riegel, Pellat, Rioul, Grammaire méthodique du français (PUF, 7.ª ed.), cap. VII § 5"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:y-en",
+   "lang": "fr",
+   "title": "Los pronombres y y en",
+   "cefr": "A2",
+   "skills": [
+    "Sustituir con y y en",
+    "Repetir la cantidad con en"
+   ],
+   "is_difficulty": true,
+   "body_md": "**en** sustituye a **de + complemento**:\n- Cantidades y partitivos: *Tu as du pain ? — Oui, j'en ai. J'en ai trois.* La cantidad se repite al final.\n- Verbos con **de**: *parler de, avoir besoin de, se souvenir de*: *J'en parle. J'en ai besoin.*\n- Procedencia: *Tu viens de Paris ? — Oui, j'en viens.*\n\n**y** sustituye a **à + cosa** y a un **lugar** (à, en, dans, chez…):\n- *Tu vas à Lyon ? — Oui, j'y vais.*\n- *Tu penses à ton examen ? — Oui, j'y pense.*\n\nCon **personas** se usan pronombres tónicos o lui/leur: *Je pense à elle. Je parle de lui.*\n\nExpresiones fijas: **il y a**, **ça y est**, **je m'en vais**, **j'en ai marre** (coloq.), **on y va**.",
+   "tables": [
+    "fr:table:object-pronouns"
+   ],
+   "common_errors": [
+    {
+     "wrong": "J'ai trois.",
+     "right": "J'en ai trois.",
+     "why": "La cantidad exige en."
+    },
+    {
+     "wrong": "Je vais là.",
+     "right": "J'y vais.",
+     "why": "Lugar ya mencionado: y."
+    },
+    {
+     "wrong": "Je pense à lui (a un examen).",
+     "right": "J'y pense.",
+     "why": "à + cosa: y."
+    },
+    {
+     "wrong": "J'en pense (a mi madre).",
+     "right": "Je pense à elle.",
+     "why": "Con personas: pronombre tónico."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Il y a du café ? — Oui, il y en a.",
+     "es": "¿Hay café? — Sí, hay.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Tu es allé en Italie ? — Oui, j'y suis allé l'été dernier.",
+     "es": "¿Has ido a Italia? — Sí, fui el verano pasado.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:penser:verb:1",
+    "fr:besoin:noun:1",
+    "fr:parler:verb:1",
+    "fr:souvenir:verb:1"
+   ],
+   "exam_competences": [
+    "DELF A2-B1"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 676-679"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:future",
+   "lang": "fr",
+   "title": "Futuro próximo y futuro simple",
+   "cefr": "A2",
+   "skills": [
+    "Formar el futuro próximo y el simple",
+    "Usar futuro tras quand"
+   ],
+   "is_difficulty": true,
+   "body_md": "**Futur proche** = **aller** en presente + infinitivo: *Je vais partir.* Es el futuro más frecuente en la lengua hablada, para intenciones y hechos cercanos.\n\n**Futur simple** = infinitivo + **-ai, -as, -a, -ons, -ez, -ont** (los verbos en -re pierden la -e: *prendre → je prendrai*). Se usa para previsiones, promesas y en la escritura: *Demain, il fera beau.*\n\n**Raíces irregulares** (se comparten con el condicional): *être → ser-, avoir → aur-, aller → ir-, faire → fer-, venir → viendr-, voir → verr-, pouvoir → pourr-, vouloir → voudr-, devoir → devr-, savoir → saur-, falloir → faudr-*.\n\n**Tras quand / lorsque / dès que** con valor futuro, el francés usa **futuro** (el español, subjuntivo): *Quand tu viendras, on ira au cinéma.* (cuando vengas)",
+   "tables": [
+    "fr:table:fut-être",
+    "fr:table:fut-avoir",
+    "fr:table:fut-aller",
+    "fr:table:fut-faire"
+   ],
+   "common_errors": [
+    {
+     "wrong": "Quand tu viens demain, on ira au cinéma.",
+     "right": "Quand tu viendras demain, on ira au cinéma.",
+     "why": "Tras quand con valor futuro: futuro."
+    },
+    {
+     "wrong": "j'aurerai",
+     "right": "j'aurai",
+     "why": "avoir: raíz aur-."
+    },
+    {
+     "wrong": "je vais aller partir",
+     "right": "je vais partir",
+     "why": "aller + infinitivo, sin repetir aller."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Demain, il va pleuvoir.",
+     "es": "Mañana va a llover.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Je te téléphonerai quand j'arriverai.",
+     "es": "Te llamaré cuando llegue.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Nous ferons la fête samedi.",
+     "es": "Haremos una fiesta el sábado.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:aller:verb:1",
+    "fr:quand:conj:1",
+    "fr:demain:adv:1"
+   ],
+   "exam_competences": [
+    "DELF A2: hablar de proyectos"
+   ],
+   "references": [
+    "Bescherelle",
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), § 887"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:possessives-demonstratives",
+   "lang": "fr",
+   "title": "Posesivos y demostrativos",
+   "cefr": "A1",
+   "skills": [
+    "Elegir el posesivo",
+    "Usar mon ante vocal",
+    "Usar ce / cet / cette / ces"
+   ],
+   "is_difficulty": false,
+   "body_md": "**Posesivos**: concuerdan con **lo poseído**, no con el poseedor:\n\n| | Masc. | Fem. | Plural |\n|---|---|---|---|\n| yo | mon | ma | mes |\n| tú | ton | ta | tes |\n| él / ella | son | sa | ses |\n| nosotros | notre | notre | nos |\n| vosotros / usted | votre | votre | vos |\n| ellos | leur | leur | leurs |\n\nAnte **vocal o h muda** el femenino usa **mon, ton, son**: *mon amie, son école*.\n\n*son / sa / ses* = «su» de él o de ella indistintamente: *Pierre et sa mère, Marie et sa mère*.\n\n**Demostrativos**: **ce** (masc.), **cet** (masc. ante vocal / h muda), **cette** (fem.), **ces** (plural): *ce livre, cet homme, cette ville, ces enfants*. Para precisar: **-ci / -là**: *ce livre-ci, cette maison-là*.",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "ma amie",
+     "right": "mon amie",
+     "why": "Femenino ante vocal: mon."
+    },
+    {
+     "wrong": "ce homme",
+     "right": "cet homme",
+     "why": "Masculino ante h muda: cet."
+    },
+    {
+     "wrong": "Pierre et son mère",
+     "right": "Pierre et sa mère",
+     "why": "Concuerda con mère (fem.)."
+    },
+    {
+     "wrong": "leurs voiture",
+     "right": "leur voiture",
+     "why": "leur en singular."
+    }
+   ],
+   "examples": [
+    {
+     "text": "C'est mon école.",
+     "es": "Es mi escuela.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Cet été, nous allons en Espagne.",
+     "es": "Este verano vamos a España.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Ils aiment leurs enfants.",
+     "es": "Quieren a sus hijos.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:mon:det:1",
+    "fr:ce:pron:1",
+    "fr:leur:pron:1"
+   ],
+   "exam_competences": [
+    "DELF A1"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 615-625"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:reflexive-verbs",
+   "lang": "fr",
+   "title": "Verbos pronominales",
+   "cefr": "A2",
+   "skills": [
+    "Conjugar verbos pronominales",
+    "Usar être en tiempos compuestos",
+    "Formar el imperativo pronominal"
+   ],
+   "is_difficulty": false,
+   "body_md": "Los verbos pronominales llevan un pronombre reflexivo que concuerda con el sujeto: **me, te, se, nous, vous, se**: *je me lève, tu te lèves, il se lève, nous nous levons, vous vous levez, ils se lèvent*.\n\nTipos: **reflexivos** (*se laver*), **recíprocos** (*ils s'aiment*), **de sentido pasivo** (*ça se vend bien*) y **esencialmente pronominales** (*se souvenir, s'en aller*).\n\n- **Tiempos compuestos con être**: *Je me suis levé(e).*\n- **Negación**: *Je ne me lève pas.*\n- **Infinitivo**: el pronombre concuerda con el sujeto: *Je vais me coucher. Nous allons nous coucher.*\n- **Imperativo afirmativo**: *Lève-toi ! Levez-vous !*; negativo: *Ne te lève pas !*\n\nDiferencias con el español: *s'appeler* (llamarse), pero *rester* (quedarse) **no** es pronominal; *se promener* (pasear).",
+   "tables": [
+    "fr:table:prs-lever"
+   ],
+   "common_errors": [
+    {
+     "wrong": "Je me suis levé (dicho por una mujer).",
+     "right": "Je me suis levée.",
+     "why": "Concordancia del participio con el sujeto."
+    },
+    {
+     "wrong": "Je vais se coucher.",
+     "right": "Je vais me coucher.",
+     "why": "El pronombre concuerda con el sujeto."
+    },
+    {
+     "wrong": "Je me reste à la maison.",
+     "right": "Je reste à la maison.",
+     "why": "rester no es pronominal."
+    },
+    {
+     "wrong": "Te lève !",
+     "right": "Lève-toi !",
+     "why": "Imperativo afirmativo: verbo + toi."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Je me lève à sept heures.",
+     "es": "Me levanto a las siete.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Elle s'est promenée dans le parc.",
+     "es": "Ella paseó por el parque.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Dépêche-toi !",
+     "es": "¡Date prisa!",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:lever:verb:1",
+    "fr:appeler:verb:1",
+    "fr:promener:verb:1",
+    "fr:souvenir:verb:1",
+    "fr:dépêcher:verb:1"
+   ],
+   "exam_competences": [
+    "DELF A2: la rutina diaria"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 778-783"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:c-est-il-est",
+   "lang": "fr",
+   "title": "C'est frente a il / elle est",
+   "cefr": "A2",
+   "skills": [
+    "Elegir c'est o il est",
+    "Usar la profesión sin artículo"
+   ],
+   "is_difficulty": true,
+   "body_md": "Para presentar o describir, el francés elige entre **c'est** e **il / elle est**:\n\n- **C'est** + determinante + sustantivo: *C'est un médecin. C'est mon frère. C'est une bonne idée.*\n- **Il / elle est** + **profesión, nacionalidad o religión sin artículo**: *Il est médecin. Elle est française.*\n- **Il / elle est** + adjetivo referido a una persona o cosa concreta: *Elle est gentille. Ce livre ? Il est intéressant.*\n- **C'est** + adjetivo para valorar una situación o algo general (adjetivo en masculino): *Paris, c'est beau. C'est difficile de répondre.*\n\nEn plural: **ce sont / ils sont**. En la lengua hablada *c'est* + plural es frecuente: *C'est mes amis.*",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Il est un médecin.",
+     "right": "Il est médecin. / C'est un médecin.",
+     "why": "Con artículo: c'est."
+    },
+    {
+     "wrong": "Elle est une bonne idée.",
+     "right": "C'est une bonne idée.",
+     "why": "Determinante + nombre: c'est."
+    },
+    {
+     "wrong": "La plage, elle est belle (valoración general).",
+     "right": "La plage, c'est beau.",
+     "why": "Valoración general: c'est + masculino."
+    }
+   ],
+   "examples": [
+    {
+     "text": "C'est mon frère. Il est professeur.",
+     "es": "Es mi hermano. Es profesor.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "C'est difficile à comprendre.",
+     "es": "Es difícil de entender.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:être:verb:1",
+    "fr:médecin:noun:1",
+    "fr:professeur:noun:1"
+   ],
+   "exam_competences": [
+    "DELF A1-A2: presentar a alguien"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), § 702",
+    "Riegel, Pellat, Rioul, Grammaire méthodique du français (PUF, 7.ª ed.), cap. VII"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:imperative",
+   "lang": "fr",
+   "title": "El imperativo",
+   "cefr": "A2",
+   "skills": [
+    "Formar el imperativo",
+    "Colocar los pronombres en el imperativo"
+   ],
+   "is_difficulty": false,
+   "body_md": "El imperativo tiene tres personas (**tu, nous, vous**) y no lleva sujeto: *Viens ! Partons ! Écoutez !*\n\n- Verbos en **-er** pierden la **-s** de la 2.ª sg.: *Parle ! Mange !* (salvo ante y / en: *Vas-y ! Manges-en !*).\n- Irregulares: *être → sois, soyons, soyez; avoir → aie, ayons, ayez; savoir → sache; vouloir → veuillez* (fórmula de cortesía: *Veuillez patienter*).\n\n**Pronombres**: en afirmativo van **detrás** con guion (*Regarde-moi ! Dis-le-lui !*); en negativo, delante: *Ne me regarde pas !*\n\nPara órdenes atenuadas se usa a menudo el condicional o una pregunta: *Tu pourrais fermer la porte ?*",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Manges !",
+     "right": "Mange !",
+     "why": "Verbos en -er: sin -s en tu."
+    },
+    {
+     "wrong": "Me regarde !",
+     "right": "Regarde-moi !",
+     "why": "Afirmativo: pronombre detrás."
+    },
+    {
+     "wrong": "Sois pas en retard !",
+     "right": "Ne sois pas en retard !",
+     "why": "Negación completa en la escritura."
+    },
+    {
+     "wrong": "Va-y !",
+     "right": "Vas-y !",
+     "why": "La -s reaparece ante y / en."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Ouvre la fenêtre, s'il te plaît.",
+     "es": "Abre la ventana, por favor.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Ne t'inquiète pas !",
+     "es": "¡No te preocupes!",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Soyez patients.",
+     "es": "Sean pacientes.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:être:verb:1",
+    "fr:avoir:verb:1",
+    "fr:savoir:verb:1",
+    "fr:vouloir:verb:1"
+   ],
+   "exam_competences": [
+    "DELF A2: dar instrucciones"
+   ],
+   "references": [
+    "Bescherelle",
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), § 885"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
   }
  ],
  "tables": [
@@ -1054582,6 +1056018,1197 @@
     }
    ],
    "note": "Al enlazar, -s/-x/-z suenan [z], -d suena [t], -n nasal se desnasaliza parcialmente en algunos adjetivos (bon ami [bɔn‿ami]).",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "tabla redactada; ejemplos comprobados contra el léxico"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:prs-parler",
+   "lang": "fr",
+   "title": "parler — presente, imperfecto y futuro",
+   "model_lexeme": "fr:parler:verb:1",
+   "columns": [
+    "Presente",
+    "Imperfecto",
+    "Futuro"
+   ],
+   "rows": [
+    {
+     "label": "je",
+     "cells": [
+      "parle",
+      "parlais",
+      "parlerai"
+     ]
+    },
+    {
+     "label": "tu",
+     "cells": [
+      "parles",
+      "parlais",
+      "parleras"
+     ]
+    },
+    {
+     "label": "il / elle",
+     "cells": [
+      "parle",
+      "parlait",
+      "parlera"
+     ]
+    },
+    {
+     "label": "nous",
+     "cells": [
+      "parlons",
+      "parlions",
+      "parlerons"
+     ]
+    },
+    {
+     "label": "vous",
+     "cells": [
+      "parlez",
+      "parliez",
+      "parlerez"
+     ]
+    },
+    {
+     "label": "ils / elles",
+     "cells": [
+      "parlent",
+      "parlaient",
+      "parleront"
+     ]
+    }
+   ],
+   "note": "Participio pasado: parlé.",
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "ipadict_fr",
+     "lexique",
+     "mlconjug3",
+     "unimorph_fra"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:prs-finir",
+   "lang": "fr",
+   "title": "finir — presente, imperfecto y futuro",
+   "model_lexeme": "fr:finir:verb:1",
+   "columns": [
+    "Presente",
+    "Imperfecto",
+    "Futuro"
+   ],
+   "rows": [
+    {
+     "label": "je",
+     "cells": [
+      "finis",
+      "finissais",
+      "finirai"
+     ]
+    },
+    {
+     "label": "tu",
+     "cells": [
+      "finis",
+      "finissais",
+      "finiras"
+     ]
+    },
+    {
+     "label": "il / elle",
+     "cells": [
+      "finit",
+      "finissait",
+      "finira"
+     ]
+    },
+    {
+     "label": "nous",
+     "cells": [
+      "finissons",
+      "finissions",
+      "finirons"
+     ]
+    },
+    {
+     "label": "vous",
+     "cells": [
+      "finissez",
+      "finissiez",
+      "finirez"
+     ]
+    },
+    {
+     "label": "ils / elles",
+     "cells": [
+      "finissent",
+      "finissaient",
+      "finiront"
+     ]
+    }
+   ],
+   "note": "Participio pasado: fini.",
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "ipadict_fr",
+     "lexique",
+     "mlconjug3"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:prs-manger",
+   "lang": "fr",
+   "title": "manger — presente, imperfecto y futuro",
+   "model_lexeme": "fr:manger:verb:1",
+   "columns": [
+    "Presente",
+    "Imperfecto",
+    "Futuro"
+   ],
+   "rows": [
+    {
+     "label": "je",
+     "cells": [
+      "mange",
+      "mangeais",
+      "mangerai"
+     ]
+    },
+    {
+     "label": "tu",
+     "cells": [
+      "manges",
+      "mangeais",
+      "mangeras"
+     ]
+    },
+    {
+     "label": "il / elle",
+     "cells": [
+      "mange",
+      "mangeait",
+      "mangera"
+     ]
+    },
+    {
+     "label": "nous",
+     "cells": [
+      "mangeons",
+      "mangions",
+      "mangerons"
+     ]
+    },
+    {
+     "label": "vous",
+     "cells": [
+      "mangez",
+      "mangiez",
+      "mangerez"
+     ]
+    },
+    {
+     "label": "ils / elles",
+     "cells": [
+      "mangent",
+      "mangeaient",
+      "mangeront"
+     ]
+    }
+   ],
+   "note": "Participio pasado: mangé.",
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "ipadict_fr",
+     "lexique",
+     "mlconjug3"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:prs-lever",
+   "lang": "fr",
+   "title": "lever — presente, imperfecto y futuro",
+   "model_lexeme": "fr:lever:verb:1",
+   "columns": [
+    "Presente",
+    "Imperfecto",
+    "Futuro"
+   ],
+   "rows": [
+    {
+     "label": "je",
+     "cells": [
+      "lève",
+      "levais",
+      "lèverai"
+     ]
+    },
+    {
+     "label": "tu",
+     "cells": [
+      "lèves",
+      "levais",
+      "lèveras"
+     ]
+    },
+    {
+     "label": "il / elle",
+     "cells": [
+      "lève",
+      "levait",
+      "lèvera"
+     ]
+    },
+    {
+     "label": "nous",
+     "cells": [
+      "levons",
+      "levions",
+      "lèverons"
+     ]
+    },
+    {
+     "label": "vous",
+     "cells": [
+      "levez",
+      "leviez",
+      "lèverez"
+     ]
+    },
+    {
+     "label": "ils / elles",
+     "cells": [
+      "lèvent",
+      "levaient",
+      "lèveront"
+     ]
+    }
+   ],
+   "note": "Participio pasado: levé.",
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "ipadict_fr",
+     "lexique",
+     "mlconjug3",
+     "unimorph_fra"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:prs-appeler",
+   "lang": "fr",
+   "title": "appeler — presente, imperfecto y futuro",
+   "model_lexeme": "fr:appeler:verb:1",
+   "columns": [
+    "Presente",
+    "Imperfecto",
+    "Futuro"
+   ],
+   "rows": [
+    {
+     "label": "je",
+     "cells": [
+      "appelle",
+      "appelais",
+      "appellerai"
+     ]
+    },
+    {
+     "label": "tu",
+     "cells": [
+      "appelles",
+      "appelais",
+      "appelleras"
+     ]
+    },
+    {
+     "label": "il / elle",
+     "cells": [
+      "appelle",
+      "appelait",
+      "appellera"
+     ]
+    },
+    {
+     "label": "nous",
+     "cells": [
+      "appelons",
+      "appelions",
+      "appellerons"
+     ]
+    },
+    {
+     "label": "vous",
+     "cells": [
+      "appelez",
+      "appeliez",
+      "appellerez"
+     ]
+    },
+    {
+     "label": "ils / elles",
+     "cells": [
+      "appellent",
+      "appelaient",
+      "appelleront"
+     ]
+    }
+   ],
+   "note": "Participio pasado: appelé.",
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "ipadict_fr",
+     "lexique",
+     "mlconjug3",
+     "unimorph_fra"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:prs-acheter",
+   "lang": "fr",
+   "title": "acheter — presente, imperfecto y futuro",
+   "model_lexeme": "fr:acheter:verb:1",
+   "columns": [
+    "Presente",
+    "Imperfecto",
+    "Futuro"
+   ],
+   "rows": [
+    {
+     "label": "je",
+     "cells": [
+      "achète",
+      "achetais",
+      "achèterai"
+     ]
+    },
+    {
+     "label": "tu",
+     "cells": [
+      "achètes",
+      "achetais",
+      "achèteras"
+     ]
+    },
+    {
+     "label": "il / elle",
+     "cells": [
+      "achète",
+      "achetait",
+      "achètera"
+     ]
+    },
+    {
+     "label": "nous",
+     "cells": [
+      "achetons",
+      "achetions",
+      "achèterons"
+     ]
+    },
+    {
+     "label": "vous",
+     "cells": [
+      "achetez",
+      "achetiez",
+      "achèterez"
+     ]
+    },
+    {
+     "label": "ils / elles",
+     "cells": [
+      "achètent",
+      "achetaient",
+      "achèteront"
+     ]
+    }
+   ],
+   "note": "Participio pasado: acheté.",
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "ipadict_fr",
+     "lexique",
+     "mlconjug3",
+     "unimorph_fra"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:fut-être",
+   "lang": "fr",
+   "title": "être — futuro y condicional",
+   "model_lexeme": "fr:être:verb:1",
+   "columns": [
+    "Futuro",
+    "Condicional"
+   ],
+   "rows": [
+    {
+     "label": "je",
+     "cells": [
+      "serai",
+      "serais"
+     ]
+    },
+    {
+     "label": "tu",
+     "cells": [
+      "seras",
+      "serais"
+     ]
+    },
+    {
+     "label": "il / elle",
+     "cells": [
+      "sera",
+      "serait"
+     ]
+    },
+    {
+     "label": "nous",
+     "cells": [
+      "serons",
+      "serions"
+     ]
+    },
+    {
+     "label": "vous",
+     "cells": [
+      "serez",
+      "seriez"
+     ]
+    },
+    {
+     "label": "ils / elles",
+     "cells": [
+      "seront",
+      "seraient"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "ipadict_fr",
+     "lexique",
+     "mlconjug3"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:fut-avoir",
+   "lang": "fr",
+   "title": "avoir — futuro y condicional",
+   "model_lexeme": "fr:avoir:verb:1",
+   "columns": [
+    "Futuro",
+    "Condicional"
+   ],
+   "rows": [
+    {
+     "label": "je",
+     "cells": [
+      "aurai",
+      "aurais"
+     ]
+    },
+    {
+     "label": "tu",
+     "cells": [
+      "auras",
+      "aurais"
+     ]
+    },
+    {
+     "label": "il / elle",
+     "cells": [
+      "aura",
+      "aurait"
+     ]
+    },
+    {
+     "label": "nous",
+     "cells": [
+      "aurons",
+      "aurions"
+     ]
+    },
+    {
+     "label": "vous",
+     "cells": [
+      "aurez",
+      "auriez"
+     ]
+    },
+    {
+     "label": "ils / elles",
+     "cells": [
+      "auront",
+      "auraient"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "ipadict_fr",
+     "lexique",
+     "mlconjug3",
+     "unimorph_fra"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:fut-aller",
+   "lang": "fr",
+   "title": "aller — futuro y condicional",
+   "model_lexeme": "fr:aller:verb:1",
+   "columns": [
+    "Futuro",
+    "Condicional"
+   ],
+   "rows": [
+    {
+     "label": "je",
+     "cells": [
+      "irai",
+      "irais"
+     ]
+    },
+    {
+     "label": "tu",
+     "cells": [
+      "iras",
+      "irais"
+     ]
+    },
+    {
+     "label": "il / elle",
+     "cells": [
+      "ira",
+      "irait"
+     ]
+    },
+    {
+     "label": "nous",
+     "cells": [
+      "irons",
+      "irions"
+     ]
+    },
+    {
+     "label": "vous",
+     "cells": [
+      "irez",
+      "iriez"
+     ]
+    },
+    {
+     "label": "ils / elles",
+     "cells": [
+      "iront",
+      "iraient"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "ipadict_fr",
+     "lexique",
+     "mlconjug3",
+     "unimorph_fra"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:fut-faire",
+   "lang": "fr",
+   "title": "faire — futuro y condicional",
+   "model_lexeme": "fr:faire:verb:1",
+   "columns": [
+    "Futuro",
+    "Condicional"
+   ],
+   "rows": [
+    {
+     "label": "je",
+     "cells": [
+      "ferai",
+      "ferais"
+     ]
+    },
+    {
+     "label": "tu",
+     "cells": [
+      "feras",
+      "ferais"
+     ]
+    },
+    {
+     "label": "il / elle",
+     "cells": [
+      "fera",
+      "ferait"
+     ]
+    },
+    {
+     "label": "nous",
+     "cells": [
+      "ferons",
+      "ferions"
+     ]
+    },
+    {
+     "label": "vous",
+     "cells": [
+      "ferez",
+      "feriez"
+     ]
+    },
+    {
+     "label": "ils / elles",
+     "cells": [
+      "feront",
+      "feraient"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "ipadict_fr",
+     "lexique",
+     "mlconjug3"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:adj-grand",
+   "lang": "fr",
+   "title": "Adjetivo grand",
+   "model_lexeme": "fr:grand:adj:1",
+   "columns": [
+    "Singular",
+    "Plural"
+   ],
+   "rows": [
+    {
+     "label": "Masculino",
+     "cells": [
+      "grand",
+      "grands"
+     ]
+    },
+    {
+     "label": "Femenino",
+     "cells": [
+      "grande",
+      "grandes"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "ipadict_fr",
+     "lexique"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:adj-beau",
+   "lang": "fr",
+   "title": "Adjetivo beau",
+   "model_lexeme": "fr:beau:adj:1",
+   "columns": [
+    "Singular",
+    "Plural"
+   ],
+   "rows": [
+    {
+     "label": "Masculino",
+     "cells": [
+      "beau",
+      "beaux"
+     ]
+    },
+    {
+     "label": "Femenino",
+     "cells": [
+      "belle",
+      "belles"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "ipadict_fr",
+     "lexique"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:adj-nouveau",
+   "lang": "fr",
+   "title": "Adjetivo nouveau",
+   "model_lexeme": "fr:nouveau:adj:1",
+   "columns": [
+    "Singular",
+    "Plural"
+   ],
+   "rows": [
+    {
+     "label": "Masculino",
+     "cells": [
+      "nouveau",
+      "nouveaux"
+     ]
+    },
+    {
+     "label": "Femenino",
+     "cells": [
+      "nouvelle",
+      "nouvelles"
+     ],
+     "irregular_cells": [
+      0,
+      1
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "ipadict_fr",
+     "lexique"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:adj-vieux",
+   "lang": "fr",
+   "title": "Adjetivo vieux",
+   "model_lexeme": "fr:vieux:adj:1",
+   "columns": [
+    "Singular",
+    "Plural"
+   ],
+   "rows": [
+    {
+     "label": "Masculino",
+     "cells": [
+      "vieux",
+      "vieux"
+     ]
+    },
+    {
+     "label": "Femenino",
+     "cells": [
+      "vieille",
+      "vieilles"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "ipadict_fr",
+     "lexique"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:adj-blanc",
+   "lang": "fr",
+   "title": "Adjetivo blanc",
+   "model_lexeme": "fr:blanc:adj:1",
+   "columns": [
+    "Singular",
+    "Plural"
+   ],
+   "rows": [
+    {
+     "label": "Masculino",
+     "cells": [
+      "blanc",
+      "blancs"
+     ]
+    },
+    {
+     "label": "Femenino",
+     "cells": [
+      "blanche",
+      "blanches"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "ipadict_fr",
+     "lexique"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:adj-heureux",
+   "lang": "fr",
+   "title": "Adjetivo heureux",
+   "model_lexeme": "fr:heureux:adj:1",
+   "columns": [
+    "Singular",
+    "Plural"
+   ],
+   "rows": [
+    {
+     "label": "Masculino",
+     "cells": [
+      "heureux",
+      "heureux"
+     ]
+    },
+    {
+     "label": "Femenino",
+     "cells": [
+      "heureuse",
+      "heureuses"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "ipadict_fr",
+     "lexique"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:articles",
+   "lang": "fr",
+   "title": "Artículos y contracciones",
+   "columns": [
+    "Masc. sg.",
+    "Fem. sg.",
+    "Ante vocal / h muda",
+    "Plural"
+   ],
+   "rows": [
+    {
+     "label": "Definido",
+     "cells": [
+      "le",
+      "la",
+      "l'",
+      "les"
+     ]
+    },
+    {
+     "label": "Indefinido",
+     "cells": [
+      "un",
+      "une",
+      "un / une",
+      "des"
+     ]
+    },
+    {
+     "label": "Partitivo",
+     "cells": [
+      "du",
+      "de la",
+      "de l'",
+      "des"
+     ]
+    },
+    {
+     "label": "à + definido",
+     "cells": [
+      "au",
+      "à la",
+      "à l'",
+      "aux"
+     ]
+    },
+    {
+     "label": "de + definido",
+     "cells": [
+      "du",
+      "de la",
+      "de l'",
+      "des"
+     ]
+    }
+   ],
+   "note": "Solo se contraen le y les: à le → au, à les → aux, de le → du, de les → des.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "tabla redactada; ejemplos comprobados contra el léxico"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:nasals",
+   "lang": "fr",
+   "title": "Vocales nasales",
+   "columns": [
+    "Grafías",
+    "Ejemplos"
+   ],
+   "rows": [
+    {
+     "label": "[ɑ̃]",
+     "cells": [
+      "an, am, en, em",
+      "enfant, chambre, temps"
+     ]
+    },
+    {
+     "label": "[ɔ̃]",
+     "cells": [
+      "on, om",
+      "bon, nom, tomber"
+     ]
+    },
+    {
+     "label": "[ɛ̃]",
+     "cells": [
+      "in, im, ain, ein, un, um, (i)en",
+      "vin, pain, plein, un, bien"
+     ]
+    },
+    {
+     "label": "[œ̃] (en retroceso)",
+     "cells": [
+      "un, um",
+      "un, parfum (hoy suele confundirse con [ɛ̃])"
+     ]
+    }
+   ],
+   "note": "No hay nasal si la n/m va seguida de vocal o se duplica: bonne [bɔn], année [ane], immense [imɑ̃s].",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "tabla redactada; ejemplos comprobados contra el léxico"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:etre-verbs",
+   "lang": "fr",
+   "title": "Verbos que forman el passé composé con être",
+   "columns": [
+    "Participio",
+    "Ejemplo"
+   ],
+   "rows": [
+    {
+     "label": "aller / venir",
+     "cells": [
+      "allé / venu",
+      "Elle est allée à Paris."
+     ]
+    },
+    {
+     "label": "arriver / partir",
+     "cells": [
+      "arrivé / parti",
+      "Ils sont partis tôt."
+     ]
+    },
+    {
+     "label": "entrer / sortir",
+     "cells": [
+      "entré / sorti",
+      "Nous sommes sortis."
+     ]
+    },
+    {
+     "label": "monter / descendre",
+     "cells": [
+      "monté / descendu",
+      "Elle est descendue."
+     ]
+    },
+    {
+     "label": "naître / mourir",
+     "cells": [
+      "né / mort",
+      "Il est né en 1990."
+     ]
+    },
+    {
+     "label": "rester / tomber",
+     "cells": [
+      "resté / tombé",
+      "Je suis tombé."
+     ]
+    },
+    {
+     "label": "retourner / devenir / revenir",
+     "cells": [
+      "retourné / devenu / revenu",
+      "Elle est devenue médecin."
+     ]
+    },
+    {
+     "label": "passer (por un lugar)",
+     "cells": [
+      "passé",
+      "Il est passé par Lyon."
+     ]
+    },
+    {
+     "label": "Todos los pronominales",
+     "cells": [
+      "—",
+      "Elle s'est levée."
+     ]
+    }
+   ],
+   "note": "monter, descendre, sortir, entrer, passer, retourner usan avoir cuando tienen complemento directo: Il a monté les valises.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "tabla redactada; ejemplos comprobados contra el léxico"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:object-pronouns",
+   "lang": "fr",
+   "title": "Pronombres complemento y su orden",
+   "columns": [
+    "Orden ante el verbo"
+   ],
+   "rows": [
+    {
+     "label": "1",
+     "cells": [
+      "me, te, se, nous, vous"
+     ]
+    },
+    {
+     "label": "2",
+     "cells": [
+      "le, la, les"
+     ]
+    },
+    {
+     "label": "3",
+     "cells": [
+      "lui, leur"
+     ]
+    },
+    {
+     "label": "4",
+     "cells": [
+      "y"
+     ]
+    },
+    {
+     "label": "5",
+     "cells": [
+      "en"
+     ]
+    }
+   ],
+   "note": "Ejemplos: Il me le donne. Je le lui dis. Il y en a. En el imperativo afirmativo van detrás, unidos por guion, y me/te → moi/toi: Donne-le-moi.",
    "provenance": {
     "status": "ai_draft",
     "sources": [
