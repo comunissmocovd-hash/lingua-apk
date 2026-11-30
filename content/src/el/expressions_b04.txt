@@ -1,0 +1,15 @@
+# tipo|texto|literal|significado|registro|ejemplo|traducción del ejemplo
+idiom|Βάζω το χέρι μου στη φωτιά|Pongo mi mano en el fuego|Poner la mano en el fuego|neutral|Βάζω το χέρι μου στη φωτιά γι' αυτόν.|Pongo la mano en el fuego por él.
+idiom|Ψάχνω ψύλλους στα άχυρα|Busco pulgas en la paja|Buscarle tres pies al gato|coloquial|Μην ψάχνεις ψύλλους στα άχυρα.|No le busques tres pies al gato.
+idiom|Τα βρήκε σκούρα|Las encontró oscuras|Se vio en apuros|coloquial|Στις εξετάσεις τα βρήκε σκούρα.|En los exámenes se vio en apuros.
+idiom|Κόβω τον κώλο μου|Me corto el trasero|Apostar lo que sea|vulgar|Κόβω τον κώλο μου ότι θα αργήσει.|Me juego lo que quieras a que llega tarde.
+idiom|Έφαγα πόρτα|Comí puerta|Me dieron con la puerta en las narices|coloquial|Πήγα στο κλαμπ αλλά έφαγα πόρτα.|Fui al club pero no me dejaron entrar.
+idiom|Παίρνω κάτι στραβά|Cojo algo torcido|Tomarse algo a mal|neutral|Μην το πάρεις στραβά.|No te lo tomes a mal.
+idiom|Κάνω την πάπια|Hago el pato|Hacerse el sueco|coloquial|Όταν του ζήτησα τα λεφτά, έκανε την πάπια.|Cuando le pedí el dinero, se hizo el sueco.
+proverb|Όποιος σκάβει τον λάκκο του αλλουνού, πέφτει ο ίδιος μέσα.|Quien cava el hoyo del otro, cae él mismo dentro.|Quien siembra vientos recoge tempestades|neutral|Τον πρόδωσε και τώρα πληρώνει: όποιος σκάβει τον λάκκο του αλλουνού πέφτει ο ίδιος μέσα.|Lo traicionó y ahora lo paga: quien siembra vientos recoge tempestades.
+proverb|Από έξω κούκλα και από μέσα πανούκλα.|Por fuera muñeca y por dentro peste.|Mucha apariencia y poco contenido|coloquial|Ωραίο σπίτι, αλλά από έξω κούκλα και από μέσα πανούκλα.|Bonita casa, pero mucha fachada y poco más.
+collocation|λαμβάνω μέτρα|tomo medidas|tomar medidas|formal|Η κυβέρνηση έλαβε μέτρα.|El gobierno tomó medidas.
+collocation|θέτω υπό αμφισβήτηση|pongo bajo cuestionamiento|poner en tela de juicio|formal|Έθεσε υπό αμφισβήτηση την απόφαση.|Puso en tela de juicio la decisión.
+collocation|ασκώ κριτική|ejerzo crítica|criticar|formal|Η αντιπολίτευση ασκεί κριτική στην κυβέρνηση.|La oposición critica al gobierno.
+collocation|παίρνω θέση|tomo posición|posicionarse|neutral|Ο υπουργός πήρε θέση στο θέμα.|El ministro se posicionó sobre el tema.
+slang|κουλ|—|guay|juvenil|Πολύ κουλ η μπλούζα σου!|¡Qué guay tu camiseta!

@@ -1,0 +1,14 @@
+# tipo|texto|literal|significado|registro|ejemplo|traducción del ejemplo
+idiom|Mettre la main à la pâte|Poner la mano en la masa|Arrimar el hombro|coloquial|Tout le monde doit mettre la main à la pâte.|Todos deben arrimar el hombro.
+idiom|Avoir le bras long|Tener el brazo largo|Tener enchufe; tener influencias|coloquial|Son père a le bras long.|Su padre tiene influencias.
+idiom|Jeter l'éponge|Tirar la esponja|Tirar la toalla|neutral|Il a fini par jeter l'éponge.|Acabó tirando la toalla.
+idiom|Chercher la petite bête|Buscar el bichito|Buscarle tres pies al gato|coloquial|Arrête de chercher la petite bête.|Deja de buscarle tres pies al gato.
+idiom|Ne pas y aller par quatre chemins|No ir por cuatro caminos|Ir al grano|neutral|Je ne vais pas y aller par quatre chemins.|Voy a ir al grano.
+idiom|Avoir un coup de barre|Tener un golpe de barra|Estar de bajón (cansancio)|coloquial|Après le déjeuner, j'ai un coup de barre.|Después de comer me da el bajón.
+proverb|Les chiens aboient, la caravane passe.|Los perros ladran, la caravana pasa.|Ladran, luego cabalgamos|neutral|Laisse-les critiquer : les chiens aboient, la caravane passe.|Déjalos que critiquen: ladran, luego cabalgamos.
+proverb|Chat échaudé craint l'eau froide.|Gato escaldado teme el agua fría.|Gato escaldado del agua fría huye|neutral|Il ne fait plus confiance : chat échaudé craint l'eau froide.|Ya no se fía: gato escaldado del agua fría huye.
+collocation|prendre des mesures|tomar medidas|tomar medidas|formal|Le gouvernement prend des mesures.|El gobierno toma medidas.
+collocation|mettre en œuvre|poner en obra|aplicar; llevar a cabo|formal|Mettre en œuvre une réforme.|Llevar a cabo una reforma.
+collocation|porter atteinte à|llevar atentado a|atentar contra|formal|Porter atteinte à la vie privée.|Atentar contra la vida privada.
+collocation|tirer profit de|sacar provecho de|sacar provecho|neutral|Tirer profit de la situation.|Sacar provecho de la situación.
+slang|kiffer|—|molar|juvenil|Je kiffe ce film.|Me mola esta película.

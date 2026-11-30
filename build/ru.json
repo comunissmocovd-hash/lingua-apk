@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "lang": "ru",
- "generated_at": "2026-11-30T19:24:50+00:00",
+ "generated_at": "2026-11-30T19:31:52+00:00",
  "sources": [
   {
    "id": "claude",
@@ -689912,6 +689912,305 @@
     "es": "¡Qué gracia!"
    },
    "translit": "prikól",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:64",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Ста́вить па́лки в колёса",
+   "literal_es": "Poner palos en las ruedas",
+   "meaning_es": "Poner trabas",
+   "register": "neutral",
+   "example": {
+    "text": "Не ставь мне па́лки в колёса.",
+    "es": "No me pongas trabas."
+   },
+   "translit": "stávitʹ pálki v kolësa",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:65",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Игра́ть с огнём",
+   "literal_es": "Jugar con fuego",
+   "meaning_es": "Jugar con fuego",
+   "register": "neutral",
+   "example": {
+    "text": "Ты игра́ешь с огнём.",
+    "es": "Estás jugando con fuego."
+   },
+   "translit": "igrátʹ s ognëm",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:66",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Пуска́ть пыль в глаза́",
+   "literal_es": "Echar polvo a los ojos",
+   "meaning_es": "Aparentar; dar el pego",
+   "register": "coloquial",
+   "example": {
+    "text": "Он лю́бит пуска́ть пыль в глаза́.",
+    "es": "Le gusta aparentar."
+   },
+   "translit": "puskátʹ pylʹ v glazá",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:67",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Лома́ть го́лову",
+   "literal_es": "Romperse la cabeza",
+   "meaning_es": "Devanarse los sesos",
+   "register": "neutral",
+   "example": {
+    "text": "Я до́лго лома́л го́лову над зада́чей.",
+    "es": "Me devané los sesos con el problema."
+   },
+   "translit": "lomátʹ gólovu",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:68",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Как снег на го́лову",
+   "literal_es": "Como nieve sobre la cabeza",
+   "meaning_es": "De sopetón",
+   "register": "coloquial",
+   "example": {
+    "text": "Он прие́хал как снег на го́лову.",
+    "es": "Llegó de sopetón."
+   },
+   "translit": "kak sneg na gólovu",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:69",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Седьма́я вода́ на киселе́",
+   "literal_es": "Séptima agua sobre la gelatina",
+   "meaning_es": "Pariente muy lejano",
+   "register": "coloquial",
+   "example": {
+    "text": "Он мне седьма́я вода́ на киселе́.",
+    "es": "Es un pariente lejanísimo."
+   },
+   "translit": "sedʹmáâ vodá na kiselé",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:proverb:70",
+   "lang": "ru",
+   "kind": "proverb",
+   "text": "Что посе́ешь, то и пожнёшь.",
+   "literal_es": "Lo que siembres, eso cosecharás.",
+   "meaning_es": "Quien siembra vientos recoge tempestades",
+   "register": "neutral",
+   "example": {
+    "text": "Не жа́луйся: что посе́ешь, то и пожнёшь.",
+    "es": "No te quejes: recoges lo que siembras."
+   },
+   "translit": "čto poséešʹ, to i požnëšʹ.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:proverb:71",
+   "lang": "ru",
+   "kind": "proverb",
+   "text": "В ти́хом о́муте че́рти во́дятся.",
+   "literal_es": "En el remanso tranquilo viven diablos.",
+   "meaning_es": "Del agua mansa líbreme Dios",
+   "register": "neutral",
+   "example": {
+    "text": "Он ти́хий, но в ти́хом о́муте че́рти во́дятся.",
+    "es": "Es callado, pero del agua mansa líbreme Dios."
+   },
+   "translit": "v tíhom ómute čérti vódâtsâ.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:collocation:72",
+   "lang": "ru",
+   "kind": "collocation",
+   "text": "принима́ть ме́ры",
+   "literal_es": "tomar medidas",
+   "meaning_es": "tomar medidas",
+   "register": "formal",
+   "example": {
+    "text": "Прави́тельство принима́ет ме́ры.",
+    "es": "El gobierno toma medidas."
+   },
+   "translit": "prinimátʹ méry",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:collocation:73",
+   "lang": "ru",
+   "kind": "collocation",
+   "text": "ока́зывать влия́ние",
+   "literal_es": "ejercer influencia",
+   "meaning_es": "influir",
+   "register": "formal",
+   "example": {
+    "text": "Он ока́зывает большо́е влия́ние.",
+    "es": "Ejerce gran influencia."
+   },
+   "translit": "okázyvatʹ vliấnie",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:collocation:74",
+   "lang": "ru",
+   "kind": "collocation",
+   "text": "ста́вить под сомне́ние",
+   "literal_es": "poner bajo duda",
+   "meaning_es": "poner en duda",
+   "register": "formal",
+   "example": {
+    "text": "Э́то ста́вит под сомне́ние результа́ты.",
+    "es": "Esto pone en duda los resultados."
+   },
+   "translit": "stávitʹ pod somnénie",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:collocation:75",
+   "lang": "ru",
+   "kind": "collocation",
+   "text": "игра́ть роль",
+   "literal_es": "jugar papel",
+   "meaning_es": "desempeñar un papel",
+   "register": "neutral",
+   "example": {
+    "text": "Э́то игра́ет ва́жную роль.",
+    "es": "Esto desempeña un papel importante."
+   },
+   "translit": "igrátʹ rolʹ",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:slang:76",
+   "lang": "ru",
+   "kind": "slang",
+   "text": "забе́й",
+   "literal_es": "—",
+   "meaning_es": "olvídalo; pasa de ello",
+   "register": "juvenil",
+   "example": {
+    "text": "Забе́й, э́то ерунда́.",
+    "es": "Olvídalo, es una tontería."
+   },
+   "translit": "zabéj",
    "provenance": {
     "status": "ai_draft",
     "sources": [

@@ -13,7 +13,7 @@ android {
         minSdk = 26
         targetSdk = 35
         versionCode = (System.getenv("GITHUB_RUN_NUMBER") ?: "1").toInt()
-        versionName = "0.5.0-f3b3"
+        versionName = "0.6.0-f3b4"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 

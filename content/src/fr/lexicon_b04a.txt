@@ -1,0 +1,58 @@
+# Bloque 4 (a): sustantivos B2-C1 (sociedad, política, economía)
+adhésion|noun|adhesión; afiliación|sociedad|L'adhésion à l'Union européenne.|La adhesión a la Unión Europea.|
+allocation|noun|subsidio; prestación|economia|Les allocations familiales.|Las ayudas familiares.|
+ambassadeur|noun|embajador|sociedad|L'ambassadeur de France.|El embajador de Francia.|
+amendement|noun|enmienda|sociedad|Un amendement à la loi.|Una enmienda a la ley.|
+austérité|noun|austeridad|economia|Une politique d'austérité.|Una política de austeridad.|
+autonomie|noun|autonomía|sociedad|L'autonomie des régions.|La autonomía de las regiones.|
+bureaucratie|noun|burocracia|sociedad|Trop de bureaucratie.|Demasiada burocracia.|
+censure|noun|censura|sociedad|La censure de la presse.|La censura de la prensa.|
+clivage|noun|división; brecha|sociedad|Le clivage gauche-droite.|La división izquierda-derecha.|
+coalition|noun|coalición|sociedad|Un gouvernement de coalition.|Un gobierno de coalición.|
+compromis|noun|compromiso; acuerdo|comunicacion|Trouver un compromis.|Llegar a un acuerdo.|
+concurrence|noun|competencia|economia|La concurrence est forte.|La competencia es fuerte.|
+conjoncture|noun|coyuntura|economia|La conjoncture économique.|La coyuntura económica.|
+consensus|noun|consenso|sociedad|Un large consensus.|Un amplio consenso.|
+contestation|noun|protesta; impugnación|sociedad|Un mouvement de contestation.|Un movimiento de protesta.|
+corruption|noun|corrupción|sociedad|Un scandale de corruption.|Un escándalo de corrupción.|
+déficit|noun|déficit|economia|Le déficit public.|El déficit público.|
+délégation|noun|delegación|sociedad|Une délégation officielle.|Una delegación oficial.|
+dictature|noun|dictadura|sociedad|La chute de la dictature.|La caída de la dictadura.|
+diplomatie|noun|diplomacia|sociedad|La diplomatie française.|La diplomacia francesa.|
+doléance|noun|queja; reclamación|sociedad|Le cahier de doléances.|El cuaderno de quejas.|
+échéance|noun|vencimiento; plazo|economia|L'échéance du prêt.|El vencimiento del préstamo.|
+éthique|noun|ética|abstracto|L'éthique médicale.|La ética médica.|
+exportation|noun|exportación|economia|Les exportations augmentent.|Las exportaciones aumentan.|
+importation|noun|importación|economia|Les importations de pétrole.|Las importaciones de petróleo.|
+fiscalité|noun|fiscalidad|economia|La fiscalité des entreprises.|La fiscalidad de las empresas.|
+gouvernance|noun|gobernanza|sociedad|Une bonne gouvernance.|Una buena gobernanza.|
+idéologie|noun|ideología|sociedad|Une idéologie politique.|Una ideología política.|
+instance|noun|instancia; organismo|sociedad|Les instances européennes.|Las instituciones europeas.|
+laïcité|noun|laicidad|sociedad|Le principe de laïcité.|El principio de laicidad.|
+législation|noun|legislación|sociedad|La législation du travail.|La legislación laboral.|
+libre-échange|noun|libre comercio|economia|Un accord de libre-échange.|Un acuerdo de libre comercio.|
+lobby|noun|grupo de presión|sociedad|Le lobby du tabac.|El lobby del tabaco.|
+mandat|noun|mandato|sociedad|Un mandat de cinq ans.|Un mandato de cinco años.|
+monarchie|noun|monarquía|sociedad|Une monarchie constitutionnelle.|Una monarquía constitucional.|
+monopole|noun|monopolio|economia|Un monopole d'État.|Un monopolio estatal.|
+mondialisation|noun|globalización|economia|Les effets de la mondialisation.|Los efectos de la globalización.|
+nationalisme|noun|nacionalismo|sociedad|La montée du nationalisme.|El auge del nacionalismo.|
+négociation|noun|negociación|economia|Des négociations difficiles.|Negociaciones difíciles.|
+parlementaire|noun|parlamentario|sociedad|Les parlementaires européens.|Los parlamentarios europeos.|
+précarité|noun|precariedad|sociedad|La précarité de l'emploi.|La precariedad laboral.|
+privatisation|noun|privatización|economia|La privatisation de la poste.|La privatización de correos.|
+propagande|noun|propaganda|sociedad|La propagande de guerre.|La propaganda de guerra.|
+protectionnisme|noun|proteccionismo|economia|Le retour du protectionnisme.|El regreso del proteccionismo.|
+récession|noun|recesión|economia|Le pays entre en récession.|El país entra en recesión.|
+référendum|noun|referéndum|sociedad|Organiser un référendum.|Organizar un referéndum.|
+réglementation|noun|reglamentación|sociedad|La réglementation européenne.|La normativa europea.|
+rémunération|noun|remuneración|trabajo|Une bonne rémunération.|Una buena remuneración.|
+sanction|noun|sanción|sociedad|Des sanctions économiques.|Sanciones económicas.|
+scrutin|noun|escrutinio; votación|sociedad|Le premier tour du scrutin.|La primera vuelta de la votación.|
+sondage|noun|encuesta (de opinión)|sociedad|Selon un sondage récent.|Según una encuesta reciente.|
+souveraineté|noun|soberanía|sociedad|La souveraineté nationale.|La soberanía nacional.|
+subvention|noun|subvención|economia|Une subvention de l'État.|Una subvención del Estado.|
+taux|noun|tasa; tipo|economia|Le taux d'intérêt.|El tipo de interés.|
+trésorerie|noun|tesorería|economia|Des problèmes de trésorerie.|Problemas de liquidez.|
+union|noun|unión|sociedad|L'union fait la force.|La unión hace la fuerza.|
+vote|noun|voto|sociedad|Le droit de vote.|El derecho de voto.|

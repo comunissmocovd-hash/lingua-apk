@@ -1,0 +1,76 @@
+# Bloque 4 (b): verbos B2-C1
+abolir|verb|abolir|sociedad|Abolir la peine de mort.|Abolir la pena de muerte.|
+accentuer|verb|acentuar|abstracto|La crise accentue les inégalités.|La crisis acentúa las desigualdades.|
+acquitter|verb|absolver; pagar|sociedad|L'accusé a été acquitté.|El acusado fue absuelto.|
+adopter|verb|adoptar|abstracto|Adopter une loi.|Aprobar una ley.|
+affaiblir|verb|debilitar|abstracto|La maladie l'a affaibli.|La enfermedad lo debilitó.|
+alimenter|verb|alimentar|abstracto|Alimenter le débat.|Alimentar el debate.|
+allouer|verb|asignar|economia|Allouer des fonds.|Asignar fondos.|
+anticiper|verb|anticipar|abstracto|Il faut anticiper les problèmes.|Hay que anticiparse a los problemas.|
+appliquer|verb|aplicar|abstracto|Appliquer la loi.|Aplicar la ley.|
+approfondir|verb|profundizar|educacion|Approfondir ses connaissances.|Profundizar en sus conocimientos.|
+arbitrer|verb|arbitrar|deporte|Arbitrer un match.|Arbitrar un partido.|
+attribuer|verb|atribuir; conceder|abstracto|Attribuer un prix.|Conceder un premio.|
+autoriser|verb|autorizar|sociedad|Le stationnement est autorisé.|Se permite aparcar.|
+bannir|verb|desterrar; prohibir|sociedad|Bannir le plastique.|Prohibir el plástico.|
+cerner|verb|delimitar; captar|abstracto|Cerner le problème.|Delimitar el problema.|
+cautionner|verb|avalar|abstracto|Je ne cautionne pas ce comportement.|No avalo ese comportamiento.|
+céder|verb|ceder|abstracto|Il a cédé à la pression.|Cedió a la presión.|
+compenser|verb|compensar|abstracto|Compenser les pertes.|Compensar las pérdidas.|
+concéder|verb|conceder|comunicacion|Je vous concède ce point.|Le concedo este punto.|
+condamner|verb|condenar|sociedad|Il a été condamné à deux ans.|Lo condenaron a dos años.|
+conférer|verb|conferir|abstracto|Conférer un titre.|Conferir un título.|
+consolider|verb|consolidar|abstracto|Consolider la paix.|Consolidar la paz.|
+contourner|verb|rodear; eludir|abstracto|Contourner la loi.|Eludir la ley.|
+contrecarrer|verb|contrarrestar; frustrar|abstracto|Contrecarrer les plans.|Frustrar los planes.|
+converger|verb|converger|abstracto|Nos intérêts convergent.|Nuestros intereses convergen.|
+coordonner|verb|coordinar|trabajo|Coordonner une équipe.|Coordinar un equipo.|
+déléguer|verb|delegar|trabajo|Savoir déléguer.|Saber delegar.|
+démentir|verb|desmentir|comunicacion|Le ministre a démenti.|El ministro lo desmintió.|
+déplorer|verb|lamentar; deplorar|emociones|Nous déplorons cette décision.|Lamentamos esta decisión.|
+détenir|verb|poseer; detener|sociedad|Détenir le pouvoir.|Ostentar el poder.|
+dissimuler|verb|disimular; ocultar|comunicacion|Dissimuler la vérité.|Ocultar la verdad.|
+dissuader|verb|disuadir|comunicacion|Il m'a dissuadé de partir.|Me disuadió de irme.|
+élaborer|verb|elaborar|trabajo|Élaborer un plan.|Elaborar un plan.|
+émerger|verb|emerger; surgir|abstracto|De nouveaux pays émergent.|Surgen nuevos países.|
+encadrer|verb|enmarcar; supervisar|trabajo|Encadrer une équipe.|Supervisar un equipo.|
+enfreindre|verb|infringir|sociedad|Enfreindre la loi.|Infringir la ley.|
+entraver|verb|obstaculizar|abstracto|Entraver l'enquête.|Obstaculizar la investigación.|
+exclure|verb|excluir|abstracto|Je n'exclus rien.|No descarto nada.|
+fluctuer|verb|fluctuar|economia|Les prix fluctuent.|Los precios fluctúan.|
+freiner|verb|frenar|transporte|Freiner brusquement.|Frenar en seco.|
+gouverner|verb|gobernar|sociedad|Gouverner un pays.|Gobernar un país.|
+inciter|verb|incitar|abstracto|Inciter à la violence.|Incitar a la violencia.|
+infliger|verb|infligir; imponer|sociedad|Infliger une amende.|Imponer una multa.|
+instaurer|verb|instaurar|sociedad|Instaurer un couvre-feu.|Instaurar un toque de queda.|
+légiférer|verb|legislar|sociedad|Le Parlement légifère.|El Parlamento legisla.|
+manipuler|verb|manipular|sociedad|Manipuler l'opinion.|Manipular la opinión.|
+militer|verb|militar (en una causa)|sociedad|Il milite pour l'écologie.|Milita por la ecología.|
+mobiliser|verb|movilizar|sociedad|Mobiliser les citoyens.|Movilizar a los ciudadanos.|
+nuancer|verb|matizar|comunicacion|Il faut nuancer ce propos.|Hay que matizar esta afirmación.|
+optimiser|verb|optimizar|trabajo|Optimiser les coûts.|Optimizar los costes.|
+outrepasser|verb|sobrepasar; excederse|abstracto|Outrepasser ses droits.|Excederse en sus derechos.|
+pallier|verb|paliar|abstracto|Pallier le manque de personnel.|Paliar la falta de personal.|
+plaider|verb|alegar; abogar|sociedad|Plaider coupable.|Declararse culpable.|
+préconiser|verb|recomendar; preconizar|comunicacion|Les médecins préconisent du repos.|Los médicos recomiendan reposo.|
+prélever|verb|extraer; cargar (en cuenta)|economia|Prélever de l'argent.|Cargar dinero en cuenta.|
+prôner|verb|preconizar; abogar por|comunicacion|Il prône le dialogue.|Aboga por el diálogo.|
+promulguer|verb|promulgar|sociedad|Promulguer une loi.|Promulgar una ley.|
+proscrire|verb|proscribir|sociedad|Proscrire le racisme.|Proscribir el racismo.|
+ratifier|verb|ratificar|sociedad|Ratifier un traité.|Ratificar un tratado.|
+recenser|verb|censar; inventariar|sociedad|Recenser la population.|Censar a la población.|
+redresser|verb|enderezar; recuperar|economia|Redresser l'économie.|Reflotar la economía.|
+relancer|verb|relanzar; reactivar|economia|Relancer la croissance.|Reactivar el crecimiento.|
+rémunérer|verb|remunerar|trabajo|Un travail bien rémunéré.|Un trabajo bien pagado.|
+renverser|verb|derribar; volcar|sociedad|Renverser le gouvernement.|Derrocar al gobierno.|
+réprimer|verb|reprimir|sociedad|Réprimer une manifestation.|Reprimir una manifestación.|
+restreindre|verb|restringir|abstracto|Restreindre les libertés.|Restringir las libertades.|
+revendiquer|verb|reivindicar|sociedad|Revendiquer ses droits.|Reivindicar sus derechos.|
+sensibiliser|verb|concienciar|sociedad|Sensibiliser le public.|Concienciar al público.|
+siéger|verb|tener su sede; ocupar un escaño|sociedad|Il siège au Parlement.|Ocupa un escaño en el Parlamento.|
+subventionner|verb|subvencionar|economia|L'État subventionne la culture.|El Estado subvenciona la cultura.|
+susciter|verb|suscitar|abstracto|Susciter l'intérêt.|Suscitar interés.|
+tolérer|verb|tolerar|emociones|Je ne tolère pas le mensonge.|No tolero la mentira.|
+trancher|verb|zanjar; cortar|abstracto|Il faut trancher.|Hay que decidir.|
+user|verb|desgastar; usar de|abstracto|User de son influence.|Valerse de su influencia.|
+viser|verb|apuntar; tener como objetivo|abstracto|Cette mesure vise les jeunes.|Esta medida va dirigida a los jóvenes.|

@@ -1,0 +1,77 @@
+# Bloque 4 (c): adjetivos B2-C1
+abusif|adj|abusivo|sociedad|Un prix abusif.|Un precio abusivo.|
+accablant|adj|abrumador|emociones|Une chaleur accablante.|Un calor abrumador.|
+acharné|adj|encarnizado; empedernido|personas|Un travailleur acharné.|Un trabajador incansable.|
+aléatoire|adj|aleatorio|abstracto|Un résultat aléatoire.|Un resultado aleatorio.|
+alarmant|adj|alarmante|emociones|Des chiffres alarmants.|Cifras alarmantes.|
+ambigu|adj|ambiguo|comunicacion|Une réponse ambiguë.|Una respuesta ambigua.|
+anodin|adj|anodino; insignificante|abstracto|Une question anodine.|Una pregunta inocente.|
+arbitraire|adj|arbitrario|sociedad|Une décision arbitraire.|Una decisión arbitraria.|
+ardu|adj|arduo|abstracto|Une tâche ardue.|Una tarea ardua.|
+astucieux|adj|ingenioso|personas|Une solution astucieuse.|Una solución ingeniosa.|
+atroce|adj|atroz|emociones|Une douleur atroce.|Un dolor atroz.|
+bénéfique|adj|beneficioso|salud|Un effet bénéfique.|Un efecto beneficioso.|
+bouleversant|adj|conmovedor|emociones|Un témoignage bouleversant.|Un testimonio conmovedor.|
+chaotique|adj|caótico|abstracto|Une situation chaotique.|Una situación caótica.|
+cohérent|adj|coherente|abstracto|Un raisonnement cohérent.|Un razonamiento coherente.|
+complaisant|adj|complaciente|personas|Une attitude complaisante.|Una actitud complaciente.|
+controversé|adj|controvertido|sociedad|Un sujet controversé.|Un tema controvertido.|
+crucial|adj|crucial|abstracto|Un moment crucial.|Un momento crucial.|
+décisif|adj|decisivo|abstracto|Un rôle décisif.|Un papel decisivo.|
+démesuré|adj|desmesurado|abstracto|Une ambition démesurée.|Una ambición desmesurada.|
+déroutant|adj|desconcertante|emociones|Une question déroutante.|Una pregunta desconcertante.|
+désuet|adj|anticuado|abstracto|Un mot désuet.|Una palabra anticuada.|
+dévoué|adj|entregado; abnegado|personas|Une infirmière dévouée.|Una enfermera entregada.|
+éclairé|adj|ilustrado; informado|educacion|Un avis éclairé.|Una opinión fundada.|
+éloquent|adj|elocuente|comunicacion|Un silence éloquent.|Un silencio elocuente.|
+éphémère|adj|efímero|tiempo|Un succès éphémère.|Un éxito efímero.|
+équitable|adj|equitativo|sociedad|Un partage équitable.|Un reparto equitativo.|
+évident|adj|evidente|abstracto|C'est évident.|Es evidente.|
+explicite|adj|explícito|comunicacion|Un message explicite.|Un mensaje explícito.|
+implicite|adj|implícito|comunicacion|Un accord implicite.|Un acuerdo implícito.|
+flagrant|adj|flagrante|abstracto|Une erreur flagrante.|Un error flagrante.|
+fortuit|adj|fortuito|abstracto|Une rencontre fortuite.|Un encuentro fortuito.|
+foudroyant|adj|fulminante|abstracto|Un succès foudroyant.|Un éxito fulminante.|
+frivole|adj|frívolo|personas|Une conversation frivole.|Una conversación frívola.|
+hasardeux|adj|arriesgado|abstracto|Une entreprise hasardeuse.|Una empresa arriesgada.|h aspirada.
+hypocrite|adj|hipócrita|personas|Un sourire hypocrite.|Una sonrisa hipócrita.|
+imminent|adj|inminente|tiempo|Un danger imminent.|Un peligro inminente.|
+impartial|adj|imparcial|sociedad|Un juge impartial.|Un juez imparcial.|
+impitoyable|adj|despiadado|personas|Un adversaire impitoyable.|Un rival despiadado.|
+imprévisible|adj|imprevisible|abstracto|Un temps imprévisible.|Un tiempo imprevisible.|
+inadmissible|adj|inadmisible|abstracto|C'est inadmissible !|¡Es inadmisible!|
+incontournable|adj|imprescindible; ineludible|abstracto|Un lieu incontournable.|Un lugar imprescindible.|
+indéniable|adj|innegable|abstracto|Un talent indéniable.|Un talento innegable.|
+indulgent|adj|indulgente|personas|Un professeur indulgent.|Un profesor indulgente.|
+inédit|adj|inédito|cultura|Un roman inédit.|Una novela inédita.|
+inéluctable|adj|ineludible|abstracto|Un destin inéluctable.|Un destino ineludible.|
+ingrat|adj|ingrato|personas|Un enfant ingrat.|Un niño ingrato.|
+inlassable|adj|incansable|personas|Un militant inlassable.|Un militante incansable.|
+insolite|adj|insólito|abstracto|Une situation insolite.|Una situación insólita.|
+intègre|adj|íntegro|personas|Un homme intègre.|Un hombre íntegro.|
+judicieux|adj|acertado; juicioso|abstracto|Un choix judicieux.|Una elección acertada.|
+lucratif|adj|lucrativo|economia|Une activité lucrative.|Una actividad lucrativa.|
+malveillant|adj|malintencionado|personas|Des propos malveillants.|Comentarios malintencionados.|
+méticuleux|adj|meticuloso|personas|Un travail méticuleux.|Un trabajo meticuloso.|
+minutieux|adj|minucioso|personas|Un examen minutieux.|Un examen minucioso.|
+navrant|adj|lamentable|emociones|Une situation navrante.|Una situación lamentable.|
+notable|adj|notable|abstracto|Un progrès notable.|Un progreso notable.|
+novateur|adj|innovador|tecnologia|Un projet novateur.|Un proyecto innovador.|
+obsolète|adj|obsoleto|tecnologia|Un logiciel obsolète.|Un programa obsoleto.|
+opportun|adj|oportuno|abstracto|Le moment opportun.|El momento oportuno.|
+pérenne|adj|duradero; perenne|tiempo|Une solution pérenne.|Una solución duradera.|
+précaire|adj|precario|sociedad|Un emploi précaire.|Un empleo precario.|
+primordial|adj|primordial|abstracto|Un rôle primordial.|Un papel primordial.|
+propice|adj|propicio|abstracto|Un moment propice.|Un momento propicio.|
+redoutable|adj|temible|abstracto|Un adversaire redoutable.|Un rival temible.|
+révolu|adj|pasado; terminado|tiempo|Une époque révolue.|Una época pasada.|
+saugrenu|adj|disparatado|abstracto|Une idée saugrenue.|Una idea disparatada.|
+scrupuleux|adj|escrupuloso|personas|Un employé scrupuleux.|Un empleado escrupuloso.|
+sobre|adj|sobrio|personas|Un style sobre.|Un estilo sobrio.|
+soucieux|adj|preocupado|emociones|Soucieux de l'avenir.|Preocupado por el futuro.|
+spectaculaire|adj|espectacular|adjetivos_comunes|Une victoire spectaculaire.|Una victoria espectacular.|
+subtil|adj|sutil|abstracto|Une différence subtile.|Una diferencia sutil.|
+superflu|adj|superfluo|abstracto|Des dépenses superflues.|Gastos superfluos.|
+tenace|adj|tenaz|personas|Une douleur tenace.|Un dolor persistente.|
+vétuste|adj|vetusto; ruinoso|casa|Un immeuble vétuste.|Un edificio ruinoso.|
+virulent|adj|virulento|comunicacion|Une critique virulente.|Una crítica virulenta.|

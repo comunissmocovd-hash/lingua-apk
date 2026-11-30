@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "lang": "el",
- "generated_at": "2026-11-30T19:14:32+00:00",
+ "generated_at": "2026-11-30T19:31:42+00:00",
  "sources": [
   {
    "id": "claude",
@@ -950357,6 +950357,329 @@
     ],
     "checks": [
      "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:70",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Βάζω το χέρι μου στη φωτιά",
+   "literal_es": "Pongo mi mano en el fuego",
+   "meaning_es": "Poner la mano en el fuego",
+   "register": "neutral",
+   "example": {
+    "text": "Βάζω το χέρι μου στη φωτιά γι' αυτόν.",
+    "es": "Pongo la mano en el fuego por él."
+   },
+   "translit": "vázo to chéri mou sti fotiá",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:71",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Ψάχνω ψύλλους στα άχυρα",
+   "literal_es": "Busco pulgas en la paja",
+   "meaning_es": "Buscarle tres pies al gato",
+   "register": "coloquial",
+   "example": {
+    "text": "Μην ψάχνεις ψύλλους στα άχυρα.",
+    "es": "No le busques tres pies al gato."
+   },
+   "translit": "psáchno psýllous sta áchyra",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:72",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Τα βρήκε σκούρα",
+   "literal_es": "Las encontró oscuras",
+   "meaning_es": "Se vio en apuros",
+   "register": "coloquial",
+   "example": {
+    "text": "Στις εξετάσεις τα βρήκε σκούρα.",
+    "es": "En los exámenes se vio en apuros."
+   },
+   "translit": "ta vríke skoúra",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:73",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Κόβω τον κώλο μου",
+   "literal_es": "Me corto el trasero",
+   "meaning_es": "Apostar lo que sea",
+   "register": "vulgar",
+   "example": {
+    "text": "Κόβω τον κώλο μου ότι θα αργήσει.",
+    "es": "Me juego lo que quieras a que llega tarde."
+   },
+   "translit": "kóvo ton kólo mou",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:74",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Έφαγα πόρτα",
+   "literal_es": "Comí puerta",
+   "meaning_es": "Me dieron con la puerta en las narices",
+   "register": "coloquial",
+   "example": {
+    "text": "Πήγα στο κλαμπ αλλά έφαγα πόρτα.",
+    "es": "Fui al club pero no me dejaron entrar."
+   },
+   "translit": "éfaga pórta",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:75",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Παίρνω κάτι στραβά",
+   "literal_es": "Cojo algo torcido",
+   "meaning_es": "Tomarse algo a mal",
+   "register": "neutral",
+   "example": {
+    "text": "Μην το πάρεις στραβά.",
+    "es": "No te lo tomes a mal."
+   },
+   "translit": "paírno káti stravá",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:idiom:76",
+   "lang": "el",
+   "kind": "idiom",
+   "text": "Κάνω την πάπια",
+   "literal_es": "Hago el pato",
+   "meaning_es": "Hacerse el sueco",
+   "register": "coloquial",
+   "example": {
+    "text": "Όταν του ζήτησα τα λεφτά, έκανε την πάπια.",
+    "es": "Cuando le pedí el dinero, se hizo el sueco."
+   },
+   "translit": "káno tin pápia",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:proverb:77",
+   "lang": "el",
+   "kind": "proverb",
+   "text": "Όποιος σκάβει τον λάκκο του αλλουνού, πέφτει ο ίδιος μέσα.",
+   "literal_es": "Quien cava el hoyo del otro, cae él mismo dentro.",
+   "meaning_es": "Quien siembra vientos recoge tempestades",
+   "register": "neutral",
+   "example": {
+    "text": "Τον πρόδωσε και τώρα πληρώνει: όποιος σκάβει τον λάκκο του αλλουνού πέφτει ο ίδιος μέσα.",
+    "es": "Lo traicionó y ahora lo paga: quien siembra vientos recoge tempestades."
+   },
+   "translit": "ópoios skávei ton lákko tou allounoú, péftei o ídios mésa.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:proverb:78",
+   "lang": "el",
+   "kind": "proverb",
+   "text": "Από έξω κούκλα και από μέσα πανούκλα.",
+   "literal_es": "Por fuera muñeca y por dentro peste.",
+   "meaning_es": "Mucha apariencia y poco contenido",
+   "register": "coloquial",
+   "example": {
+    "text": "Ωραίο σπίτι, αλλά από έξω κούκλα και από μέσα πανούκλα.",
+    "es": "Bonita casa, pero mucha fachada y poco más."
+   },
+   "translit": "apó éxo koúkla kai apó mésa panoúkla.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:collocation:79",
+   "lang": "el",
+   "kind": "collocation",
+   "text": "λαμβάνω μέτρα",
+   "literal_es": "tomo medidas",
+   "meaning_es": "tomar medidas",
+   "register": "formal",
+   "example": {
+    "text": "Η κυβέρνηση έλαβε μέτρα.",
+    "es": "El gobierno tomó medidas."
+   },
+   "translit": "lamváno métra",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:collocation:80",
+   "lang": "el",
+   "kind": "collocation",
+   "text": "θέτω υπό αμφισβήτηση",
+   "literal_es": "pongo bajo cuestionamiento",
+   "meaning_es": "poner en tela de juicio",
+   "register": "formal",
+   "example": {
+    "text": "Έθεσε υπό αμφισβήτηση την απόφαση.",
+    "es": "Puso en tela de juicio la decisión."
+   },
+   "translit": "théto ypó amfisvítisi",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:collocation:81",
+   "lang": "el",
+   "kind": "collocation",
+   "text": "ασκώ κριτική",
+   "literal_es": "ejerzo crítica",
+   "meaning_es": "criticar",
+   "register": "formal",
+   "example": {
+    "text": "Η αντιπολίτευση ασκεί κριτική στην κυβέρνηση.",
+    "es": "La oposición critica al gobierno."
+   },
+   "translit": "askó kritikí",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:collocation:82",
+   "lang": "el",
+   "kind": "collocation",
+   "text": "παίρνω θέση",
+   "literal_es": "tomo posición",
+   "meaning_es": "posicionarse",
+   "register": "neutral",
+   "example": {
+    "text": "Ο υπουργός πήρε θέση στο θέμα.",
+    "es": "El ministro se posicionó sobre el tema."
+   },
+   "translit": "paírno thési",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "el:expr:slang:83",
+   "lang": "el",
+   "kind": "slang",
+   "text": "κουλ",
+   "literal_es": "—",
+   "meaning_es": "guay",
+   "register": "juvenil",
+   "example": {
+    "text": "Πολύ κουλ η μπλούζα σου!",
+    "es": "¡Qué guay tu camiseta!"
+   },
+   "translit": "koul",
+   "provenance": {
+    "status": "pending",
+    "sources": [
+     "claude"
+    ],
+    "checks": [],
+    "issues": [
+     "Palabras no reconocidas: κουλ, κουλ"
     ]
    }
   }

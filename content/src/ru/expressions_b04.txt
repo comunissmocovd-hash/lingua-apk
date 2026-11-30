@@ -1,0 +1,14 @@
+# tipo|texto|literal|significado|registro|ejemplo|traducción del ejemplo
+idiom|Ставить палки в колёса|Poner palos en las ruedas|Poner trabas|neutral|Не ставь мне палки в колёса.|No me pongas trabas.
+idiom|Играть с огнём|Jugar con fuego|Jugar con fuego|neutral|Ты играешь с огнём.|Estás jugando con fuego.
+idiom|Пускать пыль в глаза|Echar polvo a los ojos|Aparentar; dar el pego|coloquial|Он любит пускать пыль в глаза.|Le gusta aparentar.
+idiom|Ломать голову|Romperse la cabeza|Devanarse los sesos|neutral|Я долго ломал голову над задачей.|Me devané los sesos con el problema.
+idiom|Как снег на голову|Como nieve sobre la cabeza|De sopetón|coloquial|Он приехал как снег на голову.|Llegó de sopetón.
+idiom|Седьмая вода на киселе|Séptima agua sobre la gelatina|Pariente muy lejano|coloquial|Он мне седьмая вода на киселе.|Es un pariente lejanísimo.
+proverb|Что посеешь, то и пожнёшь.|Lo que siembres, eso cosecharás.|Quien siembra vientos recoge tempestades|neutral|Не жалуйся: что посеешь, то и пожнёшь.|No te quejes: recoges lo que siembras.
+proverb|В тихом омуте черти водятся.|En el remanso tranquilo viven diablos.|Del agua mansa líbreme Dios|neutral|Он тихий, но в тихом омуте черти водятся.|Es callado, pero del agua mansa líbreme Dios.
+collocation|принимать меры|tomar medidas|tomar medidas|formal|Правительство принимает меры.|El gobierno toma medidas.
+collocation|оказывать влияние|ejercer influencia|influir|formal|Он оказывает большое влияние.|Ejerce gran influencia.
+collocation|ставить под сомнение|poner bajo duda|poner en duda|formal|Это ставит под сомнение результаты.|Esto pone en duda los resultados.
+collocation|играть роль|jugar papel|desempeñar un papel|neutral|Это играет важную роль.|Esto desempeña un papel importante.
+slang|забей|—|olvídalo; pasa de ello|juvenil|Забей, это ерунда.|Olvídalo, es una tontería.

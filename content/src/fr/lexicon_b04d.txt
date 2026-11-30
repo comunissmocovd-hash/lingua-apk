@@ -1,0 +1,60 @@
+# Bloque 4 (d): sustantivos (cultura, ciencia, medicina, medio ambiente)
+allégorie|noun|alegoría|cultura|Une allégorie de la liberté.|Una alegoría de la libertad.|
+anecdote|noun|anécdota|comunicacion|Une anecdote amusante.|Una anécdota divertida.|
+anthologie|noun|antología|cultura|Une anthologie de poèmes.|Una antología de poemas.|
+archéologie|noun|arqueología|cultura|Un musée d'archéologie.|Un museo de arqueología.|
+astronomie|noun|astronomía|educacion|Passionné d'astronomie.|Apasionado de la astronomía.|
+atome|noun|átomo|educacion|Le noyau de l'atome.|El núcleo del átomo.|
+bactérie|noun|bacteria|salud|Une bactérie résistante.|Una bacteria resistente.|
+biodiversité|noun|biodiversidad|naturaleza|Protéger la biodiversité.|Proteger la biodiversidad.|
+biographie|noun|biografía|cultura|Une biographie de Napoléon.|Una biografía de Napoleón.|
+carbone|noun|carbono|naturaleza|L'empreinte carbone.|La huella de carbono.|
+cellule|noun|célula; celda|educacion|Une cellule vivante.|Una célula viva.|
+chirurgie|noun|cirugía|salud|La chirurgie esthétique.|La cirugía estética.|
+chronique|noun|crónica; columna|medios|Une chronique hebdomadaire.|Una columna semanal.|
+combustible|noun|combustible|naturaleza|Les combustibles fossiles.|Los combustibles fósiles.|
+critique|noun|crítica; crítico|cultura|Les critiques ont aimé le film.|A los críticos les gustó la película.|
+déforestation|noun|deforestación|naturaleza|La déforestation menace la forêt.|La deforestación amenaza el bosque.|
+dépression|noun|depresión|salud|Il souffre de dépression.|Sufre depresión.|
+dramaturge|noun|dramaturgo|cultura|Molière, le grand dramaturge.|Molière, el gran dramaturgo.|
+écosystème|noun|ecosistema|naturaleza|Un écosystème fragile.|Un ecosistema frágil.|
+épidémie|noun|epidemia|salud|Une épidémie de grippe.|Una epidemia de gripe.|
+essai|noun|ensayo; intento|cultura|Un essai philosophique.|Un ensayo filosófico.|
+fiction|noun|ficción|cultura|Un livre de science-fiction.|Un libro de ciencia ficción.|
+génétique|noun|genética|educacion|Les progrès de la génétique.|Los avances de la genética.|
+gène|noun|gen|salud|Un gène rare.|Un gen raro.|
+immunité|noun|inmunidad|salud|L'immunité collective.|La inmunidad colectiva.|
+infection|noun|infección|salud|Une infection virale.|Una infección vírica.|
+intrigue|noun|intriga; trama|cultura|L'intrigue du roman.|La trama de la novela.|
+ironie|noun|ironía|comunicacion|Avec ironie.|Con ironía.|
+littérature|noun|literatura|cultura|La littérature française.|La literatura francesa.|
+manuscrit|noun|manuscrito|cultura|Un manuscrit ancien.|Un manuscrito antiguo.|
+métaphore|noun|metáfora|cultura|Une belle métaphore.|Una bonita metáfora.|
+molécule|noun|molécula|educacion|Une molécule d'eau.|Una molécula de agua.|
+mythologie|noun|mitología|cultura|La mythologie grecque.|La mitología griega.|
+narrateur|noun|narrador|cultura|Le narrateur du roman.|El narrador de la novela.|
+oxygène|noun|oxígeno|naturaleza|Le manque d'oxygène.|La falta de oxígeno.|
+pandémie|noun|pandemia|salud|Pendant la pandémie.|Durante la pandemia.|
+pédiatre|noun|pediatra|salud|Le pédiatre examine le bébé.|El pediatra examina al bebé.|
+philosophie|noun|filosofía|educacion|Un cours de philosophie.|Una clase de filosofía.|
+prévention|noun|prevención|salud|La prévention routière.|La prevención vial.|
+psychiatre|noun|psiquiatra|salud|Il consulte un psychiatre.|Consulta a un psiquiatra.|
+psychologue|noun|psicólogo|salud|Une psychologue scolaire.|Una psicóloga escolar.|
+radiation|noun|radiación|naturaleza|Des radiations dangereuses.|Radiaciones peligrosas.|
+rédacteur|noun|redactor|medios|Le rédacteur en chef.|El redactor jefe.|
+rime|noun|rima|cultura|Des vers sans rime.|Versos sin rima.|
+satire|noun|sátira|cultura|Une satire politique.|Una sátira política.|
+scénario|noun|guion; escenario|cultura|Le scénario du film.|El guion de la película.|
+sculpteur|noun|escultor|cultura|Un sculpteur célèbre.|Un escultor famoso.|
+séquelle|noun|secuela|salud|Des séquelles de l'accident.|Secuelas del accidente.|
+strophe|noun|estrofa|cultura|La première strophe du poème.|La primera estrofa del poema.|
+style|noun|estilo|cultura|Un style élégant.|Un estilo elegante.|
+théorème|noun|teorema|educacion|Le théorème de Pythagore.|El teorema de Pitágoras.|
+thérapie|noun|terapia|salud|Une thérapie de groupe.|Una terapia de grupo.|
+tragédie|noun|tragedia|cultura|Une tragédie de Racine.|Una tragedia de Racine.|
+comédie|noun|comedia|cultura|Une comédie de Molière.|Una comedia de Molière.|
+algorithme|noun|algoritmo|tecnologia|Un algorithme de recherche.|Un algoritmo de búsqueda.|
+intelligence|noun|inteligencia|tecnologia|L'intelligence artificielle.|La inteligencia artificial.|
+innovation|noun|innovación|tecnologia|L'innovation technologique.|La innovación tecnológica.|
+piratage|noun|pirateo|tecnologia|Un piratage informatique.|Un ataque informático.|
+mot-clé|noun|palabra clave|tecnologia|Chercher par mot-clé.|Buscar por palabra clave.|

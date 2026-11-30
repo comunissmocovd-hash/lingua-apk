@@ -71,3 +71,16 @@ RESOLUTIONS.update({
     "noces": {"_accept": "Plural de uso; Lexique lo lematiza en singular."},
     "belle-sœur": {"_accept": "Compuesto; IPA de ipa-dict."},
 })
+RESOLUTIONS.update({
+    **{k: {"_accept": "Solo Lexique da la pronunciación."} for k in ("autonomie", "doléance", "gouvernance", "mot-clé")},
+    "nationalisme": {"_ipa": "/nasjɔnalism/ ~ /nasjonalizm/", "_ipa_why": "El sufijo -isme admite [ism] y [izm]."},
+    "protectionnisme": {"_ipa": "/pʁɔtɛksjɔnism/ ~ /pʁotɛksjonizm/", "_ipa_why": "El sufijo -isme admite [ism] y [izm]."},
+    "référendum": {"_ipa": "/ʁefeʁɛ̃dɔm/", "_ipa_why": "Pronunciación de Lexique; la de ipa-dict omite la nasal."},
+    "effrayer": {"Verbiste «effrayassent»": "Forma correcta del imperfecto de subjuntivo; la de UniMorph («effrayassen») es una errata."},
+    "balayer": {"Verbiste «balayassent»": "Forma correcta del imperfecto de subjuntivo; la de UniMorph («balayassen») es una errata."},
+    "distraire": {"Verbiste «distrais»": "Imperativo normativo: distrais; la forma de UniMorph («distraie») es errónea."},
+    "marin": {"_ipa": "/maʁɛ̃/", "_ipa_why": "Lexique trae un dato corrupto; pronunciación de ipa-dict."},
+    "évanouir": {"_ipa": "/evanwiʁ/", "_ipa_why": "Pronunciación habitual con semivocal [w]; Lexique da la variante con hiato."},
+    "villa": {"_ipa": "/vila/ ~ /villa/", "_ipa_why": "Ambas pronunciaciones están documentadas."},
+    "demi-heure": {"_ipa": "/dəmijœʁ/ ~ /dəmiœʁ/", "_ipa_why": "Con o sin yod de transición; ambas fuentes recogen una variante."},
+})
