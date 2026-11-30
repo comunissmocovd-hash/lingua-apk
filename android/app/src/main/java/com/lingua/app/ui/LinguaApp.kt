@@ -62,10 +62,10 @@ class Nav(private val nav: NavHostController) {
     fun topic(id: String) = nav.navigate("topic/${Uri.encode(id)}")
     fun go(route: String) = nav.navigate(route)
     fun back() { nav.popBackStack() }
+    /** Pulsar una pestaña siempre lleva a su pantalla raíz (comportamiento predecible). */
     fun tab(route: String) = nav.navigate(route) {
-        popUpTo(nav.graph.findStartDestination().id) { saveState = true }
+        popUpTo(nav.graph.findStartDestination().id) { inclusive = route == "home" }
         launchSingleTop = true
-        restoreState = true
     }
 }
 
