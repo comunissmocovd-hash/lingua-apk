@@ -1,0 +1,646 @@
+# Bloque 5 (a): sustantivos C1 (I)
+течение|noun||corriente; transcurso|naturaleza|В течение года.|En el transcurso del año.|
+орган|noun||órgano; organismo|sociedad|О'рганы власти.|Los órganos de poder.|
+войско|noun||ejército; tropas|sociedad|Войска вошли в город.|Las tropas entraron en la ciudad.|
+пост|noun||puesto; cargo; ayuno|trabajo|Он занимает высокий пост.|Ocupa un alto cargo.|
+комплекс|noun||complejo|abstracto|Спортивный ко'мплекс.|Complejo deportivo.|
+частность|noun||particularidad (в частности)|abstracto|В частности, это касается цен.|En particular, esto atañe a los precios.|
+проведение|noun||celebración; realización|abstracto|Проведение выборов.|La celebración de elecciones.|
+увеличение|noun||aumento|cantidad|Увеличение зарплаты.|Aumento de sueldo.|
+разработка|noun||desarrollo; elaboración|tecnologia|Разработка программы.|Desarrollo del programa.|
+продукция|noun||producción; productos|economia|Продукция завода.|Los productos de la fábrica.|
+применение|noun||aplicación; uso|abstracto|Применение силы.|El uso de la fuerza.|
+шоу|noun||espectáculo; show|cultura|Телевизионное шоу.|Programa de televisión.|
+отделение|noun||sección; departamento; sucursal|trabajo|Отделение банка.|Sucursal del banco.|
+обеспечение|noun||suministro; garantía|abstracto|Программное обеспечение.|Software.|
+повышение|noun||subida; ascenso|trabajo|Повышение по службе.|Ascenso en el trabajo.|
+показатель|noun||indicador; índice|economia|Экономические показатели.|Indicadores económicos.|
+учреждение|noun||institución; establecimiento|sociedad|Государственное учреждение.|Institución estatal.|
+стиль|noun||estilo|cultura|Стиль жизни.|Estilo de vida.|
+сфера|noun||esfera; ámbito|abstracto|Сфера услуг.|Sector servicios.|
+функция|noun||función|abstracto|Основная функция.|Función principal.|
+дух|noun||espíritu; ánimo|abstracto|Боевой дух.|Espíritu combativo.|
+норма|noun||norma|abstracto|Это в пределах нормы.|Está dentro de lo normal.|
+объём|noun||volumen|cantidad|Объём работы.|Volumen de trabajo.|
+предел|noun||límite|abstracto|Всему есть предел.|Todo tiene un límite.|
+получение|noun||obtención; recepción|abstracto|Получение визы.|Obtención del visado.|
+клиент|noun||cliente|economia|Постоянный клиент.|Cliente habitual.|
+тур|noun||ronda; vuelta; tour|deporte|Второй тур выборов.|La segunda vuelta de las elecciones.|
+соответствие|noun||correspondencia; conformidad|abstracto|В соответствии с законом.|De conformidad con la ley.|
+фронт|noun||frente|sociedad|Он ушёл на фронт.|Se fue al frente.|
+охрана|noun||guardia; protección|sociedad|Охрана природы.|Protección de la naturaleza.|
+финал|noun||final|deporte|Команда вышла в финал.|El equipo llegó a la final.|
+необходимость|noun||necesidad|abstracto|В случае необходимости.|En caso de necesidad.|
+округ|noun||distrito|lugares|Федеральный округ.|Distrito federal.|
+торговля|noun||comercio|economia|Внешняя торговля.|Comercio exterior.|
+оборудование|noun||equipo; equipamiento|trabajo|Медицинское оборудование.|Equipamiento médico.|
+прошлое|noun||pasado|tiempo|Это в прошлом.|Eso es cosa del pasado.|
+элемент|noun||elemento|ciencia|Химический элемент.|Elemento químico.|
+энергия|noun||energía|ciencia|Солнечная энергия.|Energía solar.|
+офицер|noun||oficial (militar)|sociedad|Офицер полиции.|Oficial de policía.|
+потеря|noun||pérdida|abstracto|Потеря времени.|Pérdida de tiempo.|
+фестиваль|noun||festival|cultura|Кинофестиваль в Каннах.|El festival de cine de Cannes.|
+достижение|noun||logro|abstracto|Большое достижение.|Un gran logro.|
+наличие|noun||presencia; disponibilidad|abstracto|Наличие свободных мест.|Disponibilidad de plazas.|
+видео|noun||vídeo|tecnologia|Посмотри это видео.|Mira este vídeo.|
+установка|noun||instalación; actitud|tecnologia|Установка программы.|Instalación del programa.|
+мероприятие|noun||evento; medida|sociedad|Культурное мероприятие.|Evento cultural.|
+доля|noun||parte; cuota|cantidad|Доля рынка.|Cuota de mercado.|
+множество|noun||multitud; conjunto|cantidad|Множество людей.|Multitud de personas.|
+обучение|noun||enseñanza; formación|educacion|Дистанционное обучение.|Enseñanza a distancia.|
+золото|noun||oro|naturaleza|Медаль из золота.|Medalla de oro.|
+планета|noun||planeta|ciencia|Наша планета.|Nuestro planeta.|
+ресурс|noun||recurso|economia|Природные ресурсы.|Recursos naturales.|
+масса|noun||masa|ciencia|Масса тела.|Masa corporal.|
+штаб|noun||estado mayor; sede|sociedad|Штаб армии.|Estado mayor del ejército.|
+пространство|noun||espacio|abstracto|Космическое пространство.|El espacio exterior.|
+сериал|noun||serie (TV)|cultura|Новый сериал.|Una serie nueva.|
+особенность|noun||particularidad|abstracto|Особенности характера.|Rasgos de carácter.|
+категория|noun||categoría|abstracto|Весова'я категория.|Categoría de peso.|
+губернатор|noun||gobernador|sociedad|Губернатор области.|El gobernador de la región.|
+гонка|noun||carrera|deporte|Гонка вооружений.|Carrera armamentística.|
+приказ|noun||orden|sociedad|Выполнять приказ.|Cumplir una orden.|
+альбом|noun||álbum|cultura|Новый альбом группы.|El nuevo álbum del grupo.|
+родина|noun||patria|sociedad|Тоска по родине.|Nostalgia de la patria.|
+блок|noun||bloque|abstracto|Военный блок.|Bloque militar.|
+формирование|noun||formación|abstracto|Формирование личности.|La formación de la personalidad.|
+исполнение|noun||ejecución; cumplimiento|abstracto|Исполнение обязанностей.|Cumplimiento de obligaciones.|
+аппарат|noun||aparato|tecnologia|Фотоаппарат.|Cámara de fotos.|
+приём|noun||recepción; acogida|personas|Приём у врача.|Consulta médica.|
+слава|noun||gloria; fama|abstracto|Слава богу!|¡Gracias a Dios!|
+питание|noun||alimentación|salud|Здоровое питание.|Alimentación sana.|
+реакция|noun||reacción|abstracto|Быстрая реакция.|Reacción rápida.|
+дата|noun||fecha|tiempo|Дата рождения.|Fecha de nacimiento.|
+отряд|noun||destacamento|sociedad|Спасательный отряд.|Equipo de rescate.|
+статус|noun||estatus|sociedad|Социальный статус.|Estatus social.|
+учёт|noun||contabilidad; registro|economia|Встать на учёт.|Inscribirse en el registro.|
+гол|noun||gol|deporte|Забить гол.|Marcar un gol.|
+отличие|noun||diferencia; distinción|abstracto|В отличие от брата.|A diferencia de su hermano.|
+сведение|noun||información (pl.)|comunicacion|По нашим све'дениям.|Según nuestra información.|
+назначение|noun||nombramiento; finalidad|trabajo|Назначение нового министра.|El nombramiento del nuevo ministro.|
+польза|noun||provecho; beneficio|abstracto|Польза спорта.|Los beneficios del deporte.|
+мощность|noun||potencia|tecnologia|Мощность двигателя.|La potencia del motor.|
+взрыв|noun||explosión|sociedad|Мощный взрыв.|Una potente explosión.|
+сбор|noun||recogida; reunión|abstracto|Сбор средств.|Recaudación de fondos.|
+фирма|noun||empresa|economia|Он работает в фирме.|Trabaja en una empresa.|
+заключение|noun||conclusión; reclusión|abstracto|В заключение.|En conclusión.|
+брак|noun||matrimonio; defecto|familia|Они в браке десять лет.|Llevan diez años casados.|
+разрешение|noun||permiso; resolución|sociedad|Разрешение на работу.|Permiso de trabajo.|
+реализация|noun||realización; venta|economia|Реализация проекта.|La realización del proyecto.|
+расследование|noun||investigación|sociedad|Журналистское расследование.|Investigación periodística.|
+награда|noun||premio; condecoración|abstracto|Государственная награда.|Condecoración estatal.|
+князь|noun||príncipe (ruso)|sociedad|Великий князь.|Gran príncipe.|
+возвращение|noun||regreso|abstracto|Возвращение домой.|El regreso a casa.|
+появление|noun||aparición|abstracto|Появление интернета.|La aparición de internet.|
+образец|noun||muestra; modelo|abstracto|Образец для подражания.|Modelo a seguir.|
+представление|noun||representación; idea|cultura|Я не имею представления.|No tengo ni idea.|
+постановление|noun||decreto; resolución|sociedad|Постановление правительства.|Decreto del gobierno.|
+понятие|noun||concepto; noción|abstracto|Понятия не имею.|No tengo ni idea.|
+помещение|noun||local; recinto|casa|О'фисное помещение.|Local de oficinas.|
+окончание|noun||final; terminación|tiempo|Окончание школы.|El fin de los estudios escolares.|
+существование|noun||existencia|abstracto|Борьба за существование.|Lucha por la existencia.|
+акт|noun||acto; acta|sociedad|Террористический акт.|Atentado terrorista.|
+способность|noun||capacidad|abstracto|Способность к языкам.|Facilidad para los idiomas.|
+атака|noun||ataque|sociedad|Ха'керская атака.|Ataque informático.|
+изучение|noun||estudio|educacion|Изучение языков.|El estudio de idiomas.|
+обращение|noun||trato; llamamiento|comunicacion|Обращение к народу.|Llamamiento a la nación.|
+агент|noun||agente|sociedad|Секретный агент.|Agente secreto.|
+заседание|noun||sesión; reunión|trabajo|Заседание совета.|Sesión del consejo.|
+эксплуатация|noun||explotación; uso|economia|Ввод в эксплуатацию.|Puesta en servicio.|
+выполнение|noun||cumplimiento; ejecución|abstracto|Выполнение плана.|Cumplimiento del plan.|
+поток|noun||flujo; corriente|abstracto|Поток информации.|Flujo de información.|
+сожаление|noun||pesar|emociones|К сожалению.|Por desgracia.|
+север|noun||norte|lugares|На севере страны.|En el norte del país.|
+описание|noun||descripción|comunicacion|Подробное описание.|Descripción detallada.|
+проверка|noun||comprobación; control|abstracto|Проверка документов.|Control de documentos.|
+эксперт|noun||experto|trabajo|Мнение эксперта.|La opinión de un experto.|
+фактор|noun||factor|abstracto|Важный фактор.|Un factor importante.|
+ассоциация|noun||asociación|sociedad|Ассоциация врачей.|Asociación de médicos.|
+кабинет|noun||despacho; gabinete|trabajo|Кабинет директора.|El despacho del director.|
+разница|noun||diferencia|abstracto|Какая разница?|¿Qué más da?|
+введение|noun||introducción|educacion|Введение в лингвистику.|Introducción a la lingüística.|
+снижение|noun||descenso; reducción|cantidad|Снижение цен.|Bajada de precios.|
+департамент|noun||departamento|trabajo|Департамент образования.|Departamento de educación.|
+поверхность|noun||superficie|ciencia|Поверхность Земли.|La superficie de la Tierra.|
+подразделение|noun||unidad; subdivisión|trabajo|Подразделение компании.|División de la empresa.|
+середина|noun||mitad; centro|lugares|В середине дня.|A mediodía.|
+сборник|noun||recopilación; antología|cultura|Сборник рассказов.|Libro de relatos.|
+личность|noun||personalidad; persona|personas|Выдающаяся личность.|Una personalidad destacada.|
+обстоятельство|noun||circunstancia|abstracto|При любых обстоятельствах.|En cualquier circunstancia.|
+эффект|noun||efecto|abstracto|Побочный эффект.|Efecto secundario.|
+защитник|noun||defensor; defensa|deporte|Защитник команды.|El defensa del equipo.|
+плата|noun||pago; tarifa|economia|Плата за проезд.|Tarifa del transporte.|
+юг|noun||sur|lugares|На юге Испании.|En el sur de España.|
+сигнал|noun||señal|comunicacion|Сигнал тревоги.|Señal de alarma.|
+объединение|noun||unión; asociación|sociedad|Объединение Германии.|La reunificación de Alemania.|
+механизм|noun||mecanismo|tecnologia|Механизм часов.|El mecanismo del reloj.|
+корпус|noun||cuerpo; edificio|ciudad|Второй корпус больницы.|El segundo edificio del hospital.|
+рейтинг|noun||ranking; índice|medios|Рейтинг популярности.|Índice de popularidad.|
+очко|noun||punto (deporte)|deporte|Команда набрала три очка.|El equipo sumó tres puntos.|
+кадр|noun||fotograma; personal (pl.)|cultura|Кадры решают всё.|El personal lo decide todo.|
+фамилия|noun||apellido|personas|Как ваша фамилия?|¿Cuál es su apellido?|
+воля|noun||voluntad; libertad|abstracto|Сила воли.|Fuerza de voluntad.|
+формула|noun||fórmula|ciencia|Химическая формула.|Fórmula química.|
+мэр|noun||alcalde|sociedad|Мэр Москвы.|El alcalde de Moscú.|
+пользователь|noun||usuario|tecnologia|Имя пользователя.|Nombre de usuario.|
+палата|noun||cámara; sala (hospital)|sociedad|Палата представителей.|Cámara de representantes.|
+оператор|noun||operador; cámara|trabajo|Оператор связи.|Operador de telecomunicaciones.|
+редакция|noun||redacción|medios|Редакция журнала.|La redacción de la revista.|
+поездка|noun||viaje|viajes|Деловая поездка.|Viaje de negocios.|
+флот|noun||flota; armada|transporte|Военно-морской флот.|La Armada.|
+помощник|noun||ayudante|trabajo|Помощник директора.|Ayudante del director.|
+деталь|noun||detalle; pieza|abstracto|Обсудить детали.|Discutir los detalles.|
+крыло|noun||ala|naturaleza|Крылья птицы.|Las alas del pájaro.|
+характеристика|noun||característica; informe|abstracto|Технические характеристики.|Características técnicas.|
+ракета|noun||cohete; misil|ciencia|Запуск ракеты.|Lanzamiento de un cohete.|
+доступ|noun||acceso|abstracto|Доступ к интернету.|Acceso a internet.|
+протяжение|noun||extensión (на протяжении)|tiempo|На протяжении века.|A lo largo del siglo.|
+распространение|noun||difusión; propagación|abstracto|Распространение вируса.|La propagación del virus.|
+восстановление|noun||restauración; recuperación|abstracto|Восстановление экономики.|La recuperación de la economía.|
+боец|noun||combatiente; luchador|sociedad|Боец спецназа.|Miembro de fuerzas especiales.|
+немец|noun||alemán|lugares|Он немец.|Es alemán.|
+изображение|noun||imagen|cultura|Чёткое изображение.|Una imagen nítida.|
+подход|noun||enfoque|abstracto|Новый подход.|Un nuevo enfoque.|
+запас|noun||reserva; provisión|cantidad|Запасы нефти.|Reservas de petróleo.|
+читатель|noun||lector|cultura|Дорогой читатель!|¡Querido lector!|
+площадка|noun||plataforma; pista; recinto|ciudad|Детская площадка.|Parque infantil.|
+определение|noun||definición|educacion|Дать определение.|Dar una definición.|
+полоса|noun||franja; carril; página|transporte|Полоса движения.|Carril de circulación.|
+отель|noun||hotel|viajes|Пятизвёздочный отель.|Hotel de cinco estrellas.|
+контакт|noun||contacto|comunicacion|Поддерживать контакт.|Mantener el contacto.|
+секрет|noun||secreto|abstracto|Это не секрет.|No es ningún secreto.|
+бригада|noun||brigada; equipo|trabajo|Бригада скорой помощи.|Equipo de ambulancia.|
+олимпиада|noun||olimpiada|deporte|Олимпиада по математике.|Olimpiada de matemáticas.|
+имущество|noun||bienes; propiedad|economia|Личное имущество.|Bienes personales.|
+товарищ|noun||compañero; camarada|personas|Школьный товарищ.|Compañero de escuela.|
+боевик|noun||militante armado; película de acción|cultura|Американский боевик.|Una película de acción americana.|
+падение|noun||caída|abstracto|Падение цен.|Caída de los precios.|
+порт|noun||puerto|transporte|Морской порт.|Puerto marítimo.|
+нападение|noun||ataque; agresión|sociedad|Нападение на банк.|Asalto a un banco.|
+чиновник|noun||funcionario|sociedad|Высокопоставленный чиновник.|Alto funcionario.|
+освобождение|noun||liberación|sociedad|Освобождение заложников.|La liberación de los rehenes.|
+танец|noun||baile|cultura|Народный танец.|Baile popular.|
+последствие|noun||consecuencia|abstracto|Последствия кризиса.|Las consecuencias de la crisis.|
+красота|noun||belleza|abstracto|Красота природы.|La belleza de la naturaleza.|
+наблюдение|noun||observación|ciencia|Под наблюдением врача.|Bajo supervisión médica.|
+код|noun||código|tecnologia|Введите код.|Introduzca el código.|
+молодёжь|noun||juventud|sociedad|Современная молодёжь.|La juventud actual.|
+организм|noun||organismo|salud|Организм человека.|El organismo humano.|
+признание|noun||reconocimiento; confesión|abstracto|Признание в любви.|Declaración de amor.|
+флаг|noun||bandera|sociedad|Флаг России.|La bandera de Rusia.|
+судно|noun||buque; embarcación|transporte|Торговое судно.|Buque mercante.|
+лагерь|noun||campamento; campo|sociedad|Летний лагерь.|Campamento de verano.|
+расчёт|noun||cálculo; pago|economia|По моим расчётам.|Según mis cálculos.|
+танк|noun||tanque (militar)|sociedad|Танки вошли в город.|Los tanques entraron en la ciudad.|
+фигура|noun||figura|abstracto|Ключевая фигура.|Figura clave.|
+регистрация|noun||registro; inscripción|sociedad|Регистрация на рейс.|Facturación del vuelo.|
+битва|noun||batalla|sociedad|Сталингра'дская битва.|La batalla de Stalingrado.|
+ощущение|noun||sensación|emociones|Странное ощущение.|Una sensación extraña.|
+активность|noun||actividad|abstracto|Физическая активность.|Actividad física.|
+посол|noun||embajador|sociedad|Посол Испании.|El embajador de España.|
+полковник|noun||coronel|sociedad|Полковник армии.|Coronel del ejército.|
+зло|noun||mal|abstracto|Добро и зло.|El bien y el mal.|
+стадия|noun||fase; etapa|abstracto|Начальная стадия.|Fase inicial.|
+единица|noun||unidad; uno (nota)|cantidad|Единица измерения.|Unidad de medida.|
+ставка|noun||tipo; apuesta; cuartel|economia|Процентная ставка.|Tipo de interés.|
+заказ|noun||pedido; encargo|compras|Сделать заказ.|Hacer un pedido.|
+сценарий|noun||guion; escenario|cultura|Сценарий фильма.|El guion de la película.|
+пилот|noun||piloto|transporte|Пилот самолёта.|Piloto del avión.|
+редактор|noun||editor; redactor jefe|medios|Главный редактор.|Redactor jefe.|
+арест|noun||arresto|sociedad|Домашний арест.|Arresto domiciliario.|
+продолжение|noun||continuación|abstracto|Продолжение следует.|Continuará.|
+набор|noun||conjunto; juego; admisión|abstracto|Набор инструментов.|Juego de herramientas.|
+реальность|noun||realidad|abstracto|Виртуальная реальность.|Realidad virtual.|
+миссия|noun||misión|sociedad|Дипломатическая миссия.|Misión diplomática.|
+отказ|noun||negativa; renuncia|comunicacion|Получить отказ.|Recibir una negativa.|
+сообщество|noun||comunidad|sociedad|Международное сообщество.|La comunidad internacional.|
+свойство|noun||propiedad; cualidad|ciencia|Сво'йства материала.|Las propiedades del material.|
+конструкция|noun||estructura; construcción|tecnologia|Металлическая конструкция.|Estructura metálica.|
+заведение|noun||establecimiento; local|ciudad|Учебное заведение.|Centro de enseñanza.|
+американец|noun||estadounidense|lugares|Он американец.|Es estadounidense.|
+расширение|noun||ampliación; extensión|abstracto|Расширение НАТО.|La ampliación de la OTAN.|
+общение|noun||comunicación; trato|comunicacion|Живое общение.|Comunicación en persona.|
+принятие|noun||adopción; aprobación|sociedad|Принятие закона.|La aprobación de la ley.|
+сектор|noun||sector|economia|Частный сектор.|Sector privado.|
+сознание|noun||conciencia|abstracto|Потерять сознание.|Perder el conocimiento.|
+уход|noun||cuidado; salida|salud|Уход за больным.|El cuidado del enfermo.|
+замена|noun||sustitución; cambio|deporte|Замена игрока.|Cambio de jugador.|
+обслуживание|noun||servicio; mantenimiento|economia|Обслуживание клиентов.|Atención al cliente.|
+лейтенант|noun||teniente|sociedad|Лейтенант полиции.|Teniente de policía.|
+ад|noun||infierno|cultura|Это был настоящий ад.|Fue un auténtico infierno.|
+таблица|noun||tabla|ciencia|Таблица умножения.|La tabla de multiplicar.|
+съезд|noun||congreso; salida (de vía)|sociedad|Съезд партии.|Congreso del partido.|
+символ|noun||símbolo|cultura|Символ мира.|Símbolo de paz.|
+численность|noun||número; efectivos|cantidad|Численность населения.|Número de habitantes.|
+добыча|noun||extracción; presa|economia|Добыча нефти.|Extracción de petróleo.|
+лодка|noun||barca|transporte|Кататься на лодке.|Pasear en barca.|
+следствие|noun||consecuencia; instrucción judicial|sociedad|Следствие продолжается.|La investigación continúa.|
+коллекция|noun||colección|cultura|Коллекция марок.|Colección de sellos.|
+буква|noun||letra|educacion|Заглавная буква.|Letra mayúscula.|
+рисунок|noun||dibujo|cultura|Детский рисунок.|Dibujo infantil.|
+борт|noun||borde; bordo|transporte|На борту' самолёта.|A bordo del avión.|
+присутствие|noun||presencia|abstracto|В присутствии свидетелей.|En presencia de testigos.|
+экипаж|noun||tripulación|transporte|Экипаж корабля.|La tripulación del barco.|
+агентство|noun||agencia|trabajo|Туристическое агентство.|Agencia de viajes.|
+существо|noun||ser; criatura; esencia|naturaleza|Живое существо.|Ser vivo.|
+лента|noun||cinta|abstracto|Лента новостей.|Hilo de noticias.|
+минимум|noun||mínimo|cantidad|Прожиточный минимум.|Mínimo vital.|
+перспектива|noun||perspectiva|abstracto|Перспективы развития.|Perspectivas de desarrollo.|
+платформа|noun||plataforma; andén|transporte|Поезд стои'т на второй платформе.|El tren está en el segundo andén.|
+тонна|noun||tonelada|cantidad|Тонна угля.|Una tonelada de carbón.|
+происхождение|noun||origen; procedencia|abstracto|Происхождение слова.|El origen de la palabra.|
+эфир|noun||antena; emisión|medios|В прямом эфире.|En directo.|
+мина|noun||mina (explosivo)|sociedad|Подорваться на мине.|Pisar una mina.|
+артист|noun||artista|cultura|Народный артист.|Artista del pueblo.|
+фон|noun||fondo|abstracto|На этом фоне.|Con este telón de fondo.|
+публикация|noun||publicación|medios|Научная публикация.|Publicación científica.|
+чтение|noun||lectura|educacion|Чтение книг.|La lectura de libros.|
+диск|noun||disco|tecnologia|Жёсткий диск.|Disco duro.|
+взаимодействие|noun||interacción; cooperación|abstracto|Взаимодействие ведомств.|La cooperación entre organismos.|
+воин|noun||guerrero|sociedad|Храбрый воин.|Un guerrero valiente.|
+оплата|noun||pago|economia|Оплата картой.|Pago con tarjeta.|
+телеканал|noun||canal de televisión|medios|Федеральный телеканал.|Canal federal de televisión.|
+рубеж|noun||límite; frontera|lugares|За рубежом.|En el extranjero.|
+колледж|noun||escuela técnica; college|educacion|Медицинский ко'лледж.|Escuela de enfermería.|
+распоряжение|noun||orden; disposición|sociedad|В на'шем распоряжении.|A nuestra disposición.|
+прокурор|noun||fiscal|sociedad|Генеральный прокурор.|Fiscal general.|
+выражение|noun||expresión|comunicacion|Выражение лица.|Expresión de la cara.|
+сопротивление|noun||resistencia|sociedad|Оказать сопротивление.|Oponer resistencia.|
+правление|noun||consejo de administración; reinado|economia|Председатель правления.|Presidente del consejo.|
+строй|noun||régimen; formación|sociedad|Общественный строй.|Régimen social.|
+деятель|noun||personalidad; figura|sociedad|Общественный деятель.|Personalidad pública.|
+сочинение|noun||redacción; obra|educacion|Написать сочинение.|Escribir una redacción.|
+эффективность|noun||eficacia|abstracto|Эффективность лечения.|La eficacia del tratamiento.|
+принц|noun||príncipe|sociedad|Маленький принц.|El principito.|
+поставка|noun||suministro|economia|Поставки газа.|Suministros de gas.|
+квартал|noun||barrio; manzana; trimestre|ciudad|Жилой квартал.|Barrio residencial.|
+террорист|noun||terrorista|sociedad|Террористы захватили заложников.|Los terroristas tomaron rehenes.|
+звание|noun||título; grado|sociedad|Воинское звание.|Grado militar.|
+украинец|noun||ucraniano|lugares|Он украинец.|Es ucraniano.|
+организатор|noun||organizador|trabajo|Организатор конференции.|El organizador de la conferencia.|
+цикл|noun||ciclo|abstracto|Цикл лекций.|Ciclo de conferencias.|
+убийца|noun||asesino|sociedad|Убийца аресто'ван.|El asesino ha sido detenido.|
+фраза|noun||frase|comunicacion|Известная фраза.|Una frase célebre.|
+надпись|noun||inscripción; rótulo|comunicacion|Надпись на стене.|Una inscripción en la pared.|
+индекс|noun||índice; código postal|economia|Почтовый индекс.|Código postal.|
+куча|noun||montón|cantidad|Куча дел.|Un montón de cosas que hacer.|
+раздел|noun||sección; reparto|abstracto|Раздел сайта.|Sección del sitio web.|
+студия|noun||estudio|cultura|Студия звукозаписи.|Estudio de grabación.|
+атмосфера|noun||atmósfera; ambiente|abstracto|Дружеская атмосфера.|Ambiente amistoso.|
+рак|noun||cáncer; cangrejo de río|salud|Рак лёгких.|Cáncer de pulmón.|
+пресса|noun||prensa|medios|Свобода прессы.|Libertad de prensa.|
+вызов|noun||llamada; desafío|comunicacion|Бросить вызов.|Lanzar un desafío.|
+еврей|noun||judío|cultura|История евреев.|La historia de los judíos.|
+рассмотрение|noun||examen; consideración|sociedad|На рассмотрении суда.|A estudio del tribunal.|
+обсуждение|noun||debate; discusión|comunicacion|Обсуждение проекта.|El debate del proyecto.|
+крест|noun||cruz|cultura|Красный Крест.|La Cruz Roja.|
+завершение|noun||conclusión; finalización|tiempo|Завершение работы.|Finalización del trabajo.|
+формат|noun||formato|tecnologia|Формат файла.|Formato del archivo.|
+беда|noun||desgracia; problema|emociones|Не беда!|¡No pasa nada!|
+соединение|noun||conexión; compuesto|tecnologia|Соединение с интернетом.|Conexión a internet.|
+ветеран|noun||veterano|sociedad|Ветеран войны.|Veterano de guerra.|
+портрет|noun||retrato|cultura|Портрет девушки.|Retrato de una muchacha.|
+обработка|noun||procesamiento; tratamiento|tecnologia|Обработка данных.|Tratamiento de datos.|
+укрепление|noun||fortalecimiento|abstracto|Укрепление экономики.|El fortalecimiento de la economía.|
+стратегия|noun||estrategia|abstracto|Стратегия развития.|Estrategia de desarrollo.|
+рок|noun||rock; destino|cultura|Рок-музыка.|Música rock.|
+вселенная|noun||universo|ciencia|Вселенная бесконечна.|El universo es infinito.|
+изделие|noun||artículo; producto|economia|Изделия из кожи.|Artículos de piel.|
+темп|noun||ritmo|abstracto|Высокий темп роста.|Alto ritmo de crecimiento.|
+преподаватель|noun||profesor (universidad)|educacion|Преподаватель университета.|Profesor universitario.|
+стрельба|noun||tiroteo; tiro|sociedad|Стрельба в центре города.|Tiroteo en el centro de la ciudad.|
+стандарт|noun||estándar|abstracto|Международный стандарт.|Estándar internacional.|
+месторождение|noun||yacimiento|economia|Месторождение газа.|Yacimiento de gas.|
+исполнитель|noun||intérprete; ejecutor|cultura|Исполнитель песни.|El intérprete de la canción.|
+телевидение|noun||televisión|medios|Работать на телевидении.|Trabajar en televisión.|
+спутник|noun||satélite; acompañante|ciencia|Искусственный спутник.|Satélite artificial.|
+разведка|noun||inteligencia; exploración|sociedad|Служба внешней разведки.|Servicio de inteligencia exterior.|
+граф|noun||conde|sociedad|Граф Толстой.|El conde Tolstói.|
+наркотик|noun||droga|salud|Борьба с наркотиками.|Lucha contra las drogas.|
+протокол|noun||acta; protocolo|sociedad|Составить протокол.|Levantar acta.|
+бюро|noun||oficina; buró|trabajo|Бюро находок.|Oficina de objetos perdidos.|
+постановка|noun||puesta en escena|cultura|Новая постановка «Га'млета».|Nuevo montaje de «Hamlet».|
+пища|noun||comida; alimento|comida|Пища для размышлений.|Materia para reflexionar.|
+согласие|noun||consentimiento; acuerdo|comunicacion|С вашего согласия.|Con su consentimiento.|
+охота|noun||caza; ganas|naturaleza|Охота на уток.|Caza de patos.|
+миллиард|noun||mil millones|numeros|Миллиард долларов.|Mil millones de dólares.|
+подробность|noun||detalle|abstracto|Узнать подробности.|Enterarse de los detalles.|
+майор|noun||comandante (mayor)|sociedad|Майор полиции.|Comandante de policía.|
+показание|noun||declaración; lectura (aparato)|sociedad|Дать показания.|Prestar declaración.|
+могила|noun||tumba|cultura|Могила неизвестного солдата.|La tumba del soldado desconocido.|
+мотив|noun||motivo; melodía|abstracto|Мотив преступления.|El móvil del crimen.|
+препарат|noun||preparado; medicamento|salud|Лекарственный препарат.|Medicamento.|
+пьеса|noun||obra de teatro|cultura|Пьеса Че'хова.|Una obra de Chéjov.|
+фабрика|noun||fábrica|economia|Текстильная фабрика.|Fábrica textil.|
+кодекс|noun||código (legal)|sociedad|Уголовный кодекс.|Código penal.|
+труба|noun||tubo; chimenea; trompeta|casa|Водопроводная труба.|Tubería de agua.|
+ожидание|noun||espera; expectativa|tiempo|Зал ожидания.|Sala de espera.|
+император|noun||emperador|sociedad|Император Пётр Первый.|El emperador Pedro I.|
+ликвидация|noun||liquidación; eliminación|economia|Ликвидация последствий аварии.|La eliminación de las consecuencias del accidente.|
+стекло|noun||cristal; vidrio|casa|Разбитое стекло.|Cristal roto.|
+меч|noun||espada|cultura|Меч короля.|La espada del rey.|
+улучшение|noun||mejora|abstracto|Улучшение условий.|La mejora de las condiciones.|
+слой|noun||capa|ciencia|Озоновый слой.|La capa de ozono.|
+наступление|noun||ofensiva; llegada|sociedad|Наступление весны.|La llegada de la primavera.|
+сооружение|noun||construcción; edificación|ciudad|Древнее сооружение.|Una construcción antigua.|
+раунд|noun||asalto; ronda|deporte|Первый раунд перегово'ров.|La primera ronda de negociaciones.|
+оборот|noun||vuelta; giro; facturación|economia|Годовой оборот.|Facturación anual.|
+остаток|noun||resto; saldo|cantidad|Остаток на счёте.|Saldo de la cuenta.|
+балл|noun||punto; nota|educacion|Средний балл.|Nota media.|
+орудие|noun||herramienta; cañón|sociedad|Орудие труда.|Herramienta de trabajo.|
+сорт|noun||variedad; clase|abstracto|Сорт яблок.|Variedad de manzana.|
+дно|noun||fondo|naturaleza|На дне моря.|En el fondo del mar.|
+воздействие|noun||efecto; influencia|abstracto|Воздействие на окружающую среду.|Impacto sobre el medio ambiente.|
+сервис|noun||servicio|economia|Хороший сервис.|Buen servicio.|
+пособие|noun||subsidio; manual|economia|Пособие по безработице.|Subsidio de desempleo.|
+крик|noun||grito|comunicacion|Крик о помощи.|Un grito de socorro.|
+космос|noun||cosmos; espacio|ciencia|Полёт в космос.|Vuelo al espacio.|
+эмоция|noun||emoción|emociones|Положительные эмоции.|Emociones positivas.|
+бомба|noun||bomba|sociedad|Атомная бомба.|Bomba atómica.|
+реконструкция|noun||reconstrucción; reforma|ciudad|Реконструкция здания.|Reforma del edificio.|
+группировка|noun||agrupación; grupo armado|sociedad|Преступная группировка.|Banda criminal.|
+копия|noun||copia|trabajo|Копия паспорта.|Copia del pasaporte.|
+конгресс|noun||congreso|sociedad|Конгресс США.|El Congreso de EE. UU.|
+авиация|noun||aviación|transporte|Гражданская авиация.|Aviación civil.|
+ток|noun||corriente (eléctrica)|ciencia|Электрический ток.|Corriente eléctrica.|
+кусок|noun||trozo|cantidad|Кусок хлеба.|Un trozo de pan.|
+нация|noun||nación|sociedad|Организация Объединённых Наций.|Organización de las Naciones Unidas.|
+религия|noun||religión|cultura|Мировые религии.|Las religiones del mundo.|
+вероятность|noun||probabilidad|ciencia|Высокая вероятность.|Alta probabilidad.|
+советник|noun||consejero; asesor|trabajo|Советник президента.|Asesor del presidente.|
+процедура|noun||procedimiento|abstracto|Процедура голосования.|Procedimiento de votación.|
+башня|noun||torre|ciudad|Э'йфелева башня.|La torre Eiffel.|
+оформление|noun||diseño; tramitación|abstracto|Оформление документов.|Tramitación de documentos.|
+столкновение|noun||choque; enfrentamiento|sociedad|Столкновение автомобилей.|Choque de coches.|
+термин|noun||término|educacion|Научный термин.|Término científico.|
+металл|noun||metal|ciencia|Драгоценный металл.|Metal precioso.|
+субъект|noun||sujeto; entidad|sociedad|Субъект федерации.|Entidad federal.|
+отзыв|noun||reseña; opinión|comunicacion|О'тзывы покупателей.|Opiniones de los compradores.|
+дама|noun||dama; señora|personas|Пиковая дама.|La dama de picas.|
+орден|noun||orden; condecoración|sociedad|Орден Ле'нина.|La Orden de Lenin.|
+ткань|noun||tela; tejido|ropa|Шёлковая ткань.|Tela de seda.|
+склад|noun||almacén|economia|Товар на складе.|Mercancía en el almacén.|
+трасса|noun||carretera; circuito|transporte|Федеральная трасса.|Carretera federal.|
+дизайн|noun||diseño|cultura|Дизайн интерьера.|Diseño de interiores.|
+портал|noun||portal|tecnologia|Новостной портал.|Portal de noticias.|
+маска|noun||máscara; mascarilla|salud|Медицинская маска.|Mascarilla médica.|
+популярность|noun||popularidad|cultura|Набирать популярность.|Ganar popularidad.|
+любитель|noun||aficionado|tiempo_libre|Любитель музыки.|Aficionado a la música.|
+собеседник|noun||interlocutor|comunicacion|Интересный собеседник.|Un interlocutor interesante.|
+учёба|noun||estudios|educacion|Учёба в университете.|Los estudios universitarios.|
+коммунист|noun||comunista|sociedad|Он был коммунистом.|Era comunista.|
+спасение|noun||salvación; rescate|abstracto|Спасение утопа'ющих.|Salvamento de náufragos.|
+выстрел|noun||disparo|sociedad|Разда'лся выстрел.|Se oyó un disparo.|
+провинция|noun||provincia|lugares|Жизнь в провинции.|La vida en provincias.|
+добро|noun||bien|abstracto|Добро пожаловать!|¡Bienvenido!|
+записка|noun||nota; mensaje|comunicacion|Оставить записку.|Dejar una nota.|
+нагрузка|noun||carga|trabajo|Рабочая нагрузка.|Carga de trabajo.|
+свидетельство|noun||certificado; testimonio|sociedad|Свидетельство о рождении.|Partida de nacimiento.|
+историк|noun||historiador|educacion|Известный историк.|Un historiador conocido.|
+пистолет|noun||pistola|sociedad|Он достал пистолет.|Sacó una pistola.|
+почва|noun||suelo; tierra|naturaleza|Плодородная почва.|Suelo fértil.|
+съёмка|noun||rodaje; filmación|cultura|Съёмки фильма.|El rodaje de la película.|
+трагедия|noun||tragedia|cultura|Это настоящая трагедия.|Es una auténtica tragedia.|
+ангел|noun||ángel|cultura|Ангел-хранитель.|Ángel de la guarda.|
+покой|noun||tranquilidad; reposo|emociones|Оставь меня в покое!|¡Déjame en paz!|
+союзник|noun||aliado|sociedad|Надёжный союзник.|Un aliado fiable.|
+квалификация|noun||cualificación|trabajo|Повышение квалификации.|Formación continua.|
+приз|noun||premio|deporte|Главный приз.|El premio principal.|
+форум|noun||foro|tecnologia|Экономический форум.|Foro económico.|
+автомат|noun||máquina automática; fusil|tecnologia|Кофейный автомат.|Máquina de café.|
+разум|noun||razón; inteligencia|abstracto|Искусственный разум.|Inteligencia artificial.|
+колонна|noun||columna|cultura|Мраморная колонна.|Columna de mármol.|
+конь|noun||caballo|naturaleza|Боевой конь.|Caballo de guerra.|
+захват|noun||toma; captura|sociedad|Захват заложников.|Toma de rehenes.|
+сложность|noun||dificultad; complejidad|abstracto|Уровень сложности.|Nivel de dificultad.|
+указание|noun||indicación; instrucción|comunicacion|Следовать указаниям.|Seguir las indicaciones.|
+пояс|noun||cinturón; zona|ropa|Часовой пояс.|Huso horario.|
+прибор|noun||aparato; instrumento|tecnologia|Измерительный прибор.|Instrumento de medida.|
+батальон|noun||batallón|sociedad|Батальон пехоты.|Batallón de infantería.|
+корреспондент|noun||corresponsal|medios|Наш корреспондент.|Nuestro corresponsal.|
+финансы|noun||finanzas|economia|Финансы компании в порядке.|Las finanzas de la empresa están en orden.|
+жильё|noun||vivienda|casa|Доступное жильё.|Vivienda asequible.|
+фанат|noun||fan; hincha|deporte|Футбо'льные фанаты.|Hinchas de fútbol.|
+потенциал|noun||potencial|abstracto|Огромный потенциал.|Un enorme potencial.|
+истина|noun||verdad|abstracto|Поиск истины.|La búsqueda de la verdad.|
+лицензия|noun||licencia|economia|Лицензия на оружие.|Licencia de armas.|
+известие|noun||noticia|medios|Хорошее известие.|Una buena noticia.|
+хранение|noun||almacenamiento; custodia|economia|Камера хранения.|Consigna.|
+визит|noun||visita|viajes|Официальный визит.|Visita oficial.|
+раб|noun||esclavo|sociedad|Раб привычки.|Esclavo de la costumbre.|
+старт|noun||salida; arranque|deporte|На старт, внимание, марш!|¡Preparados, listos, ya!|
+серебро|noun||plata|naturaleza|Ложка из серебра.|Cuchara de plata.|
+прокуратура|noun||fiscalía|sociedad|Генеральная прокуратура.|Fiscalía General.|
+затрата|noun||gasto|economia|Затраты на рекламу.|Gastos de publicidad.|
+десятилетие|noun||década|tiempo|Последнее десятилетие.|La última década.|
+человечество|noun||humanidad|sociedad|История человечества.|La historia de la humanidad.|
+изготовление|noun||fabricación|economia|Изготовление мебели.|Fabricación de muebles.|
+побережье|noun||costa; litoral|naturaleza|Черноморское побережье.|La costa del mar Negro.|
+луч|noun||rayo|naturaleza|Луч солнца.|Un rayo de sol.|
+резерв|noun||reserva|cantidad|Золотой резерв.|Reservas de oro.|
+уголь|noun||carbón|naturaleza|Добыча угля.|Extracción de carbón.|
+динамика|noun||dinámica; evolución|abstracto|Положительная динамика.|Evolución positiva.|
+сенатор|noun||senador|sociedad|Американский сенатор.|Senador estadounidense.|
+объявление|noun||anuncio|comunicacion|Объявление о работе.|Anuncio de trabajo.|
+командование|noun||mando|sociedad|Командование армии.|El mando del ejército.|
+размещение|noun||colocación; alojamiento|viajes|Размещение в гостинице.|Alojamiento en el hotel.|
+политик|noun||político|sociedad|Опытный политик.|Un político experimentado.|
+демократия|noun||democracia|sociedad|Парламентская демократия.|Democracia parlamentaria.|
+персонал|noun||personal|trabajo|Медицинский персонал.|Personal sanitario.|
+суть|noun||esencia; fondo|abstracto|Суть проблемы.|El fondo del problema.|
+дневник|noun||diario|cultura|Вести дневник.|Llevar un diario.|
+постель|noun||cama|casa|Лежать в постели.|Estar en la cama.|
+мода|noun||moda|ropa|Выйти из моды.|Pasar de moda.|
+частота|noun||frecuencia|ciencia|Частота пульса.|Frecuencia del pulso.|
+поступок|noun||acto; acción|personas|Благородный поступок.|Un acto noble.|
+карточка|noun||tarjeta; ficha|economia|Банковская карточка.|Tarjeta bancaria.|
+дивизия|noun||división (militar)|sociedad|Танковая дивизия.|División acorazada.|
+запрос|noun||solicitud; consulta|tecnologia|Поисковый запрос.|Consulta de búsqueda.|
+певица|noun||cantante (f)|cultura|Известная певица.|Una cantante famosa.|
+первенство|noun||campeonato; primacía|deporte|Первенство мира.|Campeonato del mundo.|
+француз|noun||francés|lugares|Он француз.|Es francés.|
+соперник|noun||rival|deporte|Сильный соперник.|Un rival fuerte.|
+параметр|noun||parámetro|ciencia|Основные параметры.|Parámetros principales.|
+робот|noun||robot|tecnologia|Промышленный робот.|Robot industrial.|
+салон|noun||salón; habitáculo|ciudad|Салон красоты.|Salón de belleza.|
+экспедиция|noun||expedición|viajes|Научная экспедиция.|Expedición científica.|
+повреждение|noun||daño; lesión|salud|Серьёзные повреждения.|Daños graves.|
+филиал|noun||filial; sucursal|economia|Филиал компании.|Filial de la empresa.|
+масштаб|noun||escala; envergadura|abstracto|В масштабах страны.|A escala nacional.|
+логика|noun||lógica|abstracto|Где логика?|¿Dónde está la lógica?|
+сессия|noun||sesión; exámenes|educacion|Зимняя сессия.|Exámenes de invierno.|
+компонент|noun||componente|ciencia|Основной компонент.|Componente principal.|
+смесь|noun||mezcla|comida|Сухая смесь.|Mezcla seca.|
+училище|noun||escuela profesional|educacion|Военное училище.|Academia militar.|
+запуск|noun||lanzamiento; puesta en marcha|ciencia|Запуск спутника.|Lanzamiento de un satélite.|
+пушка|noun||cañón|sociedad|Стрелять из пушки.|Disparar con el cañón.|
+уничтожение|noun||destrucción|sociedad|Оружие массового уничтожения.|Armas de destrucción masiva.|
+создатель|noun||creador|cultura|Создатель сайта.|El creador del sitio.|
+прогресс|noun||progreso|abstracto|Технический прогресс.|Progreso técnico.|
+порода|noun||raza; roca|naturaleza|Порода собаки.|La raza del perro.|
+хвост|noun||cola|naturaleza|Хвост кошки.|La cola del gato.|
+пребывание|noun||estancia|viajes|Срок пребывания.|Duración de la estancia.|
+благо|noun||bien; beneficio|abstracto|Общее благо.|El bien común.|
+расположение|noun||ubicación; disposición|lugares|Удобное расположение.|Buena ubicación.|
+колхоз|noun||koljós|historia|Он работал в колхозе.|Trabajaba en un koljós.|
+осуществление|noun||realización|abstracto|Осуществление мечты.|La realización de un sueño.|
+книжка|noun||librito; libreta|cultura|Записна'я книжка.|Libreta de notas.|
+прекращение|noun||cese|abstracto|Прекращение огня.|Alto el fuego.|
+напряжение|noun||tensión|abstracto|Высокое напряжение.|Alta tensión.|
+кислота|noun||ácido|ciencia|Серная кислота.|Ácido sulfúrico.|
+титул|noun||título|deporte|Чемпионский титул.|Título de campeón.|
+узел|noun||nudo|abstracto|Завязать узел.|Hacer un nudo.|
+скандал|noun||escándalo|sociedad|Громкий скандал.|Un sonado escándalo.|
+пуля|noun||bala|sociedad|Пуля попала в стену.|La bala dio en la pared.|
+призыв|noun||llamamiento; reclutamiento|sociedad|Призыв в армию.|Llamamiento a filas.|
+ведомство|noun||organismo; departamento|sociedad|Федеральное ведомство.|Organismo federal.|
+совесть|noun||conciencia|abstracto|Чистая совесть.|Conciencia tranquila.|
+носитель|noun||portador; hablante nativo|comunicacion|Носитель языка.|Hablante nativo.|
+блюдо|noun||plato|comida|Национальное блюдо.|Plato nacional.|
+происшествие|noun||incidente; suceso|sociedad|Дорожное происшествие.|Accidente de tráfico.|
+поселение|noun||asentamiento|lugares|Древнее поселение.|Asentamiento antiguo.|
+ущерб|noun||daño; perjuicio|economia|Нанести ущерб.|Causar daños.|
+шахта|noun||mina|trabajo|Уго'льная шахта.|Mina de carbón.|
+рекомендация|noun||recomendación|comunicacion|Рекомендации врача.|Las recomendaciones del médico.|
+отмена|noun||cancelación; anulación|abstracto|Отмена рейса.|Cancelación del vuelo.|
+единство|noun||unidad|sociedad|Национальное единство.|Unidad nacional.|
+военнослужащий|noun||militar|sociedad|Военнослужащий получил награду.|El militar recibió una condecoración.|
+вступление|noun||ingreso; introducción|sociedad|Вступление в ЕС.|El ingreso en la UE.|
+голод|noun||hambre|salud|Умирать от голода.|Morirse de hambre.|
+труп|noun||cadáver|sociedad|На'йден труп.|Se ha hallado un cadáver.|
+основатель|noun||fundador|sociedad|Основатель компании.|Fundador de la empresa.|
+перерыв|noun||descanso; pausa|trabajo|Перерыв на обед.|Pausa para comer.|
+стрелка|noun||aguja; flecha|tecnologia|Часова'я стрелка.|La aguja de las horas.|
+мастерская|noun||taller|trabajo|Мастерская художника.|El taller del pintor.|
+трансляция|noun||retransmisión|medios|Прямая трансляция.|Retransmisión en directo.|
+казак|noun||cosaco|historia|До'нские казаки.|Los cosacos del Don.|
+архитектура|noun||arquitectura|cultura|Русская архитектура.|Arquitectura rusa.|
+выплата|noun||pago|economia|Выплата пенсий.|Pago de las pensiones.|
+издательство|noun||editorial|cultura|Книжное издательство.|Editorial de libros.|
+готовность|noun||disposición; preparación|abstracto|Боевая готовность.|Preparación para el combate.|
+кладбище|noun||cementerio|cultura|Старое кладбище.|Un cementerio antiguo.|
+возникновение|noun||surgimiento|abstracto|Возникновение жизни.|El surgimiento de la vida.|
+методика|noun||metodología|educacion|Методика преподавания.|Metodología de enseñanza.|
+капля|noun||gota|naturaleza|Капля дождя.|Una gota de lluvia.|
+плен|noun||cautiverio|sociedad|Попасть в плен.|Caer prisionero.|
+диаметр|noun||diámetro|ciencia|Диаметр круга.|El diámetro del círculo.|
+дисциплина|noun||disciplina|educacion|Школьная дисциплина.|Disciplina escolar.|
+приключение|noun||aventura|cultura|Роман приключений.|Novela de aventuras.|
+плод|noun||fruto; feto|naturaleza|Плоды труда.|Los frutos del trabajo.|
+рай|noun||paraíso|cultura|Земной рай.|Paraíso terrenal.|
+вертолёт|noun||helicóptero|transporte|Вертолёт приземлился.|El helicóptero aterrizó.|
+банда|noun||banda (criminal)|sociedad|Банда грабителей.|Banda de atracadores.|
+охотник|noun||cazador|naturaleza|Опытный охотник.|Un cazador experimentado.|
+обстрел|noun||bombardeo; tiroteo|sociedad|Артиллерийский обстрел.|Bombardeo de artillería.|
+зверь|noun||fiera; animal|naturaleza|Дикий зверь.|Una fiera salvaje.|
+стихотворение|noun||poema|cultura|Стихотворение Пу'шкина.|Un poema de Pushkin.|
+распределение|noun||distribución; reparto|economia|Распределение доходов.|Reparto de los ingresos.|
+сержант|noun||sargento|sociedad|Сержант полиции.|Sargento de policía.|
+продвижение|noun||promoción; avance|economia|Продвижение товара.|Promoción del producto.|
+община|noun||comunidad|sociedad|Еврейская община.|Comunidad judía.|
+опрос|noun||encuesta|sociedad|Опрос общественного мнения.|Encuesta de opinión.|
+нужда|noun||necesidad; penuria|abstracto|Жить в нужде.|Vivir en la penuria.|
+снаряд|noun||proyectil; aparato (gimnasia)|sociedad|Артиллерийский снаряд.|Proyectil de artillería.|
+инспектор|noun||inspector|trabajo|Налоговый инспектор.|Inspector de Hacienda.|
+треть|noun||tercio|cantidad|Треть населения.|Un tercio de la población.|
+драка|noun||pelea|sociedad|Драка на улице.|Una pelea en la calle.|
+городок|noun||pueblito; ciudad pequeña|lugares|Маленький городок.|Una ciudad pequeña.|
+специальность|noun||especialidad; carrera|educacion|Специальность по диплому.|Especialidad del título.|
+поправка|noun||enmienda; corrección|sociedad|Поправка к конституции.|Enmienda a la constitución.|
+сочетание|noun||combinación|abstracto|Удачное сочетание.|Una combinación acertada.|
+подача|noun||entrega; saque|deporte|Подача мяча.|El saque.|
+арсенал|noun||arsenal|sociedad|Ядерный арсенал.|Arsenal nuclear.|
+парад|noun||desfile|cultura|Парад Победы.|El desfile de la Victoria.|
+семя|noun||semilla|naturaleza|Семена подсолнечника.|Semillas de girasol.|
+просмотр|noun||visualización; visionado|tecnologia|Количество просмотров.|Número de visualizaciones.|
+инструкция|noun||instrucciones|abstracto|Инструкция по применению.|Instrucciones de uso.|
+проезд|noun||paso; trayecto|transporte|Проезд запрещён.|Prohibido el paso.|
+предположение|noun||suposición|abstracto|Это только предположение.|Es solo una suposición.|
+разработчик|noun||desarrollador|tecnologia|Разработчик игр.|Desarrollador de videojuegos.|
+аудитория|noun||aula; audiencia|educacion|Лекционная аудитория.|Aula de conferencias.|
+поединок|noun||duelo; combate|deporte|Поединок боксёров.|Combate de boxeadores.|
+цепь|noun||cadena|abstracto|Цепь событий.|Cadena de acontecimientos.|
+коридор|noun||pasillo|casa|Длинный коридор.|Un pasillo largo.|
+строение|noun||estructura; edificio|ciencia|Строение атома.|La estructura del átomo.|
+клиника|noun||clínica|salud|Частная клиника.|Clínica privada.|
+отбор|noun||selección|deporte|Отборочный турнир, или отбор.|La fase de clasificación.|
+активист|noun||activista|sociedad|Активисты протестовали.|Los activistas protestaron.|
+продюсер|noun||productor|cultura|Продюсер фильма.|El productor de la película.|
+грань|noun||faceta; borde|abstracto|На грани нервного срыва.|Al borde de un ataque de nervios.|
+магия|noun||magia|cultura|Чёрная магия.|Magia negra.|
+племя|noun||tribu|sociedad|Индейское племя.|Tribu india.|
+точность|noun||precisión|abstracto|С точностью до минуты.|Con precisión de minutos.|
+плотность|noun||densidad|ciencia|Плотность населения.|Densidad de población.|
+жидкость|noun||líquido|ciencia|Прозрачная жидкость.|Un líquido transparente.|
+цех|noun||taller (fábrica); gremio|trabajo|Сборочный цех.|Taller de montaje.|
+композиция|noun||composición|cultura|Музыкальная композиция.|Composición musical.|
+перечень|noun||lista; relación|abstracto|Перечень документов.|Lista de documentos.|
+темнота|noun||oscuridad|naturaleza|В полной темноте.|En completa oscuridad.|
+иностранец|noun||extranjero|personas|Он иностранец.|Es extranjero.|
+глупость|noun||tontería|comunicacion|Какая глупость!|¡Qué tontería!|
+планирование|noun||planificación|trabajo|Планирование бюджета.|Planificación del presupuesto.|
+казнь|noun||ejecución (pena)|sociedad|Смертная казнь.|Pena de muerte.|
+столетие|noun||siglo; centenario|tiempo|Прошлое столетие.|El siglo pasado.|
+строка|noun||línea; renglón|educacion|Новая строка.|Nueva línea.|
+комедия|noun||comedia|cultura|Романтическая комедия.|Comedia romántica.|
+покрытие|noun||cobertura; revestimiento|tecnologia|Зона покрытия.|Zona de cobertura.|
+трубка|noun||tubo; auricular; pipa|comunicacion|Взять трубку.|Coger el teléfono.|
+иск|noun||demanda (judicial)|sociedad|Пода'ть иск.|Presentar una demanda.|
+кинотеатр|noun||cine (sala)|cultura|Пойти в кинотеатр.|Ir al cine.|
+тон|noun||tono|comunicacion|Не говори со мной таким тоном.|No me hables en ese tono.|
+действительность|noun||realidad|abstracto|В действительности.|En realidad.|
+продолжительность|noun||duración|tiempo|Продолжительность жизни.|Esperanza de vida.|
+строитель|noun||constructor; albañil|trabajo|Строители работают.|Los albañiles trabajan.|
+королевство|noun||reino|sociedad|Соединённое Королевство.|El Reino Unido.|
+измерение|noun||medición; dimensión|ciencia|Четвёртое измерение.|La cuarta dimensión.|
+поступление|noun||ingreso; entrada|educacion|Поступление в университет.|Ingreso en la universidad.|
+внедрение|noun||implantación|tecnologia|Внедрение технологий.|Implantación de tecnologías.|
+дистанция|noun||distancia|deporte|Марафо'нская дистанция.|Distancia de maratón.|
+горло|noun||garganta|cuerpo|У меня болит горло.|Me duele la garganta.|
+владение|noun||posesión; dominio|abstracto|Владение языком.|Dominio del idioma.|
+дипломат|noun||diplomático; maletín|sociedad|Опытный дипломат.|Un diplomático experimentado.|
+частица|noun||partícula|ciencia|Элементарная частица.|Partícula elemental.|
+инвалид|noun||persona con discapacidad|salud|Место для инвалидов.|Plaza para personas con discapacidad.|
+навык|noun||habilidad; destreza|educacion|Навыки общения.|Habilidades comunicativas.|
+дискуссия|noun||debate|comunicacion|Оживлённая дискуссия.|Un debate animado.|
+сражение|noun||batalla|sociedad|Бороди'нское сражение.|La batalla de Borodinó.|
+каталог|noun||catálogo|compras|Каталог товаров.|Catálogo de productos.|
+посетитель|noun||visitante|viajes|Посетители музея.|Los visitantes del museo.|
+сюрприз|noun||sorpresa|emociones|Приятный сюрприз.|Una sorpresa agradable.|
+красавица|noun||belleza (mujer bella)|personas|Она настоящая красавица.|Es una auténtica belleza.|
+царство|noun||reino|sociedad|Царство животных.|El reino animal.|
+юноша|noun||joven|personas|Молодой юноша.|Un muchacho.|
+привлечение|noun||atracción; captación|economia|Привлечение инвестиций.|Captación de inversiones.|
+пёс|noun||perro|naturaleza|Верный пёс.|Un perro fiel.|
+тьма|noun||oscuridad; tinieblas|naturaleza|Тьма египетская.|Oscuridad total.|
+страхование|noun||seguro|economia|Медицинское страхование.|Seguro médico.|
+справочник|noun||guía; manual de consulta|educacion|Телефонный справочник.|Guía telefónica.|
+прокат|noun||alquiler; distribución (cine)|economia|Прокат автомобилей.|Alquiler de coches.|
+разрыв|noun||ruptura; brecha|abstracto|Разрыв отношений.|Ruptura de relaciones.|
+разрушение|noun||destrucción|sociedad|Разрушение города.|La destrucción de la ciudad.|
+высказывание|noun||declaración; afirmación|comunicacion|Резкое высказывание.|Una declaración tajante.|
+прыжок|noun||salto|deporte|Прыжок в длину.|Salto de longitud.|
+предоставление|noun||concesión; prestación|abstracto|Предоставление услуг.|Prestación de servicios.|
+профиль|noun||perfil|tecnologia|Профиль пользователя.|Perfil de usuario.|
+удаление|noun||eliminación; extracción; expulsión|salud|Удаление зуба.|Extracción de una muela.|
+пик|noun||pico; cumbre|abstracto|Час пик.|Hora punta.|
+порог|noun||umbral|casa|На пороге дома.|En el umbral de la casa.|
+инфраструктура|noun||infraestructura|ciudad|Транспортная инфраструктура.|Infraestructura de transporte.|
+семейство|noun||familia (biol.)|naturaleza|Семейство кошачьих.|La familia de los felinos.|
+пятно|noun||mancha|casa|Пятно на рубашке.|Una mancha en la camisa.|
+фрагмент|noun||fragmento|abstracto|Фрагмент фильма.|Fragmento de la película.|
+номинация|noun||categoría (premio)|cultura|В номинации «Лучший фильм».|En la categoría «Mejor película».|
+мешок|noun||saco|casa|Мешок картошки.|Un saco de patatas.|
+показ|noun||exhibición; desfile|cultura|Показ мод.|Desfile de moda.|
+ранение|noun||herida|salud|Огнестрельное ранение.|Herida de bala.|
+фаза|noun||fase|ciencia|Фаза луны.|Fase lunar.|
+экономист|noun||economista|economia|Известный экономист.|Un economista conocido.|
+залог|noun||fianza; garantía; voz (gram.)|economia|Под залог.|Bajo fianza.|
+полуфинал|noun||semifinal|deporte|Выйти в полуфинал.|Pasar a semifinales.|
+обладатель|noun||poseedor; titular|abstracto|Обладатель премии.|Ganador del premio.|
+включение|noun||inclusión; conexión|abstracto|Прямое включение.|Conexión en directo.|
+снимок|noun||foto; radiografía|salud|Рентгеновский снимок.|Radiografía.|
+кнопка|noun||botón|tecnologia|Нажмите на кнопку.|Pulse el botón.|
+критерий|noun||criterio|abstracto|Критерии оценки.|Criterios de evaluación.|
+мультфильм|noun||dibujos animados|cultura|Детский мультфильм.|Dibujos animados infantiles.|
+шар|noun||bola; globo|abstracto|Воздушный шар.|Globo aerostático.|

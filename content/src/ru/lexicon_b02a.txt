@@ -77,7 +77,7 @@
 стена|noun||pared; muro|casa|На стене висит картина.|En la pared cuelga un cuadro.|
 роман|noun||novela; romance|cultura|Я читаю роман Толстого.|Leo una novela de Tolstói.|
 пример|noun||ejemplo|educacion|Например, вот этот.|Por ejemplo, este.|
-корабль|noun||barco; nave|transporte|Большой корабль в порту.|Un gran barco en el puerto.|
+корабль|noun||barco; nave|transporte|Большой корабль в порту'.|Un gran barco en el puerto.|
 выбор|noun||elección; surtido|abstracto|У нас нет выбора.|No tenemos elección.|
 канал|noun||canal|medios|Какой канал ты смотришь?|¿Qué canal ves?|
 взгляд|noun||mirada; punto de vista|abstracto|На мой взгляд, это правильно.|En mi opinión, es correcto.|

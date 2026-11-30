@@ -1,0 +1,270 @@
+# Bloque 5 (c): adjetivos y adverbios C1
+основный|adj||principal; básico|abstracto|Основная идея.|La idea principal.|
+единый|adj||único; unificado|abstracto|Единый государственный экзамен.|Examen estatal unificado.|
+долгий|adj||largo (tiempo)|tiempo|Долгий путь.|Un largo camino.|
+связанный|adj||relacionado; atado|abstracto|Вопросы, связанные с работой.|Cuestiones relacionadas con el trabajo.|
+физический|adj||físico|ciencia|Физическая нагрузка.|Esfuerzo físico.|
+человеческий|adj||humano|personas|Человеческий фактор.|El factor humano.|
+закрытый|adj||cerrado|abstracto|Закрытое заседание.|Sesión a puerta cerrada.|
+британский|adj||británico|lugares|Британский музей.|El Museo Británico.|
+очередной|adj||siguiente; enésimo|tiempo|Очередное заседание.|La siguiente sesión.|
+отечественный|adj||nacional; patrio|sociedad|Отечественная продукция.|Producción nacional.|
+верхний|adj||superior; de arriba|lugares|Верхний этаж.|El piso de arriba.|
+генеральный|adj||general|trabajo|Генеральный директор.|Director general.|
+японский|adj||japonés|lugares|Японская кухня.|Cocina japonesa.|
+областной|adj||regional (de óblast)|lugares|Областной центр.|Capital regional.|
+железный|adj||de hierro|naturaleza|Железная дорога.|Ferrocarril.|
+итальянский|adj||italiano|lugares|Итальянская кухня.|Cocina italiana.|
+страшный|adj||terrible; que da miedo|emociones|Страшный сон.|Una pesadilla.|
+определённый|adj||determinado; cierto|abstracto|В определённой степени.|En cierta medida.|
+крайний|adj||extremo; último|abstracto|В крайнем случае.|En último caso.|
+предыдущий|adj||anterior|tiempo|Предыдущая страница.|La página anterior.|
+судебный|adj||judicial|sociedad|Судебный процесс.|Proceso judicial.|
+трудовой|adj||laboral|trabajo|Трудовой договор.|Contrato laboral.|
+замечательный|adj||magnífico|emociones|Замечательная идея!|¡Magnífica idea!|
+согласный|adj||conforme; de acuerdo|comunicacion|Я согласен с тобо'й.|Estoy de acuerdo contigo.|
+духовный|adj||espiritual|cultura|Духовные ценности.|Valores espirituales.|
+юридический|adj||jurídico|sociedad|Юридическое лицо.|Persona jurídica.|
+традиционный|adj||tradicional|cultura|Традиционная кухня.|Cocina tradicional.|
+космический|adj||espacial; cósmico|ciencia|Космический корабль.|Nave espacial.|
+мирный|adj||pacífico; de paz|sociedad|Мирный договор.|Tratado de paz.|
+административный|adj||administrativo|sociedad|Административное нарушение.|Infracción administrativa.|
+региональный|adj||regional|sociedad|Региональная политика.|Política regional.|
+неизвестный|adj||desconocido|abstracto|Неизвестный автор.|Autor desconocido.|
+воздушный|adj||aéreo; de aire|transporte|Воздушный тра'нспорт.|Transporte aéreo.|
+информационный|adj||informativo|medios|Информационное агентство.|Agencia de noticias.|
+уголовный|adj||penal; criminal|sociedad|Уголовное дело.|Causa penal.|
+творческий|adj||creativo|cultura|Творческий подход.|Enfoque creativo.|
+равный|adj||igual|abstracto|Равные права.|Igualdad de derechos.|
+максимальный|adj||máximo|cantidad|Максимальная скорость.|Velocidad máxima.|
+дальний|adj||lejano|lugares|Дальний Восток.|Extremo Oriente.|
+футбольный|adj||futbolístico|deporte|Футбольный клуб.|Club de fútbol.|
+муниципальный|adj||municipal|sociedad|Муниципальные выборы.|Elecciones municipales.|
+ночной|adj||nocturno|tiempo|Ночной клуб.|Discoteca.|
+строительный|adj||de construcción|trabajo|Строительная компания.|Empresa constructora.|
+химический|adj||químico|ciencia|Химическая реакция.|Reacción química.|
+правовой|adj||jurídico; legal|sociedad|Правовое государство.|Estado de derecho.|
+ядерный|adj||nuclear|ciencia|Ядерное оружие.|Armas nucleares.|
+успешный|adj||exitoso|abstracto|Успешный бизнес.|Negocio próspero.|
+многочисленный|adj||numeroso|cantidad|Многочисленные жалобы.|Numerosas quejas.|
+польский|adj||polaco|lugares|Польский язык.|La lengua polaca.|
+положительный|adj||positivo|abstracto|Положительный результат.|Resultado positivo.|
+точный|adj||exacto; preciso|abstracto|Точное время.|La hora exacta.|
+социалистический|adj||socialista|sociedad|Социалистическая партия.|Partido socialista.|
+классический|adj||clásico|cultura|Классическая музыка.|Música clásica.|
+окружающий|adj||circundante|naturaleza|Окружающая среда.|Medio ambiente.|
+природный|adj||natural|naturaleza|Природные ресурсы.|Recursos naturales.|
+нынешний|adj||actual|tiempo|Нынешний президент.|El presidente actual.|
+задний|adj||trasero; de atrás|lugares|Заднее сиденье.|Asiento trasero.|
+белорусский|adj||bielorruso|lugares|Белорусский вокзал.|La estación de Bielorrusia.|
+приятный|adj||agradable|emociones|Приятный вечер.|Una velada agradable.|
+вооружённый|adj||armado|sociedad|Вооружённые силы.|Fuerzas armadas.|
+жилой|adj||residencial; habitable|casa|Жилой дом.|Edificio de viviendas.|
+последующий|adj||posterior; siguiente|tiempo|В последующие годы.|En los años siguientes.|
+аналогичный|adj||análogo|abstracto|Аналогичная ситуация.|Una situación análoga.|
+прочий|adj||otro; demás|abstracto|И прочие вещи.|Y demás cosas.|
+турецкий|adj||turco|lugares|Турецкий кофе.|Café turco.|
+соответствующий|adj||correspondiente|abstracto|Соответствующие меры.|Medidas correspondientes.|
+достойный|adj||digno|abstracto|Достойная зарплата.|Un sueldo digno.|
+крутой|adj||empinado; guay (coloq.)|abstracto|Крутой подъём.|Una subida empinada.|
+юный|adj||joven|personas|Юный талант.|Un joven talento.|
+предварительный|adj||previo; preliminar|abstracto|Предварительные результаты.|Resultados preliminares.|
+телефонный|adj||telefónico|comunicacion|Телефонный звонок.|Llamada telefónica.|
+двойной|adj||doble|cantidad|Двойная порция.|Ración doble.|
+естественный|adj||natural|abstracto|Естественные науки.|Ciencias naturales.|
+текущий|adj||actual; corriente|tiempo|Текущий счёт.|Cuenta corriente.|
+конечный|adj||final; finito|abstracto|Конечная остановка.|Parada final.|
+ценный|adj||valioso|abstracto|Ценный опыт.|Experiencia valiosa.|
+исполнительный|adj||ejecutivo|sociedad|Исполнительная власть.|Poder ejecutivo.|
+соседний|adj||vecino; contiguo|lugares|Соседняя комната.|La habitación de al lado.|
+всемирный|adj||mundial|sociedad|Всемирная паутина.|La World Wide Web.|
+автомобильный|adj||automovilístico|transporte|Автомобильная авария.|Accidente de coche.|
+характерный|adj||característico|abstracto|Характе'рная черта.|Rasgo característico.|
+виноватый|adj||culpable|emociones|Я не виноват.|No es culpa mía.|
+некий|adj||cierto; un tal|abstracto|Некий господин.|Un tal señor.|
+истинный|adj||verdadero|abstracto|Истинная причина.|La verdadera causa.|
+водный|adj||acuático|naturaleza|Водный тра'нспорт.|Transporte fluvial.|
+занятый|adj||ocupado|trabajo|Он очень занятой человек.|Es una persona muy ocupada.|
+тонкий|adj||fino; delgado; sutil|abstracto|Тонкий намёк.|Una indirecta sutil.|
+обратный|adj||inverso; de vuelta|viajes|Обратный билет.|Billete de vuelta.|
+районный|adj||de distrito|lugares|Районный суд.|Juzgado de distrito.|
+мёртвый|adj||muerto|salud|Мёртвая тишина.|Silencio sepulcral.|
+начальный|adj||inicial; primario|educacion|Начальная школа.|Escuela primaria.|
+сексуальный|adj||sexual; sexy|salud|Сексуальное воспитание.|Educación sexual.|
+установленный|adj||establecido|abstracto|В установленный срок.|En el plazo establecido.|
+практический|adj||práctico|abstracto|Практический опыт.|Experiencia práctica.|
+сибирский|adj||siberiano|lugares|Сибирский кот.|Gato siberiano.|
+подробный|adj||detallado|abstracto|Подробный отчёт.|Informe detallado.|
+ужасный|adj||horrible|emociones|Ужасная погода.|Un tiempo horrible.|
+крепкий|adj||fuerte; sólido|abstracto|Крепкий чай.|Té cargado.|
+серебряный|adj||de plata|colores|Серебряная медаль.|Medalla de plata.|
+жёсткий|adj||duro; rígido|abstracto|Жёсткий диск.|Disco duro.|
+вечный|adj||eterno|tiempo|Вечный огонь.|La llama eterna.|
+резкий|adj||brusco; agudo|abstracto|Резкий поворот.|Giro brusco.|
+существующий|adj||existente|abstracto|Существующие пра'вила.|Las normas existentes.|
+деревянный|adj||de madera|casa|Деревянный дом.|Casa de madera.|
+исследовательский|adj||de investigación|ciencia|Исследовательский институт.|Instituto de investigación.|
+королевский|adj||real (del rey)|sociedad|Королевская семья.|La familia real.|
+технологический|adj||tecnológico|tecnologia|Технологический прорыв.|Avance tecnológico.|
+электрический|adj||eléctrico|tecnologia|Электрическая плита.|Cocina eléctrica.|
+длительный|adj||prolongado|tiempo|Длительный период.|Un periodo prolongado.|
+голый|adj||desnudo|cuerpo|Голые деревья.|Árboles desnudos.|
+шестой|num||sexto|numeros|Шестой этаж.|Sexta planta.|
+психологический|adj||psicológico|salud|Психологическая помощь.|Ayuda psicológica.|
+сельскохозяйственный|adj||agrícola|economia|Сельскохозяйственная продукция.|Productos agrícolas.|
+минимальный|adj||mínimo|cantidad|Минимальная зарплата.|Salario mínimo.|
+территориальный|adj||territorial|lugares|Территориальная целостность.|Integridad territorial.|
+выходной|adj||de descanso; de salida|tiempo|Выходной день.|Día libre.|
+тайный|adj||secreto|abstracto|Тайное голосование.|Votación secreta.|
+всероссийский|adj||de toda Rusia|sociedad|Всероссийская перепись.|Censo de toda Rusia.|
+газовый|adj||de gas|casa|Газовая плита.|Cocina de gas.|
+передний|adj||delantero|lugares|Переднее сиденье.|Asiento delantero.|
+особенный|adj||especial|abstracto|Особенный день.|Un día especial.|
+партийный|adj||de partido|sociedad|Партийный билет.|Carné del partido.|
+коммерческий|adj||comercial|economia|Коммерческая тайна.|Secreto comercial.|
+революционный|adj||revolucionario|sociedad|Революционные идеи.|Ideas revolucionarias.|
+оперативный|adj||operativo; rápido|trabajo|Оперативная информация.|Información operativa.|
+видный|adj||visible; destacado|personas|Видный учёный.|Un científico destacado.|
+ответственный|adj||responsable|personas|Ответственный работник.|Un trabajador responsable.|
+каменный|adj||de piedra|naturaleza|Каменный мост.|Puente de piedra.|
+земельный|adj||agrario; de tierras|economia|Земельный участок.|Parcela.|
+ключевой|adj||clave|abstracto|Ключевой момент.|Momento clave.|
+дорожный|adj||vial; de carretera|transporte|Дорожный знак.|Señal de tráfico.|
+головной|adj||de cabeza; principal|cuerpo|Головная боль.|Dolor de cabeza.|
+атомный|adj||atómico|ciencia|Атомная электростанция.|Central nuclear.|
+материальный|adj||material|economia|Материальная помощь.|Ayuda económica.|
+одинаковый|adj||igual; idéntico|abstracto|Одинаковые платья.|Vestidos iguales.|
+самостоятельный|adj||independiente; autónomo|personas|Самостоятельная работа.|Trabajo individual.|
+римский|adj||romano|cultura|Римская империя.|El Imperio romano.|
+регулярный|adj||regular|tiempo|Регулярные занятия.|Clases regulares.|
+законодательный|adj||legislativo|sociedad|Законодательная власть.|Poder legislativo.|
+кредитный|adj||de crédito|economia|Кредитная карта.|Tarjeta de crédito.|
+энергетический|adj||energético|economia|Энергетический кризис.|Crisis energética.|
+повышенный|adj||elevado|cantidad|Повышенная температура.|Temperatura elevada.|
+германский|adj||germano; alemán|lugares|Германские языки.|Lenguas germánicas.|
+коммунистический|adj||comunista|sociedad|Коммунистическая партия.|Partido comunista.|
+окончательный|adj||definitivo|abstracto|Окончательное решение.|Decisión definitiva.|
+комплексный|adj||integral; complejo|abstracto|Компле'ксный подход.|Enfoque integral.|
+гуманитарный|adj||humanitario; de letras|sociedad|Гуманитарная помощь.|Ayuda humanitaria.|
+греческий|adj||griego|lugares|Греческий язык.|La lengua griega.|
+годовой|adj||anual|tiempo|Годовой отчёт.|Informe anual.|
+индийский|adj||indio (de la India)|lugares|Индийский океан.|El océano Índico.|
+бытовой|adj||doméstico; cotidiano|casa|Бытовая техника.|Electrodomésticos.|
+командный|adj||de equipo|deporte|Командная игра.|Juego de equipo.|
+вечерний|adj||vespertino; de noche|tiempo|Вечернее платье.|Vestido de noche.|
+контрольный|adj||de control|educacion|Контрольная работа.|Examen escrito.|
+абсолютный|adj||absoluto|abstracto|Абсолютная тишина.|Silencio absoluto.|
+нефтяной|adj||petrolero|economia|Нефтяная компания.|Compañía petrolera.|
+погибший|adj||fallecido|sociedad|Память погибших.|La memoria de los caídos.|
+подводный|adj||submarino|naturaleza|Подводная лодка.|Submarino.|
+математический|adj||matemático|ciencia|Математическая задача.|Problema matemático.|
+секретный|adj||secreto|abstracto|Секретные документы.|Documentos secretos.|
+автономный|adj||autónomo|sociedad|Автономный округ.|Distrito autónomo.|
+стандартный|adj||estándar|abstracto|Стандартный размер.|Tamaño estándar.|
+правительственный|adj||gubernamental|sociedad|Правительственная комиссия.|Comisión gubernamental.|
+классный|adj||de clase; guay (coloq.)|educacion|Классный руководитель.|Tutor de clase.|
+случайный|adj||casual|abstracto|Случайная встреча.|Encuentro casual.|
+арабский|adj||árabe|lugares|Арабский язык.|La lengua árabe.|
+избранный|adj||elegido; selecto|abstracto|Избранные произведения.|Obras escogidas.|
+республиканский|adj||republicano|sociedad|Республиканская партия.|Partido republicano.|
+финальный|adj||final|deporte|Финальный матч.|El partido final.|
+бюджетный|adj||presupuestario; económico|economia|Бюджетный дефицит.|Déficit presupuestario.|
+авторский|adj||de autor|cultura|Авторское право.|Derecho de autor.|
+инженерный|adj||de ingeniería|tecnologia|Инженерное образование.|Formación en ingeniería.|
+божий|adj||de Dios; divino|cultura|Божья помощь.|La ayuda de Dios.|
+металлический|adj||metálico|naturaleza|Металлическая дверь.|Puerta metálica.|
+почётный|adj||honorífico|sociedad|Почётный гость.|Invitado de honor.|
+еврейский|adj||judío; hebreo|cultura|Еврейская община.|Comunidad judía.|
+развитой|adj||desarrollado|economia|Развитые страны.|Países desarrollados.|
+жизненный|adj||vital|abstracto|Жизненный опыт.|Experiencia vital.|
+автоматический|adj||automático|tecnologia|Автоматическая коробка передач.|Cambio automático.|
+биологический|adj||biológico|ciencia|Биологическое оружие.|Armas biológicas.|
+царский|adj||zarista|historia|Царская Россия.|La Rusia zarista.|
+негативный|adj||negativo|abstracto|Негативные последствия.|Consecuencias negativas.|
+воинский|adj||militar|sociedad|Воинская служба.|Servicio militar.|
+образовательный|adj||educativo|educacion|Образовательная программа.|Programa educativo.|
+ежегодный|adj||anual|tiempo|Ежегодный фестиваль.|Festival anual.|
+грузинский|adj||georgiano|lugares|Грузинская кухня.|Cocina georgiana.|
+краткий|adj||breve|abstracto|Краткое содержание.|Resumen.|
+хозяйственный|adj||económico; ahorrativo|economia|Хозяйственная деятельность.|Actividad económica.|
+звёздный|adj||estelar; de estrellas|naturaleza|Звёздное не'бо.|Cielo estrellado.|
+чудесный|adj||maravilloso|emociones|Чудесный день.|Un día maravilloso.|
+слышный|adj||audible|abstracto|Едва слышный голос.|Una voz apenas audible.|
+великолепный|adj||magnífico|emociones|Великолепный вид.|Una vista magnífica.|
+совершенный|adj||perfecto; absoluto|abstracto|Совершенный вид глагола.|Aspecto perfectivo del verbo.|
+входящий|adj||entrante|comunicacion|Входящий звонок.|Llamada entrante.|
+философский|adj||filosófico|cultura|Философский вопрос.|Una cuestión filosófica.|
+церковный|adj||eclesiástico|cultura|Церковный хор.|Coro de la iglesia.|
+конституционный|adj||constitucional|sociedad|Конституционный суд.|Tribunal Constitucional.|
+ближний|adj||cercano; prójimo|lugares|Ближний Восток.|Oriente Próximo.|
+базовый|adj||básico|abstracto|Базовый уровень.|Nivel básico.|
+весенний|adj||primaveral|tiempo|Весенний день.|Un día de primavera.|
+решающий|adj||decisivo|abstracto|Решающий момент.|Momento decisivo.|
+волшебный|adj||mágico|cultura|Волшебная палочка.|Varita mágica.|
+страховой|adj||de seguros|economia|Страховой полис.|Póliza de seguro.|
+одновременно|adv||al mismo tiempo|tiempo|Говорить одновременно.|Hablar a la vez.|
+насколько|adv||en qué medida; cuán|adverbios|Насколько я знаю.|Que yo sepa.|
+настолько|adv||tan; hasta tal punto|adverbios|Он настолько устал, что уснул.|Estaba tan cansado que se durmió.|
+никак|adv||de ningún modo|adverbios|Я никак не могу понять.|No consigo entenderlo de ninguna manera.|
+весьма|adv||muy; bastante|adverbios|Весьма интересно.|Muy interesante.|
+далее|adv||más adelante; luego|adverbios|И так далее.|Y así sucesivamente.|
+спокойно|adv||tranquilamente|adverbios|Спокойно, без паники!|¡Calma, sin pánico!|
+официально|adv||oficialmente|adverbios|Официально объя'влено.|Se ha anunciado oficialmente.|
+похоже|adv||parece que|adverbios|Похоже, будет дождь.|Parece que va a llover.|
+вовсе|adv||en absoluto|adverbios|Вовсе нет.|En absoluto.|
+значительно|adv||considerablemente|adverbios|Значительно лучше.|Considerablemente mejor.|
+честно|adv||honestamente|adverbios|Честно говоря', не знаю.|Sinceramente, no lo sé.|
+прекрасно|adv||estupendamente|adverbios|Я прекрасно понимаю.|Lo entiendo perfectamente.|
+обратно|adv||de vuelta|viajes|Туда и обратно.|Ida y vuelta.|
+тяжело|adv||difícilmente; es duro|emociones|Мне тяжело это говорить.|Me cuesta decirlo.|
+активно|adv||activamente|adverbios|Активно участвовать.|Participar activamente.|
+столь|adv||tan|adverbios|Столь важный вопрос.|Una cuestión tan importante.|
+странно|adv||es extraño|emociones|Странно, что его нет.|Es raro que no esté.|
+особо|adv||especialmente|adverbios|Особо важно.|Especialmente importante.|
+намного|adv||mucho (con comparativo)|cantidad|Намного лучше.|Mucho mejor.|
+резко|adv||bruscamente|adverbios|Цены резко выросли.|Los precios subieron bruscamente.|
+специально|adv||a propósito; especialmente|adverbios|Я сделал это специально.|Lo hice a propósito.|
+вряд|adv||difícilmente (вряд ли)|adverbios|Вряд ли он придёт.|Difícilmente vendrá.|
+постепенно|adv||poco a poco|tiempo|Постепенно привыкнешь.|Poco a poco te acostumbrarás.|
+совместно|adv||conjuntamente|adverbios|Работать совместно.|Trabajar conjuntamente.|
+успешно|adv||con éxito|adverbios|Успешно сдать экзамен.|Aprobar el examen con éxito.|
+едва|adv||apenas|adverbios|Едва успел.|Apenas llegué a tiempo.|
+круто|adv||genial (coloq.); bruscamente|emociones|Это круто!|¡Es genial!|
+окончательно|adv||definitivamente|adverbios|Окончательно решено'.|Está decidido definitivamente.|
+ныне|adv||actualmente|tiempo|Ныне покойный.|Ya fallecido.|
+неожиданно|adv||inesperadamente|adverbios|Он неожиданно приехал.|Llegó de improviso.|
+редко|adv||raramente|tiempo|Я редко болею.|Rara vez me pongo enfermo.|
+немедленно|adv||inmediatamente|tiempo|Немедленно уходи!|¡Vete inmediatamente!|
+вверх|adv||hacia arriba|lugares|Подниматься вверх.|Subir hacia arriba.|
+недостаточно|adv||insuficientemente|cantidad|Недостаточно денег.|No hay dinero suficiente.|
+буквально|adv||literalmente|adverbios|Буквально за минуту.|En literalmente un minuto.|
+непосредственно|adv||directamente|adverbios|Непосредственно перед отъездом.|Justo antes de la partida.|
+смешно|adv||es gracioso|emociones|Это очень смешно.|Es muy gracioso.|
+чисто|adv||limpiamente; puramente|adverbios|Чисто случайно.|Por pura casualidad.|
+наверняка|adv||seguramente|adverbios|Он наверняка знает.|Seguro que lo sabe.|
+неоднократно|adv||reiteradamente|tiempo|Неоднократно предупреждал.|Advirtió reiteradamente.|
+широко|adv||ampliamente|adverbios|Широко известный.|Ampliamente conocido.|
+вечно|adv||eternamente; siempre|tiempo|Ты вечно опаздываешь.|Siempre llegas tarde.|
+порой|adv||a veces|tiempo|Порой бывает трудно.|A veces es difícil.|
+существенно|adv||sustancialmente|adverbios|Существенно изменился.|Cambió sustancialmente.|
+изначально|adv||inicialmente|tiempo|Изначально план был другой.|Inicialmente el plan era otro.|
+реально|adv||realmente (coloq.)|adverbios|Это реально сложно.|Es realmente difícil.|
+ежегодно|adv||anualmente|tiempo|Проводится ежегодно.|Se celebra cada año.|
+неплохо|adv||bastante bien|adverbios|Он неплохо говорит по-русски.|Habla bastante bien ruso.|
+ужасно|adv||terriblemente|emociones|Ужасно устал.|Estoy terriblemente cansado.|
+ровно|adv||exactamente; en punto|tiempo|Ровно в пять.|A las cinco en punto.|
+накануне|adv||en vísperas; la víspera|tiempo|Накануне праздника.|En vísperas de la fiesta.|
+открыто|adv||abiertamente|adverbios|Говорить открыто.|Hablar abiertamente.|
+глубоко|adv||profundamente|adverbios|Глубоко вздохнуть.|Respirar hondo.|
+неизвестно|adv||se desconoce|abstracto|Неизвестно, когда он вернётся.|Se desconoce cuándo volverá.|
+удивительно|adv||sorprendentemente|emociones|Удивительно красиво.|Sorprendentemente bonito.|
+мило|adv||de forma encantadora|emociones|Как мило!|¡Qué detalle!|
+регулярно|adv||regularmente|tiempo|Регулярно заниматься спортом.|Hacer deporte regularmente.|
+невероятно|adv||increíblemente|emociones|Невероятно красиво.|Increíblemente bonito.|
+высоко|adv||alto|lugares|Птица летит высоко.|El pájaro vuela alto.|
+чётко|adv||claramente|adverbios|Чётко объяснить.|Explicar con claridad.|
+нередко|adv||a menudo|tiempo|Такое нередко бывает.|Eso pasa a menudo.|
+слева|adv||a la izquierda|lugares|Слева от входа.|A la izquierda de la entrada.|
+справа|adv||a la derecha|lugares|Справа от двери.|A la derecha de la puerta.|
+независимо|adv||independientemente|adverbios|Независимо от погоды.|Independientemente del tiempo.|
+зачастую|adv||a menudo|tiempo|Зачастую это не так.|A menudo no es así.|

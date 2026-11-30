@@ -1,0 +1,208 @@
+# Bloque 5 (b): verbos C1
+прийтись|verb||tener que (impers.); tocar|abstracto|Мне пришлось уйти.|Tuve que irme.|
+произойти|verb||ocurrir|abstracto|Что произошло?|¿Qué ha pasado?|
+состояться|verb||celebrarse; tener lugar|abstracto|Концерт состоится завтра.|El concierto tendrá lugar mañana.|
+расположить|verb||colocar; situar|lugares|Расположить мебель.|Colocar los muebles.|
+приходиться|verb||tener que (impers.); corresponder|abstracto|Мне часто приходится ездить.|A menudo tengo que viajar.|
+выступить|verb||intervenir; actuar|comunicacion|Он выступил с докладом.|Presentó una ponencia.|
+закончиться|verb||terminar(se)|tiempo|Фильм закончился.|La película terminó.|
+хватить|verb||bastar|cantidad|Денег хватит.|El dinero bastará.|
+приводить|verb||llevar; conducir; aducir|abstracto|Это приводит к ошибкам.|Esto lleva a errores.|
+получаться|verb||salir; resultar|abstracto|У меня не получается.|No me sale.|
+хватать|verb||bastar; agarrar|cantidad|Времени не хватает.|No hay tiempo suficiente.|
+вызывать|verb||llamar; provocar|abstracto|Это вызывает интерес.|Esto despierta interés.|
+судить|verb||juzgar|sociedad|Не суди́ других.|No juzgues a los demás.|
+проводиться|verb||celebrarse; llevarse a cabo|abstracto|Конкурс проводится ежегодно.|El concurso se celebra cada año.|
+создавать|verb||crear|abstracto|Создавать новые рабочие места.|Crear nuevos puestos de trabajo.|
+совершить|verb||cometer; realizar|abstracto|Совершить ошибку.|Cometer un error.|
+заставить|verb||obligar|abstracto|Его заставили подписать.|Lo obligaron a firmar.|
+встретиться|verb||encontrarse; reunirse|personas|Давай встретимся завтра.|Quedemos mañana.|
+покинуть|verb||abandonar|abstracto|Покинуть страну.|Abandonar el país.|
+управлять|verb||dirigir; conducir|trabajo|Управлять компанией.|Dirigir una empresa.|
+ввести|verb||introducir|abstracto|Ввести пароль.|Introducir la contraseña.|
+разработать|verb||elaborar; desarrollar|tecnologia|Разработать план.|Elaborar un plan.|
+выпустить|verb||soltar; publicar; lanzar|economia|Выпустить новый альбом.|Sacar un nuevo álbum.|
+отправиться|verb||partir; dirigirse|viajes|Отправиться в путь.|Ponerse en camino.|
+оказываться|verb||resultar; encontrarse|abstracto|Всё оказывается проще.|Todo resulta más sencillo.|
+завершить|verb||concluir|tiempo|Завершить работу.|Concluir el trabajo.|
+перейти|verb||cruzar; pasar|abstracto|Перейти улицу.|Cruzar la calle.|
+планировать|verb||planear|trabajo|Мы плани'руем отпуск.|Planeamos las vacaciones.|
+обязать|verb||obligar|sociedad|Его обязали платить штраф.|Lo obligaron a pagar la multa.|
+вынудить|verb||forzar|abstracto|Обстоятельства вынудили его уйти.|Las circunstancias lo forzaron a irse.|
+выполнять|verb||cumplir; realizar|abstracto|Выполнять обещания.|Cumplir las promesas.|
+выделить|verb||destacar; asignar|abstracto|Выделить главное.|Destacar lo principal.|
+подходить|verb||acercarse; convenir|abstracto|Этот цвет тебе подходит.|Este color te queda bien.|
+попытаться|verb||intentar|abstracto|Попытайся ещё раз.|Inténtalo otra vez.|
+указать|verb||indicar|comunicacion|Указать на ошибку.|Señalar un error.|
+убивать|verb||matar|sociedad|Курение убивает.|Fumar mata.|
+сообщать|verb||comunicar; informar|comunicacion|Сообщать новости.|Comunicar noticias.|
+зайти|verb||pasar (por); entrar|personas|Зайди ко мне вечером.|Pásate por mi casa esta tarde.|
+остановить|verb||detener; parar|abstracto|Остановить машину.|Parar el coche.|
+прибыть|verb||llegar (formal)|viajes|Поезд прибыл вовремя.|El tren llegó puntual.|
+пропустить|verb||dejar pasar; saltarse|abstracto|Пропустить урок.|Saltarse una clase.|
+учитывать|verb||tener en cuenta|abstracto|Учитывать мнение.|Tener en cuenta la opinión.|
+захотеть|verb||querer; entrarle ganas|emociones|Он захотел пить.|Le entró sed.|
+основать|verb||fundar|sociedad|Основать город.|Fundar una ciudad.|
+присутствовать|verb||estar presente; asistir|abstracto|Присутствовать на собрании.|Asistir a la reunión.|
+уничтожить|verb||destruir|sociedad|Уничтожить врага.|Destruir al enemigo.|
+пропасть|verb||desaparecer; perderse|abstracto|Пропал без вести.|Desapareció sin dejar rastro.|
+терять|verb||perder|abstracto|Не теряй время.|No pierdas el tiempo.|
+указывать|verb||indicar|comunicacion|Указывать дорогу.|Indicar el camino.|
+уверить|verb||asegurar; convencer|comunicacion|Он уверил меня, что всё в порядке.|Me aseguró que todo estaba bien.|
+забить|verb||clavar; marcar (gol)|deporte|Забить гол.|Marcar un gol.|
+меняться|verb||cambiar(se)|abstracto|Всё меняется.|Todo cambia.|
+призвать|verb||llamar; exhortar|sociedad|Призвать к споко'йствию.|Llamar a la calma.|
+забрать|verb||recoger; llevarse|abstracto|Забрать детей из школы.|Recoger a los niños del colegio.|
+оставлять|verb||dejar|abstracto|Не оставляй меня одного.|No me dejes solo.|
+подать|verb||servir; presentar|abstracto|Пода'ть заявление.|Presentar una solicitud.|
+поступать|verb||actuar; ingresar; llegar|abstracto|Так не поступают.|Así no se hace.|
+заменить|verb||sustituir|abstracto|Заменить батарейку.|Cambiar la pila.|
+держаться|verb||sujetarse; aguantar|abstracto|Держись!|¡Aguanta!|
+вступить|verb||ingresar; entrar|sociedad|Вступить в партию.|Afiliarse al partido.|
+открыться|verb||abrirse; inaugurarse|abstracto|Магазин открылся.|La tienda abrió.|
+подготовить|verb||preparar|abstracto|Подготовить доклад.|Preparar un informe.|
+скончаться|verb||fallecer|salud|Он скончался в больнице.|Falleció en el hospital.|
+заставлять|verb||obligar|abstracto|Не заставляй меня ждать.|No me hagas esperar.|
+заходить|verb||entrar; pasar (por)|personas|Заходите!|¡Pasen!|
+заняться|verb||ocuparse; dedicarse|abstracto|Заняться спортом.|Ponerse a hacer deporte.|
+требоваться|verb||necesitarse|trabajo|Требуется помощь.|Se necesita ayuda.|
+полагать|verb||suponer; creer|abstracto|Полагаю, что он прав.|Supongo que tiene razón.|
+подняться|verb||subir; levantarse|abstracto|Подняться на гору.|Subir a la montaña.|
+внести|verb||aportar; introducir|abstracto|Внести изменения.|Introducir cambios.|
+суметь|verb||lograr; poder|abstracto|Он сумел убедить всех.|Logró convencer a todos.|
+показаться|verb||parecer; aparecer|abstracto|Мне показалось.|Me ha parecido.|
+общаться|verb||comunicarse; tratar|comunicacion|Общаться с друзьями.|Relacionarse con amigos.|
+поговорить|verb||hablar (un rato)|comunicacion|Нам надо поговорить.|Tenemos que hablar.|
+дойти|verb||llegar (a pie)|viajes|Дойти до конца.|Llegar hasta el final.|
+произвести|verb||producir; causar|economia|Произвести впечатление.|Causar impresión.|
+способствовать|verb||contribuir; favorecer|abstracto|Способствовать развитию.|Contribuir al desarrollo.|
+сходить|verb||ir (y volver); bajar|viajes|Сходить в магазин.|Ir a la tienda.|
+справиться|verb||arreglárselas; consultar|abstracto|Я справлюсь сам.|Me las arreglaré solo.|
+поверить|verb||creer|emociones|Я не могу поверить.|No me lo puedo creer.|
+осуществляться|verb||realizarse; llevarse a cabo|abstracto|Проект осуществляется успешно.|El proyecto se lleva a cabo con éxito.|
+достать|verb||sacar; conseguir; alcanzar|abstracto|Достать билеты.|Conseguir entradas.|
+набрать|verb||marcar; reunir|comunicacion|Набрать номер.|Marcar un número.|
+приобрести|verb||adquirir|economia|Приобрести опыт.|Adquirir experiencia.|
+вывести|verb||sacar; deducir|abstracto|Вывести из строя.|Inutilizar.|
+завоевать|verb||conquistar|sociedad|Завоевать доверие.|Ganarse la confianza.|
+выяснить|verb||averiguar|abstracto|Выяснить причину.|Averiguar la causa.|
+отпустить|verb||soltar; dejar ir|abstracto|Отпусти меня!|¡Suéltame!|
+отсутствовать|verb||estar ausente|abstracto|Он отсутствует по болезни.|Está ausente por enfermedad.|
+переходить|verb||cruzar; pasar|abstracto|Переходить дорогу.|Cruzar la carretera.|
+молчать|verb||callar|comunicacion|Почему ты молчишь?|¿Por qué callas?|
+рассмотреть|verb||examinar; considerar|abstracto|Рассмотреть заявку.|Examinar la solicitud.|
+рассматриваться|verb||ser examinado|abstracto|Вопрос рассматривается.|La cuestión se está examinando.|
+применяться|verb||aplicarse|abstracto|Закон применяется ко всем.|La ley se aplica a todos.|
+добраться|verb||llegar (con esfuerzo)|viajes|Как добраться до центра?|¿Cómo se llega al centro?|
+обратить|verb||dirigir; convertir|abstracto|Обратить внимание.|Prestar atención.|
+испытывать|verb||experimentar; probar|emociones|Испытывать страх.|Sentir miedo.|
+достигать|verb||alcanzar|abstracto|Достигать цели.|Alcanzar el objetivo.|
+сложиться|verb||formarse; resultar|abstracto|Так сложились обстоятельства.|Así se dieron las circunstancias.|
+воспользоваться|verb||aprovechar; utilizar|abstracto|Воспользоваться случаем.|Aprovechar la ocasión.|
+заключаться|verb||consistir|abstracto|В чём заключается проблема?|¿En qué consiste el problema?|
+замечать|verb||notar|abstracto|Я ничего не замечаю.|No noto nada.|
+повезти|verb||tener suerte (impers.); llevar|emociones|Тебе повезло!|¡Has tenido suerte!|
+ранить|verb||herir|salud|Его ранили в ногу.|Lo hirieron en la pierna.|
+доставить|verb||entregar; proporcionar|economia|Доставить посылку.|Entregar un paquete.|
+гореть|verb||arder|naturaleza|Дом горит!|¡La casa está ardiendo!|
+ударить|verb||golpear|abstracto|Ударить по мячу.|Darle al balón.|
+устраивать|verb||organizar; convenir|abstracto|Меня это устраивает.|Eso me conviene.|
+производить|verb||producir|economia|Завод производит машины.|La fábrica produce coches.|
+утвердить|verb||aprobar; ratificar|sociedad|Утвердить бюджет.|Aprobar el presupuesto.|
+запустить|verb||lanzar; poner en marcha|tecnologia|Запустить программу.|Ejecutar el programa.|
+влиять|verb||influir|abstracto|Погода влияет на настроение.|El tiempo influye en el ánimo.|
+свидетельствовать|verb||atestiguar; indicar|sociedad|Это свидетельствует о многом.|Eso dice mucho.|
+наступить|verb||llegar; pisar|tiempo|Наступила весна.|Llegó la primavera.|
+постараться|verb||procurar; esforzarse|abstracto|Я постараюсь прийти.|Procuraré venir.|
+отдавать|verb||devolver; dar|abstracto|Отдавать долги.|Devolver las deudas.|
+нападать|verb||atacar|sociedad|Собака напада'ет на прохожих.|El perro ataca a los transeúntes.|
+исключить|verb||excluir; expulsar|abstracto|Исключить из школы.|Expulsar del colegio.|
+понадобиться|verb||hacer falta|abstracto|Мне понадобится помощь.|Me hará falta ayuda.|
+одержать|verb||obtener (victoria)|deporte|Одержать победу.|Obtener una victoria.|
+обвинить|verb||acusar|sociedad|Его обвинили в краже.|Lo acusaron de robo.|
+разобраться|verb||entender; aclararse|abstracto|Надо разобраться в ситуации.|Hay que aclarar la situación.|
+найтись|verb||encontrarse; aparecer|abstracto|Ключи нашлись.|Aparecieron las llaves.|
+проживать|verb||residir|casa|Проживать в Москве.|Residir en Moscú.|
+сбить|verb||derribar; atropellar|transporte|Машина сбила пешехода.|El coche atropelló a un peatón.|
+совершать|verb||cometer; realizar|abstracto|Совершать преступления.|Cometer delitos.|
+попадать|verb||acertar; caer; llegar|abstracto|Попада'ть в цель.|Dar en el blanco.|
+извинить|verb||disculpar|comunicacion|Извините за беспокойство.|Perdone la molestia.|
+передавать|verb||transmitir; pasar|comunicacion|Передавать привет.|Mandar saludos.|
+выдать|verb||entregar; delatar|abstracto|Выдать паспорт.|Expedir el pasaporte.|
+возглавить|verb||encabezar|sociedad|Возглавить делегацию.|Encabezar la delegación.|
+заслужить|verb||merecer; ganarse|abstracto|Заслужить уважение.|Ganarse el respeto.|
+избежать|verb||evitar|abstracto|Избежать ошибки.|Evitar un error.|
+пережить|verb||sobrevivir; pasar por|emociones|Пережить войну.|Sobrevivir a la guerra.|
+избрать|verb||elegir (votación)|sociedad|Его избрали президентом.|Lo eligieron presidente.|
+сохранять|verb||conservar; guardar|abstracto|Сохранять спокойствие.|Mantener la calma.|
+исходить|verb||partir de; emanar|abstracto|Исходить из фактов.|Partir de los hechos.|
+уступить|verb||ceder|abstracto|Уступить место.|Ceder el asiento.|
+угрожать|verb||amenazar|sociedad|Угрожать оружием.|Amenazar con un arma.|
+случаться|verb||ocurrir|abstracto|Такое случается.|Eso pasa.|
+удаваться|verb||lograrse (impers.)|abstracto|Мне редко удаётся отдохнуть.|Rara vez consigo descansar.|
+определять|verb||determinar|abstracto|Определять цену.|Determinar el precio.|
+потребоваться|verb||necesitarse|abstracto|Потребуется время.|Hará falta tiempo.|
+завершиться|verb||concluir|tiempo|Матч завершился вничью.|El partido terminó en empate.|
+нанести|verb||causar; aplicar|abstracto|Нанести удар.|Asestar un golpe.|
+обыграть|verb||ganar a (en un juego)|deporte|Мы обыграли соперника.|Le ganamos al rival.|
+напасть|verb||atacar|sociedad|На него напали ночью.|Lo atacaron de noche.|
+делаться|verb||hacerse; volverse|abstracto|Что здесь делается?|¿Qué pasa aquí?|
+осудить|verb||condenar|sociedad|Его осудили на пять лет.|Lo condenaron a cinco años.|
+призывать|verb||llamar; exhortar|sociedad|Призывать к миру.|Llamar a la paz.|
+образоваться|verb||formarse|abstracto|Образовалась очередь.|Se formó una cola.|
+исполнить|verb||cumplir; interpretar|cultura|Исполнить песню.|Interpretar una canción.|
+соединить|verb||unir; conectar|abstracto|Соединить провода'.|Conectar los cables.|
+приказать|verb||ordenar|sociedad|Командир приказал отступать.|El comandante ordenó retirarse.|
+обращать|verb||dirigir; prestar (atención)|abstracto|Не обращай внимания.|No hagas caso.|
+предусмотреть|verb||prever|abstracto|Предусмотреть все варианты.|Prever todas las opciones.|
+ограничить|verb||limitar|abstracto|Ограничить скорость.|Limitar la velocidad.|
+заявлять|verb||declarar|comunicacion|Заявлять о своих правах.|Reivindicar sus derechos.|
+вынести|verb||sacar; soportar|abstracto|Вынести мусор.|Sacar la basura.|
+научить|verb||enseñar|educacion|Научи меня плавать.|Enséñame a nadar.|
+явиться|verb||presentarse; ser|abstracto|Явиться в суд.|Comparecer ante el tribunal.|
+побывать|verb||visitar; estar|viajes|Я побывал во многих странах.|He estado en muchos países.|
+приступить|verb||empezar; ponerse a|abstracto|Приступить к работе.|Ponerse a trabajar.|
+заканчиваться|verb||terminar|tiempo|Урок заканчивается.|La clase termina.|
+предстоять|verb||esperar; quedar por delante|tiempo|Нам предстоит много работы.|Nos espera mucho trabajo.|
+глядеть|verb||mirar|abstracto|Глядеть в окно.|Mirar por la ventana.|
+воевать|verb||guerrear; luchar|sociedad|Его дед воевал.|Su abuelo combatió en la guerra.|
+привлекать|verb||atraer|abstracto|Привлекать внимание.|Atraer la atención.|
+зарегистрировать|verb||registrar|sociedad|Зарегистрировать брак.|Registrar el matrimonio.|
+последовать|verb||seguir|abstracto|Последовать совету.|Seguir el consejo.|
+руководить|verb||dirigir|trabajo|Руководить отделом.|Dirigir el departamento.|
+рекомендовать|verb||recomendar|comunicacion|Рекомендую этот ресторан.|Recomiendo este restaurante.|
+располагаться|verb||estar situado|lugares|Гостиница располагается в центре.|El hotel está situado en el centro.|
+интересовать|verb||interesar|emociones|Меня интересует история.|Me interesa la historia.|
+отказать|verb||negar; rechazar|comunicacion|Ему отказали в визе.|Le denegaron el visado.|
+предположить|verb||suponer|abstracto|Можно предположить, что...|Cabe suponer que...|
+посещать|verb||visitar; asistir|educacion|Посещать лекции.|Asistir a clases.|
+взяться|verb||ponerse a; aparecer|abstracto|Откуда ты взялся?|¿De dónde has salido?|
+содержаться|verb||contenerse; mantenerse|abstracto|В соке содержатся витамины.|El zumo contiene vitaminas.|
+поручить|verb||encargar|trabajo|Мне поручили задание.|Me encargaron una tarea.|
+покидать|verb||abandonar|abstracto|Покидать родину.|Abandonar la patria.|
+поделиться|verb||compartir|comunicacion|Поделиться опытом.|Compartir experiencia.|
+выдавать|verb||entregar; expedir|abstracto|Выдавать справки.|Expedir certificados.|
+окончить|verb||terminar (estudios)|educacion|Окончить университет.|Terminar la universidad.|
+заслуживать|verb||merecer|abstracto|Он заслуживает уважения.|Merece respeto.|
+обожать|verb||adorar|emociones|Я обожаю шоколад.|Adoro el chocolate.|
+расширить|verb||ampliar|abstracto|Расширить кругозор.|Ampliar horizontes.|
+разместить|verb||colocar; alojar|viajes|Разместить гостей.|Alojar a los invitados.|
+определяться|verb||determinarse; decidirse|abstracto|Цена определяется спросом.|El precio lo determina la demanda.|
+сражаться|verb||combatir|sociedad|Сражаться за свободу.|Luchar por la libertad.|
+задать|verb||plantear; asignar|educacion|Задать вопрос.|Hacer una pregunta.|
+отдохнуть|verb||descansar|tiempo_libre|Хорошо отдохнуть.|Descansar bien.|
+развивать|verb||desarrollar|abstracto|Развивать навыки.|Desarrollar habilidades.|
+атаковать|verb||atacar|sociedad|Атаковать позиции противника.|Atacar las posiciones enemigas.|
+послужить|verb||servir|abstracto|Это послужило причиной.|Eso sirvió de causa.|
+ликвидировать|verb||liquidar; eliminar|economia|Ликвидировать компанию.|Liquidar la empresa.|
+проявлять|verb||mostrar; manifestar|abstracto|Проявлять интерес.|Mostrar interés.|
+прощать|verb||perdonar|emociones|Прощать обиды.|Perdonar las ofensas.|
+подавать|verb||servir; dar; presentar|abstracto|Подавать пример.|Dar ejemplo.|
+задавать|verb||plantear; poner (deberes)|educacion|Задавать вопросы.|Hacer preguntas.|
+длиться|verb||durar|tiempo|Фильм длится два ча'са.|La película dura dos horas.|
+связывать|verb||atar; relacionar|abstracto|Нас связывает дружба.|Nos une la amistad.|
+распространить|verb||difundir|comunicacion|Распространить информацию.|Difundir la información.|
+влюбить|verb||enamorar|emociones|Она влюбила его в себя.|Lo enamoró.|
+достаться|verb||tocar (en suerte); recibir|abstracto|Мне досталась лучшая комната.|Me tocó la mejor habitación.|
+нарушить|verb||infringir; violar|sociedad|Нарушить закон.|Infringir la ley.|
+превращаться|verb||convertirse|abstracto|Вода превращается в лёд.|El agua se convierte en hielo.|

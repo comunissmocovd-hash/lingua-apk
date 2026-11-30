@@ -89,3 +89,13 @@ OVERRIDES.update({
 OVERRIDES.update({"подрядчик": {"why": "Animado: acusativo = genitivo (подря́дчика, подря́дчиков).", "SET": {("N", "ACC", "SG"): "подря́дчика", ("N", "ACC", "PL"): "подря́дчиков"}}})
 OVERRIDES.update({"мастерство": {"why": "Sin plural de uso.", "DROP": _PL}})
 MANUAL_ACCENT.update({"досконально": "доскона́льно", "закономерно": "закономе́рно"})
+# Bloque 5
+OVERRIDES.update({
+    **{w: {"why": "Sin plural de uso en el sentido recogido (punto cardinal, concepto abstracto).", "DROP": _PL} for w in ("север", "юг", "добро", "рай")},
+    "порт": {"why": "Preposicional о по́рте y locativo в порту́.", "SET": {("N", "ESS", "SG"): "по́рте"}, "ADD": [(("N", "LOC", "SG"), "порту́")]},
+    "любитель": {"why": "Plural con acento en la raíz (люби́тели); animado: acusativo = genitivo.", "SET": {("N", "NOM", "PL"): "люби́тели", ("N", "ACC", "PL"): "люби́телей"}},
+    "запуск": {"why": "Plural regular con acento en la raíz (запу́ски).", "SET": {("N", "NOM", "PL"): "запу́ски", ("N", "ACC", "PL"): "запу́ски"}},
+    "разработчик": {"why": "Animado: acusativo = genitivo.", "SET": {("N", "ACC", "SG"): "разрабо́тчика", ("N", "ACC", "PL"): "разрабо́тчиков"}},
+})
+MANUAL_ACCENT.update({"производиться": "производи́ться", "планироваться": "плани́роваться"})
+OVERRIDES.update({"задний": {"why": "Adjetivo relacional sin comparativo de uso.", "DROP": [("ADJ", "CMPR")]}})
