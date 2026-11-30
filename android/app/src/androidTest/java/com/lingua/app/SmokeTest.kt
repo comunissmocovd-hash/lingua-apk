@@ -135,7 +135,7 @@ class UiSmokeTest {
         rule.onAllNodes(hasSetTextAction()).onFirst().performTextInput("γράφω")
         waitText("escribir")
         rule.waitForIdle()
-        Thread.sleep(500)
+        rule.onRoot().printToLog("LINGUA_SEARCH")
         rule.onAllNodes(hasText("escribir", substring = true) and hasClickAction()).onFirst().performClick()
         waitText("Aoristo")
         rule.onAllNodesWithText("Aoristo (pasado puntual)").onFirst().performScrollTo()
