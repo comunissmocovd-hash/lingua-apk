@@ -1,0 +1,47 @@
+# Bloque 2 (g): complementos
+открытие|noun||descubrimiento; inauguración|abstracto|Научное открытие.|Un descubrimiento científico.|
+содержание|noun||contenido; índice|abstracto|Содержание книги.|El contenido del libro.|
+природа|noun||naturaleza|naturaleza|Я люблю природу.|Me encanta la naturaleza.|
+климат|noun||clima|tiempo|Мягкий климат.|Un clima suave.|
+урожай|noun||cosecha|naturaleza|Хороший урожай.|Una buena cosecha.|
+ферма|noun||granja|naturaleza|Ферма за городом.|Una granja fuera de la ciudad.|
+пруд|noun||estanque|naturaleza|Утки плавают в пруду.|Los patos nadan en el estanque.|Locativo в пруду́.
+полёт|noun||vuelo|transporte|Полёт длился три часа'.|El vuelo duró tres horas.|
+посадка|noun||embarque; aterrizaje; plantación|viajes|Посадка на рейс.|Embarque del vuelo.|
+вагон|noun||vagón|transporte|Наш вагон номер пять.|Nuestro vagón es el número cinco.|
+расписание|noun||horario|transporte|Расписание поездов.|Horario de trenes.|
+дорожка|noun||camino; senda|lugares|Дорожка в саду'.|El sendero del jardín.|
+скамейка|noun||banco (asiento)|ciudad|Сядем на скамейку.|Sentémonos en el banco.|
+фонтан|noun||fuente|ciudad|Фонтан в парке.|La fuente del parque.|
+собор|noun||catedral|cultura|Красивый собор.|Una catedral bonita.|
+дворец|noun||palacio|cultura|Зимний дворец.|El Palacio de Invierno.|
+крепость|noun||fortaleza|cultura|Петропа'вловская крепость.|La fortaleza de Pedro y Pablo.|
+библиотека|noun||biblioteca|educacion|Я иду в библиотеку.|Voy a la biblioteca.|
+стадион|noun||estadio|deporte|Большой стадион.|Un gran estadio.|
+бассейн|noun||piscina|deporte|Я хожу в бассейн.|Voy a la piscina.|
+спортзал|noun||gimnasio|deporte|Он ходит в спортзал.|Va al gimnasio.|
+зарядить|verb||cargar (batería)|tecnologia|Мне нужно зарядить телефон.|Tengo que cargar el móvil.|
+включать|verb||encender; incluir|tecnologia|Включай свет.|Enciende la luz.|
+выключать|verb||apagar|tecnologia|Выключай телевизор.|Apaga la tele.|
+закрываться|verb||cerrarse|compras|Магазин закрывается в девять.|La tienda cierra a las nueve.|
+открываться|verb||abrirse|compras|Музей открывается в десять.|El museo abre a las diez.|
+кататься|verb||montar; patinar; pasear (en vehículo)|tiempo_libre|Кататься на лыжах.|Esquiar.|
+лыжи|noun||esquís|deporte|Новые лыжи.|Esquís nuevos.|Solo plural.
+коньки|noun||patines (de hielo)|deporte|Кататься на коньках.|Patinar sobre hielo.|Singular конёк.
+отпраздновать|verb||celebrar|cultura|Мы отпраздновали Новый год.|Celebramos el Año Nuevo.|
+праздновать|verb||celebrar|cultura|Как вы празднуете Рождество?|¿Cómo celebráis la Navidad?|
+ёлка|noun||abeto; árbol de Navidad|cultura|Новогодняя ёлка.|El árbol de Año Nuevo.|
+дружба|noun||amistad|personas|Крепкая дружба.|Una amistad sólida.|
+доверие|noun||confianza|emociones|Спасибо за доверие.|Gracias por la confianza.|
+уважение|noun||respeto|emociones|С уважением.|Atentamente.|
+терпение|noun||paciencia|emociones|Нужно терпение.|Hace falta paciencia.|
+вежливость|noun||cortesía|personas|Вежливость ничего не сто'ит.|La cortesía no cuesta nada.|
+мечта|noun||sueño (deseo)|emociones|Моя мечта — поехать в Россию.|Mi sueño es ir a Rusia.|
+усилие|noun||esfuerzo|abstracto|Это требует усилий.|Esto requiere esfuerzo.|
+внимательно|adv||atentamente|adverbios|Слушайте внимательно.|Escuchen atentamente.|
+осторожно|adv||con cuidado|adverbios|Осторожно, двери закрываются!|¡Atención, se cierran las puertas!|
+аккуратно|adv||con cuidado; con esmero|adverbios|Пиши аккуратно.|Escribe con letra clara.|
+лучше|adv||mejor|adverbios|Мне уже лучше.|Ya estoy mejor.|
+хуже|adv||peor|adverbios|Погода стала хуже.|El tiempo ha empeorado.|
+больше|adv||más|cantidad|Я хочу больше.|Quiero más.|
+меньше|adv||menos|cantidad|Ешь меньше сладкого.|Come menos dulce.|

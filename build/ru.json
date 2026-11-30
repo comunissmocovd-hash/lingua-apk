@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "lang": "ru",
- "generated_at": "2026-11-30T17:40:20+00:00",
+ "generated_at": "2026-11-30T17:41:54+00:00",
  "sources": [
   {
    "id": "claude",
@@ -344011,6 +344011,7159 @@
      "nivel orientativo por frecuencia agregada del lema (Zipf 4.73)"
     ]
    }
+  },
+  {
+   "id": "ru:открытие:noun:1",
+   "lang": "ru",
+   "lemma": "открытие",
+   "lemma_accented": "откры́тие",
+   "translit": "otkrýtie",
+   "pos": "noun",
+   "gender": "n",
+   "animate": false,
+   "irregular": false,
+   "glosses_es": [
+    "descubrimiento",
+    "inauguración"
+   ],
+   "categories": [
+    "abstracto"
+   ],
+   "cefr": "A1",
+   "freq_rank": 2398,
+   "zipf": 5.04,
+   "forms": [
+    {
+     "form": "откры́тие",
+     "tags": [
+      "N",
+      "NOM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "otkrýtie"
+    },
+    {
+     "form": "откры́тия",
+     "tags": [
+      "N",
+      "GEN",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "otkrýtiâ"
+    },
+    {
+     "form": "откры́тию",
+     "tags": [
+      "N",
+      "DAT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "otkrýtiû"
+    },
+    {
+     "form": "откры́тие",
+     "tags": [
+      "N",
+      "ACC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "otkrýtie"
+    },
+    {
+     "form": "откры́тием",
+     "tags": [
+      "N",
+      "INS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "otkrýtiem"
+    },
+    {
+     "form": "откры́тии",
+     "tags": [
+      "N",
+      "ESS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "otkrýtii"
+    },
+    {
+     "form": "откры́тия",
+     "tags": [
+      "N",
+      "NOM",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "otkrýtiâ"
+    },
+    {
+     "form": "откры́тий",
+     "tags": [
+      "N",
+      "GEN",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "otkrýtij"
+    },
+    {
+     "form": "откры́тиям",
+     "tags": [
+      "N",
+      "DAT",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "otkrýtiâm"
+    },
+    {
+     "form": "откры́тия",
+     "tags": [
+      "N",
+      "ACC",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "otkrýtiâ"
+    },
+    {
+     "form": "откры́тиями",
+     "tags": [
+      "N",
+      "INS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "otkrýtiâmi"
+    },
+    {
+     "form": "откры́тиях",
+     "tags": [
+      "N",
+      "ESS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "otkrýtiâh"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Нау́чное откры́тие.",
+     "es": "Un descubrimiento científico.",
+     "highlight": "открытие",
+     "translit": "naúčnoe otkrýtie.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 5.04)"
+    ]
+   }
+  },
+  {
+   "id": "ru:содержание:noun:1",
+   "lang": "ru",
+   "lemma": "содержание",
+   "lemma_accented": "содержа́ние",
+   "translit": "soderžánie",
+   "pos": "noun",
+   "gender": "n",
+   "animate": false,
+   "irregular": false,
+   "glosses_es": [
+    "contenido",
+    "índice"
+   ],
+   "categories": [
+    "abstracto"
+   ],
+   "cefr": "A1",
+   "freq_rank": 1484,
+   "zipf": 5.05,
+   "forms": [
+    {
+     "form": "содержа́ние",
+     "tags": [
+      "N",
+      "NOM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "soderžánie"
+    },
+    {
+     "form": "содержа́ния",
+     "tags": [
+      "N",
+      "GEN",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "soderžániâ"
+    },
+    {
+     "form": "содержа́нию",
+     "tags": [
+      "N",
+      "DAT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "soderžániû"
+    },
+    {
+     "form": "содержа́ние",
+     "tags": [
+      "N",
+      "ACC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "soderžánie"
+    },
+    {
+     "form": "содержа́нием",
+     "tags": [
+      "N",
+      "INS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "soderžániem"
+    },
+    {
+     "form": "содержа́нии",
+     "tags": [
+      "N",
+      "ESS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "soderžánii"
+    },
+    {
+     "form": "содержа́ния",
+     "tags": [
+      "N",
+      "NOM",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "soderžániâ"
+    },
+    {
+     "form": "содержа́ний",
+     "tags": [
+      "N",
+      "GEN",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "soderžánij"
+    },
+    {
+     "form": "содержа́ниям",
+     "tags": [
+      "N",
+      "DAT",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "soderžániâm"
+    },
+    {
+     "form": "содержа́ния",
+     "tags": [
+      "N",
+      "ACC",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "soderžániâ"
+    },
+    {
+     "form": "содержа́ниями",
+     "tags": [
+      "N",
+      "INS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "soderžániâmi"
+    },
+    {
+     "form": "содержа́ниях",
+     "tags": [
+      "N",
+      "ESS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "soderžániâh"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Содержа́ние кни́ги.",
+     "es": "El contenido del libro.",
+     "highlight": "содержание",
+     "translit": "soderžánie knígi.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 5.05)"
+    ]
+   }
+  },
+  {
+   "id": "ru:природа:noun:1",
+   "lang": "ru",
+   "lemma": "природа",
+   "lemma_accented": "приро́да",
+   "translit": "priróda",
+   "pos": "noun",
+   "gender": "f",
+   "animate": false,
+   "irregular": false,
+   "glosses_es": [
+    "naturaleza"
+   ],
+   "categories": [
+    "naturaleza"
+   ],
+   "cefr": "A1",
+   "freq_rank": 2109,
+   "zipf": 5.06,
+   "forms": [
+    {
+     "form": "приро́да",
+     "tags": [
+      "N",
+      "NOM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "priróda"
+    },
+    {
+     "form": "приро́ды",
+     "tags": [
+      "N",
+      "GEN",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "priródy"
+    },
+    {
+     "form": "приро́де",
+     "tags": [
+      "N",
+      "DAT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "priróde"
+    },
+    {
+     "form": "приро́ду",
+     "tags": [
+      "N",
+      "ACC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "priródu"
+    },
+    {
+     "form": "приро́дой, приро́дою",
+     "tags": [
+      "N",
+      "INS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "priródoj"
+    },
+    {
+     "form": "приро́де",
+     "tags": [
+      "N",
+      "ESS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "priróde"
+    },
+    {
+     "form": "приро́ды",
+     "tags": [
+      "N",
+      "NOM",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "priródy"
+    },
+    {
+     "form": "приро́д",
+     "tags": [
+      "N",
+      "GEN",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "priród"
+    },
+    {
+     "form": "приро́дам",
+     "tags": [
+      "N",
+      "DAT",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "priródam"
+    },
+    {
+     "form": "приро́ды",
+     "tags": [
+      "N",
+      "ACC",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "priródy"
+    },
+    {
+     "form": "приро́дами",
+     "tags": [
+      "N",
+      "INS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "priródami"
+    },
+    {
+     "form": "приро́дах",
+     "tags": [
+      "N",
+      "ESS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "priródah"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Я люблю́ приро́ду.",
+     "es": "Me encanta la naturaleza.",
+     "highlight": "природу",
+     "translit": "â lûblû́ priródu.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 5.06)"
+    ]
+   }
+  },
+  {
+   "id": "ru:климат:noun:1",
+   "lang": "ru",
+   "lemma": "климат",
+   "lemma_accented": "кли́мат",
+   "translit": "klímat",
+   "pos": "noun",
+   "gender": "m",
+   "animate": false,
+   "irregular": false,
+   "glosses_es": [
+    "clima"
+   ],
+   "categories": [
+    "tiempo"
+   ],
+   "cefr": "A2",
+   "freq_rank": 7443,
+   "zipf": 4.51,
+   "forms": [
+    {
+     "form": "кли́мат",
+     "tags": [
+      "N",
+      "NOM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "klímat"
+    },
+    {
+     "form": "кли́мата",
+     "tags": [
+      "N",
+      "GEN",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "klímata"
+    },
+    {
+     "form": "кли́мату",
+     "tags": [
+      "N",
+      "DAT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "klímatu"
+    },
+    {
+     "form": "кли́мат",
+     "tags": [
+      "N",
+      "ACC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "klímat"
+    },
+    {
+     "form": "кли́матом",
+     "tags": [
+      "N",
+      "INS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "klímatom"
+    },
+    {
+     "form": "кли́мате",
+     "tags": [
+      "N",
+      "ESS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "klímate"
+    },
+    {
+     "form": "кли́маты",
+     "tags": [
+      "N",
+      "NOM",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "klímaty"
+    },
+    {
+     "form": "кли́матов",
+     "tags": [
+      "N",
+      "GEN",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "klímatov"
+    },
+    {
+     "form": "кли́матам",
+     "tags": [
+      "N",
+      "DAT",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "klímatam"
+    },
+    {
+     "form": "кли́маты",
+     "tags": [
+      "N",
+      "ACC",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "klímaty"
+    },
+    {
+     "form": "кли́матами",
+     "tags": [
+      "N",
+      "INS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "klímatami"
+    },
+    {
+     "form": "кли́матах",
+     "tags": [
+      "N",
+      "ESS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "klímatah"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Мя́гкий кли́мат.",
+     "es": "Un clima suave.",
+     "highlight": "климат",
+     "translit": "mấgkij klímat.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.51)"
+    ]
+   }
+  },
+  {
+   "id": "ru:урожай:noun:1",
+   "lang": "ru",
+   "lemma": "урожай",
+   "lemma_accented": "урожа́й",
+   "translit": "urožáj",
+   "pos": "noun",
+   "gender": "m",
+   "animate": false,
+   "irregular": false,
+   "glosses_es": [
+    "cosecha"
+   ],
+   "categories": [
+    "naturaleza"
+   ],
+   "cefr": "A2",
+   "freq_rank": 5063,
+   "zipf": 4.51,
+   "forms": [
+    {
+     "form": "урожа́й",
+     "tags": [
+      "N",
+      "NOM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "urožáj"
+    },
+    {
+     "form": "урожа́я",
+     "tags": [
+      "N",
+      "GEN",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "urožáâ"
+    },
+    {
+     "form": "урожа́ю",
+     "tags": [
+      "N",
+      "DAT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "urožáû"
+    },
+    {
+     "form": "урожа́й",
+     "tags": [
+      "N",
+      "ACC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "urožáj"
+    },
+    {
+     "form": "урожа́ем",
+     "tags": [
+      "N",
+      "INS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "urožáem"
+    },
+    {
+     "form": "урожа́е",
+     "tags": [
+      "N",
+      "ESS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "urožáe"
+    },
+    {
+     "form": "урожа́и",
+     "tags": [
+      "N",
+      "NOM",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "urožái"
+    },
+    {
+     "form": "урожа́ев",
+     "tags": [
+      "N",
+      "GEN",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "urožáev"
+    },
+    {
+     "form": "урожа́ям",
+     "tags": [
+      "N",
+      "DAT",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "urožáâm"
+    },
+    {
+     "form": "урожа́и",
+     "tags": [
+      "N",
+      "ACC",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "urožái"
+    },
+    {
+     "form": "урожа́ями",
+     "tags": [
+      "N",
+      "INS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "urožáâmi"
+    },
+    {
+     "form": "урожа́ях",
+     "tags": [
+      "N",
+      "ESS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "urožáâh"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Хоро́ший урожа́й.",
+     "es": "Una buena cosecha.",
+     "highlight": "урожай",
+     "translit": "horóšij urožáj.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.51)"
+    ]
+   }
+  },
+  {
+   "id": "ru:ферма:noun:1",
+   "lang": "ru",
+   "lemma": "ферма",
+   "lemma_accented": "фе́рма",
+   "translit": "férma",
+   "pos": "noun",
+   "gender": "f",
+   "animate": false,
+   "irregular": false,
+   "glosses_es": [
+    "granja"
+   ],
+   "categories": [
+    "naturaleza"
+   ],
+   "cefr": "B1",
+   "freq_rank": 12829,
+   "zipf": 4.47,
+   "forms": [
+    {
+     "form": "фе́рма",
+     "tags": [
+      "N",
+      "NOM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "férma"
+    },
+    {
+     "form": "фе́рмы",
+     "tags": [
+      "N",
+      "GEN",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "férmy"
+    },
+    {
+     "form": "фе́рме",
+     "tags": [
+      "N",
+      "DAT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "férme"
+    },
+    {
+     "form": "фе́рму",
+     "tags": [
+      "N",
+      "ACC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "férmu"
+    },
+    {
+     "form": "фе́рмой, фе́рмою",
+     "tags": [
+      "N",
+      "INS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "férmoj"
+    },
+    {
+     "form": "фе́рме",
+     "tags": [
+      "N",
+      "ESS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "férme"
+    },
+    {
+     "form": "фе́рмы",
+     "tags": [
+      "N",
+      "NOM",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "férmy"
+    },
+    {
+     "form": "ферм",
+     "tags": [
+      "N",
+      "GEN",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "ferm"
+    },
+    {
+     "form": "фе́рмам",
+     "tags": [
+      "N",
+      "DAT",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "férmam"
+    },
+    {
+     "form": "фе́рмы",
+     "tags": [
+      "N",
+      "ACC",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "férmy"
+    },
+    {
+     "form": "фе́рмами",
+     "tags": [
+      "N",
+      "INS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "férmami"
+    },
+    {
+     "form": "фе́рмах",
+     "tags": [
+      "N",
+      "ESS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "férmah"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Фе́рма за го́родом.",
+     "es": "Una granja fuera de la ciudad.",
+     "highlight": "ферма",
+     "translit": "férma za górodom.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.47)"
+    ]
+   }
+  },
+  {
+   "id": "ru:пруд:noun:1",
+   "lang": "ru",
+   "lemma": "пруд",
+   "lemma_accented": "пруд",
+   "translit": "prud",
+   "pos": "noun",
+   "gender": "m",
+   "animate": false,
+   "irregular": false,
+   "glosses_es": [
+    "estanque"
+   ],
+   "categories": [
+    "naturaleza"
+   ],
+   "cefr": "B1",
+   "freq_rank": 18031,
+   "zipf": 4.26,
+   "forms": [
+    {
+     "form": "пруд",
+     "tags": [
+      "N",
+      "NOM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "prud"
+    },
+    {
+     "form": "пруда́",
+     "tags": [
+      "N",
+      "GEN",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "prudá"
+    },
+    {
+     "form": "пруду́",
+     "tags": [
+      "N",
+      "DAT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "prudú"
+    },
+    {
+     "form": "пруд",
+     "tags": [
+      "N",
+      "ACC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "prud"
+    },
+    {
+     "form": "прудо́м",
+     "tags": [
+      "N",
+      "INS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "prudóm"
+    },
+    {
+     "form": "пру́де",
+     "tags": [
+      "N",
+      "ESS",
+      "SG"
+     ],
+     "irregular": true,
+     "ok": true,
+     "translit": "prúde"
+    },
+    {
+     "form": "пруды́",
+     "tags": [
+      "N",
+      "NOM",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "prudý"
+    },
+    {
+     "form": "прудо́в",
+     "tags": [
+      "N",
+      "GEN",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "prudóv"
+    },
+    {
+     "form": "пруда́м",
+     "tags": [
+      "N",
+      "DAT",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "prudám"
+    },
+    {
+     "form": "пруды́",
+     "tags": [
+      "N",
+      "ACC",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "prudý"
+    },
+    {
+     "form": "пруда́ми",
+     "tags": [
+      "N",
+      "INS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "prudámi"
+    },
+    {
+     "form": "пруда́х",
+     "tags": [
+      "N",
+      "ESS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "prudáh"
+    },
+    {
+     "form": "пруду́",
+     "tags": [
+      "N",
+      "LOC",
+      "SG"
+     ],
+     "irregular": true,
+     "ok": true,
+     "translit": "prudú"
+    }
+   ],
+   "usage_notes": "Locativo в пруду́.",
+   "examples": [
+    {
+     "text": "У́тки пла́вают в пруду́.",
+     "es": "Los patos nadan en el estanque.",
+     "highlight": "пруду",
+     "translit": "útki plávaût v prudú.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "Revisado: Preposicional о пру́де y locativo в пруду́ (OpenRussian los mezcla).",
+     "formas confirmadas por OpenCorpora: 13/13",
+     "formas con un único acento marcado: 13/13 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.26)"
+    ]
+   }
+  },
+  {
+   "id": "ru:полёт:noun:1",
+   "lang": "ru",
+   "lemma": "полёт",
+   "lemma_accented": "полёт",
+   "translit": "polët",
+   "pos": "noun",
+   "gender": "m",
+   "animate": false,
+   "irregular": false,
+   "glosses_es": [
+    "vuelo"
+   ],
+   "categories": [
+    "transporte"
+   ],
+   "cefr": "B1",
+   "freq_rank": 7011,
+   "zipf": 4.04,
+   "forms": [
+    {
+     "form": "полёт",
+     "tags": [
+      "N",
+      "NOM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "polët"
+    },
+    {
+     "form": "полёта",
+     "tags": [
+      "N",
+      "GEN",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "polëta"
+    },
+    {
+     "form": "полёту",
+     "tags": [
+      "N",
+      "DAT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "polëtu"
+    },
+    {
+     "form": "полёт",
+     "tags": [
+      "N",
+      "ACC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "polët"
+    },
+    {
+     "form": "полётом",
+     "tags": [
+      "N",
+      "INS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "polëtom"
+    },
+    {
+     "form": "полёте",
+     "tags": [
+      "N",
+      "ESS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "polëte"
+    },
+    {
+     "form": "полёты",
+     "tags": [
+      "N",
+      "NOM",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "polëty"
+    },
+    {
+     "form": "полётов",
+     "tags": [
+      "N",
+      "GEN",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "polëtov"
+    },
+    {
+     "form": "полётам",
+     "tags": [
+      "N",
+      "DAT",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "polëtam"
+    },
+    {
+     "form": "полёты",
+     "tags": [
+      "N",
+      "ACC",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "polëty"
+    },
+    {
+     "form": "полётами",
+     "tags": [
+      "N",
+      "INS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "polëtami"
+    },
+    {
+     "form": "полётах",
+     "tags": [
+      "N",
+      "ESS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "polëtah"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Полёт дли́лся три часа́.",
+     "es": "El vuelo duró tres horas.",
+     "highlight": "полет",
+     "translit": "polët dlílsâ tri časá.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.04)"
+    ]
+   }
+  },
+  {
+   "id": "ru:посадка:noun:1",
+   "lang": "ru",
+   "lemma": "посадка",
+   "lemma_accented": "поса́дка",
+   "translit": "posádka",
+   "pos": "noun",
+   "gender": "f",
+   "animate": false,
+   "irregular": false,
+   "glosses_es": [
+    "embarque",
+    "aterrizaje",
+    "plantación"
+   ],
+   "categories": [
+    "viajes"
+   ],
+   "cefr": "A2",
+   "freq_rank": 8202,
+   "zipf": 4.58,
+   "forms": [
+    {
+     "form": "поса́дка",
+     "tags": [
+      "N",
+      "NOM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "posádka"
+    },
+    {
+     "form": "поса́дки",
+     "tags": [
+      "N",
+      "GEN",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "posádki"
+    },
+    {
+     "form": "поса́дке",
+     "tags": [
+      "N",
+      "DAT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "posádke"
+    },
+    {
+     "form": "поса́дку",
+     "tags": [
+      "N",
+      "ACC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "posádku"
+    },
+    {
+     "form": "поса́дкой, поса́дкою",
+     "tags": [
+      "N",
+      "INS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "posádkoj"
+    },
+    {
+     "form": "поса́дке",
+     "tags": [
+      "N",
+      "ESS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "posádke"
+    },
+    {
+     "form": "поса́дки",
+     "tags": [
+      "N",
+      "NOM",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "posádki"
+    },
+    {
+     "form": "поса́док",
+     "tags": [
+      "N",
+      "GEN",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "posádok"
+    },
+    {
+     "form": "поса́дкам",
+     "tags": [
+      "N",
+      "DAT",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "posádkam"
+    },
+    {
+     "form": "поса́дки",
+     "tags": [
+      "N",
+      "ACC",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "posádki"
+    },
+    {
+     "form": "поса́дками",
+     "tags": [
+      "N",
+      "INS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "posádkami"
+    },
+    {
+     "form": "поса́дках",
+     "tags": [
+      "N",
+      "ESS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "posádkah"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Поса́дка на рейс.",
+     "es": "Embarque del vuelo.",
+     "highlight": "посадка",
+     "translit": "posádka na rejs.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.58)"
+    ]
+   }
+  },
+  {
+   "id": "ru:вагон:noun:1",
+   "lang": "ru",
+   "lemma": "вагон",
+   "lemma_accented": "ваго́н",
+   "translit": "vagón",
+   "pos": "noun",
+   "gender": "m",
+   "animate": false,
+   "irregular": false,
+   "glosses_es": [
+    "vagón"
+   ],
+   "categories": [
+    "transporte"
+   ],
+   "cefr": "A2",
+   "freq_rank": 5812,
+   "zipf": 4.73,
+   "forms": [
+    {
+     "form": "ваго́н",
+     "tags": [
+      "N",
+      "NOM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "vagón"
+    },
+    {
+     "form": "ваго́на",
+     "tags": [
+      "N",
+      "GEN",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "vagóna"
+    },
+    {
+     "form": "ваго́ну",
+     "tags": [
+      "N",
+      "DAT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "vagónu"
+    },
+    {
+     "form": "ваго́н",
+     "tags": [
+      "N",
+      "ACC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "vagón"
+    },
+    {
+     "form": "ваго́ном",
+     "tags": [
+      "N",
+      "INS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "vagónom"
+    },
+    {
+     "form": "ваго́не",
+     "tags": [
+      "N",
+      "ESS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "vagóne"
+    },
+    {
+     "form": "ваго́ны",
+     "tags": [
+      "N",
+      "NOM",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "vagóny"
+    },
+    {
+     "form": "ваго́нов",
+     "tags": [
+      "N",
+      "GEN",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "vagónov"
+    },
+    {
+     "form": "ваго́нам",
+     "tags": [
+      "N",
+      "DAT",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "vagónam"
+    },
+    {
+     "form": "ваго́ны",
+     "tags": [
+      "N",
+      "ACC",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "vagóny"
+    },
+    {
+     "form": "ваго́нами",
+     "tags": [
+      "N",
+      "INS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "vagónami"
+    },
+    {
+     "form": "ваго́нах",
+     "tags": [
+      "N",
+      "ESS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "vagónah"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Наш ваго́н но́мер пять.",
+     "es": "Nuestro vagón es el número cinco.",
+     "highlight": "вагон",
+     "translit": "naš vagón nómer pâtʹ.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.73)"
+    ]
+   }
+  },
+  {
+   "id": "ru:расписание:noun:1",
+   "lang": "ru",
+   "lemma": "расписание",
+   "lemma_accented": "расписа́ние",
+   "translit": "raspisánie",
+   "pos": "noun",
+   "gender": "n",
+   "animate": false,
+   "irregular": false,
+   "glosses_es": [
+    "horario"
+   ],
+   "categories": [
+    "transporte"
+   ],
+   "cefr": "B1",
+   "freq_rank": 7516,
+   "zipf": 4.38,
+   "forms": [
+    {
+     "form": "расписа́ние",
+     "tags": [
+      "N",
+      "NOM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "raspisánie"
+    },
+    {
+     "form": "расписа́ния",
+     "tags": [
+      "N",
+      "GEN",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "raspisániâ"
+    },
+    {
+     "form": "расписа́нию",
+     "tags": [
+      "N",
+      "DAT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "raspisániû"
+    },
+    {
+     "form": "расписа́ние",
+     "tags": [
+      "N",
+      "ACC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "raspisánie"
+    },
+    {
+     "form": "расписа́нием",
+     "tags": [
+      "N",
+      "INS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "raspisániem"
+    },
+    {
+     "form": "расписа́нии",
+     "tags": [
+      "N",
+      "ESS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "raspisánii"
+    },
+    {
+     "form": "расписа́ния",
+     "tags": [
+      "N",
+      "NOM",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "raspisániâ"
+    },
+    {
+     "form": "расписа́ний",
+     "tags": [
+      "N",
+      "GEN",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "raspisánij"
+    },
+    {
+     "form": "расписа́ниям",
+     "tags": [
+      "N",
+      "DAT",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "raspisániâm"
+    },
+    {
+     "form": "расписа́ния",
+     "tags": [
+      "N",
+      "ACC",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "raspisániâ"
+    },
+    {
+     "form": "расписа́ниями",
+     "tags": [
+      "N",
+      "INS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "raspisániâmi"
+    },
+    {
+     "form": "расписа́ниях",
+     "tags": [
+      "N",
+      "ESS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "raspisániâh"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Расписа́ние поездо́в.",
+     "es": "Horario de trenes.",
+     "highlight": "расписание",
+     "translit": "raspisánie poezdóv.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.38)"
+    ]
+   }
+  },
+  {
+   "id": "ru:дорожка:noun:1",
+   "lang": "ru",
+   "lemma": "дорожка",
+   "lemma_accented": "доро́жка",
+   "translit": "doróžka",
+   "pos": "noun",
+   "gender": "f",
+   "animate": false,
+   "irregular": false,
+   "glosses_es": [
+    "camino",
+    "senda"
+   ],
+   "categories": [
+    "lugares"
+   ],
+   "cefr": "B1",
+   "freq_rank": 15475,
+   "zipf": 4.37,
+   "forms": [
+    {
+     "form": "доро́жка",
+     "tags": [
+      "N",
+      "NOM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "doróžka"
+    },
+    {
+     "form": "доро́жки",
+     "tags": [
+      "N",
+      "GEN",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "doróžki"
+    },
+    {
+     "form": "доро́жке",
+     "tags": [
+      "N",
+      "DAT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "doróžke"
+    },
+    {
+     "form": "доро́жку",
+     "tags": [
+      "N",
+      "ACC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "doróžku"
+    },
+    {
+     "form": "доро́жкой, доро́жкою",
+     "tags": [
+      "N",
+      "INS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "doróžkoj"
+    },
+    {
+     "form": "доро́жке",
+     "tags": [
+      "N",
+      "ESS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "doróžke"
+    },
+    {
+     "form": "доро́жки",
+     "tags": [
+      "N",
+      "NOM",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "doróžki"
+    },
+    {
+     "form": "доро́жек",
+     "tags": [
+      "N",
+      "GEN",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "doróžek"
+    },
+    {
+     "form": "доро́жкам",
+     "tags": [
+      "N",
+      "DAT",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "doróžkam"
+    },
+    {
+     "form": "доро́жки",
+     "tags": [
+      "N",
+      "ACC",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "doróžki"
+    },
+    {
+     "form": "доро́жками",
+     "tags": [
+      "N",
+      "INS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "doróžkami"
+    },
+    {
+     "form": "доро́жках",
+     "tags": [
+      "N",
+      "ESS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "doróžkah"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Доро́жка в саду́.",
+     "es": "El sendero del jardín.",
+     "highlight": "дорожка",
+     "translit": "doróžka v sadú.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.37)"
+    ]
+   }
+  },
+  {
+   "id": "ru:скамейка:noun:1",
+   "lang": "ru",
+   "lemma": "скамейка",
+   "lemma_accented": "скаме́йка",
+   "translit": "skaméjka",
+   "pos": "noun",
+   "gender": "f",
+   "animate": false,
+   "irregular": false,
+   "glosses_es": [
+    "banco (asiento)"
+   ],
+   "categories": [
+    "ciudad"
+   ],
+   "cefr": "B1",
+   "freq_rank": 21914,
+   "zipf": 4.07,
+   "forms": [
+    {
+     "form": "скаме́йка",
+     "tags": [
+      "N",
+      "NOM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "skaméjka"
+    },
+    {
+     "form": "скаме́йки",
+     "tags": [
+      "N",
+      "GEN",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "skaméjki"
+    },
+    {
+     "form": "скаме́йке",
+     "tags": [
+      "N",
+      "DAT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "skaméjke"
+    },
+    {
+     "form": "скаме́йку",
+     "tags": [
+      "N",
+      "ACC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "skaméjku"
+    },
+    {
+     "form": "скаме́йкой, скаме́йкою",
+     "tags": [
+      "N",
+      "INS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "skaméjkoj"
+    },
+    {
+     "form": "скаме́йке",
+     "tags": [
+      "N",
+      "ESS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "skaméjke"
+    },
+    {
+     "form": "скаме́йки",
+     "tags": [
+      "N",
+      "NOM",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "skaméjki"
+    },
+    {
+     "form": "скаме́ек",
+     "tags": [
+      "N",
+      "GEN",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "skaméek"
+    },
+    {
+     "form": "скаме́йкам",
+     "tags": [
+      "N",
+      "DAT",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "skaméjkam"
+    },
+    {
+     "form": "скаме́йки",
+     "tags": [
+      "N",
+      "ACC",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "skaméjki"
+    },
+    {
+     "form": "скаме́йками",
+     "tags": [
+      "N",
+      "INS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "skaméjkami"
+    },
+    {
+     "form": "скаме́йках",
+     "tags": [
+      "N",
+      "ESS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "skaméjkah"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Ся́дем на скаме́йку.",
+     "es": "Sentémonos en el banco.",
+     "highlight": "скамейку",
+     "translit": "sấdem na skaméjku.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.07)"
+    ]
+   }
+  },
+  {
+   "id": "ru:фонтан:noun:1",
+   "lang": "ru",
+   "lemma": "фонтан",
+   "lemma_accented": "фонта́н",
+   "translit": "fontán",
+   "pos": "noun",
+   "gender": "m",
+   "animate": false,
+   "irregular": false,
+   "glosses_es": [
+    "fuente"
+   ],
+   "categories": [
+    "ciudad"
+   ],
+   "cefr": "B1",
+   "freq_rank": 13656,
+   "zipf": 4.22,
+   "forms": [
+    {
+     "form": "фонта́н",
+     "tags": [
+      "N",
+      "NOM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "fontán"
+    },
+    {
+     "form": "фонта́на",
+     "tags": [
+      "N",
+      "GEN",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "fontána"
+    },
+    {
+     "form": "фонта́ну",
+     "tags": [
+      "N",
+      "DAT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "fontánu"
+    },
+    {
+     "form": "фонта́н",
+     "tags": [
+      "N",
+      "ACC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "fontán"
+    },
+    {
+     "form": "фонта́ном",
+     "tags": [
+      "N",
+      "INS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "fontánom"
+    },
+    {
+     "form": "фонта́не",
+     "tags": [
+      "N",
+      "ESS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "fontáne"
+    },
+    {
+     "form": "фонта́ны",
+     "tags": [
+      "N",
+      "NOM",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "fontány"
+    },
+    {
+     "form": "фонта́нов",
+     "tags": [
+      "N",
+      "GEN",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "fontánov"
+    },
+    {
+     "form": "фонта́нам",
+     "tags": [
+      "N",
+      "DAT",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "fontánam"
+    },
+    {
+     "form": "фонта́ны",
+     "tags": [
+      "N",
+      "ACC",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "fontány"
+    },
+    {
+     "form": "фонта́нами",
+     "tags": [
+      "N",
+      "INS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "fontánami"
+    },
+    {
+     "form": "фонта́нах",
+     "tags": [
+      "N",
+      "ESS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "fontánah"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Фонта́н в па́рке.",
+     "es": "La fuente del parque.",
+     "highlight": "фонтан",
+     "translit": "fontán v párke.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.22)"
+    ]
+   }
+  },
+  {
+   "id": "ru:собор:noun:1",
+   "lang": "ru",
+   "lemma": "собор",
+   "lemma_accented": "собо́р",
+   "translit": "sobór",
+   "pos": "noun",
+   "gender": "m",
+   "animate": false,
+   "irregular": false,
+   "glosses_es": [
+    "catedral"
+   ],
+   "categories": [
+    "cultura"
+   ],
+   "cefr": "A2",
+   "freq_rank": 7350,
+   "zipf": 4.59,
+   "forms": [
+    {
+     "form": "собо́р",
+     "tags": [
+      "N",
+      "NOM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "sobór"
+    },
+    {
+     "form": "собо́ра",
+     "tags": [
+      "N",
+      "GEN",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "sobóra"
+    },
+    {
+     "form": "собо́ру",
+     "tags": [
+      "N",
+      "DAT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "sobóru"
+    },
+    {
+     "form": "собо́р",
+     "tags": [
+      "N",
+      "ACC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "sobór"
+    },
+    {
+     "form": "собо́ром",
+     "tags": [
+      "N",
+      "INS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "sobórom"
+    },
+    {
+     "form": "собо́ре",
+     "tags": [
+      "N",
+      "ESS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "sobóre"
+    },
+    {
+     "form": "собо́ры",
+     "tags": [
+      "N",
+      "NOM",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "sobóry"
+    },
+    {
+     "form": "собо́ров",
+     "tags": [
+      "N",
+      "GEN",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "sobórov"
+    },
+    {
+     "form": "собо́рам",
+     "tags": [
+      "N",
+      "DAT",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "sobóram"
+    },
+    {
+     "form": "собо́ры",
+     "tags": [
+      "N",
+      "ACC",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "sobóry"
+    },
+    {
+     "form": "собо́рами",
+     "tags": [
+      "N",
+      "INS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "sobórami"
+    },
+    {
+     "form": "собо́рах",
+     "tags": [
+      "N",
+      "ESS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "sobórah"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Краси́вый собо́р.",
+     "es": "Una catedral bonita.",
+     "highlight": "собор",
+     "translit": "krasívyj sobór.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.59)"
+    ]
+   }
+  },
+  {
+   "id": "ru:дворец:noun:1",
+   "lang": "ru",
+   "lemma": "дворец",
+   "lemma_accented": "дворе́ц",
+   "translit": "dvoréc",
+   "pos": "noun",
+   "gender": "m",
+   "animate": false,
+   "irregular": false,
+   "glosses_es": [
+    "palacio"
+   ],
+   "categories": [
+    "cultura"
+   ],
+   "cefr": "A2",
+   "freq_rank": 4295,
+   "zipf": 4.84,
+   "forms": [
+    {
+     "form": "дворе́ц",
+     "tags": [
+      "N",
+      "NOM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "dvoréc"
+    },
+    {
+     "form": "дворца́",
+     "tags": [
+      "N",
+      "GEN",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "dvorcá"
+    },
+    {
+     "form": "дворцу́",
+     "tags": [
+      "N",
+      "DAT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "dvorcú"
+    },
+    {
+     "form": "дворе́ц",
+     "tags": [
+      "N",
+      "ACC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "dvoréc"
+    },
+    {
+     "form": "дворцо́м",
+     "tags": [
+      "N",
+      "INS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "dvorcóm"
+    },
+    {
+     "form": "дворце́",
+     "tags": [
+      "N",
+      "ESS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "dvorcé"
+    },
+    {
+     "form": "дворцы́",
+     "tags": [
+      "N",
+      "NOM",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "dvorcý"
+    },
+    {
+     "form": "дворцо́в",
+     "tags": [
+      "N",
+      "GEN",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "dvorcóv"
+    },
+    {
+     "form": "дворца́м",
+     "tags": [
+      "N",
+      "DAT",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "dvorcám"
+    },
+    {
+     "form": "дворцы́",
+     "tags": [
+      "N",
+      "ACC",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "dvorcý"
+    },
+    {
+     "form": "дворца́ми",
+     "tags": [
+      "N",
+      "INS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "dvorcámi"
+    },
+    {
+     "form": "дворца́х",
+     "tags": [
+      "N",
+      "ESS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "dvorcáh"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Зи́мний дворе́ц.",
+     "es": "El Palacio de Invierno.",
+     "highlight": "дворец",
+     "translit": "zímnij dvoréc.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.84)"
+    ]
+   }
+  },
+  {
+   "id": "ru:крепость:noun:1",
+   "lang": "ru",
+   "lemma": "крепость",
+   "lemma_accented": "кре́пость",
+   "translit": "krépostʹ",
+   "pos": "noun",
+   "gender": "f",
+   "animate": false,
+   "irregular": false,
+   "glosses_es": [
+    "fortaleza"
+   ],
+   "categories": [
+    "cultura"
+   ],
+   "cefr": "A2",
+   "freq_rank": 5844,
+   "zipf": 4.58,
+   "forms": [
+    {
+     "form": "кре́пость",
+     "tags": [
+      "N",
+      "NOM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "krépostʹ"
+    },
+    {
+     "form": "кре́пости",
+     "tags": [
+      "N",
+      "GEN",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "kréposti"
+    },
+    {
+     "form": "кре́пости",
+     "tags": [
+      "N",
+      "DAT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "kréposti"
+    },
+    {
+     "form": "кре́пость",
+     "tags": [
+      "N",
+      "ACC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "krépostʹ"
+    },
+    {
+     "form": "кре́постью",
+     "tags": [
+      "N",
+      "INS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "krépostʹû"
+    },
+    {
+     "form": "кре́пости",
+     "tags": [
+      "N",
+      "ESS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "kréposti"
+    },
+    {
+     "form": "кре́пости",
+     "tags": [
+      "N",
+      "NOM",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "kréposti"
+    },
+    {
+     "form": "кре́постей",
+     "tags": [
+      "N",
+      "GEN",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "krépostej"
+    },
+    {
+     "form": "кре́постям",
+     "tags": [
+      "N",
+      "DAT",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "krépostâm"
+    },
+    {
+     "form": "кре́пости",
+     "tags": [
+      "N",
+      "ACC",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "kréposti"
+    },
+    {
+     "form": "кре́постями",
+     "tags": [
+      "N",
+      "INS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "krépostâmi"
+    },
+    {
+     "form": "кре́постях",
+     "tags": [
+      "N",
+      "ESS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "krépostâh"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Петропа́вловская кре́пость.",
+     "es": "La fortaleza de Pedro y Pablo.",
+     "highlight": "крепость",
+     "translit": "petropávlovskaâ krépostʹ.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.58)"
+    ]
+   }
+  },
+  {
+   "id": "ru:библиотека:noun:1",
+   "lang": "ru",
+   "lemma": "библиотека",
+   "lemma_accented": "библиоте́ка",
+   "translit": "bibliotéka",
+   "pos": "noun",
+   "gender": "f",
+   "animate": false,
+   "irregular": false,
+   "glosses_es": [
+    "biblioteca"
+   ],
+   "categories": [
+    "educacion"
+   ],
+   "cefr": "A2",
+   "freq_rank": 3933,
+   "zipf": 4.9,
+   "forms": [
+    {
+     "form": "библиоте́ка",
+     "tags": [
+      "N",
+      "NOM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "bibliotéka"
+    },
+    {
+     "form": "библиоте́ки",
+     "tags": [
+      "N",
+      "GEN",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "bibliotéki"
+    },
+    {
+     "form": "библиоте́ке",
+     "tags": [
+      "N",
+      "DAT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "bibliotéke"
+    },
+    {
+     "form": "библиоте́ку",
+     "tags": [
+      "N",
+      "ACC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "bibliotéku"
+    },
+    {
+     "form": "библиоте́кой, библиоте́кою",
+     "tags": [
+      "N",
+      "INS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "bibliotékoj"
+    },
+    {
+     "form": "библиоте́ке",
+     "tags": [
+      "N",
+      "ESS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "bibliotéke"
+    },
+    {
+     "form": "библиоте́ки",
+     "tags": [
+      "N",
+      "NOM",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "bibliotéki"
+    },
+    {
+     "form": "библиоте́к",
+     "tags": [
+      "N",
+      "GEN",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "biblioték"
+    },
+    {
+     "form": "библиоте́кам",
+     "tags": [
+      "N",
+      "DAT",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "bibliotékam"
+    },
+    {
+     "form": "библиоте́ки",
+     "tags": [
+      "N",
+      "ACC",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "bibliotéki"
+    },
+    {
+     "form": "библиоте́ками",
+     "tags": [
+      "N",
+      "INS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "bibliotékami"
+    },
+    {
+     "form": "библиоте́ках",
+     "tags": [
+      "N",
+      "ESS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "bibliotékah"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Я иду́ в библиоте́ку.",
+     "es": "Voy a la biblioteca.",
+     "highlight": "библиотеку",
+     "translit": "â idú v bibliotéku.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.9)"
+    ]
+   }
+  },
+  {
+   "id": "ru:стадион:noun:1",
+   "lang": "ru",
+   "lemma": "стадион",
+   "lemma_accented": "стадио́н",
+   "translit": "stadión",
+   "pos": "noun",
+   "gender": "m",
+   "animate": false,
+   "irregular": false,
+   "glosses_es": [
+    "estadio"
+   ],
+   "categories": [
+    "deporte"
+   ],
+   "cefr": "A2",
+   "freq_rank": 4706,
+   "zipf": 4.76,
+   "forms": [
+    {
+     "form": "стадио́н",
+     "tags": [
+      "N",
+      "NOM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "stadión"
+    },
+    {
+     "form": "стадио́на",
+     "tags": [
+      "N",
+      "GEN",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "stadióna"
+    },
+    {
+     "form": "стадио́ну",
+     "tags": [
+      "N",
+      "DAT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "stadiónu"
+    },
+    {
+     "form": "стадио́н",
+     "tags": [
+      "N",
+      "ACC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "stadión"
+    },
+    {
+     "form": "стадио́ном",
+     "tags": [
+      "N",
+      "INS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "stadiónom"
+    },
+    {
+     "form": "стадио́не",
+     "tags": [
+      "N",
+      "ESS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "stadióne"
+    },
+    {
+     "form": "стадио́ны",
+     "tags": [
+      "N",
+      "NOM",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "stadióny"
+    },
+    {
+     "form": "стадио́нов",
+     "tags": [
+      "N",
+      "GEN",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "stadiónov"
+    },
+    {
+     "form": "стадио́нам",
+     "tags": [
+      "N",
+      "DAT",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "stadiónam"
+    },
+    {
+     "form": "стадио́ны",
+     "tags": [
+      "N",
+      "ACC",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "stadióny"
+    },
+    {
+     "form": "стадио́нами",
+     "tags": [
+      "N",
+      "INS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "stadiónami"
+    },
+    {
+     "form": "стадио́нах",
+     "tags": [
+      "N",
+      "ESS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "stadiónah"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Большо́й стадио́н.",
+     "es": "Un gran estadio.",
+     "highlight": "стадион",
+     "translit": "bolʹšój stadión.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.76)"
+    ]
+   }
+  },
+  {
+   "id": "ru:бассейн:noun:1",
+   "lang": "ru",
+   "lemma": "бассейн",
+   "lemma_accented": "бассе́йн",
+   "translit": "basséjn",
+   "pos": "noun",
+   "gender": "m",
+   "animate": false,
+   "irregular": false,
+   "glosses_es": [
+    "piscina"
+   ],
+   "categories": [
+    "deporte"
+   ],
+   "cefr": "A2",
+   "freq_rank": 5678,
+   "zipf": 4.72,
+   "forms": [
+    {
+     "form": "бассе́йн",
+     "tags": [
+      "N",
+      "NOM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "basséjn"
+    },
+    {
+     "form": "бассе́йна",
+     "tags": [
+      "N",
+      "GEN",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "basséjna"
+    },
+    {
+     "form": "бассе́йну",
+     "tags": [
+      "N",
+      "DAT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "basséjnu"
+    },
+    {
+     "form": "бассе́йн",
+     "tags": [
+      "N",
+      "ACC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "basséjn"
+    },
+    {
+     "form": "бассе́йном",
+     "tags": [
+      "N",
+      "INS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "basséjnom"
+    },
+    {
+     "form": "бассе́йне",
+     "tags": [
+      "N",
+      "ESS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "basséjne"
+    },
+    {
+     "form": "бассе́йны",
+     "tags": [
+      "N",
+      "NOM",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "basséjny"
+    },
+    {
+     "form": "бассе́йнов",
+     "tags": [
+      "N",
+      "GEN",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "basséjnov"
+    },
+    {
+     "form": "бассе́йнам",
+     "tags": [
+      "N",
+      "DAT",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "basséjnam"
+    },
+    {
+     "form": "бассе́йны",
+     "tags": [
+      "N",
+      "ACC",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "basséjny"
+    },
+    {
+     "form": "бассе́йнами",
+     "tags": [
+      "N",
+      "INS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "basséjnami"
+    },
+    {
+     "form": "бассе́йнах",
+     "tags": [
+      "N",
+      "ESS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "basséjnah"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Я хожу́ в бассе́йн.",
+     "es": "Voy a la piscina.",
+     "highlight": "бассейн",
+     "translit": "â hožú v basséjn.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.72)"
+    ]
+   }
+  },
+  {
+   "id": "ru:спортзал:noun:1",
+   "lang": "ru",
+   "lemma": "спортзал",
+   "lemma_accented": "спортза́л",
+   "translit": "sportzál",
+   "pos": "noun",
+   "gender": "m",
+   "animate": false,
+   "irregular": false,
+   "glosses_es": [
+    "gimnasio"
+   ],
+   "categories": [
+    "deporte"
+   ],
+   "cefr": "B2",
+   "freq_rank": 27405,
+   "zipf": 3.81,
+   "forms": [
+    {
+     "form": "спортза́л",
+     "tags": [
+      "N",
+      "NOM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "sportzál"
+    },
+    {
+     "form": "спортза́ла",
+     "tags": [
+      "N",
+      "GEN",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "sportzála"
+    },
+    {
+     "form": "спортза́лу",
+     "tags": [
+      "N",
+      "DAT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "sportzálu"
+    },
+    {
+     "form": "спортза́л",
+     "tags": [
+      "N",
+      "ACC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "sportzál"
+    },
+    {
+     "form": "спортза́лом",
+     "tags": [
+      "N",
+      "INS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "sportzálom"
+    },
+    {
+     "form": "спортза́ле",
+     "tags": [
+      "N",
+      "ESS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "sportzále"
+    },
+    {
+     "form": "спортза́лы",
+     "tags": [
+      "N",
+      "NOM",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "sportzály"
+    },
+    {
+     "form": "спортза́лов",
+     "tags": [
+      "N",
+      "GEN",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "sportzálov"
+    },
+    {
+     "form": "спортза́лам",
+     "tags": [
+      "N",
+      "DAT",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "sportzálam"
+    },
+    {
+     "form": "спортза́лы",
+     "tags": [
+      "N",
+      "ACC",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "sportzály"
+    },
+    {
+     "form": "спортза́лами",
+     "tags": [
+      "N",
+      "INS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "sportzálami"
+    },
+    {
+     "form": "спортза́лах",
+     "tags": [
+      "N",
+      "ESS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "sportzálah"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Он хо́дит в спортза́л.",
+     "es": "Va al gimnasio.",
+     "highlight": "спортзал",
+     "translit": "on hódit v sportzál.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 3.81)"
+    ]
+   }
+  },
+  {
+   "id": "ru:зарядить:verb:1",
+   "lang": "ru",
+   "lemma": "зарядить",
+   "lemma_accented": "заряди́ть",
+   "translit": "zarâdítʹ",
+   "pos": "verb",
+   "aspect": "pfv",
+   "aspect_partner": "заряжать",
+   "irregular": false,
+   "glosses_es": [
+    "cargar (batería)"
+   ],
+   "categories": [
+    "tecnologia"
+   ],
+   "cefr": "B2",
+   "freq_rank": 43469,
+   "zipf": 3.55,
+   "forms": [
+    {
+     "form": "заряжу́",
+     "tags": [
+      "V",
+      "FUT",
+      "1",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "zarâžú"
+    },
+    {
+     "form": "заряди́шь",
+     "tags": [
+      "V",
+      "FUT",
+      "2",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "zarâdíšʹ"
+    },
+    {
+     "form": "заряди́т",
+     "tags": [
+      "V",
+      "FUT",
+      "3",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "zarâdít"
+    },
+    {
+     "form": "заряди́м",
+     "tags": [
+      "V",
+      "FUT",
+      "1",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "zarâdím"
+    },
+    {
+     "form": "заряди́те",
+     "tags": [
+      "V",
+      "FUT",
+      "2",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "zarâdíte"
+    },
+    {
+     "form": "зарядя́т",
+     "tags": [
+      "V",
+      "FUT",
+      "3",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "zarâdất"
+    },
+    {
+     "form": "заряди́л",
+     "tags": [
+      "V",
+      "PST",
+      "MASC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "zarâdíl"
+    },
+    {
+     "form": "заряди́ла",
+     "tags": [
+      "V",
+      "PST",
+      "FEM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "zarâdíla"
+    },
+    {
+     "form": "заряди́ло",
+     "tags": [
+      "V",
+      "PST",
+      "NEUT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "zarâdílo"
+    },
+    {
+     "form": "заряди́ли",
+     "tags": [
+      "V",
+      "PST",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "zarâdíli"
+    },
+    {
+     "form": "заряди́",
+     "tags": [
+      "V",
+      "IMP",
+      "2",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "zarâdí"
+    },
+    {
+     "form": "заряди́те",
+     "tags": [
+      "V",
+      "IMP",
+      "2",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "zarâdíte"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Мне ну́жно заряди́ть телефо́н.",
+     "es": "Tengo que cargar el móvil.",
+     "highlight": "зарядить",
+     "translit": "mne núžno zarâdítʹ telefón.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 3.55)"
+    ]
+   }
+  },
+  {
+   "id": "ru:включать:verb:1",
+   "lang": "ru",
+   "lemma": "включать",
+   "lemma_accented": "включа́ть",
+   "translit": "vklûčátʹ",
+   "pos": "verb",
+   "aspect": "ipfv",
+   "aspect_partner": "включить",
+   "irregular": false,
+   "glosses_es": [
+    "encender",
+    "incluir"
+   ],
+   "categories": [
+    "tecnologia"
+   ],
+   "cefr": "A2",
+   "freq_rank": 3002,
+   "zipf": 4.81,
+   "forms": [
+    {
+     "form": "включа́ю",
+     "tags": [
+      "V",
+      "PRS",
+      "1",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "vklûčáû"
+    },
+    {
+     "form": "включа́ешь",
+     "tags": [
+      "V",
+      "PRS",
+      "2",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "vklûčáešʹ"
+    },
+    {
+     "form": "включа́ет",
+     "tags": [
+      "V",
+      "PRS",
+      "3",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "vklûčáet"
+    },
+    {
+     "form": "включа́ем",
+     "tags": [
+      "V",
+      "PRS",
+      "1",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "vklûčáem"
+    },
+    {
+     "form": "включа́ете",
+     "tags": [
+      "V",
+      "PRS",
+      "2",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "vklûčáete"
+    },
+    {
+     "form": "включа́ют",
+     "tags": [
+      "V",
+      "PRS",
+      "3",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "vklûčáût"
+    },
+    {
+     "form": "включа́л",
+     "tags": [
+      "V",
+      "PST",
+      "MASC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "vklûčál"
+    },
+    {
+     "form": "включа́ла",
+     "tags": [
+      "V",
+      "PST",
+      "FEM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "vklûčála"
+    },
+    {
+     "form": "включа́ло",
+     "tags": [
+      "V",
+      "PST",
+      "NEUT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "vklûčálo"
+    },
+    {
+     "form": "включа́ли",
+     "tags": [
+      "V",
+      "PST",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "vklûčáli"
+    },
+    {
+     "form": "включа́й",
+     "tags": [
+      "V",
+      "IMP",
+      "2",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "vklûčáj"
+    },
+    {
+     "form": "включа́йте",
+     "tags": [
+      "V",
+      "IMP",
+      "2",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "vklûčájte"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Включа́й свет.",
+     "es": "Enciende la luz.",
+     "highlight": "включай",
+     "translit": "vklûčáj svet.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.81)"
+    ]
+   }
+  },
+  {
+   "id": "ru:выключать:verb:1",
+   "lang": "ru",
+   "lemma": "выключать",
+   "lemma_accented": "выключа́ть",
+   "translit": "vyklûčátʹ",
+   "pos": "verb",
+   "aspect": "ipfv",
+   "aspect_partner": "выключить",
+   "irregular": false,
+   "glosses_es": [
+    "apagar"
+   ],
+   "categories": [
+    "tecnologia"
+   ],
+   "cefr": "B2",
+   "freq_rank": 56515,
+   "zipf": 3.6,
+   "forms": [
+    {
+     "form": "выключа́ю",
+     "tags": [
+      "V",
+      "PRS",
+      "1",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "vyklûčáû"
+    },
+    {
+     "form": "выключа́ешь",
+     "tags": [
+      "V",
+      "PRS",
+      "2",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "vyklûčáešʹ"
+    },
+    {
+     "form": "выключа́ет",
+     "tags": [
+      "V",
+      "PRS",
+      "3",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "vyklûčáet"
+    },
+    {
+     "form": "выключа́ем",
+     "tags": [
+      "V",
+      "PRS",
+      "1",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "vyklûčáem"
+    },
+    {
+     "form": "выключа́ете",
+     "tags": [
+      "V",
+      "PRS",
+      "2",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "vyklûčáete"
+    },
+    {
+     "form": "выключа́ют",
+     "tags": [
+      "V",
+      "PRS",
+      "3",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "vyklûčáût"
+    },
+    {
+     "form": "выключа́л",
+     "tags": [
+      "V",
+      "PST",
+      "MASC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "vyklûčál"
+    },
+    {
+     "form": "выключа́ла",
+     "tags": [
+      "V",
+      "PST",
+      "FEM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "vyklûčála"
+    },
+    {
+     "form": "выключа́ло",
+     "tags": [
+      "V",
+      "PST",
+      "NEUT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "vyklûčálo"
+    },
+    {
+     "form": "выключа́ли",
+     "tags": [
+      "V",
+      "PST",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "vyklûčáli"
+    },
+    {
+     "form": "выключа́й",
+     "tags": [
+      "V",
+      "IMP",
+      "2",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "vyklûčáj"
+    },
+    {
+     "form": "выключа́йте",
+     "tags": [
+      "V",
+      "IMP",
+      "2",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "vyklûčájte"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Выключа́й телеви́зор.",
+     "es": "Apaga la tele.",
+     "highlight": "выключай",
+     "translit": "vyklûčáj televízor.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 3.6)"
+    ]
+   }
+  },
+  {
+   "id": "ru:закрываться:verb:1",
+   "lang": "ru",
+   "lemma": "закрываться",
+   "lemma_accented": "закрыва́ться",
+   "translit": "zakryvátʹsâ",
+   "pos": "verb",
+   "aspect": "ipfv",
+   "aspect_partner": "закрыться",
+   "irregular": false,
+   "glosses_es": [
+    "cerrarse"
+   ],
+   "categories": [
+    "compras"
+   ],
+   "cefr": "B1",
+   "freq_rank": 15798,
+   "zipf": 4.11,
+   "forms": [
+    {
+     "form": "закрыва́юсь",
+     "tags": [
+      "V",
+      "PRS",
+      "1",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "zakryváûsʹ"
+    },
+    {
+     "form": "закрыва́ешься",
+     "tags": [
+      "V",
+      "PRS",
+      "2",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "zakryváešʹsâ"
+    },
+    {
+     "form": "закрыва́ется",
+     "tags": [
+      "V",
+      "PRS",
+      "3",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "zakryváetsâ"
+    },
+    {
+     "form": "закрыва́емся",
+     "tags": [
+      "V",
+      "PRS",
+      "1",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "zakryváemsâ"
+    },
+    {
+     "form": "закрыва́етесь",
+     "tags": [
+      "V",
+      "PRS",
+      "2",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "zakryváetesʹ"
+    },
+    {
+     "form": "закрыва́ются",
+     "tags": [
+      "V",
+      "PRS",
+      "3",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "zakryváûtsâ"
+    },
+    {
+     "form": "закрыва́лся",
+     "tags": [
+      "V",
+      "PST",
+      "MASC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "zakryválsâ"
+    },
+    {
+     "form": "закрыва́лась",
+     "tags": [
+      "V",
+      "PST",
+      "FEM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "zakryválasʹ"
+    },
+    {
+     "form": "закрыва́лось",
+     "tags": [
+      "V",
+      "PST",
+      "NEUT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "zakryválosʹ"
+    },
+    {
+     "form": "закрыва́лись",
+     "tags": [
+      "V",
+      "PST",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "zakryválisʹ"
+    },
+    {
+     "form": "закрыва́йся",
+     "tags": [
+      "V",
+      "IMP",
+      "2",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "zakryvájsâ"
+    },
+    {
+     "form": "закрыва́йтесь",
+     "tags": [
+      "V",
+      "IMP",
+      "2",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "zakryvájtesʹ"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Магази́н закрыва́ется в де́вять.",
+     "es": "La tienda cierra a las nueve.",
+     "highlight": "закрывается",
+     "translit": "magazín zakryváetsâ v dévâtʹ.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.11)"
+    ]
+   }
+  },
+  {
+   "id": "ru:открываться:verb:1",
+   "lang": "ru",
+   "lemma": "открываться",
+   "lemma_accented": "открыва́ться",
+   "translit": "otkryvátʹsâ",
+   "pos": "verb",
+   "aspect": "ipfv",
+   "aspect_partner": "открыться",
+   "irregular": false,
+   "glosses_es": [
+    "abrirse"
+   ],
+   "categories": [
+    "compras"
+   ],
+   "cefr": "B1",
+   "freq_rank": 6002,
+   "zipf": 4.44,
+   "forms": [
+    {
+     "form": "открыва́юсь",
+     "tags": [
+      "V",
+      "PRS",
+      "1",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "otkryváûsʹ"
+    },
+    {
+     "form": "открыва́ешься",
+     "tags": [
+      "V",
+      "PRS",
+      "2",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "otkryváešʹsâ"
+    },
+    {
+     "form": "открыва́ется",
+     "tags": [
+      "V",
+      "PRS",
+      "3",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "otkryváetsâ"
+    },
+    {
+     "form": "открыва́емся",
+     "tags": [
+      "V",
+      "PRS",
+      "1",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "otkryváemsâ"
+    },
+    {
+     "form": "открыва́етесь",
+     "tags": [
+      "V",
+      "PRS",
+      "2",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "otkryváetesʹ"
+    },
+    {
+     "form": "открыва́ются",
+     "tags": [
+      "V",
+      "PRS",
+      "3",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "otkryváûtsâ"
+    },
+    {
+     "form": "открыва́лся",
+     "tags": [
+      "V",
+      "PST",
+      "MASC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "otkryválsâ"
+    },
+    {
+     "form": "открыва́лась",
+     "tags": [
+      "V",
+      "PST",
+      "FEM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "otkryválasʹ"
+    },
+    {
+     "form": "открыва́лось",
+     "tags": [
+      "V",
+      "PST",
+      "NEUT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "otkryválosʹ"
+    },
+    {
+     "form": "открыва́лись",
+     "tags": [
+      "V",
+      "PST",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "otkryválisʹ"
+    },
+    {
+     "form": "открыва́йся",
+     "tags": [
+      "V",
+      "IMP",
+      "2",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "otkryvájsâ"
+    },
+    {
+     "form": "открыва́йтесь",
+     "tags": [
+      "V",
+      "IMP",
+      "2",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "otkryvájtesʹ"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Музе́й открыва́ется в де́сять.",
+     "es": "El museo abre a las diez.",
+     "highlight": "открывается",
+     "translit": "muzéj otkryváetsâ v désâtʹ.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.44)"
+    ]
+   }
+  },
+  {
+   "id": "ru:кататься:verb:1",
+   "lang": "ru",
+   "lemma": "кататься",
+   "lemma_accented": "ката́ться",
+   "translit": "katátʹsâ",
+   "pos": "verb",
+   "aspect": "ipfv",
+   "aspect_partner": "покататься",
+   "irregular": false,
+   "glosses_es": [
+    "montar",
+    "patinar",
+    "pasear (en vehículo)"
+   ],
+   "categories": [
+    "tiempo_libre"
+   ],
+   "cefr": "B1",
+   "freq_rank": 10758,
+   "zipf": 4.3,
+   "forms": [
+    {
+     "form": "ката́юсь",
+     "tags": [
+      "V",
+      "PRS",
+      "1",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "katáûsʹ"
+    },
+    {
+     "form": "ката́ешься",
+     "tags": [
+      "V",
+      "PRS",
+      "2",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "katáešʹsâ"
+    },
+    {
+     "form": "ката́ется",
+     "tags": [
+      "V",
+      "PRS",
+      "3",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "katáetsâ"
+    },
+    {
+     "form": "ката́емся",
+     "tags": [
+      "V",
+      "PRS",
+      "1",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "katáemsâ"
+    },
+    {
+     "form": "ката́етесь",
+     "tags": [
+      "V",
+      "PRS",
+      "2",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "katáetesʹ"
+    },
+    {
+     "form": "ката́ются",
+     "tags": [
+      "V",
+      "PRS",
+      "3",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "katáûtsâ"
+    },
+    {
+     "form": "ката́лся",
+     "tags": [
+      "V",
+      "PST",
+      "MASC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "katálsâ"
+    },
+    {
+     "form": "ката́лась",
+     "tags": [
+      "V",
+      "PST",
+      "FEM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "katálasʹ"
+    },
+    {
+     "form": "ката́лось",
+     "tags": [
+      "V",
+      "PST",
+      "NEUT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "katálosʹ"
+    },
+    {
+     "form": "ката́лись",
+     "tags": [
+      "V",
+      "PST",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "katálisʹ"
+    },
+    {
+     "form": "ката́йся",
+     "tags": [
+      "V",
+      "IMP",
+      "2",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "katájsâ"
+    },
+    {
+     "form": "ката́йтесь",
+     "tags": [
+      "V",
+      "IMP",
+      "2",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "katájtesʹ"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Ката́ться на лы́жах.",
+     "es": "Esquiar.",
+     "highlight": "кататься",
+     "translit": "katátʹsâ na lýžah.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.3)"
+    ]
+   }
+  },
+  {
+   "id": "ru:лыжи:noun:1",
+   "lang": "ru",
+   "lemma": "лыжи",
+   "lemma_accented": "лы́жи",
+   "translit": "lýži",
+   "pos": "noun",
+   "gender": "f",
+   "animate": false,
+   "irregular": false,
+   "glosses_es": [
+    "esquís"
+   ],
+   "categories": [
+    "deporte"
+   ],
+   "cefr": "B1",
+   "freq_rank": 17533,
+   "zipf": 4.08,
+   "forms": [
+    {
+     "form": "лы́жи",
+     "tags": [
+      "N",
+      "NOM",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "lýži"
+    },
+    {
+     "form": "лыж",
+     "tags": [
+      "N",
+      "GEN",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "lyž"
+    },
+    {
+     "form": "лы́жам",
+     "tags": [
+      "N",
+      "DAT",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "lýžam"
+    },
+    {
+     "form": "лы́жи",
+     "tags": [
+      "N",
+      "ACC",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "lýži"
+    },
+    {
+     "form": "лы́жами",
+     "tags": [
+      "N",
+      "INS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "lýžami"
+    },
+    {
+     "form": "лы́жах",
+     "tags": [
+      "N",
+      "ESS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "lýžah"
+    }
+   ],
+   "usage_notes": "Solo plural.",
+   "examples": [
+    {
+     "text": "Но́вые лы́жи.",
+     "es": "Esquís nuevos.",
+     "highlight": "лыжи",
+     "translit": "nóvye lýži.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 6/6",
+     "formas con un único acento marcado: 6/6 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.08)"
+    ]
+   }
+  },
+  {
+   "id": "ru:коньки:noun:1",
+   "lang": "ru",
+   "lemma": "коньки",
+   "lemma_accented": "коньки́",
+   "translit": "konʹkí",
+   "pos": "noun",
+   "gender": "m",
+   "animate": false,
+   "irregular": false,
+   "glosses_es": [
+    "patines (de hielo)"
+   ],
+   "categories": [
+    "deporte"
+   ],
+   "cefr": "B2",
+   "freq_rank": 28207,
+   "zipf": 3.95,
+   "forms": [
+    {
+     "form": "конёк",
+     "tags": [
+      "N",
+      "NOM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "konëk"
+    },
+    {
+     "form": "конька́",
+     "tags": [
+      "N",
+      "GEN",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "konʹká"
+    },
+    {
+     "form": "коньку́",
+     "tags": [
+      "N",
+      "DAT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "konʹkú"
+    },
+    {
+     "form": "конёк",
+     "tags": [
+      "N",
+      "ACC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "konëk"
+    },
+    {
+     "form": "конько́м",
+     "tags": [
+      "N",
+      "INS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "konʹkóm"
+    },
+    {
+     "form": "коньке́",
+     "tags": [
+      "N",
+      "ESS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "konʹké"
+    },
+    {
+     "form": "коньки́",
+     "tags": [
+      "N",
+      "NOM",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "konʹkí"
+    },
+    {
+     "form": "конько́в",
+     "tags": [
+      "N",
+      "GEN",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "konʹkóv"
+    },
+    {
+     "form": "конька́м",
+     "tags": [
+      "N",
+      "DAT",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "konʹkám"
+    },
+    {
+     "form": "коньки́",
+     "tags": [
+      "N",
+      "ACC",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "konʹkí"
+    },
+    {
+     "form": "конька́ми",
+     "tags": [
+      "N",
+      "INS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "konʹkámi"
+    },
+    {
+     "form": "конька́х",
+     "tags": [
+      "N",
+      "ESS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "konʹkáh"
+    }
+   ],
+   "usage_notes": "Singular конёк.",
+   "examples": [
+    {
+     "text": "Ката́ться на конька́х.",
+     "es": "Patinar sobre hielo.",
+     "highlight": "коньках",
+     "translit": "katátʹsâ na konʹkáh.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 3.95)"
+    ]
+   }
+  },
+  {
+   "id": "ru:отпраздновать:verb:1",
+   "lang": "ru",
+   "lemma": "отпраздновать",
+   "lemma_accented": "отпра́здновать",
+   "translit": "otprázdnovatʹ",
+   "pos": "verb",
+   "aspect": "pfv",
+   "aspect_partner": "праздновать",
+   "irregular": false,
+   "glosses_es": [
+    "celebrar"
+   ],
+   "categories": [
+    "cultura"
+   ],
+   "cefr": "B2",
+   "freq_rank": 23118,
+   "zipf": 3.95,
+   "forms": [
+    {
+     "form": "отпра́здную",
+     "tags": [
+      "V",
+      "FUT",
+      "1",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "otprázdnuû"
+    },
+    {
+     "form": "отпра́зднуешь",
+     "tags": [
+      "V",
+      "FUT",
+      "2",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "otprázdnuešʹ"
+    },
+    {
+     "form": "отпра́зднует",
+     "tags": [
+      "V",
+      "FUT",
+      "3",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "otprázdnuet"
+    },
+    {
+     "form": "отпра́зднуем",
+     "tags": [
+      "V",
+      "FUT",
+      "1",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "otprázdnuem"
+    },
+    {
+     "form": "отпра́зднуете",
+     "tags": [
+      "V",
+      "FUT",
+      "2",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "otprázdnuete"
+    },
+    {
+     "form": "отпра́зднуют",
+     "tags": [
+      "V",
+      "FUT",
+      "3",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "otprázdnuût"
+    },
+    {
+     "form": "отпра́здновал",
+     "tags": [
+      "V",
+      "PST",
+      "MASC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "otprázdnoval"
+    },
+    {
+     "form": "отпра́здновала",
+     "tags": [
+      "V",
+      "PST",
+      "FEM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "otprázdnovala"
+    },
+    {
+     "form": "отпра́здновало",
+     "tags": [
+      "V",
+      "PST",
+      "NEUT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "otprázdnovalo"
+    },
+    {
+     "form": "отпра́здновали",
+     "tags": [
+      "V",
+      "PST",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "otprázdnovali"
+    },
+    {
+     "form": "отпра́зднуй",
+     "tags": [
+      "V",
+      "IMP",
+      "2",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "otprázdnuj"
+    },
+    {
+     "form": "отпра́зднуйте",
+     "tags": [
+      "V",
+      "IMP",
+      "2",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "otprázdnujte"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Мы отпра́здновали Но́вый год.",
+     "es": "Celebramos el Año Nuevo.",
+     "highlight": "отпраздновали",
+     "translit": "my otprázdnovali nóvyj god.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 3.95)"
+    ]
+   }
+  },
+  {
+   "id": "ru:праздновать:verb:1",
+   "lang": "ru",
+   "lemma": "праздновать",
+   "lemma_accented": "пра́здновать",
+   "translit": "prázdnovatʹ",
+   "pos": "verb",
+   "aspect": "ipfv",
+   "aspect_partner": "отпраздновать",
+   "irregular": false,
+   "glosses_es": [
+    "celebrar"
+   ],
+   "categories": [
+    "cultura"
+   ],
+   "cefr": "B1",
+   "freq_rank": 13850,
+   "zipf": 4.27,
+   "forms": [
+    {
+     "form": "пра́здную",
+     "tags": [
+      "V",
+      "PRS",
+      "1",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "prázdnuû"
+    },
+    {
+     "form": "пра́зднуешь",
+     "tags": [
+      "V",
+      "PRS",
+      "2",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "prázdnuešʹ"
+    },
+    {
+     "form": "пра́зднует",
+     "tags": [
+      "V",
+      "PRS",
+      "3",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "prázdnuet"
+    },
+    {
+     "form": "пра́зднуем",
+     "tags": [
+      "V",
+      "PRS",
+      "1",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "prázdnuem"
+    },
+    {
+     "form": "пра́зднуете",
+     "tags": [
+      "V",
+      "PRS",
+      "2",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "prázdnuete"
+    },
+    {
+     "form": "пра́зднуют",
+     "tags": [
+      "V",
+      "PRS",
+      "3",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "prázdnuût"
+    },
+    {
+     "form": "пра́здновал",
+     "tags": [
+      "V",
+      "PST",
+      "MASC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "prázdnoval"
+    },
+    {
+     "form": "пра́здновала",
+     "tags": [
+      "V",
+      "PST",
+      "FEM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "prázdnovala"
+    },
+    {
+     "form": "пра́здновало",
+     "tags": [
+      "V",
+      "PST",
+      "NEUT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "prázdnovalo"
+    },
+    {
+     "form": "пра́здновали",
+     "tags": [
+      "V",
+      "PST",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "prázdnovali"
+    },
+    {
+     "form": "пра́зднуй",
+     "tags": [
+      "V",
+      "IMP",
+      "2",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "prázdnuj"
+    },
+    {
+     "form": "пра́зднуйте",
+     "tags": [
+      "V",
+      "IMP",
+      "2",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "prázdnujte"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Как вы пра́зднуете Рождество́?",
+     "es": "¿Cómo celebráis la Navidad?",
+     "highlight": "празднуете",
+     "translit": "kak vy prázdnuete roždestvó?",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.27)"
+    ]
+   }
+  },
+  {
+   "id": "ru:ёлка:noun:1",
+   "lang": "ru",
+   "lemma": "ёлка",
+   "lemma_accented": "ёлка",
+   "translit": "ëlka",
+   "pos": "noun",
+   "gender": "f",
+   "animate": false,
+   "irregular": false,
+   "glosses_es": [
+    "abeto",
+    "árbol de Navidad"
+   ],
+   "categories": [
+    "cultura"
+   ],
+   "cefr": "B2",
+   "freq_rank": 25657,
+   "zipf": 3.61,
+   "forms": [
+    {
+     "form": "ёлка",
+     "tags": [
+      "N",
+      "NOM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "ëlka"
+    },
+    {
+     "form": "ёлки",
+     "tags": [
+      "N",
+      "GEN",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "ëlki"
+    },
+    {
+     "form": "ёлке",
+     "tags": [
+      "N",
+      "DAT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "ëlke"
+    },
+    {
+     "form": "ёлку",
+     "tags": [
+      "N",
+      "ACC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "ëlku"
+    },
+    {
+     "form": "ёлкой, ёлкою",
+     "tags": [
+      "N",
+      "INS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "ëlkoj"
+    },
+    {
+     "form": "ёлке",
+     "tags": [
+      "N",
+      "ESS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "ëlke"
+    },
+    {
+     "form": "ёлки",
+     "tags": [
+      "N",
+      "NOM",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "ëlki"
+    },
+    {
+     "form": "ёлок",
+     "tags": [
+      "N",
+      "GEN",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "ëlok"
+    },
+    {
+     "form": "ёлкам",
+     "tags": [
+      "N",
+      "DAT",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "ëlkam"
+    },
+    {
+     "form": "ёлки",
+     "tags": [
+      "N",
+      "ACC",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "ëlki"
+    },
+    {
+     "form": "ёлками",
+     "tags": [
+      "N",
+      "INS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "ëlkami"
+    },
+    {
+     "form": "ёлках",
+     "tags": [
+      "N",
+      "ESS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "ëlkah"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Нового́дняя ёлка.",
+     "es": "El árbol de Año Nuevo.",
+     "highlight": "елка",
+     "translit": "novogódnââ ëlka.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 3.61)"
+    ]
+   }
+  },
+  {
+   "id": "ru:дружба:noun:1",
+   "lang": "ru",
+   "lemma": "дружба",
+   "lemma_accented": "дру́жба",
+   "translit": "drúžba",
+   "pos": "noun",
+   "gender": "f",
+   "animate": false,
+   "irregular": false,
+   "glosses_es": [
+    "amistad"
+   ],
+   "categories": [
+    "personas"
+   ],
+   "cefr": "A2",
+   "freq_rank": 4413,
+   "zipf": 4.77,
+   "forms": [
+    {
+     "form": "дру́жба",
+     "tags": [
+      "N",
+      "NOM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "drúžba"
+    },
+    {
+     "form": "дру́жбы",
+     "tags": [
+      "N",
+      "GEN",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "drúžby"
+    },
+    {
+     "form": "дру́жбе",
+     "tags": [
+      "N",
+      "DAT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "drúžbe"
+    },
+    {
+     "form": "дру́жбу",
+     "tags": [
+      "N",
+      "ACC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "drúžbu"
+    },
+    {
+     "form": "дру́жбой, дру́жбою",
+     "tags": [
+      "N",
+      "INS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "drúžboj"
+    },
+    {
+     "form": "дру́жбе",
+     "tags": [
+      "N",
+      "ESS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "drúžbe"
+    },
+    {
+     "form": "дру́жбы",
+     "tags": [
+      "N",
+      "NOM",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "drúžby"
+    },
+    {
+     "form": "дружб",
+     "tags": [
+      "N",
+      "GEN",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "družb"
+    },
+    {
+     "form": "дру́жбам",
+     "tags": [
+      "N",
+      "DAT",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "drúžbam"
+    },
+    {
+     "form": "дру́жбы",
+     "tags": [
+      "N",
+      "ACC",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "drúžby"
+    },
+    {
+     "form": "дру́жбами",
+     "tags": [
+      "N",
+      "INS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "drúžbami"
+    },
+    {
+     "form": "дру́жбах",
+     "tags": [
+      "N",
+      "ESS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "drúžbah"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Кре́пкая дру́жба.",
+     "es": "Una amistad sólida.",
+     "highlight": "дружба",
+     "translit": "krépkaâ drúžba.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.77)"
+    ]
+   }
+  },
+  {
+   "id": "ru:доверие:noun:1",
+   "lang": "ru",
+   "lemma": "доверие",
+   "lemma_accented": "дове́рие",
+   "translit": "dovérie",
+   "pos": "noun",
+   "gender": "n",
+   "animate": false,
+   "irregular": false,
+   "glosses_es": [
+    "confianza"
+   ],
+   "categories": [
+    "emociones"
+   ],
+   "cefr": "A2",
+   "freq_rank": 4527,
+   "zipf": 4.64,
+   "forms": [
+    {
+     "form": "дове́рие",
+     "tags": [
+      "N",
+      "NOM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "dovérie"
+    },
+    {
+     "form": "дове́рия",
+     "tags": [
+      "N",
+      "GEN",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "dovériâ"
+    },
+    {
+     "form": "дове́рию",
+     "tags": [
+      "N",
+      "DAT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "dovériû"
+    },
+    {
+     "form": "дове́рие",
+     "tags": [
+      "N",
+      "ACC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "dovérie"
+    },
+    {
+     "form": "дове́рием",
+     "tags": [
+      "N",
+      "INS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "dovériem"
+    },
+    {
+     "form": "дове́рии",
+     "tags": [
+      "N",
+      "ESS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "dovérii"
+    },
+    {
+     "form": "дове́рия",
+     "tags": [
+      "N",
+      "NOM",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "dovériâ"
+    },
+    {
+     "form": "дове́рий",
+     "tags": [
+      "N",
+      "GEN",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "dovérij"
+    },
+    {
+     "form": "дове́риям",
+     "tags": [
+      "N",
+      "DAT",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "dovériâm"
+    },
+    {
+     "form": "дове́рия",
+     "tags": [
+      "N",
+      "ACC",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "dovériâ"
+    },
+    {
+     "form": "дове́риями",
+     "tags": [
+      "N",
+      "INS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "dovériâmi"
+    },
+    {
+     "form": "дове́риях",
+     "tags": [
+      "N",
+      "ESS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "dovériâh"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Спаси́бо за дове́рие.",
+     "es": "Gracias por la confianza.",
+     "highlight": "доверие",
+     "translit": "spasíbo za dovérie.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.64)"
+    ]
+   }
+  },
+  {
+   "id": "ru:уважение:noun:1",
+   "lang": "ru",
+   "lemma": "уважение",
+   "lemma_accented": "уваже́ние",
+   "translit": "uvažénie",
+   "pos": "noun",
+   "gender": "n",
+   "animate": false,
+   "irregular": false,
+   "glosses_es": [
+    "respeto"
+   ],
+   "categories": [
+    "emociones"
+   ],
+   "cefr": "A2",
+   "freq_rank": 5918,
+   "zipf": 4.67,
+   "forms": [
+    {
+     "form": "уваже́ние",
+     "tags": [
+      "N",
+      "NOM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "uvažénie"
+    },
+    {
+     "form": "уваже́ния",
+     "tags": [
+      "N",
+      "GEN",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "uvažéniâ"
+    },
+    {
+     "form": "уваже́нию",
+     "tags": [
+      "N",
+      "DAT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "uvažéniû"
+    },
+    {
+     "form": "уваже́ние",
+     "tags": [
+      "N",
+      "ACC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "uvažénie"
+    },
+    {
+     "form": "уваже́нием",
+     "tags": [
+      "N",
+      "INS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "uvažéniem"
+    },
+    {
+     "form": "уваже́нии",
+     "tags": [
+      "N",
+      "ESS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "uvažénii"
+    },
+    {
+     "form": "уваже́ния",
+     "tags": [
+      "N",
+      "NOM",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "uvažéniâ"
+    },
+    {
+     "form": "уваже́ний",
+     "tags": [
+      "N",
+      "GEN",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "uvažénij"
+    },
+    {
+     "form": "уваже́ниям",
+     "tags": [
+      "N",
+      "DAT",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "uvažéniâm"
+    },
+    {
+     "form": "уваже́ния",
+     "tags": [
+      "N",
+      "ACC",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "uvažéniâ"
+    },
+    {
+     "form": "уваже́ниями",
+     "tags": [
+      "N",
+      "INS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "uvažéniâmi"
+    },
+    {
+     "form": "уваже́ниях",
+     "tags": [
+      "N",
+      "ESS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "uvažéniâh"
+    }
+   ],
+   "examples": [
+    {
+     "text": "С уваже́нием.",
+     "es": "Atentamente.",
+     "highlight": "уважением",
+     "translit": "s uvažéniem.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.67)"
+    ]
+   }
+  },
+  {
+   "id": "ru:терпение:noun:1",
+   "lang": "ru",
+   "lemma": "терпение",
+   "lemma_accented": "терпе́ние",
+   "translit": "terpénie",
+   "pos": "noun",
+   "gender": "n",
+   "animate": false,
+   "irregular": false,
+   "glosses_es": [
+    "paciencia"
+   ],
+   "categories": [
+    "emociones"
+   ],
+   "cefr": "B1",
+   "freq_rank": 9230,
+   "zipf": 4.3,
+   "forms": [
+    {
+     "form": "терпе́ние",
+     "tags": [
+      "N",
+      "NOM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "terpénie"
+    },
+    {
+     "form": "терпе́ния",
+     "tags": [
+      "N",
+      "GEN",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "terpéniâ"
+    },
+    {
+     "form": "терпе́нию",
+     "tags": [
+      "N",
+      "DAT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "terpéniû"
+    },
+    {
+     "form": "терпе́ние",
+     "tags": [
+      "N",
+      "ACC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "terpénie"
+    },
+    {
+     "form": "терпе́нием",
+     "tags": [
+      "N",
+      "INS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "terpéniem"
+    },
+    {
+     "form": "терпе́нии",
+     "tags": [
+      "N",
+      "ESS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "terpénii"
+    },
+    {
+     "form": "терпе́ния",
+     "tags": [
+      "N",
+      "NOM",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "terpéniâ"
+    },
+    {
+     "form": "терпе́ний",
+     "tags": [
+      "N",
+      "GEN",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "terpénij"
+    },
+    {
+     "form": "терпе́ниям",
+     "tags": [
+      "N",
+      "DAT",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "terpéniâm"
+    },
+    {
+     "form": "терпе́ния",
+     "tags": [
+      "N",
+      "ACC",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "terpéniâ"
+    },
+    {
+     "form": "терпе́ниями",
+     "tags": [
+      "N",
+      "INS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "terpéniâmi"
+    },
+    {
+     "form": "терпе́ниях",
+     "tags": [
+      "N",
+      "ESS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "terpéniâh"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Ну́жно терпе́ние.",
+     "es": "Hace falta paciencia.",
+     "highlight": "терпение",
+     "translit": "núžno terpénie.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.3)"
+    ]
+   }
+  },
+  {
+   "id": "ru:вежливость:noun:1",
+   "lang": "ru",
+   "lemma": "вежливость",
+   "lemma_accented": "ве́жливость",
+   "translit": "véžlivostʹ",
+   "pos": "noun",
+   "gender": "f",
+   "animate": false,
+   "irregular": false,
+   "glosses_es": [
+    "cortesía"
+   ],
+   "categories": [
+    "personas"
+   ],
+   "cefr": "B2",
+   "freq_rank": 31802,
+   "zipf": 3.65,
+   "forms": [
+    {
+     "form": "ве́жливость",
+     "tags": [
+      "N",
+      "NOM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "véžlivostʹ"
+    },
+    {
+     "form": "ве́жливости",
+     "tags": [
+      "N",
+      "GEN",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "véžlivosti"
+    },
+    {
+     "form": "ве́жливости",
+     "tags": [
+      "N",
+      "DAT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "véžlivosti"
+    },
+    {
+     "form": "ве́жливость",
+     "tags": [
+      "N",
+      "ACC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "véžlivostʹ"
+    },
+    {
+     "form": "ве́жливостью",
+     "tags": [
+      "N",
+      "INS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "véžlivostʹû"
+    },
+    {
+     "form": "ве́жливости",
+     "tags": [
+      "N",
+      "ESS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "véžlivosti"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Ве́жливость ничего́ не сто́ит.",
+     "es": "La cortesía no cuesta nada.",
+     "highlight": "вежливость",
+     "translit": "véžlivostʹ ničegó ne stóit.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 6/6",
+     "formas con un único acento marcado: 6/6 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 3.65)"
+    ]
+   }
+  },
+  {
+   "id": "ru:мечта:noun:1",
+   "lang": "ru",
+   "lemma": "мечта",
+   "lemma_accented": "мечта́",
+   "translit": "mečtá",
+   "pos": "noun",
+   "gender": "f",
+   "animate": false,
+   "irregular": false,
+   "glosses_es": [
+    "sueño (deseo)"
+   ],
+   "categories": [
+    "emociones"
+   ],
+   "cefr": "A2",
+   "freq_rank": 3346,
+   "zipf": 4.89,
+   "forms": [
+    {
+     "form": "мечта́",
+     "tags": [
+      "N",
+      "NOM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "mečtá"
+    },
+    {
+     "form": "мечты́",
+     "tags": [
+      "N",
+      "GEN",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "mečtý"
+    },
+    {
+     "form": "мечте́",
+     "tags": [
+      "N",
+      "DAT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "mečté"
+    },
+    {
+     "form": "мечту́",
+     "tags": [
+      "N",
+      "ACC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "mečtú"
+    },
+    {
+     "form": "мечто́й, мечто́ю",
+     "tags": [
+      "N",
+      "INS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "mečtój"
+    },
+    {
+     "form": "мечте́",
+     "tags": [
+      "N",
+      "ESS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "mečté"
+    },
+    {
+     "form": "мечты́",
+     "tags": [
+      "N",
+      "NOM",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "mečtý"
+    },
+    {
+     "form": "мечта́м",
+     "tags": [
+      "N",
+      "DAT",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "mečtám"
+    },
+    {
+     "form": "мечты́",
+     "tags": [
+      "N",
+      "ACC",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "mečtý"
+    },
+    {
+     "form": "мечта́ми",
+     "tags": [
+      "N",
+      "INS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "mečtámi"
+    },
+    {
+     "form": "мечта́х",
+     "tags": [
+      "N",
+      "ESS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "mečtáh"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Моя́ мечта́ — пое́хать в Росси́ю.",
+     "es": "Mi sueño es ir a Rusia.",
+     "highlight": "мечта",
+     "translit": "moấ mečtá — poéhatʹ v rossíû.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "Revisado: Genitivo plural sin uso normativo (OpenRussian da мечта́ний, que es de мечта́ние); se omite.",
+     "formas confirmadas por OpenCorpora: 11/11",
+     "formas con un único acento marcado: 11/11 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.89)"
+    ]
+   }
+  },
+  {
+   "id": "ru:усилие:noun:1",
+   "lang": "ru",
+   "lemma": "усилие",
+   "lemma_accented": "уси́лие",
+   "translit": "usílie",
+   "pos": "noun",
+   "gender": "n",
+   "animate": false,
+   "irregular": false,
+   "glosses_es": [
+    "esfuerzo"
+   ],
+   "categories": [
+    "abstracto"
+   ],
+   "cefr": "A2",
+   "freq_rank": 3142,
+   "zipf": 4.82,
+   "forms": [
+    {
+     "form": "уси́лие",
+     "tags": [
+      "N",
+      "NOM",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "usílie"
+    },
+    {
+     "form": "уси́лия",
+     "tags": [
+      "N",
+      "GEN",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "usíliâ"
+    },
+    {
+     "form": "уси́лию",
+     "tags": [
+      "N",
+      "DAT",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "usíliû"
+    },
+    {
+     "form": "уси́лие",
+     "tags": [
+      "N",
+      "ACC",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "usílie"
+    },
+    {
+     "form": "уси́лием",
+     "tags": [
+      "N",
+      "INS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "usíliem"
+    },
+    {
+     "form": "уси́лии",
+     "tags": [
+      "N",
+      "ESS",
+      "SG"
+     ],
+     "ok": true,
+     "translit": "usílii"
+    },
+    {
+     "form": "уси́лия",
+     "tags": [
+      "N",
+      "NOM",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "usíliâ"
+    },
+    {
+     "form": "уси́лий",
+     "tags": [
+      "N",
+      "GEN",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "usílij"
+    },
+    {
+     "form": "уси́лиям",
+     "tags": [
+      "N",
+      "DAT",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "usíliâm"
+    },
+    {
+     "form": "уси́лия",
+     "tags": [
+      "N",
+      "ACC",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "usíliâ"
+    },
+    {
+     "form": "уси́лиями",
+     "tags": [
+      "N",
+      "INS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "usíliâmi"
+    },
+    {
+     "form": "уси́лиях",
+     "tags": [
+      "N",
+      "ESS",
+      "PL"
+     ],
+     "ok": true,
+     "translit": "usíliâh"
+    }
+   ],
+   "examples": [
+    {
+     "text": "Э́то тре́бует уси́лий.",
+     "es": "Esto requiere esfuerzo.",
+     "highlight": "усилий",
+     "translit": "è́to trébuet usílij.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "formas confirmadas por OpenCorpora: 12/12",
+     "formas con un único acento marcado: 12/12 (fuente única del acento: OpenRussian)",
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.82)"
+    ]
+   }
+  },
+  {
+   "id": "ru:внимательно:adv:1",
+   "lang": "ru",
+   "lemma": "внимательно",
+   "lemma_accented": "внима́тельно",
+   "translit": "vnimátelʹno",
+   "pos": "adv",
+   "irregular": false,
+   "glosses_es": [
+    "atentamente"
+   ],
+   "categories": [
+    "adverbios"
+   ],
+   "cefr": "A2",
+   "freq_rank": 3080,
+   "zipf": 4.5,
+   "forms": [],
+   "examples": [
+    {
+     "text": "Слу́шайте внима́тельно.",
+     "es": "Escuchen atentamente.",
+     "highlight": "внимательно",
+     "translit": "slúšajte vnimátelʹno.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "single_source",
+    "sources": [
+     "claude",
+     "openrussian"
+    ],
+    "checks": [
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.5)"
+    ]
+   }
+  },
+  {
+   "id": "ru:осторожно:adv:1",
+   "lang": "ru",
+   "lemma": "осторожно",
+   "lemma_accented": "осторо́жно",
+   "translit": "ostoróžno",
+   "pos": "adv",
+   "irregular": false,
+   "glosses_es": [
+    "con cuidado"
+   ],
+   "categories": [
+    "adverbios"
+   ],
+   "cefr": "B1",
+   "freq_rank": 3494,
+   "zipf": 4.45,
+   "forms": [],
+   "examples": [
+    {
+     "text": "Осторо́жно, две́ри закрыва́ются!",
+     "es": "¡Atención, se cierran las puertas!",
+     "highlight": "осторожно",
+     "translit": "ostoróžno, dvéri zakryváûtsâ!",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "single_source",
+    "sources": [
+     "claude",
+     "openrussian"
+    ],
+    "checks": [
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.45)"
+    ]
+   }
+  },
+  {
+   "id": "ru:аккуратно:adv:1",
+   "lang": "ru",
+   "lemma": "аккуратно",
+   "lemma_accented": "аккура́тно",
+   "translit": "akkurátno",
+   "pos": "adv",
+   "irregular": false,
+   "glosses_es": [
+    "con cuidado",
+    "con esmero"
+   ],
+   "categories": [
+    "adverbios"
+   ],
+   "cefr": "B1",
+   "freq_rank": 7379,
+   "zipf": 4.12,
+   "forms": [],
+   "examples": [
+    {
+     "text": "Пиши́ аккура́тно.",
+     "es": "Escribe con letra clara.",
+     "highlight": "аккуратно",
+     "translit": "piší akkurátno.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "single_source",
+    "sources": [
+     "claude",
+     "openrussian"
+    ],
+    "checks": [
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.12)"
+    ]
+   }
+  },
+  {
+   "id": "ru:лучше:adv:1",
+   "lang": "ru",
+   "lemma": "лучше",
+   "lemma_accented": "лу́чше",
+   "translit": "lúčše",
+   "pos": "adv",
+   "irregular": false,
+   "glosses_es": [
+    "mejor"
+   ],
+   "categories": [
+    "adverbios"
+   ],
+   "cefr": "A1",
+   "freq_rank": 169,
+   "zipf": 5.67,
+   "forms": [],
+   "examples": [
+    {
+     "text": "Мне уже́ лу́чше.",
+     "es": "Ya estoy mejor.",
+     "highlight": "лучше",
+     "translit": "mne užé lúčše.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "single_source",
+    "sources": [
+     "claude",
+     "openrussian"
+    ],
+    "checks": [
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 5.67)"
+    ]
+   }
+  },
+  {
+   "id": "ru:хуже:adv:1",
+   "lang": "ru",
+   "lemma": "хуже",
+   "lemma_accented": "ху́же",
+   "translit": "húže",
+   "pos": "adv",
+   "irregular": false,
+   "glosses_es": [
+    "peor"
+   ],
+   "categories": [
+    "adverbios"
+   ],
+   "cefr": "A2",
+   "freq_rank": 1053,
+   "zipf": 4.93,
+   "forms": [],
+   "examples": [
+    {
+     "text": "Пого́да ста́ла ху́же.",
+     "es": "El tiempo ha empeorado.",
+     "highlight": "хуже",
+     "translit": "pogóda stála húže.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "single_source",
+    "sources": [
+     "claude",
+     "openrussian"
+    ],
+    "checks": [
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 4.93)"
+    ]
+   }
+  },
+  {
+   "id": "ru:больше:adv:1",
+   "lang": "ru",
+   "lemma": "больше",
+   "lemma_accented": "бо́льше",
+   "translit": "bólʹše",
+   "pos": "adv",
+   "irregular": false,
+   "glosses_es": [
+    "más"
+   ],
+   "categories": [
+    "cantidad"
+   ],
+   "cefr": "A1",
+   "freq_rank": 78,
+   "zipf": 6.01,
+   "forms": [],
+   "examples": [
+    {
+     "text": "Я хочу́ бо́льше.",
+     "es": "Quiero más.",
+     "highlight": "больше",
+     "translit": "â hočú bólʹše.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "single_source",
+    "sources": [
+     "claude",
+     "openrussian"
+    ],
+    "checks": [
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 6.01)"
+    ]
+   }
+  },
+  {
+   "id": "ru:меньше:adv:1",
+   "lang": "ru",
+   "lemma": "меньше",
+   "lemma_accented": "ме́ньше",
+   "translit": "ménʹše",
+   "pos": "adv",
+   "irregular": false,
+   "glosses_es": [
+    "menos"
+   ],
+   "categories": [
+    "cantidad"
+   ],
+   "cefr": "A1",
+   "freq_rank": 473,
+   "zipf": 5.23,
+   "forms": [],
+   "examples": [
+    {
+     "text": "Ешь ме́ньше сла́дкого.",
+     "es": "Come menos dulce.",
+     "highlight": "меньше",
+     "translit": "ešʹ ménʹše sládkogo.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ],
+      "checks": [
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control",
+       "acentos añadidos automáticamente sin ambigüedad"
+      ]
+     }
+    }
+   ],
+   "provenance": {
+    "status": "single_source",
+    "sources": [
+     "claude",
+     "openrussian"
+    ],
+    "checks": [
+     "glosas, notas y ejemplos: redacción propia (IA)",
+     "nivel orientativo por frecuencia agregada del lema (Zipf 5.23)"
+    ]
+   }
   }
  ],
  "expressions": [
@@ -347430,6 +354583,48 @@
      "cells": [
       "развиться",
       "desarrollarse"
+     ]
+    },
+    {
+     "label": "включа́ть",
+     "cells": [
+      "включить",
+      "encender"
+     ]
+    },
+    {
+     "label": "выключа́ть",
+     "cells": [
+      "выключить",
+      "apagar"
+     ]
+    },
+    {
+     "label": "закрыва́ться",
+     "cells": [
+      "закрыться",
+      "cerrarse"
+     ]
+    },
+    {
+     "label": "открыва́ться",
+     "cells": [
+      "открыться",
+      "abrirse"
+     ]
+    },
+    {
+     "label": "ката́ться",
+     "cells": [
+      "покататься",
+      "montar"
+     ]
+    },
+    {
+     "label": "пра́здновать",
+     "cells": [
+      "отпраздновать",
+      "celebrar"
      ]
     }
    ],

@@ -57,3 +57,8 @@ OVERRIDES.update({
     "глухой": {"why": "Acento del comparativo (глу́ше) añadido.", "SET": {("ADJ", "CMPR"): "глу́ше"}},
 })
 OVERRIDES.update({"серьга": {"why": "Artefacto en OpenRussian («серёг=>»); genitivo plural серёг.", "SET": {("N", "GEN", "PL"): "серёг"}}})
+OVERRIDES.update({
+    "пруд": {"why": "Preposicional о пру́де y locativo в пруду́ (OpenRussian los mezcla).",
+             "SET": {("N", "ESS", "SG"): "пру́де"}, "ADD": [(("N", "LOC", "SG"), "пруду́")]},
+    "мечта": {"why": "Genitivo plural sin uso normativo (OpenRussian da мечта́ний, que es de мечта́ние); se omite.", "DROP": [("N", "GEN", "PL")]},
+})
