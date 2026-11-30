@@ -371,7 +371,7 @@ Otros restos cultos: aoristo pasivo en **-ην** en fórmulas (*εξελέγη*,
         topic("el", "learned-participles", "Participios cultos y construcciones participiales", "C1", """
 En el registro escrito y formal aparecen participios heredados:
 
-- **Activos de presente en -ων, -ουσα, -ον** (gen. -οντος): *ο ενδιαφερόμενος / ο ενδιαφέρων, ο μέλλων, ο συντάξας (aoristo, solo en fórmulas)*. Muy frecuentes sustantivados: *οι παρόντες* (los presentes), *ο εκθέτων*.
+- **Activos de presente en -ων, -ουσα, -ον** (gen. -οντος): *ενδιαφέρων, μέλλων, τρέχων, παρών*. Muy frecuentes sustantivados: *οι παρόντες* (los presentes), *το μέλλον* (el futuro). Los activos de aoristo (*ο συντάξας*, el redactor) solo aparecen en fórmulas.
 - **Pasivos de presente en -όμενος / -ούμενος / -ώμενος**: *ο επόμενος, ο ενδιαφερόμενος, τα δημοσιευόμενα στοιχεία, οι εμπλεκόμενοι*.
 - **Pasivos de perfecto con reduplicación**: *δεδομένος, πεπεισμένος, τετριμμένος, εκπεφρασμένος*.
 

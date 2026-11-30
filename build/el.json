@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "lang": "el",
- "generated_at": "2026-11-30T23:07:05+00:00",
+ "generated_at": "2026-11-30T23:16:17+00:00",
  "sources": [
   {
    "id": "claude",
@@ -1184816,7 +1184816,7 @@
     "Usar construcciones absolutas fijas"
    ],
    "is_difficulty": true,
-   "body_md": "En el registro escrito y formal aparecen participios heredados:\n\n- **Activos de presente en -ων, -ουσα, -ον** (gen. -οντος): *ο ενδιαφερόμενος / ο ενδιαφέρων, ο μέλλων, ο συντάξας (aoristo, solo en fórmulas)*. Muy frecuentes sustantivados: *οι παρόντες* (los presentes), *ο εκθέτων*.\n- **Pasivos de presente en -όμενος / -ούμενος / -ώμενος**: *ο επόμενος, ο ενδιαφερόμενος, τα δημοσιευόμενα στοιχεία, οι εμπλεκόμενοι*.\n- **Pasivos de perfecto con reduplicación**: *δεδομένος, πεπεισμένος, τετριμμένος, εκπεφρασμένος*.\n\n**Construcción absoluta**: *Δεδομένου ότι…* (dado que…), *Λαμβανομένου υπόψη…* (teniendo en cuenta), *Εξαιρουμένων των…* (exceptuando a…). Son genitivos absolutos fosilizados, propios de textos jurídicos y periodísticos.",
+   "body_md": "En el registro escrito y formal aparecen participios heredados:\n\n- **Activos de presente en -ων, -ουσα, -ον** (gen. -οντος): *ενδιαφέρων, μέλλων, τρέχων, παρών*. Muy frecuentes sustantivados: *οι παρόντες* (los presentes), *το μέλλον* (el futuro). Los activos de aoristo (*ο συντάξας*, el redactor) solo aparecen en fórmulas.\n- **Pasivos de presente en -όμενος / -ούμενος / -ώμενος**: *ο επόμενος, ο ενδιαφερόμενος, τα δημοσιευόμενα στοιχεία, οι εμπλεκόμενοι*.\n- **Pasivos de perfecto con reduplicación**: *δεδομένος, πεπεισμένος, τετριμμένος, εκπεφρασμένος*.\n\n**Construcción absoluta**: *Δεδομένου ότι…* (dado que…), *Λαμβανομένου υπόψη…* (teniendo en cuenta), *Εξαιρουμένων των…* (exceptuando a…). Son genitivos absolutos fosilizados, propios de textos jurídicos y periodísticos.",
    "tables": [],
    "common_errors": [
     {
