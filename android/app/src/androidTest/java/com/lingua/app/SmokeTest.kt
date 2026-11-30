@@ -16,6 +16,7 @@ import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.printToLog
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollToNode
+import androidx.compose.ui.test.performScrollToKey
 import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.performTextClearance
 import androidx.compose.ui.test.performScrollTo
@@ -70,9 +71,10 @@ class UiSmokeTest {
         (if (d != null) File(d) else File(InstrumentationRegistry.getInstrumentation().targetContext.getExternalFilesDir(null), "shots")).apply { mkdirs() }
     }
 
-    private fun scrollListTo(text: String) {
+    private fun scrollListTo(text: String, key: String) {
         rule.waitUntil(15_000) { rule.onAllNodes(hasTestTag("list")).fetchSemanticsNodes().isNotEmpty() }
-        rule.onNode(hasTestTag("list")).performScrollToNode(hasText(text))
+        rule.onNode(hasTestTag("list")).performScrollToKey(key)
+        rule.waitUntil(5_000) { rule.onAllNodesWithText(text).fetchSemanticsNodes().isNotEmpty() }
     }
 
     private fun shot(name: String) {
@@ -103,7 +105,7 @@ class UiSmokeTest {
         rule.onNodeWithTag("tab_lexicon").performClick()
         waitText(" palabras")
         shot("02a_lexico_inicio")
-        scrollListTo("άνθρωπος")
+        scrollListTo("άνθρωπος", "el:άνθρωπος:noun:1")
         shot("02_lexico_el")
         rule.onAllNodesWithText("άνθρωπος").onFirst().performClick()
         waitText("Declinación")
@@ -114,7 +116,7 @@ class UiSmokeTest {
         waitText("Lingua · Ruso")
         rule.onNodeWithTag("tab_lexicon").performClick()
         waitText("Léxico · Ruso")
-        scrollListTo("челове́к")
+        scrollListTo("челове́к", "ru:человек:noun:1")
         rule.onAllNodesWithText("челове́к").onFirst().performClick()
         waitText("Declinación")
         shot("04_ficha_chelovek")
@@ -138,7 +140,7 @@ class UiSmokeTest {
         waitText("Lingua · Griego")
         rule.onNodeWithTag("tab_lexicon").performClick()
         waitText("Léxico · Griego")
-        scrollListTo("γράφω")
+        scrollListTo("γράφω", "el:γράφω:verb:1")
         rule.onAllNodesWithText("γράφω").onFirst().performClick()
         waitText("Aoristo")
         rule.onAllNodesWithText("Aoristo (pasado puntual)").onFirst().performScrollTo()
@@ -158,7 +160,7 @@ class UiSmokeTest {
         waitText("Lingua · Francés")
         rule.onNodeWithTag("tab_lexicon").performClick()
         waitText("Léxico · Francés")
-        scrollListTo("être")
+        scrollListTo("être", "fr:être:verb:1")
         rule.onAllNodesWithText("être").onFirst().performClick()
         waitText("Presente")
         shot("08_ficha_etre_oscuro")
@@ -166,6 +168,7 @@ class UiSmokeTest {
         shot("09_etre_subjuntivo")
         rule.onNodeWithTag("tab_home").performClick()
         waitText("Lingua ·")
+        rule.onNodeWithTag("home_list").performScrollToNode(hasText("Expresiones y refranes"))
         rule.onAllNodesWithText("Expresiones y refranes").onFirst().performClick()
         waitText("Refrán")
         shot("10_expresiones_fr")

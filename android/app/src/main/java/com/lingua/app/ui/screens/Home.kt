@@ -21,6 +21,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.produceState
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.unit.dp
 import com.lingua.app.AppViewModel
 import com.lingua.app.data.Lang
@@ -52,7 +53,7 @@ fun HomeScreen(vm: AppViewModel, settings: Settings, nav: Nav) {
     }
     ScreenScaffold("Lingua · ${lang.label}", settings) { pad ->
         LazyColumn(
-            Modifier.fillMaxSize(),
+            Modifier.fillMaxSize().testTag("home_list"),
             contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = pad.calculateTopPadding() + 8.dp, bottom = 24.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
