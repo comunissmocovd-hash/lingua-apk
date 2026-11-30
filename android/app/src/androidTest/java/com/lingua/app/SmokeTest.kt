@@ -10,6 +10,7 @@ import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onRoot
+import androidx.compose.ui.test.printToLog
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performTextInput
@@ -67,10 +68,22 @@ class UiSmokeTest {
         File(shots, "$name.png").outputStream().use { bmp.compress(Bitmap.CompressFormat.PNG, 100, it) }
     }
 
-    private fun waitText(t: String, ms: Long = 15_000) =
-        rule.waitUntil(ms) { rule.onAllNodesWithText(t, substring = true).fetchSemanticsNodes().isNotEmpty() }
+    private var step = 0
+
+    private fun waitText(t: String, ms: Long = 15_000) {
+        try {
+            rule.waitUntil(ms) { rule.onAllNodesWithText(t, substring = true, useUnmergedTree = true).fetchSemanticsNodes().isNotEmpty() }
+        } catch (e: Throwable) {
+            runCatching { shot("FAIL_${step}_" + t.filter { it.isLetterOrDigit() }.take(20)) }
+            rule.onRoot(useUnmergedTree = true).printToLog("LINGUA_TREE")
+            throw AssertionError("No apareció «$t» (paso $step)", e)
+        }
+        step++
+    }
 
     @Test fun navigateMainScreens() {
+        rule.waitForIdle()
+        shot("00_arranque")
         waitText("Lingua ·")
         shot("01_inicio")
 

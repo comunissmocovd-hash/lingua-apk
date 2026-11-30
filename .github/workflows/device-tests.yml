@@ -1,5 +1,8 @@
 name: Pruebas en emulador
 
+permissions:
+  contents: write
+
 on:
   push:
     branches: [main]
@@ -35,6 +38,13 @@ jobs:
           disable-animations: true
           working-directory: android
           script: ./run_device_tests.sh
+      - name: Guardar capturas en la rama ci-device-api${{ matrix.api-level }}
+        if: always()
+        run: |
+          cd device-out
+          git init -q -b out && git add -A
+          git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "Capturas ${{ github.sha }}" || exit 0
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" out:ci-device-api${{ matrix.api-level }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
