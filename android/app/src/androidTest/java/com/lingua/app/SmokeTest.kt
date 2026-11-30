@@ -103,9 +103,11 @@ class UiSmokeTest {
         rule.onAllNodesWithText("άνθρωπος").onFirst().performClick()
         waitText("Declinación")
         shot("03_ficha_anthropos")
-        rule.onNodeWithTag("tab_lexicon").performClick()
-
+        rule.onNodeWithTag("tab_home").performClick()
+        waitText("Lingua ·")
         rule.onAllNodesWithText("Русский").onFirst().performClick()
+        waitText("Lingua · Ruso")
+        rule.onNodeWithTag("tab_lexicon").performClick()
         waitText("Léxico · Ruso")
         scrollListTo("челове́к")
         rule.onAllNodesWithText("челове́к").onFirst().performClick()
