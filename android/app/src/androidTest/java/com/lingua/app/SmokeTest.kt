@@ -16,6 +16,8 @@ import androidx.compose.ui.test.printToLog
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performTextInput
+import androidx.compose.ui.test.performTextClearance
+import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.hasSetTextAction
 import androidx.compose.ui.test.hasScrollAction
 import androidx.test.ext.junit.runners.AndroidJUnit4
@@ -114,6 +116,8 @@ class UiSmokeTest {
         rule.onAllNodesWithText("челове́к").onFirst().performClick()
         waitText("Declinación")
         shot("04_ficha_chelovek")
+        rule.onAllNodesWithText("Declinación").onFirst().performScrollTo()
+        shot("04b_declinacion_chelovek")
         rule.onNodeWithContentDescription("Atrás").performClick()
 
         rule.onNodeWithTag("tab_grammar").performClick()
@@ -126,6 +130,16 @@ class UiSmokeTest {
         rule.onAllNodes(hasSetTextAction()).onFirst().performTextInput("hermana")
         waitText("sœur")
         shot("06_buscar_hermana")
+        rule.onAllNodes(hasSetTextAction()).onFirst().performTextClearance()
+        rule.onAllNodes(hasSetTextAction()).onFirst().performTextInput("γράφω")
+        waitText("escribir")
+        rule.onAllNodesWithText("escribir", substring = true).onFirst().performClick()
+        waitText("Aoristo")
+        rule.onAllNodesWithText("Aoristo (pasado puntual)").onFirst().performScrollTo()
+        shot("06b_grafo_aoristo")
+        rule.onAllNodesWithText("Voz pasiva · aoristo").onFirst().performScrollTo()
+        shot("06c_grafo_pasiva")
+        rule.onNodeWithContentDescription("Atrás").performClick()
 
         rule.onNodeWithTag("tab_settings").performClick()
         waitText("Tamaño de letra")
@@ -142,5 +156,7 @@ class UiSmokeTest {
         rule.onAllNodesWithText("être").onFirst().performClick()
         waitText("Presente")
         shot("08_ficha_etre_oscuro")
+        rule.onAllNodesWithText("Subjuntivo presente").onFirst().performScrollTo()
+        shot("09_etre_subjuntivo")
     }
 }
