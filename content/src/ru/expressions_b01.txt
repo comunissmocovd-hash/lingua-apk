@@ -1,0 +1,27 @@
+# tipo|texto|literal|significado|registro|ejemplo|traducción del ejemplo
+idiom|Ни пуха ни пера!|¡Ni pelo ni pluma!|¡Mucha suerte! (se responde «К чёрту!»)|coloquial|Завтра экзамен? Ни пуха ни пера!|¿Mañana tienes examen? ¡Mucha suerte!
+idiom|Приятного аппетита!|¡Agradable apetito!|¡Que aproveche!|neutral|Обед готов, приятного аппетита!|La comida está lista, ¡que aproveche!
+idiom|Не за что.|No hay por qué.|De nada|neutral|Спасибо! — Не за что.|¡Gracias! — De nada.
+idiom|Как дела?|¿Cómo van los asuntos?|¿Qué tal?|neutral|Привет! Как дела?|¡Hola! ¿Qué tal?
+idiom|Ничего страшного.|Nada terrible.|No pasa nada|neutral|Я опоздал. — Ничего страшного.|He llegado tarde. — No pasa nada.
+idiom|Вешать лапшу на уши|Colgar fideos en las orejas|Contar trolas, engañar|coloquial|Не вешай мне лапшу на уши!|¡No me cuentes trolas!
+idiom|Бить баклу'ши|Golpear tarugos|Holgazanear, rascarse la barriga|coloquial|Хватит бить баклу'ши, пора' работать.|Deja de holgazanear, hay que trabajar.
+idiom|Когда рак на горе свистнет|Cuando el cangrejo silbe en la montaña|Cuando las ranas críen pelo|coloquial|Он вернёт долг, когда рак на горе свистнет.|Devolverá la deuda cuando las ranas críen pelo.
+idiom|Как две капли воды|Como dos gotas de agua|Idénticos|neutral|Они похожи как две капли воды.|Se parecen como dos gotas de agua.
+idiom|Душа в душу|Alma con alma|En perfecta armonía (convivir)|neutral|Они живут душа в душу.|Viven en perfecta armonía.
+idiom|Сломя голову|Rompiendo la cabeza|A toda prisa, como un loco|neutral|Он бежал сломя голову.|Corría a toda prisa.
+idiom|С лёгким паром!|¡Con vapor ligero!|¡Que te haya sentado bien el baño! (tras la sauna o el baño)|coloquial|С лёгким паром! Как баня?|¡Que aproveche el baño! ¿Qué tal la sauna?
+idiom|Руки не доходят|Las manos no llegan|No encontrar tiempo para algo|coloquial|До ремонта руки не доходят.|No encuentro tiempo para la reforma.
+proverb|Тише едешь — дальше будешь.|Cuanto más despacio vas, más lejos llegarás.|Vísteme despacio que tengo prisa|neutral|Не торопись: тише едешь — дальше будешь.|No te apresures: despacio se llega lejos.
+proverb|Не имей сто рублей, а имей сто друзей.|No tengas cien rublos, ten cien amigos.|Más vale tener amigos que dinero|neutral|Помни: не имей сто рублей, а имей сто друзей.|Recuerda: más valen los amigos que el dinero.
+proverb|Без труда не вытащишь и рыбку из пруда.|Sin esfuerzo no sacas ni un pececito del estanque.|No hay atajo sin trabajo|neutral|Учи слова: без труда не вытащишь и рыбку из пруда.|Estudia las palabras: sin esfuerzo no hay recompensa.
+proverb|Лучше поздно, чем никогда.|Mejor tarde que nunca.|Más vale tarde que nunca|neutral|Ты пришёл! Лучше поздно, чем никогда.|¡Has venido! Más vale tarde que nunca.
+proverb|Утро вечера мудрене'е.|La mañana es más sabia que la tarde.|Consúltalo con la almohada|neutral|Ложись спать, утро вечера мудрене'е.|Vete a dormir, consúltalo con la almohada.
+proverb|В гостях хорошо, а дома лучше.|De visita se está bien, pero en casa mejor.|Como en casa, en ningún sitio|neutral|Отпуск был чудесный, но в гостях хорошо, а дома лучше.|Las vacaciones fueron estupendas, pero como en casa en ningún sitio.
+proverb|Аппетит приходит во время еды.|El apetito llega mientras se come.|El comer y el rascar todo es empezar|neutral|Сначала не хотел, но аппетит приходит во время еды.|Al principio no quería, pero el apetito viene comiendo.
+collocation|принимать душ|tomar ducha|ducharse|neutral|Я принимаю душ утром.|Me ducho por la mañana.
+collocation|задать вопрос|poner una pregunta|hacer una pregunta|neutral|Можно задать вопрос?|¿Puedo hacer una pregunta?
+collocation|принять решение|aceptar decisión|tomar una decisión|neutral|Мы приняли решение.|Hemos tomado una decisión.
+collocation|играть роль|jugar papel|desempeñar un papel|neutral|Это играет большую роль.|Esto desempeña un papel importante.
+slang|блин|crepe|¡vaya!, ¡jo! (eufemismo)|coloquial|Блин, я забыл ключи!|¡Jo, me he olvidado las llaves!
+slang|клёво|—|guay, chulo|juvenil|Клёво! Пойдём вместе.|¡Guay! Vamos juntos.

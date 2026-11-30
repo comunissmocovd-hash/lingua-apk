@@ -1,0 +1,201 @@
+# Bloque 1 (c): sustantivos (clase flexiva deducida y verificada automáticamente)
+χρόνια|noun|IRR||años (de vida); felicidades|tiempo|Πέρασαν πολλά χρόνια.|Han pasado muchos años.|Plural neutro de χρόνος. Χρόνια πολλά = ¡felicidades!
+μέρος|noun|||parte; lugar|lugares,abstracto|Είναι ωραίο μέρος.|Es un sitio bonito.|Neutro en -ος: μέρους, μέρη.
+ομάδα|noun|||equipo; grupo|deporte,sociedad|Η ομάδα μας κέρδισε.|Nuestro equipo ganó.|
+κυβέρνηση|noun|||gobierno|sociedad|Η κυβέρνηση πήρε νέα μέτρα.|El gobierno tomó nuevas medidas.|
+περιοχή|noun|||zona; región|lugares|Μένω σε ήσυχη περιοχή.|Vivo en una zona tranquila.|
+στιγμή|noun|||momento; instante|tiempo|Μια στιγμή, παρακαλώ.|Un momento, por favor.|
+τέλος|noun|||fin; final|tiempo|Στο τέλος της ταινίας.|Al final de la película.|Neutro en -ος: τέλους, τέλη.
+ιστορία|noun|||historia|cultura,educacion|Μου αρέσει η ιστορία.|Me gusta la historia.|
+έργο|noun|||obra; trabajo|cultura,trabajo|Είδαμε ένα θεατρικό έργο.|Vimos una obra de teatro.|
+θέμα|noun|||tema; asunto|comunicacion|Δεν είναι θέμα χρημάτων.|No es cuestión de dinero.|
+σχέση|noun|||relación|personas,emociones|Έχουμε καλή σχέση.|Tenemos buena relación.|
+έτος|noun|||año (formal)|tiempo|Το έτος δύο χιλιάδες.|El año dos mil.|Neutro en -ος, registro formal.
+ημέρα|noun|||día (formal)|tiempo|Η ημέρα της γιορτής.|El día de la fiesta.|Forma culta de μέρα.
+στοιχείο|noun|||elemento; dato|abstracto|Χρειάζομαι περισσότερα στοιχεία.|Necesito más datos.|
+αποτέλεσμα|noun|||resultado|abstracto|Το αποτέλεσμα ήταν καλό.|El resultado fue bueno.|
+δύναμη|noun|||fuerza; poder|abstracto|Δεν έχω δύναμη.|No tengo fuerzas.|Femenino en -η (δύναμης, δυνάμεις).
+άτομο|noun|||persona; individuo|personas|Ένα τραπέζι για τέσσερα άτομα.|Una mesa para cuatro personas.|
+είδος|noun|||tipo; especie|abstracto|Τι είδους μουσική ακούς;|¿Qué tipo de música escuchas?|Neutro en -ος.
+τμήμα|noun|||departamento; sección|trabajo,educacion|Το τμήμα πωλήσεων.|El departamento de ventas.|
+κέντρο|noun|||centro|ciudad|Μένουμε στο κέντρο.|Vivimos en el centro.|
+χώρος|noun|||espacio; lugar|lugares|Δεν υπάρχει χώρος.|No hay espacio.|
+αγάπη|noun|||amor|emociones|Η αγάπη είναι τυφλή.|El amor es ciego.|
+πρόεδρος|noun|||presidente|sociedad|Ο πρόεδρος της χώρας.|El presidente del país.|Común en cuanto al género: ο/η πρόεδρος.
+πρόγραμμα|noun|||programa; horario|abstracto,medios|Ποιο είναι το πρόγραμμα;|¿Cuál es el plan?|
+αρχή|noun|||principio; comienzo|tiempo|Στην αρχή ήταν δύσκολο.|Al principio fue difícil.|
+μέλος|noun|||miembro|sociedad|Είναι μέλος της ομάδας.|Es miembro del equipo.|Neutro en -ος.
+εταιρεία|noun|||empresa|trabajo,economia|Δουλεύω σε μια εταιρεία.|Trabajo en una empresa.|
+συνέχεια|noun|||continuación|tiempo|Η συνέχεια αύριο.|Continuará mañana.|Συνέχεια (adv.) = continuamente.
+σχέδιο|noun|||plan; dibujo|abstracto|Έχεις κάποιο σχέδιο;|¿Tienes algún plan?|
+θεός|noun|||dios|sociedad,cultura|Θεέ μου!|¡Dios mío!|Vocativo θεέ.
+σειρά|noun|||turno; serie; fila|abstracto,medios|Είναι η σειρά σου.|Es tu turno.|
+βράδυ|noun|n-i||tarde; noche|tiempo|Καλό βράδυ!|¡Buenas noches!|Genitivo βραδιού.
+λάθος|noun|indecl||error|abstracto|Έκανα λάθος.|Me equivoqué.|Neutro indeclinable en el uso corriente.
+ευρώ|noun|indecl||euro|economia,compras|Κοστίζει δέκα ευρώ.|Cuesta diez euros.|Indeclinable.
+παιχνίδι|noun|||juego; juguete|tiempo_libre|Ένα παιχνίδι για παιδιά.|Un juego para niños.|
+αριθμός|noun|||número|numeros|Ποιος είναι ο αριθμός σου;|¿Cuál es tu número?|
+σώμα|noun|||cuerpo|cuerpo|Το ανθρώπινο σώμα.|El cuerpo humano.|
+φωτογραφία|noun|||fotografía|cultura,tecnologia|Βγάλαμε πολλές φωτογραφίες.|Hicimos muchas fotos.|
+βάση|noun|||base|abstracto|Με βάση τα στοιχεία.|En base a los datos.|
+κράτος|noun|||Estado|sociedad|Το ελληνικό κράτος.|El Estado griego.|Neutro en -ος.
+χρήση|noun|||uso|abstracto|Οδηγίες χρήσης.|Instrucciones de uso.|
+μέσο|noun|||medio|abstracto,transporte|Μέσα μεταφοράς.|Medios de transporte.|
+σύστημα|noun|||sistema|abstracto|Το σύστημα δεν λειτουργεί.|El sistema no funciona.|
+γεγονός|noun|IRR||hecho; acontecimiento|abstracto|Είναι γεγονός.|Es un hecho.|Neutro irregular: γεγονότος, γεγονότα.
+κατάσταση|noun|||situación; estado|abstracto|Η κατάσταση είναι δύσκολη.|La situación es difícil.|
+περίοδος|noun|||período|tiempo|Μια δύσκολη περίοδος.|Un período difícil.|Femenino en -ος (η περίοδος).
+εποχή|noun|||época; estación|tiempo|Ποια εποχή σου αρέσει;|¿Qué estación te gusta?|
+περίπτωση|noun|||caso|abstracto|Σε κάθε περίπτωση.|En cualquier caso.|
+αλήθεια|noun|||verdad|abstracto|Πες μου την αλήθεια.|Dime la verdad.|Αλήθεια; = ¿de verdad?
+σημείο|noun|||punto; señal|abstracto|Σε αυτό το σημείο.|En este punto.|
+ταινία|noun|||película|cultura,tiempo_libre|Πάμε να δούμε μια ταινία;|¿Vamos a ver una película?|
+υπουργός|noun|||ministro|sociedad|Ο υπουργός Παιδείας.|El ministro de Educación.|Común: ο/η υπουργός.
+εργασία|noun|||trabajo; tarea|trabajo,educacion|Έχω πολλή εργασία.|Tengo mucho trabajo.|Más formal que δουλειά.
+πρόσωπο|noun|||cara; persona|cuerpo,personas|Έχει όμορφο πρόσωπο.|Tiene una cara bonita.|
+εικόνα|noun|||imagen|cultura|Μια όμορφη εικόνα.|Una imagen bonita.|
+αγώνας|noun|||partido; lucha|deporte|Ο αγώνας τελείωσε.|El partido ha terminado.|
+έλεγχος|noun|||control; revisión|abstracto|Έλεγχος διαβατηρίων.|Control de pasaportes.|
+υπηρεσία|noun|||servicio|trabajo,sociedad|Η υπηρεσία είναι καλή.|El servicio es bueno.|
+ανάπτυξη|noun|||desarrollo|economia|Οικονομική ανάπτυξη.|Desarrollo económico.|
+έρευνα|noun|||investigación|educacion|Κάνει έρευνα στο πανεπιστήμιο.|Investiga en la universidad.|
+πολιτική|noun|||política|sociedad|Δεν μου αρέσει η πολιτική.|No me gusta la política.|
+συμφωνία|noun|||acuerdo|comunicacion,sociedad|Υπογράψαμε συμφωνία.|Firmamos un acuerdo.|
+δικαίωμα|noun|||derecho|sociedad|Έχεις δικαίωμα να διαλέξεις.|Tienes derecho a elegir.|
+επιλογή|noun|||elección; opción|abstracto|Δεν έχω επιλογή.|No tengo elección.|
+επίθεση|noun|||ataque|sociedad|Επίθεση στην καρδιά.|Ataque al corazón.|
+νησί|noun|||isla|naturaleza,viajes|Πάμε σε ένα νησί.|Vamos a una isla.|
+τραγούδι|noun|||canción|cultura|Ένα ελληνικό τραγούδι.|Una canción griega.|
+δημοκρατία|noun|||democracia; república|sociedad|Η Ελληνική Δημοκρατία.|La República Helénica.|
+κορίτσι|noun|||chica; niña|personas|Ένα όμορφο κορίτσι.|Una chica guapa.|Neutro en griego.
+μυαλό|noun|||mente; cabeza|abstracto|Βάλε μυαλό!|¡Sienta la cabeza!|
+μωρό|noun|||bebé|familia|Το μωρό κοιμάται.|El bebé duerme.|Neutro.
+υγεία|noun|||salud|salud|Πρώτα η υγεία.|La salud ante todo.|
+μέτρο|noun|||metro; medida|cantidad|Δύο μέτρα ύψος.|Dos metros de altura.|
+χωριό|noun|||pueblo|lugares|Το χωριό μου είναι στα βουνά.|Mi pueblo está en las montañas.|
+ηλικία|noun|||edad|personas|Σε μικρή ηλικία.|A corta edad.|
+αλλαγή|noun|||cambio|abstracto|Μια μεγάλη αλλαγή.|Un gran cambio.|
+νίκη|noun|||victoria|deporte|Μια σημαντική νίκη.|Una victoria importante.|
+μήνυμα|noun|||mensaje|comunicacion,tecnologia|Σου έστειλα μήνυμα.|Te he mandado un mensaje.|
+ανάγκη|noun|||necesidad|abstracto|Έχω ανάγκη από ξεκούραση.|Necesito descansar.|
+ευκαιρία|noun|||oportunidad|abstracto|Είναι μια καλή ευκαιρία.|Es una buena oportunidad.|
+εκκλησία|noun|||iglesia|cultura,ciudad|Η εκκλησία του χωριού.|La iglesia del pueblo.|
+κομμάτι|noun|||trozo; pieza|cantidad|Ένα κομμάτι κέικ.|Un trozo de bizcocho.|
+συμβούλιο|noun|||consejo (órgano)|sociedad|Το δημοτικό συμβούλιο.|El consejo municipal.|
+υπόθεση|noun|||asunto; caso; suposición|abstracto|Είναι προσωπική υπόθεση.|Es un asunto personal.|
+ρόλος|noun|||papel; rol|cultura,abstracto|Παίζει σημαντικό ρόλο.|Desempeña un papel importante.|
+επιτυχία|noun|||éxito|abstracto|Καλή επιτυχία!|¡Mucha suerte! (éxito)|
+επιχείρηση|noun|||empresa; operación|economia,trabajo|Έχει δική του επιχείρηση.|Tiene su propio negocio.|
+χαρά|noun|||alegría|emociones|Με χαρά!|¡Con mucho gusto!|
+λαός|noun|||pueblo|sociedad|Ο ελληνικός λαός.|El pueblo griego.|
+σκοπός|noun|||objetivo; propósito|abstracto|Ποιος είναι ο σκοπός σου;|¿Cuál es tu objetivo?|
+χρώμα|noun|||color|colores|Τι χρώμα σου αρέσει;|¿Qué color te gusta?|
+ιδέα|noun|||idea|abstracto|Καλή ιδέα!|¡Buena idea!|
+απόφαση|noun|||decisión|abstracto|Πήρα μια απόφαση.|He tomado una decisión.|
+εφημερίδα|noun|f-a|gpl=keep|periódico|medios|Διαβάζω την εφημερίδα.|Leo el periódico.|
+τράπεζα|noun|||banco|economia,ciudad|Πάω στην τράπεζα.|Voy al banco.|
+κόμμα|noun|||partido (político); coma|sociedad|Ποιο κόμμα ψήφισες;|¿A qué partido votaste?|
+πανεπιστήμιο|noun|||universidad|educacion|Σπουδάζω στο πανεπιστήμιο.|Estudio en la universidad.|
+καλοκαίρι|noun|||verano|tiempo,naturaleza|Το καλοκαίρι πάμε στα νησιά.|En verano vamos a las islas.|
+λεπτό|noun|||minuto|tiempo|Περίμενε ένα λεπτό.|Espera un minuto.|
+σημασία|noun|||importancia; significado|abstracto|Δεν έχει σημασία.|No importa.|
+χρονιά|noun|||año (transcurrido)|tiempo|Καλή χρονιά!|¡Feliz año!|
+σταθμός|noun|||estación|transporte|Ο σταθμός του μετρό.|La estación de metro.|
+πηγή|noun|||fuente; manantial|naturaleza,abstracto|Η πηγή του ποταμού.|El nacimiento del río.|
+άρθρο|noun|||artículo|medios|Διάβασα ένα ενδιαφέρον άρθρο.|He leído un artículo interesante.|
+κρίση|noun|||crisis|economia|Οικονομική κρίση.|Crisis económica.|
+σκέψη|noun|||pensamiento|abstracto|Μια καλή σκέψη.|Un buen pensamiento.|
+νόμος|noun|||ley|sociedad|Είναι ο νόμος.|Es la ley.|
+σχολή|noun|||facultad; escuela|educacion|Η σχολή χορού.|La escuela de baile.|
+πρόταση|noun|||propuesta; oración|comunicacion|Έχω μια πρόταση.|Tengo una propuesta.|
+οικονομία|noun|||economía|economia|Η οικονομία της χώρας.|La economía del país.|
+ψυχή|noun|||alma|emociones|Με όλη μου την ψυχή.|Con toda mi alma.|
+βασιλιάς|noun|||rey|sociedad|Ο βασιλιάς και η βασίλισσα.|El rey y la reina.|
+γραμμή|noun|||línea|abstracto,transporte|Η γραμμή του λεωφορείου.|La línea del autobús.|
+απάντηση|noun|||respuesta|comunicacion|Περιμένω την απάντησή σου.|Espero tu respuesta.|
+αίμα|noun|||sangre|cuerpo,salud|Ομάδα αίματος.|Grupo sanguíneo.|
+παράδειγμα|noun|||ejemplo|educacion|Για παράδειγμα.|Por ejemplo.|
+ασφάλεια|noun|||seguridad; seguro|sociedad|Ασφάλεια αυτοκινήτου.|Seguro del coche.|
+αξία|noun|||valor|abstracto,economia|Έχει μεγάλη αξία.|Tiene mucho valor.|
+χαρακτήρας|noun|||carácter|personas|Έχει καλό χαρακτήρα.|Tiene buen carácter.|
+κοινωνία|noun|||sociedad|sociedad|Η σύγχρονη κοινωνία.|La sociedad moderna.|
+διαφορά|noun|||diferencia|abstracto|Ποια είναι η διαφορά;|¿Cuál es la diferencia?|
+στρατός|noun|||ejército|sociedad|Υπηρετεί στον στρατό.|Hace la mili.|
+δώρο|noun|||regalo|cultura|Ένα δώρο για σένα.|Un regalo para ti.|
+βήμα|noun|||paso|abstracto|Βήμα βήμα.|Paso a paso.|
+ζώο|noun|||animal|naturaleza|Αγαπώ τα ζώα.|Quiero a los animales.|
+αστυνομία|noun|||policía|sociedad|Πάρε την αστυνομία!|¡Llama a la policía!|
+οδός|noun|||calle (en direcciones)|ciudad|Μένω στην οδό Ερμού.|Vivo en la calle Ermú.|Femenino en -ος.
+εκπαίδευση|noun|||educación; formación|educacion|Η δημόσια εκπαίδευση.|La educación pública.|
+αέρας|noun|||aire; viento|naturaleza|Φυσάει αέρας.|Hace viento.|
+μουσική|noun|||música|cultura|Ακούω μουσική.|Escucho música.|
+πολίτης|noun|||ciudadano|sociedad|Κάθε πολίτης έχει δικαιώματα.|Todo ciudadano tiene derechos.|
+τηλέφωνο|noun|||teléfono|tecnologia,comunicacion|Χτυπάει το τηλέφωνο.|Suena el teléfono.|
+επίπεδο|noun|||nivel|abstracto,educacion|Σε υψηλό επίπεδο.|A un nivel alto.|
+κτίριο|noun|||edificio|ciudad|Ένα ψηλό κτίριο.|Un edificio alto.|
+ερώτηση|noun|||pregunta|comunicacion|Έχω μια ερώτηση.|Tengo una pregunta.|
+συνάντηση|noun|||reunión; encuentro|trabajo|Έχω συνάντηση στις δέκα.|Tengo una reunión a las diez.|
+όριο|noun|||límite|abstracto|Όριο ταχύτητας.|Límite de velocidad.|
+πλοίο|noun|||barco|transporte,viajes|Πάμε με το πλοίο.|Vamos en barco.|
+προσοχή|noun|||atención; cuidado|abstracto|Προσοχή!|¡Atención!|
+όνειρο|noun|||sueño (lo soñado)|emociones|Γλυκά όνειρα!|¡Dulces sueños!|
+θέατρο|noun|||teatro|cultura|Πάμε στο θέατρο.|Vamos al teatro.|
+κανόνας|noun|||regla|abstracto|Κάθε κανόνας έχει εξαιρέσεις.|Toda regla tiene excepciones.|
+πρωί|noun|n-i||mañana (parte del día)|tiempo|Το πρωί πίνω καφέ.|Por la mañana tomo café.|
+σκηνή|noun|||escena; escenario|cultura|Ανέβηκε στη σκηνή.|Subió al escenario.|
+φωνή|noun|||voz|cuerpo,comunicacion|Έχει ωραία φωνή.|Tiene una voz bonita.|
+κείμενο|noun|||texto|educacion|Διάβασε το κείμενο.|Lee el texto.|
+όπλο|noun|||arma|sociedad|Ένα επικίνδυνο όπλο.|Un arma peligrosa.|
+λίστα|noun|||lista|abstracto|Η λίστα με τα ψώνια.|La lista de la compra.|
+κυρία|noun|||señora|personas|Καλημέρα, κυρία Μαρία.|Buenos días, señora María.|
+κύριος|noun|||señor|personas|Ο κύριος Παπαδόπουλος.|El señor Papadópulos.|Vocativo κύριε.
+σελίδα|noun|f-a|gpl=keep|página|educacion|Ανοίξτε στη σελίδα δέκα.|Abran por la página diez.|
+μαθητής|noun|||alumno|educacion|Είναι καλός μαθητής.|Es un buen alumno.|Fem. μαθήτρια.
+τάξη|noun|||clase; curso; orden|educacion|Είμαι στην τρίτη τάξη.|Estoy en tercer curso.|
+λύση|noun|||solución|abstracto|Βρήκαμε λύση.|Encontramos una solución.|
+στόχος|noun|||objetivo|abstracto|Ο στόχος μου είναι να μάθω ελληνικά.|Mi objetivo es aprender griego.|
+δωμάτιο|noun|||habitación|casa,viajes|Ένα δωμάτιο με θέα.|Una habitación con vistas.|
+μουσείο|noun|||museo|cultura,ciudad|Το Αρχαιολογικό Μουσείο.|El Museo Arqueológico.|
+πληροφορία|noun|||información|medios,comunicacion|Χρειάζομαι πληροφορίες.|Necesito información.|
+οδηγός|noun|||conductor; guía|transporte,trabajo|Ο οδηγός του ταξί.|El taxista.|Común: ο/η οδηγός.
+σύζυγος|noun|||cónyuge|familia|Ο σύζυγός μου.|Mi marido.|Común: ο σύζυγος (marido), η σύζυγος (esposa).
+θερμοκρασία|noun|||temperatura|naturaleza,salud|Η θερμοκρασία ανεβαίνει.|La temperatura sube.|
+χρήματα|noun|IRR||dinero|economia|Δεν έχω χρήματα.|No tengo dinero.|Plural de χρήμα; coloquial: λεφτά.
+λεφτά|noun|IRR||dinero (coloquial)|economia,compras|Πόσα λεφτά έχεις;|¿Cuánto dinero tienes?|Solo plural en este sentido.
+βάρος|noun|||peso|cantidad,salud|Έχασα βάρος.|He perdido peso.|Neutro en -ος.
+είδηση|noun|||noticia|medios|Είδες τις ειδήσεις;|¿Has visto las noticias?|
+διευθυντής|noun|||director|trabajo|Ο διευθυντής του σχολείου.|El director del colegio.|
+παραλία|noun|||playa|viajes,naturaleza|Πάμε στην παραλία!|¡Vamos a la playa!|
+λογαριασμός|noun|||cuenta|economia,comida|Τον λογαριασμό, παρακαλώ.|La cuenta, por favor.|
+ελπίδα|noun|f-a|gpl=keep|esperanza|emociones|Δεν χάνω την ελπίδα.|No pierdo la esperanza.|
+ύψος|noun|||altura|cantidad|Τι ύψος έχεις;|¿Cuánto mides?|Neutro en -ος.
+ταχύτητα|noun|f-a|gpl=keep|velocidad|transporte|Μεγάλη ταχύτητα.|Gran velocidad.|
+γάμος|noun|||boda; matrimonio|familia|Ο γάμος θα γίνει τον Ιούνιο.|La boda será en junio.|
+συγγραφέας|noun|||escritor|cultura|Ένας γνωστός συγγραφέας.|Un escritor conocido.|Común: ο/η συγγραφέας.
+συζήτηση|noun|||conversación; debate|comunicacion|Μια ενδιαφέρουσα συζήτηση.|Una conversación interesante.|
+δίκτυο|noun|||red|tecnologia|Δεν έχω δίκτυο.|No tengo cobertura.|
+παρελθόν|noun|IRR||pasado|tiempo|Ξέχνα το παρελθόν.|Olvida el pasado.|Neutro: παρελθόντος.
+υπολογιστής|noun|||ordenador|tecnologia|Δουλεύω στον υπολογιστή.|Trabajo con el ordenador.|
+κοπέλα|noun|||chica; novia|personas|Η κοπέλα μου είναι Ισπανίδα.|Mi novia es española.|
+απόσταση|noun|||distancia|lugares|Σε μικρή απόσταση.|A poca distancia.|
+μνήμη|noun|||memoria|abstracto|Έχω καλή μνήμη.|Tengo buena memoria.|
+ελευθερία|noun|||libertad|sociedad|Ελευθερία ή θάνατος.|Libertad o muerte.|
+ρούχο|noun|||prenda; (pl.) ropa|ropa|Βάλε ζεστά ρούχα.|Ponte ropa de abrigo.|
+πελάτης|noun|||cliente|compras,trabajo|Ο πελάτης έχει πάντα δίκιο.|El cliente siempre tiene razón.|
+περιβάλλον|noun|IRR||medio ambiente; entorno|naturaleza|Προστατεύουμε το περιβάλλον.|Protegemos el medio ambiente.|Neutro: περιβάλλοντος.
+χρήστης|noun|||usuario|tecnologia|Όνομα χρήστη.|Nombre de usuario.|
+αγόρι|noun|||chico; niño; novio|personas|Ένα αγόρι και ένα κορίτσι.|Un chico y una chica.|Neutro.
+στάση|noun|||parada; postura|transporte|Η στάση του λεωφορείου.|La parada del autobús.|
+φύση|noun|||naturaleza|naturaleza|Μου αρέσει η φύση.|Me gusta la naturaleza.|
+τηλεόραση|noun|||televisión|medios,casa|Βλέπω τηλεόραση.|Veo la tele.|
+κανάλι|noun|||canal|medios|Άλλαξε κανάλι.|Cambia de canal.|
+ύπνος|noun|||sueño (dormir)|salud|Καλό ύπνο!|¡Que duermas bien!|
+πλατεία|noun|||plaza|ciudad|Βρεθήκαμε στην πλατεία.|Nos encontramos en la plaza.|
+ψέμα|noun|||mentira|comunicacion|Μη λες ψέματα!|¡No digas mentiras!|
+δήμαρχος|noun|||alcalde|sociedad|Ο δήμαρχος της πόλης.|El alcalde de la ciudad.|Común: ο/η δήμαρχος.
+γονέας|noun|||padre o madre|familia|Οι γονείς μου.|Mis padres.|Plural irregular: γονείς.
+στόμα|noun|||boca|cuerpo|Άνοιξε το στόμα.|Abre la boca.|
+μπάνιο|noun|||baño|casa|Κάνω μπάνιο.|Me baño / me ducho.|
+ζευγάρι|noun|||pareja; par|personas|Ένα ζευγάρι παπούτσια.|Un par de zapatos.|
+κρεβάτι|noun|||cama|casa|Πάω για κρεβάτι.|Me voy a la cama.|
+κύκλος|noun|||círculo; ciclo|abstracto|Ο κύκλος των φίλων μου.|Mi círculo de amigos.|

@@ -96,7 +96,7 @@ def oc_ok(form, lemma, grams, extra_lemmas=()):
 
 RANK = {w: i for i, w in enumerate(top_n_list("ru", 60000), 1)}
 import glob
-rows = [r for f in sorted(glob.glob(os.path.join(SRC, "ru", "lexicon_*.txt"))) for r in read_pilot(f, 8)]
+rows = [r for f in sorted(glob.glob(os.path.join(SRC, "ru", "lexicon_*.txt")), key=lambda x: (0 if "pilot" in x else 1, x)) for r in read_pilot(f, 8)]
 rows = dedupe(rows)
 lexemes, stats = [], collections.Counter()
 for lemma, pos, hint, gl, cats, ex, ex_es, note in rows:

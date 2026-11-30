@@ -1,0 +1,26 @@
+# tipo|texto|literal|significado|registro|ejemplo|traducción del ejemplo
+idiom|Bon appétit !|¡Buen apetito!|¡Que aproveche!|neutral|À table ! Bon appétit !|¡A la mesa! ¡Que aproveche!
+idiom|Ça marche !|¡Eso funciona!|¡Vale! ¡De acuerdo!|coloquial|On se voit à huit heures ? — Ça marche !|¿Nos vemos a las ocho? — ¡Vale!
+idiom|Avoir le cafard|Tener la cucaracha|Estar deprimido, tener la depre|coloquial|Il pleut, j'ai le cafard.|Llueve, tengo la depre.
+idiom|Poser un lapin|Poner un conejo|Dar plantón|coloquial|Il m'a posé un lapin.|Me ha dado plantón.
+idiom|Coûter les yeux de la tête|Costar los ojos de la cara|Costar un ojo de la cara|neutral|Cette voiture coûte les yeux de la tête.|Este coche cuesta un ojo de la cara.
+idiom|Avoir la flemme|Tener la flema|Tener pereza|coloquial|J'ai la flemme de sortir.|Me da pereza salir.
+idiom|Tomber dans les pommes|Caer en las manzanas|Desmayarse|coloquial|Il a fait si chaud qu'elle est tombée dans les pommes.|Hacía tanto calor que se desmayó.
+idiom|Il pleut des cordes.|Llueven cuerdas.|Llueve a cántaros|neutral|Prends un parapluie, il pleut des cordes.|Coge un paraguas, llueve a cántaros.
+idiom|Avoir un poil dans la main|Tener un pelo en la mano|Ser un vago|coloquial|Il ne travaille jamais, il a un poil dans la main.|No trabaja nunca, es un vago.
+idiom|Mettre les pieds dans le plat|Meter los pies en el plato|Meter la pata (sin tacto)|coloquial|Il a mis les pieds dans le plat devant tout le monde.|Metió la pata delante de todos.
+idiom|C'est pas la mer à boire.|No es el mar para beber.|No es para tanto|coloquial|Ce n'est pas la mer à boire, tu vas y arriver.|No es para tanto, lo vas a conseguir.
+idiom|Être dans la lune|Estar en la luna|Estar en las nubes|neutral|Tu es encore dans la lune !|¡Otra vez estás en las nubes!
+idiom|Avoir le coup de foudre|Tener el rayo|Enamorarse a primera vista|neutral|Quand je l'ai vue, j'ai eu le coup de foudre.|Cuando la vi, fue un flechazo.
+proverb|Petit à petit, l'oiseau fait son nid.|Poco a poco, el pájaro hace su nido.|Poco a poco se va lejos|neutral|Continue tes efforts : petit à petit, l'oiseau fait son nid.|Sigue esforzándote: poco a poco se llega lejos.
+proverb|Mieux vaut tard que jamais.|Más vale tarde que nunca.|Más vale tarde que nunca|neutral|Tu es enfin là ! Mieux vaut tard que jamais.|¡Por fin estás aquí! Más vale tarde que nunca.
+proverb|Qui se ressemble s'assemble.|Quien se parece se junta.|Dios los cría y ellos se juntan|neutral|Ils sont toujours ensemble : qui se ressemble s'assemble.|Siempre están juntos: Dios los cría y ellos se juntan.
+proverb|L'habit ne fait pas le moine.|El hábito no hace al monje.|Las apariencias engañan|neutral|Ne le juge pas : l'habit ne fait pas le moine.|No lo juzgues: el hábito no hace al monje.
+proverb|Il ne faut pas vendre la peau de l'ours avant de l'avoir tué.|No hay que vender la piel del oso antes de haberlo matado.|No vendas la piel del oso antes de cazarlo|neutral|Attends les résultats : il ne faut pas vendre la peau de l'ours avant de l'avoir tué.|Espera los resultados: no vendas la piel del oso antes de cazarlo.
+proverb|Quand le chat n'est pas là, les souris dansent.|Cuando el gato no está, los ratones bailan.|Cuando el gato no está, los ratones bailan|neutral|Le patron est en vacances : quand le chat n'est pas là, les souris dansent.|El jefe está de vacaciones: cuando el gato no está, los ratones bailan.
+collocation|faire la queue|hacer la cola|hacer cola|neutral|On a fait la queue pendant une heure.|Hicimos cola durante una hora.
+collocation|prendre une décision|tomar una decisión|tomar una decisión|neutral|Il faut prendre une décision.|Hay que tomar una decisión.
+collocation|faire attention|hacer atención|tener cuidado; prestar atención|neutral|Fais attention à la marche !|¡Cuidado con el escalón!
+collocation|avoir besoin de|tener necesidad de|necesitar|neutral|J'ai besoin de toi.|Te necesito.
+slang|bouffer|—|comer, papear|coloquial|On va bouffer ?|¿Vamos a papear?
+slang|un truc|—|una cosa, un chisme|coloquial|Passe-moi le truc, là.|Pásame el chisme ese.

@@ -1,0 +1,167 @@
+# Bloque 1 (d): sustantivos de la vida cotidiana
+κουζίνα|noun|||cocina|casa,comida|Η κουζίνα είναι μικρή.|La cocina es pequeña.|
+σαλόνι|noun|||salón|casa|Καθόμαστε στο σαλόνι.|Estamos sentados en el salón.|
+παράθυρο|noun|||ventana|casa|Άνοιξε το παράθυρο.|Abre la ventana.|
+καρέκλα|noun|||silla|casa|Πάρε μια καρέκλα.|Coge una silla.|
+κλειδί|noun|||llave|casa|Πού είναι το κλειδί;|¿Dónde está la llave?|
+ψυγείο|noun|||frigorífico|casa,comida|Το γάλα είναι στο ψυγείο.|La leche está en el frigorífico.|
+διαμέρισμα|noun|||piso; apartamento|casa|Νοικιάσαμε ένα διαμέρισμα.|Hemos alquilado un piso.|
+όροφος|noun|||planta; piso|casa|Μένω στον τρίτο όροφο.|Vivo en el tercer piso.|
+κήπος|noun|||jardín|casa,naturaleza|Ένας κήπος με λουλούδια.|Un jardín con flores.|
+τοίχος|noun|||pared|casa|Μια φωτογραφία στον τοίχο.|Una foto en la pared.|
+σκάλα|noun|||escalera|casa|Ανεβαίνω τη σκάλα.|Subo la escalera.|
+ποτήρι|noun|||vaso; copa|casa,comida|Ένα ποτήρι κρασί.|Una copa de vino.|
+πιάτο|noun|||plato|casa,comida|Πλένω τα πιάτα.|Friego los platos.|
+φλιτζάνι|noun|||taza|casa,comida|Ένα φλιτζάνι τσάι.|Una taza de té.|
+μαχαίρι|noun|||cuchillo|casa,comida|Κόψε με το μαχαίρι.|Corta con el cuchillo.|
+πιρούνι|noun|||tenedor|casa,comida|Μαχαίρι και πιρούνι.|Cuchillo y tenedor.|
+κουτάλι|noun|||cuchara|casa,comida|Ένα κουτάλι ζάχαρη.|Una cucharada de azúcar.|
+μπουκάλι|noun|||botella|comida|Ένα μπουκάλι νερό.|Una botella de agua.|
+ζάχαρη|noun|f-i||azúcar|comida|Χωρίς ζάχαρη.|Sin azúcar.|
+αλάτι|noun|||sal|comida|Λίγο αλάτι.|Un poco de sal.|
+λάδι|noun|||aceite|comida|Ελαιόλαδο είναι το καλύτερο λάδι.|El aceite de oliva es el mejor aceite.|
+τυρί|noun|||queso|comida|Ψωμί και τυρί.|Pan y queso.|
+αυγό|noun|||huevo|comida|Δύο αυγά.|Dos huevos.|
+ψάρι|noun|||pescado; pez|comida,naturaleza|Ψάρι στη σχάρα.|Pescado a la parrilla.|
+κοτόπουλο|noun|||pollo|comida|Κοτόπουλο με πατάτες.|Pollo con patatas.|
+πατάτα|noun|||patata|comida|Τηγανητές πατάτες.|Patatas fritas.|
+ντομάτα|noun|||tomate|comida|Σαλάτα με ντομάτα.|Ensalada con tomate.|
+σαλάτα|noun|||ensalada|comida|Μια χωριάτικη σαλάτα.|Una ensalada griega.|
+φρούτο|noun|||fruta|comida|Τρώω πολλά φρούτα.|Como mucha fruta.|
+μήλο|noun|||manzana|comida|Ένα κόκκινο μήλο.|Una manzana roja.|
+πορτοκάλι|noun|||naranja|comida|Χυμός πορτοκάλι.|Zumo de naranja.|
+κρασί|noun|||vino|comida|Λευκό κρασί.|Vino blanco.|
+μπύρα|noun|||cerveza|comida|Μια κρύα μπύρα.|Una cerveza fría.|
+τσάι|noun|indecl||té|comida|Πίνεις τσάι;|¿Tomas té?|Indeclinable.
+χυμός|noun|||zumo|comida|Χυμός μήλο.|Zumo de manzana.|
+γλυκό|noun|||dulce; postre|comida|Θέλεις γλυκό;|¿Quieres postre?|
+πρωινό|noun|||desayuno|comida|Τι τρως για πρωινό;|¿Qué desayunas?|
+μεσημεριανό|noun|||comida (del mediodía)|comida|Το μεσημεριανό είναι έτοιμο.|La comida está lista.|
+βραδινό|noun|||cena|comida|Τι έχει για βραδινό;|¿Qué hay de cena?|
+εστιατόριο|noun|n-o|shift=1|restaurante|comida,ciudad|Πάμε σε ένα εστιατόριο.|Vamos a un restaurante.|
+ταβέρνα|noun|||taberna|comida,ciudad|Τρώμε σε μια ταβέρνα.|Comemos en una taberna.|
+λογαριασμός|noun|||cuenta|compras|Τον λογαριασμό, παρακαλώ.|La cuenta, por favor.|
+σούπερ μάρκετ|noun|indecl||supermercado|compras|Πάω στο σούπερ μάρκετ.|Voy al supermercado.|Indeclinable.
+φούρνος|noun|||panadería; horno|compras,casa|Αγοράζω ψωμί από τον φούρνο.|Compro pan en la panadería.|
+φαρμακείο|noun|||farmacia|salud,ciudad|Πού είναι το φαρμακείο;|¿Dónde está la farmacia?|
+περίπτερο|noun|||quiosco|ciudad,compras|Αγόρασα νερό από το περίπτερο.|Compré agua en el quiosco.|
+λαϊκή|noun|f-i||mercadillo|compras|Ψωνίζω στη λαϊκή.|Compro en el mercadillo.|Adjetivo sustantivado (λαϊκή αγορά).
+ψώνια|noun|IRR||compras|compras|Πάω για ψώνια.|Voy de compras.|Solo plural.
+ρούχα|noun|IRR||ropa|ropa|Καινούργια ρούχα.|Ropa nueva.|Plural de ρούχο.
+παπούτσι|noun|||zapato|ropa|Ένα ζευγάρι παπούτσια.|Un par de zapatos.|
+φόρεμα|noun|||vestido|ropa|Ένα κόκκινο φόρεμα.|Un vestido rojo.|
+πουκάμισο|noun|||camisa|ropa|Ένα άσπρο πουκάμισο.|Una camisa blanca.|
+παντελόνι|noun|||pantalón|ropa|Ένα μαύρο παντελόνι.|Un pantalón negro.|
+μπλούζα|noun|||blusa; camiseta|ropa|Μια βαμβακερή μπλούζα.|Una camiseta de algodón.|
+παλτό|noun|indecl||abrigo|ropa|Βάλε το παλτό σου.|Ponte el abrigo.|Indeclinable.
+τσάντα|noun|||bolso|ropa,compras|Η τσάντα μου είναι βαριά.|Mi bolso pesa.|
+γυαλιά|noun|IRR||gafas|ropa,salud|Πού είναι τα γυαλιά μου;|¿Dónde están mis gafas?|Solo plural.
+ρολόι|noun|IRR||reloj|tiempo|Το ρολόι μου σταμάτησε.|Mi reloj se ha parado.|Neutro irregular: ρολογιού, ρολόγια.
+κινητό|noun|||móvil|tecnologia|Πού είναι το κινητό μου;|¿Dónde está mi móvil?|
+αυτοκίνητο|noun|||coche|transporte|Οδηγώ αυτοκίνητο.|Conduzco un coche.|
+ταξί|noun|indecl||taxi|transporte|Πάρε ένα ταξί.|Coge un taxi.|Indeclinable.
+μετρό|noun|indecl||metro|transporte|Παίρνω το μετρό.|Cojo el metro.|Indeclinable.
+τρένο|noun|||tren|transporte|Το τρένο για τη Θεσσαλονίκη.|El tren a Salónica.|
+αεροπλάνο|noun|||avión|transporte,viajes|Ταξιδεύω με αεροπλάνο.|Viajo en avión.|
+αεροδρόμιο|noun|||aeropuerto|transporte,viajes|Πάμε στο αεροδρόμιο.|Vamos al aeropuerto.|
+λιμάνι|noun|||puerto|transporte,viajes|Το λιμάνι του Πειραιά.|El puerto del Pireo.|
+εισιτήριο|noun|n-o|shift=1|billete; entrada|viajes,transporte|Ένα εισιτήριο για την Κρήτη.|Un billete para Creta.|
+διαβατήριο|noun|n-o|shift=1|pasaporte|viajes|Το διαβατήριό σας, παρακαλώ.|Su pasaporte, por favor.|
+βαλίτσα|noun|||maleta|viajes|Η βαλίτσα μου είναι έτοιμη.|Mi maleta está lista.|
+διακοπές|noun|IRR||vacaciones|viajes,tiempo_libre|Πάμε διακοπές.|Nos vamos de vacaciones.|Solo plural.
+τουρίστας|noun|||turista|viajes|Πολλοί τουρίστες.|Muchos turistas.|
+χάρτης|noun|||mapa|viajes|Έχεις χάρτη;|¿Tienes un mapa?|
+βουνό|noun|||montaña|naturaleza|Πάμε στο βουνό.|Vamos a la montaña.|
+ποτάμι|noun|||río|naturaleza|Ένα μεγάλο ποτάμι.|Un río grande.|
+λίμνη|noun|||lago|naturaleza|Μια ήσυχη λίμνη.|Un lago tranquilo.|
+δάσος|noun|||bosque|naturaleza|Περπατήσαμε στο δάσος.|Caminamos por el bosque.|Neutro en -ος.
+δέντρο|noun|||árbol|naturaleza|Ένα ψηλό δέντρο.|Un árbol alto.|
+λουλούδι|noun|||flor|naturaleza|Ένα μπουκέτο λουλούδια.|Un ramo de flores.|
+ουρανός|noun|||cielo|naturaleza|Ο ουρανός είναι γαλάζιος.|El cielo está azul.|
+βροχή|noun|||lluvia|naturaleza|Δυνατή βροχή.|Lluvia fuerte.|
+χιόνι|noun|||nieve|naturaleza|Πολύ χιόνι.|Mucha nieve.|
+αέρας|noun|||aire; viento|naturaleza|Κάνει αέρα.|Hace viento.|
+ζέστη|noun|f-i||calor|naturaleza|Κάνει ζέστη.|Hace calor.|
+κρύο|noun|||frío|naturaleza|Κάνει κρύο.|Hace frío.|
+άνοιξη|noun|||primavera|tiempo,naturaleza|Την άνοιξη ανθίζουν τα λουλούδια.|En primavera florecen las flores.|
+φθινόπωρο|noun|||otoño|tiempo,naturaleza|Το φθινόπωρο πέφτουν τα φύλλα.|En otoño caen las hojas.|
+χειμώνας|noun|||invierno|tiempo,naturaleza|Ο χειμώνας είναι κρύος.|El invierno es frío.|
+Δευτέρα|noun||sg=1|lunes|tiempo|Τη Δευτέρα δουλεύω.|El lunes trabajo.|
+Τρίτη|noun||sg=1|martes|tiempo|Την Τρίτη έχω μάθημα.|El martes tengo clase.|
+Τετάρτη|noun||sg=1|miércoles|tiempo|Την Τετάρτη είμαι ελεύθερος.|El miércoles estoy libre.|
+Πέμπτη|noun||sg=1|jueves|tiempo|Την Πέμπτη πάμε σινεμά.|El jueves vamos al cine.|
+Παρασκευή|noun||sg=1|viernes|tiempo|Την Παρασκευή βγαίνουμε.|El viernes salimos.|
+Σάββατο|noun|||sábado|tiempo|Το Σάββατο ξεκουράζομαι.|El sábado descanso.|
+Κυριακή|noun||sg=1|domingo|tiempo|Την Κυριακή πάμε στη θάλασσα.|El domingo vamos al mar.|
+Σαββατοκύριακο|noun|||fin de semana|tiempo|Τι κάνεις το Σαββατοκύριακο;|¿Qué haces el fin de semana?|
+μεσημέρι|noun|||mediodía|tiempo|Το μεσημέρι τρώμε.|A mediodía comemos.|
+απόγευμα|noun|||tarde|tiempo|Το απόγευμα πάω γυμναστήριο.|Por la tarde voy al gimnasio.|
+γιορτή|noun|||fiesta; santo|cultura|Χρόνια πολλά για τη γιορτή σου!|¡Felicidades por tu santo!|
+γενέθλια|noun|IRR||cumpleaños|cultura|Χρόνια πολλά για τα γενέθλιά σου!|¡Feliz cumpleaños!|Solo plural.
+Πάσχα|noun|indecl||Pascua|cultura|Καλό Πάσχα!|¡Feliz Pascua!|Indeclinable; la fiesta más importante en Grecia.
+Χριστούγεννα|noun|IRR||Navidad|cultura|Καλά Χριστούγεννα!|¡Feliz Navidad!|Plural.
+θάνατος|noun|||muerte|salud,abstracto|Ο φόβος του θανάτου.|El miedo a la muerte.|
+πόλεμος|noun|||guerra|sociedad|Ο πόλεμος τελείωσε.|La guerra terminó.|
+ειρήνη|noun||sg=1|paz|sociedad|Θέλουμε ειρήνη.|Queremos la paz.|
+γιαγιά|noun|f-a-ad||abuela|familia|Η γιαγιά μου μαγειρεύει.|Mi abuela cocina.|Imparisílabo: γιαγιάδες.
+παππούς|noun|m-ous-ad||abuelo|familia|Ο παππούς μου ήταν ψαράς.|Mi abuelo era pescador.|Imparisílabo: παππούδες.
+θείος|noun|||tío|familia|Ο θείος μου ζει στην Αμερική.|Mi tío vive en América.|
+θεία|noun|||tía|familia|Η θεία μου είναι δασκάλα.|Mi tía es maestra.|
+ξάδερφος|noun|||primo|familia|Ο ξάδερφός μου είναι φοιτητής.|Mi primo es estudiante.|
+εγγόνι|noun|||nieto|familia|Έχει τρία εγγόνια.|Tiene tres nietos.|
+γείτονας|noun|m-as|gpl=shift|vecino|personas,casa|Ο γείτονάς μας είναι ευγενικός.|Nuestro vecino es amable.|
+φίλη|noun|||amiga|personas|Η καλύτερη φίλη μου.|Mi mejor amiga.|
+δάσκαλος|noun|||maestro|educacion,trabajo|Ο δάσκαλος εξηγεί το μάθημα.|El maestro explica la lección.|Fem. δασκάλα.
+καθηγητής|noun|||profesor|educacion,trabajo|Ο καθηγητής μου είναι αυστηρός.|Mi profesor es estricto.|
+φοιτητής|noun|||estudiante universitario|educacion|Είμαι φοιτητής.|Soy estudiante universitario.|
+μάθημα|noun|||clase; lección|educacion|Το μάθημα αρχίζει στις εννιά.|La clase empieza a las nueve.|
+εξετάσεις|noun|IRR||exámenes|educacion|Έχω εξετάσεις αύριο.|Mañana tengo exámenes.|Plural de εξέταση.
+τετράδιο|noun|||cuaderno|educacion|Γράψε στο τετράδιο.|Escribe en el cuaderno.|
+στυλό|noun|indecl||bolígrafo|educacion|Έχεις ένα στυλό;|¿Tienes un boli?|Indeclinable.
+χαρτί|noun|||papel|educacion|Ένα φύλλο χαρτί.|Una hoja de papel.|
+λεξικό|noun|||diccionario|educacion|Ψάξε στο λεξικό.|Búscalo en el diccionario.|
+γράμμα|noun|||carta; letra|comunicacion|Έγραψα ένα γράμμα.|He escrito una carta.|
+δουλειά|noun|||trabajo|trabajo|Πάω στη δουλειά.|Voy al trabajo.|
+μισθός|noun|||sueldo|trabajo,economia|Ο μισθός είναι μικρός.|El sueldo es pequeño.|
+αφεντικό|noun|||jefe (coloquial)|trabajo|Το αφεντικό μου είναι καλό.|Mi jefe es bueno.|
+συνάδελφος|noun|||colega|trabajo|Ο συνάδελφός μου είναι από την Κύπρο.|Mi compañero de trabajo es de Chipre.|Común: ο/η συνάδελφος.
+επάγγελμα|noun|||profesión|trabajo|Τι επάγγελμα κάνεις;|¿A qué te dedicas?|
+γιατρός|noun|||médico|salud|Πήγα στον γιατρό.|Fui al médico.|
+νοσοκόμα|noun|||enfermera|salud,trabajo|Η νοσοκόμα είναι πολύ καλή.|La enfermera es muy buena.|
+πόνος|noun|||dolor|salud|Έχω πόνο στο στομάχι.|Tengo dolor de estómago.|
+πυρετός|noun|||fiebre|salud|Έχω πυρετό.|Tengo fiebre.|
+κρυολόγημα|noun|||resfriado|salud|Έχω κρυολόγημα.|Estoy resfriado.|
+δόντι|noun|||diente|cuerpo|Με πονάει το δόντι μου.|Me duele una muela.|
+αυτί|noun|||oreja; oído|cuerpo|Με πονάει το αυτί μου.|Me duele el oído.|
+μύτη|noun|||nariz|cuerpo|Έχει μεγάλη μύτη.|Tiene la nariz grande.|
+μαλλιά|noun|IRR||pelo; cabello|cuerpo|Έχει μακριά μαλλιά.|Tiene el pelo largo.|Plural de μαλλί.
+πλάτη|noun|||espalda|cuerpo|Με πονάει η πλάτη μου.|Me duele la espalda.|
+στομάχι|noun|||estómago|cuerpo|Με πονάει το στομάχι μου.|Me duele el estómago.|
+δάχτυλο|noun|||dedo|cuerpo|Έκοψα το δάχτυλό μου.|Me corté el dedo.|
+γάτα|noun|||gata; gato|naturaleza,casa|Η γάτα κοιμάται στον καναπέ.|El gato duerme en el sofá.|
+σκυλί|noun|||perro|naturaleza,casa|Έχω ένα σκυλί.|Tengo un perro.|
+πουλί|noun|||pájaro|naturaleza|Τα πουλιά κελαηδούν.|Los pájaros cantan.|
+άλογο|noun|||caballo|naturaleza|Ένα άσπρο άλογο.|Un caballo blanco.|
+μάνα|noun|||madre (coloquial)|familia|Η μάνα μου.|Mi madre.|
+φίλος|noun|||amigo|personas|Ο φίλος μου.|Mi amigo.|
+ταξίδι|noun|||viaje|viajes|Ένα ταξίδι στην Ιταλία.|Un viaje a Italia.|
+καφετέρια|noun|||cafetería|ciudad,comida|Πάμε σε μια καφετέρια.|Vamos a una cafetería.|
+σινεμά|noun|indecl||cine|cultura,tiempo_libre|Πάμε σινεμά;|¿Vamos al cine?|Indeclinable.
+βόλτα|noun|||paseo|tiempo_libre|Πάμε μια βόλτα;|¿Damos un paseo?|
+χορός|noun|||baile|tiempo_libre,cultura|Μου αρέσει ο χορός.|Me gusta el baile.|
+μπάλα|noun|||pelota; balón|deporte|Παίζουμε μπάλα.|Jugamos a la pelota.|
+ποδόσφαιρο|noun|||fútbol|deporte|Βλέπω ποδόσφαιρο.|Veo fútbol.|
+γυμναστήριο|noun|n-o|shift=1|gimnasio|deporte|Πάω στο γυμναστήριο.|Voy al gimnasio.|
+βιβλιοθήκη|noun|||biblioteca; estantería|educacion,cultura|Διαβάζω στη βιβλιοθήκη.|Estudio en la biblioteca.|
+γλώσσα|noun|||lengua|comunicacion|Μιλάω τρεις γλώσσες.|Hablo tres idiomas.|
+λέξη|noun|||palabra|comunicacion|Μια καινούργια λέξη.|Una palabra nueva.|
+φράση|noun|||frase|comunicacion|Επανάλαβε τη φράση.|Repite la frase.|
+ερωτηματικό|noun|||signo de interrogación|comunicacion|Το ελληνικό ερωτηματικό είναι «;».|El signo de interrogación griego es «;».|En griego se escribe como un punto y coma.
+αστέρι|noun|||estrella|naturaleza|Πολλά αστέρια στον ουρανό.|Muchas estrellas en el cielo.|
+φεγγάρι|noun|||luna|naturaleza|Το φεγγάρι είναι γεμάτο.|Hay luna llena.|
+νερό|noun|||agua|comida|Κρύο νερό.|Agua fría.|
+φωτιά|noun|||fuego|naturaleza|Άναψε τη φωτιά.|Enciende el fuego.|
+πέτρα|noun|||piedra|naturaleza|Ένα σπίτι από πέτρα.|Una casa de piedra.|
+ξύλο|noun|||madera; leña|naturaleza|Ένα τραπέζι από ξύλο.|Una mesa de madera.|
+γη|noun|IRR||tierra|naturaleza|Η Γη γυρίζει γύρω από τον ήλιο.|La Tierra gira alrededor del sol.|Monosílabo: γης.
+θάλασσα|noun|||mar|naturaleza|Γαλάζια θάλασσα.|Mar azul.|

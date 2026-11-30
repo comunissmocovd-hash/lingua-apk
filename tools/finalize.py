@@ -105,7 +105,8 @@ def tokens_ok(lang, text, known):
             if not M.word_is_known(plain):
                 bad.append(t)
         else:
-            if t2 not in known and t not in known and t2.capitalize() not in known:
+            t2, tn = el_norm(t2), el_norm(t)
+            if t2 not in known and tn not in known and t2.capitalize() not in known:
                 bad.append(t)
     return bad
 
@@ -194,6 +195,37 @@ def finalize(lang, grammar_mod=None):
         while lx["id"] in used:
             n += 1; lx["id"] = lx["id"].rsplit(":", 1)[0] + f":{n}"
         used.add(lx["id"])
+    # --- expresiones, refranes, colocaciones y argot
+    import glob as _g
+    exprs = []
+    for fp in sorted(_g.glob(os.path.join(ROOT, "content", "src", lang, "expressions_*.txt"))):
+        for i, r in enumerate(read_pilot(fp, 7)):
+            kind, text, lit, meaning, reg, ex, ex_es = r
+            iss, chk = [], []
+            bad = tokens_ok(lang, text + " " + ex, aux if lang != "ru" else None)
+            if bad:
+                iss.append("Palabras no reconocidas: " + ", ".join(bad))
+            else:
+                chk.append("todas las palabras existen en el diccionario de control")
+            e = {"id": f"{lang}:expr:{kind}:{len(exprs) + 1}", "lang": lang, "kind": kind, "text": text,
+                 "literal_es": lit, "meaning_es": meaning, "register": reg if reg in ("neutral", "coloquial", "vulgar", "formal", "juvenil") else "neutral",
+                 "example": {"text": ex, "es": ex_es}}
+            if lang == "ru":
+                e["text"], a1 = ru_stress_example(text, aux, extra)
+                e["example"]["text"], a2 = ru_stress_example(ex, aux, extra)
+                e["translit"] = iso9(e["text"])
+                if a1 or a2:
+                    iss.append("Acento no resuelto: " + "; ".join(a1 + a2))
+            elif lang == "el":
+                e["translit"] = " ".join(elot743(t) for t in text.split())
+            e["provenance"] = provenance(["claude"], chk, iss, ai=True)
+            exprs.append(e)
+    if exprs:
+        okn = sum(1 for e in exprs if e["provenance"]["status"] != "pending")
+        print(f"  expresiones: {len(exprs)} (sin avisos {okn})")
+        for e in exprs:
+            for i in e["provenance"].get("issues", []):
+                print("   ·", e["text"], "::", i)
     grammar, tables, preps = [], [], []
     if grammar_mod:
         grammar, tables, preps = grammar_mod.build(lexemes)
@@ -212,7 +244,7 @@ def finalize(lang, grammar_mod=None):
                 ex["provenance"]["issues"] = ["Revisar: " + ", ".join(bad)]
                 print("  gramática:", lang, ex["text"], "→", bad)
     srcs = sorted({s for lx in lexemes for s in lx["provenance"]["sources"]} | {"claude"})
-    path = write_pack(lang, [SOURCES[s] for s in srcs], lexemes, grammar, tables, preps)
+    path = write_pack(lang, [SOURCES[s] for s in srcs], lexemes, grammar, tables, preps, exprs)
     pack = json.load(open(path))
     jsonschema.validate(pack, SCHEMA)
     print(f"{lang}: esquema OK · lexemas {len(lexemes)} · estados {dict((k, stats[k]) for k in ('verified', 'single_source', 'ai_draft', 'pending'))} · ejemplos sin avisos {stats['ex_ok']}/{stats['ex']}")

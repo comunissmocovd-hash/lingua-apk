@@ -69,7 +69,7 @@ fun HomeScreen(vm: AppViewModel, settings: Settings, nav: Nav) {
                     Section.GRAMMAR -> "${counts["topics"] ?: "…"} temas con tablas y errores frecuentes" to { nav.tab("grammar") }
                     Section.DIFFICULTIES -> "Lo que más cuesta en ${lang.label.lowercase()}" to { nav.go("difficulties") }
                     Section.PREPOSITIONS -> "${counts["preps"] ?: "…"} preposiciones con el caso que rigen" to { nav.go("preps") }
-                    Section.EXPRESSIONS -> "Próximamente (fase 3)" to { nav.go("soon/Expresiones y refranes") }
+                    Section.EXPRESSIONS -> "${counts["expressions"] ?: "…"} frases hechas, refranes, colocaciones y coloquialismos" to { nav.go("expressions") }
                     Section.QUIZZES -> "Próximamente (fase 5)" to { nav.go("soon/Examencillos") }
                 }
                 Card(

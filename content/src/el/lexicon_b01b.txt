@@ -1,0 +1,138 @@
+# Bloque 1 (b): verbos. La clase y la voz pasiva se deducen automáticamente salvo que se indiquen.
+υπάρχω|verb||aor=υπήρξα;dep_stem=υπάρξ;impf=υπήρχα|existir; haber|verbos_comunes|Υπάρχει ένα πρόβλημα.|Hay un problema.|Υπάρχει / υπάρχουν = hay.
+πρέπει|verb|IRR||hay que; tener que (impersonal)|verbos_comunes|Πρέπει να φύγω.|Tengo que irme.|Impersonal: πρέπει να + subjuntivo; pasado έπρεπε.
+μπορεί|verb|IRR||puede (ser); quizá|verbos_comunes|Μπορεί να βρέξει.|Puede que llueva.|Forma impersonal de μπορώ.
+αφήνω|verb||aor=άφησα|dejar|verbos_comunes|Άφησέ με ήσυχο.|Déjame en paz.|
+βγαίνω|verb||aor=βγήκα;dep=βγω,βγεις,βγει,βγούμε,βγείτε,βγουν;imp=βγες/βγείτε;noinfer=1|salir|verbos_comunes|Βγαίνουμε απόψε;|¿Salimos esta noche?|Aoristo βγήκα; subjuntivo βγω.
+μπαίνω|verb||aor=μπήκα;dep=μπω,μπεις,μπει,μπούμε,μπείτε,μπουν;imp=μπες/μπείτε;noinfer=1|entrar|verbos_comunes|Μπες μέσα!|¡Entra!|Aoristo μπήκα; subjuntivo μπω.
+χάνω|verb||aor=έχασα|perder|verbos_comunes|Έχασα τα κλειδιά μου.|He perdido mis llaves.|Χάνομαι = perderse.
+δείχνω|verb||aor=έδειξα|mostrar; parecer|verbos_comunes|Δείξε μου τον δρόμο.|Enséñame el camino.|
+πεθαίνω|verb||aor=πέθανα;noinfer=1|morir|verbos_comunes,salud|Πέθανε πέρσι.|Murió el año pasado.|Aoristo πέθανα, subjuntivo πεθάνω.
+αλλάζω|verb||aor=άλλαξα|cambiar|verbos_comunes|Δεν αλλάζει τίποτα.|No cambia nada.|
+καλώ|verb|B2|aor=κάλεσα|llamar; invitar|verbos_comunes|Σε καλώ στο πάρτι μου.|Te invito a mi fiesta.|Aoristo con -εσ-: κάλεσα.
+προσπαθώ|verb|B2|aor=προσπάθησα|intentar|verbos_comunes|Προσπαθώ να καταλάβω.|Intento entender.|
+στέλνω|verb||aor=έστειλα;dep_stem=στείλ|enviar|verbos_comunes,comunicacion|Σου στέλνω ένα μήνυμα.|Te envío un mensaje.|Aoristo έστειλα, subjuntivo στείλω.
+βγάζω|verb||aor=έβγαλα;dep_stem=βγάλ|sacar; quitar|verbos_comunes|Βγάλε τα παπούτσια σου.|Quítate los zapatos.|
+χρησιμοποιώ|verb|B2|aor=χρησιμοποίησα|usar; utilizar|verbos_comunes|Χρησιμοποιώ το λεξικό.|Uso el diccionario.|
+περνώ|verb|B1|aor=πέρασα|pasar|verbos_comunes,tiempo|Πώς περνάς;|¿Qué tal lo pasas?|Forma frecuente περνάω.
+πέφτω|verb||aor=έπεσα|caer|verbos_comunes|Πρόσεχε, θα πέσεις!|¡Cuidado, te vas a caer!|
+νομίζω|verb||aor=νόμισα|creer; pensar (opinión)|verbos_comunes,abstracto|Νομίζω πως έχεις δίκιο.|Creo que tienes razón.|
+αρέσω|verb||aor=άρεσα;noinfer=1|gustar|verbos_comunes,emociones|Μου αρέσει η μουσική.|Me gusta la música.|Como en español: μου αρέσει + sujeto.
+φέρνω|verb||aor=έφερα;dep_stem=φέρ;imp=φέρε/φέρτε|traer|verbos_comunes|Φέρε μου ένα ποτήρι νερό.|Tráeme un vaso de agua.|
+φορώ|verb|B1|aor=φόρεσα|llevar puesto|verbos_comunes,ropa|Τι φοράς σήμερα;|¿Qué llevas hoy?|Forma frecuente φοράω.
+συνεχίζω|verb||aor=συνέχισα|continuar|verbos_comunes|Συνέχισε!|¡Sigue!|
+κερδίζω|verb||aor=κέρδισα|ganar|verbos_comunes,deporte|Ποιος κέρδισε;|¿Quién ganó?|
+φτιάχνω|verb||aor=έφτιαξα|hacer; preparar; arreglar|verbos_comunes|Φτιάχνω καφέ.|Preparo café.|
+νιώθω|verb||aor=ένιωσα|sentir|verbos_comunes,emociones|Νιώθω κουρασμένος.|Me siento cansado.|
+τελειώνω|verb||aor=τελείωσα|terminar|verbos_comunes,tiempo|Τελείωσες;|¿Has terminado?|
+ψάχνω|verb||aor=έψαξα|buscar|verbos_comunes|Ψάχνω δουλειά.|Busco trabajo.|
+ξεκινώ|verb|B1|aor=ξεκίνησα|empezar; ponerse en marcha|verbos_comunes,tiempo|Ξεκινάμε στις οκτώ.|Salimos a las ocho.|Forma frecuente ξεκινάω.
+πιάνω|verb||aor=έπιασα|coger; agarrar|verbos_comunes|Πιάσε την μπάλα!|¡Coge la pelota!|
+ζητώ|verb|B1|aor=ζήτησα|pedir|verbos_comunes,comunicacion|Ζητάω συγγνώμη.|Pido perdón.|Forma frecuente ζητάω.
+γνωρίζω|verb||aor=γνώρισα|conocer|verbos_comunes,personas|Χάρηκα που σε γνώρισα.|Encantado de conocerte.|
+ρίχνω|verb||aor=έριξα|tirar; echar|verbos_comunes|Ρίχνει βροχή.|Está lloviendo a cántaros.|
+αποφασίζω|verb||aor=αποφάσισα|decidir|verbos_comunes|Αποφάσισα να μείνω.|He decidido quedarme.|
+σκοτώνω|verb||aor=σκότωσα|matar|verbos_comunes|Η γάτα σκότωσε ένα ποντίκι.|El gato mató un ratón.|
+θεωρώ|verb|B2|aor=θεώρησα|considerar|verbos_comunes,abstracto|Τον θεωρώ φίλο μου.|Lo considero mi amigo.|
+κρατώ|verb|B1|aor=κράτησα|sostener; guardar; durar|verbos_comunes|Κράτα το παιδί από το χέρι.|Coge al niño de la mano.|Forma frecuente κρατάω.
+παρουσιάζω|verb||aor=παρουσίασα|presentar|verbos_comunes|Σας παρουσιάζω τη γυναίκα μου.|Les presento a mi mujer.|
+καταφέρνω|verb||aor=κατάφερα;dep_stem=καταφέρ|lograr; conseguir|verbos_comunes|Τα κατάφερα!|¡Lo he conseguido!|
+οδηγώ|verb|B2|aor=οδήγησα|conducir|verbos_comunes,transporte|Οδηγείς;|¿Conduces?|
+σταματώ|verb|B1|aor=σταμάτησα|parar; detenerse|verbos_comunes|Σταμάτα!|¡Para!|Forma frecuente σταματάω.
+κόβω|verb||aor=έκοψα|cortar|verbos_comunes|Κόψε το ψωμί.|Corta el pan.|
+ακολουθώ|verb|B2|aor=ακολούθησα|seguir|verbos_comunes|Ακολουθήστε με.|Síganme.|
+μετρώ|verb|B1|aor=μέτρησα|contar; medir|verbos_comunes,numeros|Μέτρα μέχρι το δέκα.|Cuenta hasta diez.|
+επιτρέπω|verb||aor=επέτρεψα;dep_stem=επιτρέψ;impf=επέτρεπα|permitir|verbos_comunes|Δεν επιτρέπεται το κάπνισμα.|No se permite fumar.|Aumento interno en el pasado: επέτρεψα.
+συμφωνώ|verb|B2|aor=συμφώνησα|estar de acuerdo|verbos_comunes,comunicacion|Συμφωνώ μαζί σου.|Estoy de acuerdo contigo.|
+κοιμάμαι|verb|DEP-ame|aor_pass=κοιμήθηκα;imp_pass_sg=κοιμήσου|dormir|verbos_comunes,casa|Κοιμάται το μωρό.|El bebé duerme.|Deponente en -άμαι.
+παθαίνω|verb||aor=έπαθα;noinfer=1|sufrir; pasarle a uno algo|verbos_comunes|Τι έπαθες;|¿Qué te ha pasado?|
+παντρεύομαι|verb|DEP|aor_pass=παντρεύτηκα|casarse|verbos_comunes,familia|Παντρευτήκαμε πέρσι.|Nos casamos el año pasado.|
+λαμβάνω|verb||aor=έλαβα;noinfer=1|recibir (formal)|verbos_comunes,comunicacion|Έλαβα το μήνυμά σας.|He recibido su mensaje.|Registro formal; coloquial: παίρνω.
+ελπίζω|verb||aor=έλπισα|esperar (tener esperanza)|verbos_comunes,emociones|Ελπίζω να είσαι καλά.|Espero que estés bien.|
+λείπω|verb||aor=έλειψα;noinfer=1|faltar; estar ausente|verbos_comunes|Μου λείπεις.|Te echo de menos.|Lit. «me faltas».
+εμφανίζομαι|verb|DEP|aor_pass=εμφανίστηκα|aparecer|verbos_comunes|Εμφανίστηκε ξαφνικά.|Apareció de repente.|
+προτείνω|verb||aor=πρότεινα;dep_stem=προτείν|proponer|verbos_comunes,comunicacion|Τι προτείνεις;|¿Qué propones?|
+φωνάζω|verb||aor=φώναξα|gritar; llamar|verbos_comunes,comunicacion|Μη φωνάζεις!|¡No grites!|
+πετυχαίνω|verb||aor=πέτυχα;dep_stem=πετύχ;noinfer=1|lograr; acertar; encontrarse con|verbos_comunes|Πέτυχα στις εξετάσεις.|He aprobado los exámenes.|
+ανεβαίνω|verb||aor=ανέβηκα;dep_stem=ανέβ;imp=ανέβα/ανεβείτε;noinfer=1|subir|verbos_comunes|Ανέβα στο αυτοκίνητο.|Sube al coche.|Aoristo ανέβηκα, subjuntivo ανέβω.
+κατεβαίνω|verb||aor=κατέβηκα;dep_stem=κατέβ;imp=κατέβα/κατεβείτε;noinfer=1|bajar|verbos_comunes|Κατεβαίνω στην επόμενη στάση.|Me bajo en la próxima parada.|Aoristo κατέβηκα, subjuntivo κατέβω.
+προσφέρω|verb||aor=πρόσφερα;dep_stem=προσφέρ|ofrecer|verbos_comunes|Σου προσφέρω ένα ποτό.|Te invito a una copa.|
+ανακαλύπτω|verb||aor=ανακάλυψα|descubrir|verbos_comunes|Ανακάλυψα ένα ωραίο μαγαζί.|He descubierto una tienda bonita.|
+πετώ|verb|B1|aor=πέταξα|volar; tirar|verbos_comunes|Πέτα τα σκουπίδια.|Tira la basura.|Forma frecuente πετάω.
+φταίω|verb||aor=έφταιξα;noinfer=1|tener la culpa|verbos_comunes|Δεν φταίω εγώ!|¡No es culpa mía!|
+δοκιμάζω|verb||aor=δοκίμασα|probar|verbos_comunes,comida|Δοκίμασε αυτό!|¡Prueba esto!|
+σώζω|verb||aor=έσωσα|salvar|verbos_comunes|Μου έσωσες τη ζωή.|Me has salvado la vida.|
+αντέχω|verb||aor=άντεξα|aguantar; soportar|verbos_comunes|Δεν αντέχω άλλο.|No aguanto más.|
+ελέγχω|verb||aor=έλεγξα|controlar; comprobar|verbos_comunes|Έλεγξε τα στοιχεία.|Comprueba los datos.|
+γυρίζω|verb||aor=γύρισα|volver; girar|verbos_comunes|Γύρισα σπίτι αργά.|Volví a casa tarde.|También γυρνώ / γυρνάω.
+χτυπώ|verb|B1|aor=χτύπησα|golpear; sonar|verbos_comunes|Χτυπάει το τηλέφωνο.|Suena el teléfono.|Forma frecuente χτυπάω.
+εξηγώ|verb|B2|aor=εξήγησα;dep_stem=εξηγήσ|explicar|verbos_comunes,educacion|Μπορείς να μου εξηγήσεις;|¿Me lo puedes explicar?|
+κρύβω|verb||aor=έκρυψα|esconder|verbos_comunes|Πού κρύβεσαι;|¿Dónde te escondes?|
+απολαμβάνω|verb||aor=απόλαυσα;dep_stem=απολαύσ;noinfer=1|disfrutar|verbos_comunes,tiempo_libre|Απολαύστε το φαγητό σας!|¡Que aproveche!|
+εργάζομαι|verb|DEP|aor_pass=εργάστηκα|trabajar (formal)|verbos_comunes,trabajo|Εργάζεται σε μια εταιρεία.|Trabaja en una empresa.|
+αισθάνομαι|verb|DEP|aor_pass=αισθάνθηκα|sentirse|verbos_comunes,emociones|Αισθάνομαι καλύτερα.|Me siento mejor.|
+επιστρέφω|verb||aor=επέστρεψα;dep_stem=επιστρέψ;impf=επέστρεφα|volver; devolver|verbos_comunes,viajes|Πότε επιστρέφεις;|¿Cuándo vuelves?|
+υπογράφω|verb||aor=υπέγραψα;dep_stem=υπογράψ;impf=υπέγραφα|firmar|verbos_comunes,trabajo|Υπογράψτε εδώ.|Firme aquí.|
+αποφεύγω|verb||aor=απέφυγα;dep_stem=αποφύγ;impf=απέφευγα|evitar|verbos_comunes|Αποφεύγω τη ζάχαρη.|Evito el azúcar.|
+φροντίζω|verb||aor=φρόντισα|cuidar; encargarse|verbos_comunes|Φροντίζει τη μητέρα της.|Cuida de su madre.|
+στέκομαι|verb|DEP|aor_pass=στάθηκα;noinfer=1|estar de pie; pararse|verbos_comunes|Στέκομαι στην ουρά.|Estoy en la cola.|Aoristo στάθηκα.
+αναγνωρίζω|verb||aor=αναγνώρισα|reconocer|verbos_comunes|Δεν σε αναγνώρισα!|¡No te reconocí!|
+γεμίζω|verb||aor=γέμισα|llenar|verbos_comunes|Γέμισε το ποτήρι.|Llena el vaso.|
+μαζεύω|verb||aor=μάζεψα|recoger; reunir|verbos_comunes|Μάζεψε τα πράγματά σου.|Recoge tus cosas.|
+γελώ|verb|B1|aor=γέλασα|reír|verbos_comunes,emociones|Γιατί γελάς;|¿Por qué te ríes?|Forma frecuente γελάω.
+εξετάζω|verb||aor=εξέτασα;dep_stem=εξετάσ|examinar|verbos_comunes,salud|Ο γιατρός με εξέτασε.|El médico me examinó.|
+νικώ|verb|B1|aor=νίκησα|vencer; ganar|verbos_comunes,deporte|Νικήσαμε!|¡Hemos ganado!|Forma frecuente νικάω.
+πλησιάζω|verb||aor=πλησίασα|acercarse|verbos_comunes|Πλησιάζουν οι γιορτές.|Se acercan las fiestas.|
+μοιράζομαι|verb|DEP|aor_pass=μοιράστηκα|compartir|verbos_comunes|Μοιραζόμαστε το διαμέρισμα.|Compartimos el piso.|
+εύχομαι|verb|DEP|aor_pass=ευχήθηκα;noinfer=1|desear (buenos deseos)|verbos_comunes,emociones|Σου εύχομαι καλή επιτυχία.|Te deseo mucho éxito.|
+συναντώ|verb|B1|aor=συνάντησα|encontrarse con|verbos_comunes,personas|Συνάντησα έναν παλιό φίλο.|Me encontré con un viejo amigo.|Forma frecuente συναντάω.
+δέχομαι|verb|DEP|aor_pass=δέχτηκα|aceptar; recibir|verbos_comunes|Δέχομαι την πρόταση.|Acepto la propuesta.|
+προσέχω|verb||aor=πρόσεξα|tener cuidado; prestar atención|verbos_comunes|Πρόσεχε!|¡Cuidado!|
+ξυπνώ|verb|B1|aor=ξύπνησα|despertar(se)|verbos_comunes,casa|Ξυπνάω στις επτά.|Me despierto a las siete.|Forma frecuente ξυπνάω.
+προσθέτω|verb||aor=πρόσθεσα;dep_stem=προσθέσ|añadir|verbos_comunes|Πρόσθεσε λίγο αλάτι.|Añade un poco de sal.|
+ταιριάζω|verb||aor=ταίριαξα|combinar; encajar|verbos_comunes,ropa|Σου ταιριάζει το φόρεμα.|Te queda bien el vestido.|
+ανησυχώ|verb|B2|aor=ανησύχησα|preocuparse|verbos_comunes,emociones|Μην ανησυχείς!|¡No te preocupes!|
+σηκώνω|verb||aor=σήκωσα|levantar|verbos_comunes|Σήκωσε το χέρι σου.|Levanta la mano.|Σηκώνομαι = levantarse.
+σηκώνομαι|verb|DEP|aor_pass=σηκώθηκα;imp_pass_sg=σήκω|levantarse|verbos_comunes,casa|Σηκώνομαι νωρίς.|Me levanto temprano.|Imperativo coloquial: σήκω!
+προχωρώ|verb|B2|aor=προχώρησα|avanzar|verbos_comunes|Προχωρήστε, παρακαλώ.|Avancen, por favor.|
+καλύπτω|verb||aor=κάλυψα|cubrir|verbos_comunes|Κάλυψε το φαγητό.|Tapa la comida.|
+λύνω|verb||aor=έλυσα|resolver; desatar|verbos_comunes|Έλυσα το πρόβλημα.|He resuelto el problema.|
+φαντάζομαι|verb|DEP|aor_pass=φαντάστηκα|imaginar|verbos_comunes|Φαντάζομαι πως ναι.|Me imagino que sí.|
+χαίρομαι|verb|DEP|aor_pass=χάρηκα;noinfer=1|alegrarse|verbos_comunes,emociones|Χαίρομαι που σε βλέπω.|Me alegro de verte.|Χάρηκα! = ¡Encantado!
+πουλώ|verb|B1|aor=πούλησα|vender|verbos_comunes,compras|Πουλάνε φρούτα στη λαϊκή.|Venden fruta en el mercadillo.|Forma frecuente πουλάω.
+κρίνω|verb||aor=έκρινα;noinfer=1|juzgar|verbos_comunes|Μην κρίνεις τους άλλους.|No juzgues a los demás.|
+καθαρίζω|verb||aor=καθάρισα|limpiar|verbos_comunes,casa|Καθαρίζω το σπίτι.|Limpio la casa.|
+πλένω|verb||aor=έπλυνα;dep_stem=πλύν|lavar|verbos_comunes,casa|Πλένω τα πιάτα.|Friego los platos.|Aoristo έπλυνα, subjuntivo πλύνω.
+φιλώ|verb|B1|aor=φίλησα|besar|verbos_comunes,emociones|Τη φίλησε στο μάγουλο.|La besó en la mejilla.|Forma frecuente φιλάω.
+χορεύω|verb||aor=χόρεψα|bailar|verbos_comunes,tiempo_libre|Θέλεις να χορέψουμε;|¿Quieres que bailemos?|
+τραγουδώ|verb|B1|aor=τραγούδησα|cantar|verbos_comunes,cultura|Τραγουδάει πολύ ωραία.|Canta muy bien.|Forma frecuente τραγουδάω.
+κολυμπώ|verb|B1|aor=κολύμπησα|nadar|verbos_comunes,deporte|Κολυμπάμε στη θάλασσα.|Nadamos en el mar.|Forma frecuente κολυμπάω.
+περπατώ|verb|B1|aor=περπάτησα|andar; caminar|verbos_comunes|Περπατάω κάθε μέρα.|Camino todos los días.|Forma frecuente περπατάω.
+ντύνομαι|verb|DEP|aor_pass=ντύθηκα|vestirse|verbos_comunes,ropa|Ντύνομαι γρήγορα.|Me visto rápido.|
+βιάζομαι|verb|DEP|aor_pass=βιάστηκα|tener prisa|verbos_comunes,tiempo|Βιάζομαι, θα αργήσω.|Tengo prisa, voy a llegar tarde.|
+κουράζομαι|verb|DEP|aor_pass=κουράστηκα|cansarse|verbos_comunes,salud|Κουράστηκα πολύ σήμερα.|Hoy me he cansado mucho.|
+ενδιαφέρομαι|verb|DEP|aor_pass=ενδιαφέρθηκα;noinfer=1|interesarse|verbos_comunes|Ενδιαφέρομαι για την ιστορία.|Me interesa la historia.|
+πεινώ|verb|B1|aor=πείνασα|tener hambre|verbos_comunes,comida|Πεινάω πολύ!|¡Tengo mucha hambre!|Forma frecuente πεινάω.
+διψώ|verb|B1|aor=δίψασα|tener sed|verbos_comunes,comida|Διψάς;|¿Tienes sed?|Forma frecuente διψάω.
+ονειρεύομαι|verb|DEP|aor_pass=ονειρεύτηκα|soñar|verbos_comunes,emociones|Ονειρεύομαι ένα ταξίδι στην Ιαπωνία.|Sueño con un viaje a Japón.|
+συζητώ|verb|B2|aor=συζήτησα|hablar; discutir (un tema)|verbos_comunes,comunicacion|Πρέπει να συζητήσουμε.|Tenemos que hablar.|
+ξοδεύω|verb||aor=ξόδεψα|gastar|verbos_comunes,compras|Ξοδεύω πολλά λεφτά.|Gasto mucho dinero.|
+κλειδώνω|verb||aor=κλείδωσα|cerrar con llave|verbos_comunes,casa|Κλείδωσες την πόρτα;|¿Has cerrado la puerta con llave?|
+ανάβω|verb||aor=άναψα;noinfer=1|encender|verbos_comunes,casa|Άναψε το φως.|Enciende la luz.|
+σβήνω|verb||aor=έσβησα|apagar; borrar|verbos_comunes,casa|Σβήσε το φως.|Apaga la luz.|
+τραβώ|verb|B1|aor=τράβηξα|tirar (de); estirar|verbos_comunes|Τράβα την πόρτα.|Tira de la puerta.|Forma frecuente τραβάω.
+σπρώχνω|verb||aor=έσπρωξα|empujar|verbos_comunes|Σπρώξε την πόρτα.|Empuja la puerta.|
+κουβαλώ|verb|B1|aor=κουβάλησα|cargar; llevar|verbos_comunes|Κουβαλάω τις τσάντες.|Llevo las bolsas.|Forma frecuente κουβαλάω.
+νοικιάζω|verb||aor=νοίκιασα|alquilar|verbos_comunes,casa|Νοικιάζουμε ένα σπίτι στο νησί.|Alquilamos una casa en la isla.|
+μετακομίζω|verb||aor=μετακόμισα|mudarse|verbos_comunes,casa|Μετακομίσαμε στη Θεσσαλονίκη.|Nos mudamos a Salónica.|
+αργώ|verb|B2|aor=άργησα|retrasarse; tardar|verbos_comunes,tiempo|Συγγνώμη που άργησα.|Perdón por llegar tarde.|Forma frecuente αργάω.
+γράφομαι|verb|DEP|aor_pass=γράφτηκα|inscribirse|verbos_comunes,educacion|Γράφτηκα σε ένα μάθημα χορού.|Me he apuntado a clases de baile.|Pasiva de γράφω con sentido propio.
+βρέχει|verb|IRR||llueve (impersonal)|verbos_comunes,naturaleza|Βρέχει από το πρωί.|Llueve desde la mañana.|Impersonal; aoristo έβρεξε.
+χιονίζει|verb|IRR||nieva (impersonal)|verbos_comunes,naturaleza|Χιονίζει στα βουνά.|Nieva en las montañas.|Impersonal.
+χρωστώ|verb|B1|noaor=1|deber (dinero)|verbos_comunes,economia|Σου χρωστάω δέκα ευρώ.|Te debo diez euros.|Forma frecuente χρωστάω; sin aoristo de uso.
+ανήκω|verb||noaor=1;noinfer=1|pertenecer|verbos_comunes|Σε ποιον ανήκει αυτό;|¿A quién pertenece esto?|Sin aoristo.
+αξίζω|verb||noaor=1;noinfer=1|valer; merecer|verbos_comunes|Αξίζει τον κόπο.|Vale la pena.|
+κοστίζω|verb||aor=κόστισα|costar|verbos_comunes,compras|Πόσο κοστίζει;|¿Cuánto cuesta?|
+σκέφτομαι|verb|DEP|aor_pass=σκέφτηκα;imp_pass_sg=σκέψου|pensar|verbos_comunes|Το σκέφτομαι.|Me lo estoy pensando.|
+ζεσταίνω|verb||aor=ζέστανα;dep_stem=ζεστάν;noinfer=1|calentar|verbos_comunes,comida|Ζέστανε το φαγητό.|Calienta la comida.|
+μαγειρεύω|verb||aor=μαγείρεψα|cocinar|verbos_comunes,comida|Μαγειρεύω για όλους.|Cocino para todos.|

@@ -1,0 +1,167 @@
+# Bloque 1 (e): adjetivos y adverbios (clase deducida automáticamente)
+επόμενος|adj|||siguiente; próximo|adjetivos_comunes,tiempo|Η επόμενη στάση.|La próxima parada.|
+μεγαλύτερος|adj|||mayor; más grande|adjetivos_comunes|Ο μεγαλύτερος αδερφός μου.|Mi hermano mayor.|Comparativo de μεγάλος.
+μικρότερος|adj|||menor; más pequeño|adjetivos_comunes|Η μικρότερη αδερφή μου.|Mi hermana pequeña.|Comparativo de μικρός.
+καλύτερος|adj|||mejor|adjetivos_comunes|Ο καλύτερος φίλος μου.|Mi mejor amigo.|Comparativo de καλός.
+χειρότερος|adj|||peor|adjetivos_comunes|Η χειρότερη μέρα.|El peor día.|Comparativo de κακός.
+περισσότερος|adj|||más (cantidad)|adjetivos_comunes,cantidad|Χρειάζομαι περισσότερο χρόνο.|Necesito más tiempo.|
+αρκετός|adj|||suficiente; bastante|adjetivos_comunes,cantidad|Έχουμε αρκετό φαγητό.|Tenemos suficiente comida.|
+μερικός|adj|||alguno; parcial|adjetivos_comunes,cantidad|Μερικοί φίλοι μου.|Algunos amigos míos.|Sobre todo en plural: μερικοί, μερικές, μερικά.
+ευρωπαϊκός|adj|||europeo|adjetivos_comunes,sociedad|Η Ευρωπαϊκή Ένωση.|La Unión Europea.|
+πολιτικός|adj|||político|adjetivos_comunes,sociedad|Πολιτική κρίση.|Crisis política.|
+μέσος|adj|||medio|adjetivos_comunes|Ο μέσος όρος.|La media.|
+οικονομικός|adj|||económico|adjetivos_comunes,economia|Οικονομικό πρόβλημα.|Problema económico.|También «barato».
+διαφορετικός|adj|||diferente|adjetivos_comunes|Είναι διαφορετικό.|Es diferente.|
+απλός|adj|||sencillo; simple|adjetivos_comunes|Είναι απλό.|Es sencillo.|
+σωστός|adj|||correcto|adjetivos_comunes|Η σωστή απάντηση.|La respuesta correcta.|
+εθνικός|adj|||nacional|adjetivos_comunes,sociedad|Η εθνική ομάδα.|La selección nacional.|
+παγκόσμιος|adj|||mundial|adjetivos_comunes|Παγκόσμιο πρωτάθλημα.|Campeonato mundial.|
+εξωτερικός|adj|||exterior|adjetivos_comunes|Στο εξωτερικό.|En el extranjero.|Το εξωτερικό = el extranjero.
+κοινωνικός|adj|||social|adjetivos_comunes,sociedad|Κοινωνικά δίκτυα.|Redes sociales.|
+συγκεκριμένος|adj|||concreto; específico|adjetivos_comunes|Ένα συγκεκριμένο παράδειγμα.|Un ejemplo concreto.|
+κεντρικός|adj|||central|adjetivos_comunes|Ο κεντρικός δρόμος.|La calle principal.|
+σημαντικός|adj|||importante|adjetivos_comunes|Είναι πολύ σημαντικό.|Es muy importante.|
+διεθνής|adj|||internacional|adjetivos_comunes|Διεθνές αεροδρόμιο.|Aeropuerto internacional.|Tipo -ής, -ής, -ές.
+βασικός|adj|||básico; principal|adjetivos_comunes|Η βασική ιδέα.|La idea principal.|
+σίγουρος|adj|||seguro|adjetivos_comunes|Είσαι σίγουρος;|¿Estás seguro?|
+μοναδικός|adj|||único|adjetivos_comunes|Μια μοναδική ευκαιρία.|Una oportunidad única.|
+σοβαρός|adj|||serio; grave|adjetivos_comunes|Είναι σοβαρό;|¿Es grave?|
+υψηλός|adj|||alto (formal)|adjetivos_comunes|Υψηλή θερμοκρασία.|Temperatura alta.|
+χαμηλός|adj|||bajo|adjetivos_comunes|Χαμηλή τιμή.|Precio bajo.|
+κύριος|adj|||principal|adjetivos_comunes|Ο κύριος λόγος.|La razón principal.|
+αρχικός|adj|||inicial|adjetivos_comunes|Η αρχική σελίδα.|La página de inicio.|
+ολόκληρος|adj|||entero|adjetivos_comunes,cantidad|Ολόκληρη η μέρα.|El día entero.|
+προσωπικός|adj|||personal|adjetivos_comunes|Προσωπική ζωή.|Vida privada.|
+έτοιμος|adj|||listo; preparado|adjetivos_comunes|Είσαι έτοιμος;|¿Estás listo?|
+ειδικός|adj|||especial; especialista|adjetivos_comunes|Μια ειδική προσφορά.|Una oferta especial.|
+δημόσιος|adj|||público|adjetivos_comunes,sociedad|Δημόσιο σχολείο.|Colegio público.|
+σύγχρονος|adj|||moderno; contemporáneo|adjetivos_comunes|Σύγχρονη τέχνη.|Arte contemporáneo.|
+ανθρώπινος|adj|||humano|adjetivos_comunes|Το ανθρώπινο σώμα.|El cuerpo humano.|
+αριστερός|adj|||izquierdo|adjetivos_comunes|Το αριστερό χέρι.|La mano izquierda.|
+δεξιός|adj|||derecho (lado)|adjetivos_comunes|Το δεξιό χέρι.|La mano derecha.|Neutro coloquial δεξί.
+επίσημος|adj|||oficial; formal|adjetivos_comunes|Η επίσημη γλώσσα.|La lengua oficial.|
+γνωστός|adj|||conocido|adjetivos_comunes|Ένας γνωστός ηθοποιός.|Un actor conocido.|
+άμεσος|adj|||inmediato; directo|adjetivos_comunes|Άμεση βοήθεια.|Ayuda inmediata.|
+εσωτερικός|adj|||interior|adjetivos_comunes|Εσωτερικός χώρος.|Espacio interior.|
+τέλειος|adj|||perfecto|adjetivos_comunes|Τέλεια!|¡Perfecto!|
+ισχυρός|adj|||fuerte; poderoso|adjetivos_comunes|Ένας ισχυρός άνεμος.|Un viento fuerte.|
+τεράστιος|adj|||enorme|adjetivos_comunes,cantidad|Ένα τεράστιο σπίτι.|Una casa enorme.|
+γεμάτος|adj|||lleno|adjetivos_comunes,cantidad|Το λεωφορείο είναι γεμάτο.|El autobús está lleno.|
+ανοιχτός|adj|||abierto|adjetivos_comunes|Το μαγαζί είναι ανοιχτό.|La tienda está abierta.|
+κλειστός|adj|||cerrado|adjetivos_comunes|Το μουσείο είναι κλειστό.|El museo está cerrado.|
+υπέροχος|adj|||maravilloso|adjetivos_comunes,emociones|Ήταν υπέροχα!|¡Fue maravilloso!|
+ελεύθερος|adj|||libre|adjetivos_comunes|Είσαι ελεύθερος απόψε;|¿Estás libre esta noche?|
+υπεύθυνος|adj|||responsable|adjetivos_comunes|Ποιος είναι υπεύθυνος;|¿Quién es el responsable?|
+άγιος|adj|||santo|adjetivos_comunes,cultura|Άγιος Νικόλαος.|San Nicolás.|
+δυτικός|adj|||occidental|adjetivos_comunes,lugares|Δυτική Ευρώπη.|Europa occidental.|
+ανατολικός|adj|||oriental|adjetivos_comunes,lugares|Ανατολική Ευρώπη.|Europa del Este.|
+βόρειος|adj|||del norte|adjetivos_comunes,lugares|Βόρεια Ελλάδα.|Grecia del norte.|
+νότιος|adj|||del sur|adjetivos_comunes,lugares|Νότια Ευρώπη.|Europa del sur.|
+νεκρός|adj|||muerto|adjetivos_comunes|Ήταν νεκρός.|Estaba muerto.|
+άδειος|adj|||vacío|adjetivos_comunes|Το ποτήρι είναι άδειο.|El vaso está vacío.|
+υπόλοιπος|adj|||restante|adjetivos_comunes,cantidad|Τα υπόλοιπα λεφτά.|El dinero restante.|
+ιστορικός|adj|||histórico|adjetivos_comunes,cultura|Το ιστορικό κέντρο.|El centro histórico.|
+κατάλληλος|adj|||adecuado|adjetivos_comunes|Η κατάλληλη στιγμή.|El momento adecuado.|
+ζωντανός|adj|||vivo; en directo|adjetivos_comunes|Ζωντανή μουσική.|Música en directo.|
+έξυπνος|adj|||listo; inteligente|adjetivos_comunes,personas|Είναι πολύ έξυπνη.|Es muy lista.|
+επικίνδυνος|adj|||peligroso|adjetivos_comunes|Είναι επικίνδυνο.|Es peligroso.|
+παραδοσιακός|adj|||tradicional|adjetivos_comunes,cultura|Παραδοσιακή μουσική.|Música tradicional.|
+πρόσφατος|adj|||reciente|adjetivos_comunes,tiempo|Πρόσφατα νέα.|Noticias recientes.|
+κανονικός|adj|||normal; regular|adjetivos_comunes|Κανονική τιμή.|Precio normal.|
+τοπικός|adj|||local|adjetivos_comunes,lugares|Τοπικά προϊόντα.|Productos locales.|
+απίστευτος|adj|||increíble|adjetivos_comunes,emociones|Είναι απίστευτο!|¡Es increíble!|
+καινούργιος|adj|a-os-ia-o||nuevo|adjetivos_comunes|Ένα καινούργιο αυτοκίνητο.|Un coche nuevo.|Fem. καινούργια.
+αρχαίος|adj|||antiguo (de la Antigüedad)|adjetivos_comunes,cultura|Αρχαία Ελλάδα.|Antigua Grecia.|Fem. αρχαία.
+κόκκινος|adj|||rojo|adjetivos_comunes,colores|Ένα κόκκινο φόρεμα.|Un vestido rojo.|
+μαύρος|adj|||negro|adjetivos_comunes,colores|Μαύρος καφές.|Café solo.|
+άσπρος|adj|||blanco|adjetivos_comunes,colores|Άσπρο κρασί.|Vino blanco.|También λευκός.
+πράσινος|adj|||verde|adjetivos_comunes,colores|Πράσινη σαλάτα.|Ensalada verde.|
+κίτρινος|adj|||amarillo|adjetivos_comunes,colores|Ένα κίτρινο ταξί.|Un taxi amarillo.|
+γαλάζιος|adj|a-os-ia-o||azul celeste|adjetivos_comunes,colores|Γαλάζια θάλασσα.|Mar azul.|
+μπλε|adj|indecl||azul|adjetivos_comunes,colores|Ένα μπλε πουκάμισο.|Una camisa azul.|Indeclinable.
+γκρι|adj|indecl||gris|adjetivos_comunes,colores|Ένα γκρι αυτοκίνητο.|Un coche gris.|Indeclinable.
+ψηλός|adj|||alto|adjetivos_comunes,personas|Είναι πολύ ψηλός.|Es muy alto.|
+κοντός|adj|||bajo; corto|adjetivos_comunes,personas|Είναι κοντή.|Es baja.|
+χοντρός|adj|||gordo; grueso|adjetivos_comunes|Ένα χοντρό βιβλίο.|Un libro gordo.|
+αδύνατος|adj|||delgado; imposible|adjetivos_comunes|Είναι αδύνατο!|¡Es imposible!|
+δυνατός|adj|||fuerte; posible|adjetivos_comunes|Είναι πολύ δυνατός.|Es muy fuerte.|
+λεπτός|adj|||delgado; fino|adjetivos_comunes|Ένα λεπτό ύφασμα.|Una tela fina.|
+πλούσιος|adj|||rico (adinerado)|adjetivos_comunes,economia|Μια πλούσια οικογένεια.|Una familia rica.|
+φτωχός|adj|||pobre|adjetivos_comunes,economia|Μια φτωχή χώρα.|Un país pobre.|
+νόστιμος|adj|||rico; sabroso|adjetivos_comunes,comida|Πολύ νόστιμο φαγητό!|¡Comida muy rica!|
+φρέσκος|adj|a-os-ia-o||fresco|adjetivos_comunes,comida|Φρέσκα ψάρια.|Pescado fresco.|
+γλυκός|adj|||dulce|adjetivos_comunes,comida|Γλυκό κρασί.|Vino dulce.|
+αλμυρός|adj|||salado|adjetivos_comunes,comida|Πολύ αλμυρό.|Muy salado.|
+καθαρός|adj|||limpio|adjetivos_comunes,casa|Καθαρό νερό.|Agua limpia.|
+βρόμικος|adj|||sucio|adjetivos_comunes,casa|Βρόμικα πιάτα.|Platos sucios.|
+ήσυχος|adj|||tranquilo|adjetivos_comunes|Μια ήσυχη γειτονιά.|Un barrio tranquilo.|
+κουρασμένος|adj|||cansado|adjetivos_comunes,salud|Είμαι κουρασμένος.|Estoy cansado.|
+θυμωμένος|adj|||enfadado|adjetivos_comunes,emociones|Γιατί είσαι θυμωμένος;|¿Por qué estás enfadado?|
+λυπημένος|adj|||triste|adjetivos_comunes,emociones|Είναι λυπημένη.|Está triste.|
+ευτυχισμένος|adj|||feliz|adjetivos_comunes,emociones|Ευτυχισμένο το νέο έτος!|¡Feliz año nuevo!|
+ερωτευμένος|adj|||enamorado|adjetivos_comunes,emociones|Είναι ερωτευμένος.|Está enamorado.|
+απασχολημένος|adj|||ocupado|adjetivos_comunes|Είμαι απασχολημένος.|Estoy ocupado.|
+αγαπημένος|adj|||favorito; querido|adjetivos_comunes,emociones|Το αγαπημένο μου φαγητό.|Mi comida favorita.|
+ευγενικός|adj|||amable; educado|adjetivos_comunes,personas|Είναι πολύ ευγενικός.|Es muy amable.|
+ενδιαφέρων|adj|IRR||interesante|adjetivos_comunes|Ένα ενδιαφέρον βιβλίο.|Un libro interesante.|Participio adjetivado irregular: ενδιαφέρων, ενδιαφέρουσα, ενδιαφέρον.
+χρήσιμος|adj|||útil|adjetivos_comunes|Χρήσιμες πληροφορίες.|Información útil.|
+ζεστός|adj|||caliente|adjetivos_comunes|Ζεστό φαγητό.|Comida caliente.|
+ξένος|adj|||extranjero; ajeno|adjetivos_comunes|Ξένες γλώσσες.|Idiomas extranjeros.|
+μόνιμος|adj|||permanente|adjetivos_comunes|Μόνιμη δουλειά.|Trabajo fijo.|
+σύντομος|adj|||breve|adjetivos_comunes|Μια σύντομη συνάντηση.|Una reunión breve.|
+μακρύς|adj|||largo|adjetivos_comunes|Ένας μακρύς δρόμος.|Un camino largo.|Tipo -ύς, -ιά, -ύ.
+φαρδύς|adj|||ancho|adjetivos_comunes|Ένα φαρδύ παντελόνι.|Un pantalón ancho.|Tipo -ύς, -ιά, -ύ.
+βαρύς|adj|||pesado|adjetivos_comunes|Μια βαριά τσάντα.|Un bolso pesado.|Tipo -ύς, -ιά, -ύ.
+ελαφρύς|adj|||ligero|adjetivos_comunes|Ένα ελαφρύ γεύμα.|Una comida ligera.|Tipo -ύς, -ιά, -ύ.
+ευτυχώς|adv|||afortunadamente|adverbios|Ευτυχώς ήρθες!|¡Menos mal que has venido!|
+δυστυχώς|adv|||desafortunadamente|adverbios|Δυστυχώς δεν μπορώ.|Desgraciadamente no puedo.|
+αμέσως|adv|||enseguida|adverbios,tiempo|Έρχομαι αμέσως.|Voy enseguida.|
+ξαφνικά|adv|||de repente|adverbios,tiempo|Ξαφνικά άρχισε να βρέχει.|De repente empezó a llover.|
+τελικά|adv|||al final|adverbios,tiempo|Τελικά δεν ήρθε.|Al final no vino.|
+πρώτα|adv|||primero|adverbios,tiempo|Πρώτα φάε.|Primero come.|
+αργότερα|adv|||más tarde|adverbios,tiempo|Τα λέμε αργότερα.|Hablamos más tarde.|
+νωρίτερα|adv|||antes; más temprano|adverbios,tiempo|Έλα νωρίτερα.|Ven antes.|
+χθες|adv|||ayer|adverbios,tiempo|Χθες βράδυ.|Anoche.|
+προχθές|adv|||anteayer|adverbios,tiempo|Προχθές ήμουν στην Αθήνα.|Anteayer estaba en Atenas.|
+μεθαύριο|adv|||pasado mañana|adverbios,tiempo|Φεύγω μεθαύριο.|Me voy pasado mañana.|
+ποτέ|adv|||nunca|adverbios,tiempo|Ποτέ ξανά.|Nunca más.|
+κάπου|adv|||en algún sitio|adverbios,lugares|Κάπου το έχω δει.|Lo he visto en algún sitio.|
+πουθενά|adv|||en ninguna parte|adverbios,lugares|Δεν πάω πουθενά.|No voy a ninguna parte.|
+παντού|adv|||en todas partes|adverbios,lugares|Ψάχνω παντού.|Busco por todas partes.|
+αλλού|adv|||en otro sitio|adverbios,lugares|Πάμε αλλού.|Vamos a otro sitio.|
+απέναντι|adv|||enfrente|adverbios,lugares|Το φαρμακείο είναι απέναντι.|La farmacia está enfrente.|
+δεξιά|adv|||a la derecha|adverbios,lugares|Στρίψε δεξιά.|Gira a la derecha.|
+αριστερά|adv|||a la izquierda|adverbios,lugares|Στρίψε αριστερά.|Gira a la izquierda.|
+ευθεία|adv|||recto|adverbios,lugares|Πήγαινε ευθεία.|Sigue recto.|
+πάρα πολύ|adv|||muchísimo|adverbios,cantidad|Σ' ευχαριστώ πάρα πολύ.|Muchísimas gracias.|
+λίγο|adv|||un poco|adverbios,cantidad|Περίμενε λίγο.|Espera un poco.|
+αρκετά|adv|||bastante|adverbios,cantidad|Είναι αρκετά ακριβό.|Es bastante caro.|
+καθόλου|adv|||nada; en absoluto|adverbios,cantidad|Δεν μου αρέσει καθόλου.|No me gusta nada.|
+περίπου|adv|||aproximadamente|adverbios,cantidad|Περίπου δέκα λεπτά.|Unos diez minutos.|
+μάλιστα|adv|||sí (formal); además|adverbios,comunicacion|Μάλιστα, κύριε.|Sí, señor.|
+ωραία|adv|||bien; estupendo|adverbios|Ωραία, πάμε!|¡Estupendo, vamos!|
+άσχημα|adv|||mal|adverbios|Νιώθω άσχημα.|Me siento mal.|
+εύκολα|adv|||fácilmente|adverbios|Το βρήκα εύκολα.|Lo encontré fácilmente.|
+δύσκολα|adv|||difícilmente; con dificultad|adverbios|Περπατάει δύσκολα.|Camina con dificultad.|
+σιγά|adv|||despacio; bajo|adverbios|Μίλα πιο σιγά.|Habla más bajo.|Σιγά σιγά = poco a poco.
+δυνατά|adv|||fuerte; en voz alta|adverbios|Μη μιλάς τόσο δυνατά.|No hables tan alto.|
+μαζί με|prep|||junto con|gramatical|Ήρθε μαζί με τη μητέρα του.|Vino con su madre.|
+εναντίον|prep|||contra|gramatical|Ψήφισαν εναντίον.|Votaron en contra.|+ gen.
+μεταξύ|prep|||entre|gramatical|Μεταξύ μας.|Entre nosotros.|+ gen.
+γύρω|adv|||alrededor|adverbios,lugares|Γύρω από το σπίτι.|Alrededor de la casa.|
+ανάμεσα|adv|||entre|adverbios,lugares|Ανάμεσα σε δύο δέντρα.|Entre dos árboles.|
+εκτός|adv|||excepto; fuera|adverbios|Όλοι εκτός από μένα.|Todos menos yo.|
+σύμφωνα|adv|||según|adverbios|Σύμφωνα με τον καιρό.|Según el tiempo.|
+καθώς|conj|||mientras; ya que|gramatical|Καθώς περπατούσα, είδα τον Νίκο.|Mientras caminaba, vi a Nikos.|
+αφού|conj|||ya que; después de que|gramatical|Αφού δεν θέλεις, δεν πειράζει.|Ya que no quieres, no pasa nada.|
+μήπως|part|||¿acaso…?; ¿por casualidad…?|gramatical,comunicacion|Μήπως ξέρεις πού είναι;|¿Sabes por casualidad dónde está?|
+ακόμη|adv|||todavía; aún|adverbios,tiempo|Ακόμη δεν ήρθε.|Todavía no ha venido.|Variante de ακόμα.
+επιτέλους|adv|||¡por fin!|adverbios,tiempo|Επιτέλους ήρθες!|¡Por fin has llegado!|
+μετά από|prep|||después de|gramatical,tiempo|Μετά από το φαγητό.|Después de la comida.|
+πριν από|prep|||antes de|gramatical,tiempo|Πριν από τη δουλειά.|Antes del trabajo.|
+ωστόσο|conj|||sin embargo|gramatical|Ωστόσο, δεν συμφωνώ.|Sin embargo, no estoy de acuerdo.|
+οπότε|conj|||así que|gramatical|Ήμουν κουρασμένος, οπότε έμεινα σπίτι.|Estaba cansado, así que me quedé en casa.|
+μάλλον|adv|||más bien; probablemente|adverbios|Μάλλον όχι.|Probablemente no.|
+χαίρετε|interj|||hola; adiós (formal)|comunicacion|Χαίρετε, κύριε Γιώργο!|¡Buenos días, señor Yorgos!|
+αντίο|interj|||adiós|comunicacion|Αντίο, τα λέμε!|¡Adiós, hasta luego!|
+καλώς ήρθες|interj|||bienvenido|comunicacion|Καλώς ήρθες στην Ελλάδα!|¡Bienvenido a Grecia!|Respuesta: καλώς σας βρήκα.

@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "lang": "fr",
- "generated_at": "2026-11-30T14:56:40+00:00",
+ "generated_at": "2026-11-30T15:11:11+00:00",
  "sources": [
   {
    "id": "claude",
@@ -198614,7 +198614,558 @@
    }
   }
  ],
- "expressions": [],
+ "expressions": [
+  {
+   "id": "fr:expr:idiom:1",
+   "lang": "fr",
+   "kind": "idiom",
+   "text": "Bon appétit !",
+   "literal_es": "¡Buen apetito!",
+   "meaning_es": "¡Que aproveche!",
+   "register": "neutral",
+   "example": {
+    "text": "À table ! Bon appétit !",
+    "es": "¡A la mesa! ¡Que aproveche!"
+   },
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "fr:expr:idiom:2",
+   "lang": "fr",
+   "kind": "idiom",
+   "text": "Ça marche !",
+   "literal_es": "¡Eso funciona!",
+   "meaning_es": "¡Vale! ¡De acuerdo!",
+   "register": "coloquial",
+   "example": {
+    "text": "On se voit à huit heures ? — Ça marche !",
+    "es": "¿Nos vemos a las ocho? — ¡Vale!"
+   },
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "fr:expr:idiom:3",
+   "lang": "fr",
+   "kind": "idiom",
+   "text": "Avoir le cafard",
+   "literal_es": "Tener la cucaracha",
+   "meaning_es": "Estar deprimido, tener la depre",
+   "register": "coloquial",
+   "example": {
+    "text": "Il pleut, j'ai le cafard.",
+    "es": "Llueve, tengo la depre."
+   },
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "fr:expr:idiom:4",
+   "lang": "fr",
+   "kind": "idiom",
+   "text": "Poser un lapin",
+   "literal_es": "Poner un conejo",
+   "meaning_es": "Dar plantón",
+   "register": "coloquial",
+   "example": {
+    "text": "Il m'a posé un lapin.",
+    "es": "Me ha dado plantón."
+   },
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "fr:expr:idiom:5",
+   "lang": "fr",
+   "kind": "idiom",
+   "text": "Coûter les yeux de la tête",
+   "literal_es": "Costar los ojos de la cara",
+   "meaning_es": "Costar un ojo de la cara",
+   "register": "neutral",
+   "example": {
+    "text": "Cette voiture coûte les yeux de la tête.",
+    "es": "Este coche cuesta un ojo de la cara."
+   },
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "fr:expr:idiom:6",
+   "lang": "fr",
+   "kind": "idiom",
+   "text": "Avoir la flemme",
+   "literal_es": "Tener la flema",
+   "meaning_es": "Tener pereza",
+   "register": "coloquial",
+   "example": {
+    "text": "J'ai la flemme de sortir.",
+    "es": "Me da pereza salir."
+   },
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "fr:expr:idiom:7",
+   "lang": "fr",
+   "kind": "idiom",
+   "text": "Tomber dans les pommes",
+   "literal_es": "Caer en las manzanas",
+   "meaning_es": "Desmayarse",
+   "register": "coloquial",
+   "example": {
+    "text": "Il a fait si chaud qu'elle est tombée dans les pommes.",
+    "es": "Hacía tanto calor que se desmayó."
+   },
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "fr:expr:idiom:8",
+   "lang": "fr",
+   "kind": "idiom",
+   "text": "Il pleut des cordes.",
+   "literal_es": "Llueven cuerdas.",
+   "meaning_es": "Llueve a cántaros",
+   "register": "neutral",
+   "example": {
+    "text": "Prends un parapluie, il pleut des cordes.",
+    "es": "Coge un paraguas, llueve a cántaros."
+   },
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "fr:expr:idiom:9",
+   "lang": "fr",
+   "kind": "idiom",
+   "text": "Avoir un poil dans la main",
+   "literal_es": "Tener un pelo en la mano",
+   "meaning_es": "Ser un vago",
+   "register": "coloquial",
+   "example": {
+    "text": "Il ne travaille jamais, il a un poil dans la main.",
+    "es": "No trabaja nunca, es un vago."
+   },
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "fr:expr:idiom:10",
+   "lang": "fr",
+   "kind": "idiom",
+   "text": "Mettre les pieds dans le plat",
+   "literal_es": "Meter los pies en el plato",
+   "meaning_es": "Meter la pata (sin tacto)",
+   "register": "coloquial",
+   "example": {
+    "text": "Il a mis les pieds dans le plat devant tout le monde.",
+    "es": "Metió la pata delante de todos."
+   },
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "fr:expr:idiom:11",
+   "lang": "fr",
+   "kind": "idiom",
+   "text": "C'est pas la mer à boire.",
+   "literal_es": "No es el mar para beber.",
+   "meaning_es": "No es para tanto",
+   "register": "coloquial",
+   "example": {
+    "text": "Ce n'est pas la mer à boire, tu vas y arriver.",
+    "es": "No es para tanto, lo vas a conseguir."
+   },
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "fr:expr:idiom:12",
+   "lang": "fr",
+   "kind": "idiom",
+   "text": "Être dans la lune",
+   "literal_es": "Estar en la luna",
+   "meaning_es": "Estar en las nubes",
+   "register": "neutral",
+   "example": {
+    "text": "Tu es encore dans la lune !",
+    "es": "¡Otra vez estás en las nubes!"
+   },
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "fr:expr:idiom:13",
+   "lang": "fr",
+   "kind": "idiom",
+   "text": "Avoir le coup de foudre",
+   "literal_es": "Tener el rayo",
+   "meaning_es": "Enamorarse a primera vista",
+   "register": "neutral",
+   "example": {
+    "text": "Quand je l'ai vue, j'ai eu le coup de foudre.",
+    "es": "Cuando la vi, fue un flechazo."
+   },
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "fr:expr:proverb:14",
+   "lang": "fr",
+   "kind": "proverb",
+   "text": "Petit à petit, l'oiseau fait son nid.",
+   "literal_es": "Poco a poco, el pájaro hace su nido.",
+   "meaning_es": "Poco a poco se va lejos",
+   "register": "neutral",
+   "example": {
+    "text": "Continue tes efforts : petit à petit, l'oiseau fait son nid.",
+    "es": "Sigue esforzándote: poco a poco se llega lejos."
+   },
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "fr:expr:proverb:15",
+   "lang": "fr",
+   "kind": "proverb",
+   "text": "Mieux vaut tard que jamais.",
+   "literal_es": "Más vale tarde que nunca.",
+   "meaning_es": "Más vale tarde que nunca",
+   "register": "neutral",
+   "example": {
+    "text": "Tu es enfin là ! Mieux vaut tard que jamais.",
+    "es": "¡Por fin estás aquí! Más vale tarde que nunca."
+   },
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "fr:expr:proverb:16",
+   "lang": "fr",
+   "kind": "proverb",
+   "text": "Qui se ressemble s'assemble.",
+   "literal_es": "Quien se parece se junta.",
+   "meaning_es": "Dios los cría y ellos se juntan",
+   "register": "neutral",
+   "example": {
+    "text": "Ils sont toujours ensemble : qui se ressemble s'assemble.",
+    "es": "Siempre están juntos: Dios los cría y ellos se juntan."
+   },
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "fr:expr:proverb:17",
+   "lang": "fr",
+   "kind": "proverb",
+   "text": "L'habit ne fait pas le moine.",
+   "literal_es": "El hábito no hace al monje.",
+   "meaning_es": "Las apariencias engañan",
+   "register": "neutral",
+   "example": {
+    "text": "Ne le juge pas : l'habit ne fait pas le moine.",
+    "es": "No lo juzgues: el hábito no hace al monje."
+   },
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "fr:expr:proverb:18",
+   "lang": "fr",
+   "kind": "proverb",
+   "text": "Il ne faut pas vendre la peau de l'ours avant de l'avoir tué.",
+   "literal_es": "No hay que vender la piel del oso antes de haberlo matado.",
+   "meaning_es": "No vendas la piel del oso antes de cazarlo",
+   "register": "neutral",
+   "example": {
+    "text": "Attends les résultats : il ne faut pas vendre la peau de l'ours avant de l'avoir tué.",
+    "es": "Espera los resultados: no vendas la piel del oso antes de cazarlo."
+   },
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "fr:expr:proverb:19",
+   "lang": "fr",
+   "kind": "proverb",
+   "text": "Quand le chat n'est pas là, les souris dansent.",
+   "literal_es": "Cuando el gato no está, los ratones bailan.",
+   "meaning_es": "Cuando el gato no está, los ratones bailan",
+   "register": "neutral",
+   "example": {
+    "text": "Le patron est en vacances : quand le chat n'est pas là, les souris dansent.",
+    "es": "El jefe está de vacaciones: cuando el gato no está, los ratones bailan."
+   },
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "fr:expr:collocation:20",
+   "lang": "fr",
+   "kind": "collocation",
+   "text": "faire la queue",
+   "literal_es": "hacer la cola",
+   "meaning_es": "hacer cola",
+   "register": "neutral",
+   "example": {
+    "text": "On a fait la queue pendant une heure.",
+    "es": "Hicimos cola durante una hora."
+   },
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "fr:expr:collocation:21",
+   "lang": "fr",
+   "kind": "collocation",
+   "text": "prendre une décision",
+   "literal_es": "tomar una decisión",
+   "meaning_es": "tomar una decisión",
+   "register": "neutral",
+   "example": {
+    "text": "Il faut prendre une décision.",
+    "es": "Hay que tomar una decisión."
+   },
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "fr:expr:collocation:22",
+   "lang": "fr",
+   "kind": "collocation",
+   "text": "faire attention",
+   "literal_es": "hacer atención",
+   "meaning_es": "tener cuidado; prestar atención",
+   "register": "neutral",
+   "example": {
+    "text": "Fais attention à la marche !",
+    "es": "¡Cuidado con el escalón!"
+   },
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "fr:expr:collocation:23",
+   "lang": "fr",
+   "kind": "collocation",
+   "text": "avoir besoin de",
+   "literal_es": "tener necesidad de",
+   "meaning_es": "necesitar",
+   "register": "neutral",
+   "example": {
+    "text": "J'ai besoin de toi.",
+    "es": "Te necesito."
+   },
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "fr:expr:slang:24",
+   "lang": "fr",
+   "kind": "slang",
+   "text": "bouffer",
+   "literal_es": "—",
+   "meaning_es": "comer, papear",
+   "register": "coloquial",
+   "example": {
+    "text": "On va bouffer ?",
+    "es": "¿Vamos a papear?"
+   },
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "fr:expr:slang:25",
+   "lang": "fr",
+   "kind": "slang",
+   "text": "un truc",
+   "literal_es": "—",
+   "meaning_es": "una cosa, un chisme",
+   "register": "coloquial",
+   "example": {
+    "text": "Passe-moi le truc, là.",
+    "es": "Pásame el chisme ese."
+   },
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  }
+ ],
  "grammar_topics": [
   {
    "id": "fr:gram:liaison",

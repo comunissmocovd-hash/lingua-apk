@@ -42,7 +42,7 @@ def noun(lemma: str, cls: str, opts: dict):
     L = lemma
     p = gr_strip(L)
     F = {}
-    shift = opts.get("shift", gr_accent_pos(L) == 3)
+    shift = bool(opts.get("shift", gr_accent_pos(L) == 3))
     gpl = opts.get("gpl")
 
     def keep(e_new, cut):
@@ -54,7 +54,13 @@ def noun(lemma: str, cls: str, opts: dict):
             return _acc(f, 2)
         return keep(e_new, cut)
 
-    if cls in ("m-os", "f-os"):
+    if cls in ("m-os", "f-os") and not opts.get("synizesis") and p.endswith("ιος") and gr_accent_pos(L) == 2 and not L.endswith("ίος") and p[-4] not in "αεοου":
+        # Hiato -ιος (Ιανουάριος): genitivo con acento en la ι
+        F[("NOM", "SG")] = L; F[("ACC", "SG")] = L[:-1]; F[("VOC", "SG")] = L[:-2] + "ε"
+        F[("GEN", "SG")] = p[:-3] + "ίου"
+        F[("NOM", "PL")] = L[:-2] + "οι"; F[("VOC", "PL")] = L[:-2] + "οι"
+        F[("GEN", "PL")] = p[:-3] + "ίων"; F[("ACC", "PL")] = p[:-3] + "ίους"
+    elif cls in ("m-os", "f-os"):
         F[("NOM", "SG")] = L
         F[("GEN", "SG")] = long_("ου", 2)
         F[("ACC", "SG")] = keep("ο", 2)
@@ -117,8 +123,15 @@ def noun(lemma: str, cls: str, opts: dict):
         F[("ACC", "SG")] = L
         F[("VOC", "SG")] = L
         for c in ("NOM", "ACC", "VOC"):
-            F[(c, "PL")] = keep("εις", 1)
+            F[(c, "PL")] = _acc(st + "εις", 2)
         F[("GEN", "PL")] = _antepen(st + "εων")
+    elif cls == "n-o" and p.endswith("ιο") and gr_accent_pos(L) == 2 and not L.endswith("ίο") and p[-3] not in "αεοου":
+        # Hiato -ιο (αεροδρόμιο): el genitivo lleva el acento en la ι (αεροδρομίου, αεροδρομίων)
+        F[("NOM", "SG")] = L; F[("ACC", "SG")] = L; F[("VOC", "SG")] = L
+        F[("GEN", "SG")] = p[:-2] + "ί" + "ου"
+        for c in ("NOM", "ACC", "VOC"):
+            F[(c, "PL")] = L[:-1] + "α"
+        F[("GEN", "PL")] = p[:-2] + "ί" + "ων"
     elif cls == "n-o":
         F[("NOM", "SG")] = L; F[("ACC", "SG")] = L; F[("VOC", "SG")] = L
         F[("GEN", "SG")] = long_("ου", 1)
@@ -183,7 +196,10 @@ def adjective(lemma: str, cls: str, opts: dict):
             F[("MASC", c, nn)] = k(e)
         for (c, nn), e in f.items():
             if cls == "a-os-ia-o":
-                F[("FEM", c, nn)] = _acc(st + e, 1) if e in ("ια", "ιας", "α", "ας") else k(e)
+                if pos == 1:
+                    F[("FEM", c, nn)] = _acc(st + e, 1) if e in ("ια", "ιας", "α", "ας") else k(e)
+                else:
+                    F[("FEM", c, nn)] = _keep(st + e, L)
             else:
                 F[("FEM", c, nn)] = k(e)
         for (c, nn), e in n.items():
@@ -255,7 +271,7 @@ def verb(lemma: str, cls: str, pp: dict):
     if not a_st and pp.get("aor"):
         raw = pp["aor"][:-1]
         a = gr_strip(raw)
-        a_st = a[1:] if (raw.startswith("έ") and gr_nsyl(a[1:] + "α") == 2) else a
+        a_st = a[1:] if (raw.startswith("έ") and gr_nsyl(a[1:] + "α") == 2 and not p.startswith("ε")) else a
     # --- presente activo
     if cls == "A":
         st = p[:-1]
@@ -264,6 +280,8 @@ def verb(lemma: str, cls: str, pp: dict):
         pres[3] = pres[3] + ", " + _keep(st + "ομε", L, 1, "ομε") if pp.get("ome") else pres[3]
         impf = (_past(gr_strip(pp["impf"])[:-1], ["α", "ες", "ε", "αμε", "ατε", "αν"], augment=False) if pp.get("impf")
                 else _past(st, ["α", "ες", "ε", "αμε", "ατε", "αν"], augment=pp.get("impf_aug", True)))
+        if pp.get("impf"):
+            impf = impf[:3] + [_antepen(st + "αμε"), _antepen(st + "ατε")] + impf[5:]
         imp_ip = [_past(st, ["ε"], augment=False)[0], _keep(st + "ετε", L, 1, "ετε")]
         ger = _antepen(st + "οντας")
         pst = st
@@ -304,6 +322,9 @@ def verb(lemma: str, cls: str, pp: dict):
         aor_ends = ["α", "ες", "ε", "αμε", "ατε", "αν"]
         aug = pp.get("aor_aug", pp["aor"].startswith("έ") if pp.get("aor") else True)
         aor = pp.get("aor_forms") or _past(a_st, aor_ends, augment=aug)
+        if pp.get("dep_stem") and gr_strip(pp["dep_stem"]) != a_st and gr_strip(pp["dep_stem"])[:2] != a_st[:2] and not pp.get("aor_forms"):
+            ds = gr_strip(pp["dep_stem"])
+            aor = aor[:3] + [_antepen(ds + "αμε"), _antepen(ds + "ατε")] + aor[5:]
         for t, f in zip(P, aor):
             add("V;IND;PST;PFV;ACT;" + t, f)
         dep_ends = ["ω", "εις", "ει", "ουμε", "ετε", "ουν"]

@@ -1,0 +1,88 @@
+# Bloque 1 (f)
+γειτονιά|noun|||barrio|ciudad|Η γειτονιά μας είναι ήσυχη.|Nuestro barrio es tranquilo.|
+πεζοδρόμιο|noun|n-o||acera|ciudad|Περπάτα στο πεζοδρόμιο.|Camina por la acera.|
+φανάρι|noun|||semáforo; farol|ciudad,transporte|Σταμάτα στο φανάρι.|Para en el semáforo.|
+γωνία|noun|||esquina; rincón|ciudad|Στη γωνία του δρόμου.|En la esquina de la calle.|
+γέφυρα|noun|f-a|gpl=keep|puente|ciudad|Περάσαμε τη γέφυρα.|Cruzamos el puente.|
+κάστρο|noun|||castillo|cultura,ciudad|Ένα παλιό κάστρο.|Un castillo antiguo.|
+ναός|noun|||templo|cultura|Ο ναός του Ποσειδώνα.|El templo de Poseidón.|
+μνημείο|noun|||monumento|cultura|Ένα αρχαίο μνημείο.|Un monumento antiguo.|
+θέα|noun|||vista|viajes|Υπέροχη θέα!|¡Vista maravillosa!|
+ήλιος|noun|||sol|naturaleza|Ο ήλιος καίει.|El sol quema.|
+άμμος|noun|m-os|gender=f|arena|naturaleza|Ζεστή άμμος.|Arena caliente.|Femenino en -ος (η άμμος).
+κύμα|noun|||ola|naturaleza|Μεγάλα κύματα.|Olas grandes.|
+πλοίο|noun|||barco|transporte|Το πλοίο φεύγει στις εννιά.|El barco sale a las nueve.|
+βάρκα|noun|||barca|transporte|Μια μικρή βάρκα.|Una barca pequeña.|
+ποδήλατο|noun|||bicicleta|transporte,deporte|Πάω με ποδήλατο.|Voy en bicicleta.|
+μηχανή|noun|||moto; máquina|transporte|Οδηγεί μηχανή.|Conduce una moto.|
+βενζίνη|noun|||gasolina|transporte|Δεν έχει βενζίνη.|No tiene gasolina.|
+δωμάτιο|noun|||habitación|casa|Ένα δωμάτιο με θέα.|Una habitación con vistas.|
+κρεβατοκάμαρα|noun|||dormitorio|casa|Η κρεβατοκάμαρα είναι μεγάλη.|El dormitorio es grande.|
+μπαλκόνι|noun|||balcón|casa|Καθόμαστε στο μπαλκόνι.|Estamos sentados en el balcón.|
+καναπές|noun|m-es-ad||sofá|casa|Κάθισε στον καναπέ.|Siéntate en el sofá.|Imparisílabo: καναπέδες.
+ντουλάπα|noun|||armario|casa|Τα ρούχα είναι στη ντουλάπα.|La ropa está en el armario.|
+καθρέφτης|noun|||espejo|casa|Κοιτάζεται στον καθρέφτη.|Se mira en el espejo.|
+λάμπα|noun|||lámpara; bombilla|casa|Άναψε τη λάμπα.|Enciende la lámpara.|
+πόρτα|noun|||puerta|casa|Χτυπάει η πόρτα.|Llaman a la puerta.|
+ανελκυστήρας|noun|||ascensor|casa|Ο ανελκυστήρας δεν δουλεύει.|El ascensor no funciona.|Coloquial: ασανσέρ.
+γάλα|noun|IRR||leche|comida|Ένα ποτήρι γάλα.|Un vaso de leche.|
+ρύζι|noun|||arroz|comida|Ρύζι με κοτόπουλο.|Arroz con pollo.|
+μακαρόνια|noun|IRR||pasta; espaguetis|comida|Μακαρόνια με κιμά.|Espaguetis con carne picada.|Solo plural.
+σούπα|noun|||sopa|comida|Ζεστή σούπα.|Sopa caliente.|
+λεμόνι|noun|||limón|comida|Τσάι με λεμόνι.|Té con limón.|
+ελιά|noun|||aceituna; olivo|comida,naturaleza|Ελιές Καλαμάτας.|Aceitunas de Kalamata.|
+μέλι|noun|||miel|comida|Γιαούρτι με μέλι.|Yogur con miel.|
+γιαούρτι|noun|||yogur|comida|Ελληνικό γιαούρτι.|Yogur griego.|
+πίτα|noun|||empanada; pita|comida|Μια τυρόπιτα.|Una empanada de queso.|
+ποτό|noun|||bebida; copa|comida|Πάμε για ποτό;|¿Vamos a tomar una copa?|
+μενού|noun|indecl||menú|comida|Το μενού, παρακαλώ.|La carta, por favor.|Indeclinable.
+σερβιτόρος|noun|||camarero|comida,trabajo|Ο σερβιτόρος φέρνει τον καφέ.|El camarero trae el café.|
+μάγειρας|noun|m-as|gpl=shift|cocinero|comida,trabajo|Ο μάγειρας είναι Ιταλός.|El cocinero es italiano.|
+αστυνομικός|noun|||policía (agente)|sociedad,trabajo|Ο αστυνομικός με βοήθησε.|El policía me ayudó.|
+δικηγόρος|noun|||abogado|trabajo,sociedad|Χρειάζομαι δικηγόρο.|Necesito un abogado.|Común: ο/η δικηγόρος.
+μηχανικός|noun|||ingeniero; mecánico|trabajo|Είναι μηχανικός.|Es ingeniero.|Común.
+πωλητής|noun|||vendedor|trabajo,compras|Ο πωλητής είναι ευγενικός.|El vendedor es amable.|
+ηθοποιός|noun|||actor; actriz|cultura|Μια γνωστή ηθοποιός.|Una actriz conocida.|Común: ο/η ηθοποιός.
+τραγουδιστής|noun|||cantante|cultura|Ένας διάσημος τραγουδιστής.|Un cantante famoso.|
+ζωγράφος|noun|||pintor|cultura|Ο ζωγράφος ζωγραφίζει τη θάλασσα.|El pintor pinta el mar.|
+βιβλιοπωλείο|noun|||librería|cultura,compras|Ένα μικρό βιβλιοπωλείο.|Una librería pequeña.|
+συναυλία|noun|||concierto|cultura,tiempo_libre|Πάμε σε μια συναυλία.|Vamos a un concierto.|
+πάρτι|noun|indecl||fiesta|tiempo_libre|Έλα στο πάρτι μου!|¡Ven a mi fiesta!|Indeclinable.
+χόμπι|noun|indecl||afición|tiempo_libre|Ποιο είναι το χόμπι σου;|¿Cuál es tu afición?|Indeclinable.
+άθλημα|noun|||deporte (disciplina)|deporte|Ποιο άθλημα σου αρέσει;|¿Qué deporte te gusta?|
+κολύμπι|noun|||natación|deporte|Μου αρέσει το κολύμπι.|Me gusta la natación.|
+τρέξιμο|noun|IRR||correr (el deporte)|deporte|Το τρέξιμο είναι υγεία.|Correr es salud.|Neutro en -ιμο: τρεξίματος.
+εικοσιτετράωρο|noun|||veinticuatro horas|tiempo|Ανοιχτό όλο το εικοσιτετράωρο.|Abierto las 24 horas.|
+αιώνας|noun|||siglo|tiempo|Τον εικοστό αιώνα.|En el siglo veinte.|
+δευτερόλεπτο|noun|||segundo|tiempo|Ένα δευτερόλεπτο!|¡Un segundo!|
+ημερομηνία|noun|||fecha|tiempo|Ποια είναι η ημερομηνία;|¿Qué fecha es?|
+Ιανουάριος|noun||sg=1|enero|tiempo|Τον Ιανουάριο κάνει κρύο.|En enero hace frío.|
+Αύγουστος|noun||sg=1|agosto|tiempo|Τον Αύγουστο πάμε διακοπές.|En agosto nos vamos de vacaciones.|
+Ελλάδα|noun||sg=1|Grecia|lugares|Ζω στην Ελλάδα.|Vivo en Grecia.|
+Αθήνα|noun||sg=1|Atenas|lugares|Η Αθήνα είναι η πρωτεύουσα.|Atenas es la capital.|
+Ισπανία|noun||sg=1|España|lugares|Είμαι από την Ισπανία.|Soy de España.|
+πρωτεύουσα|noun|||capital|lugares|Η πρωτεύουσα της Ελλάδας.|La capital de Grecia.|
+χώρα|noun|||país|lugares|Μια όμορφη χώρα.|Un país bonito.|
+Έλληνας|noun|m-as|gpl=keep|griego (persona)|personas|Είναι Έλληνας.|Es griego.|Fem. Ελληνίδα.
+Ισπανός|noun|||español (persona)|personas|Είμαι Ισπανός.|Soy español.|Fem. Ισπανίδα.
+ελληνικά|noun|IRR||griego (lengua)|comunicacion|Μιλάω λίγα ελληνικά.|Hablo un poco de griego.|Neutro plural: τα ελληνικά.
+ισπανικά|noun|IRR||español (lengua)|comunicacion|Μιλάς ισπανικά;|¿Hablas español?|Neutro plural: τα ισπανικά.
+αγγλικά|noun|IRR||inglés (lengua)|comunicacion|Μιλάει καλά αγγλικά.|Habla bien inglés.|Neutro plural.
+βοήθεια|noun|||ayuda|abstracto|Βοήθεια!|¡Socorro!|
+φόβος|noun|||miedo|emociones|Δεν έχω φόβο.|No tengo miedo.|
+θυμός|noun|||ira; enfado|emociones|Ο θυμός δεν βοηθάει.|El enfado no ayuda.|
+έρωτας|noun|||amor (pasional)|emociones|Ο πρώτος έρωτας.|El primer amor.|
+ευτυχία|noun|||felicidad|emociones|Σου εύχομαι ευτυχία.|Te deseo felicidad.|
+υπομονή|noun|||paciencia|emociones|Κάνε υπομονή.|Ten paciencia.|
+τύχη|noun|||suerte|abstracto|Καλή τύχη!|¡Buena suerte!|
+ώρα|noun|||hora|tiempo|Τι ώρα είναι;|¿Qué hora es?|
+λόγος|noun|||razón; discurso; palabra|abstracto|Για ποιο λόγο;|¿Por qué motivo?|
+τρόπος|noun|||manera|abstracto|Με αυτόν τον τρόπο.|De esta manera.|
+πράγμα|noun|||cosa|abstracto|Ένα πράγμα.|Una cosa.|
+αντικείμενο|noun|||objeto|abstracto|Ένα παλιό αντικείμενο.|Un objeto antiguo.|
+χαρτοπετσέτα|noun|||servilleta|comida,casa|Μια χαρτοπετσέτα, παρακαλώ.|Una servilleta, por favor.|
+τουαλέτα|noun|||aseo; servicio|casa,viajes|Πού είναι η τουαλέτα;|¿Dónde está el aseo?|
+ντους|noun|indecl||ducha|casa|Κάνω ντους.|Me ducho.|Indeclinable.
+πετσέτα|noun|||toalla|casa|Μια καθαρή πετσέτα.|Una toalla limpia.|
+σαπούνι|noun|||jabón|casa|Πλύνε τα χέρια με σαπούνι.|Lávate las manos con jabón.|
+οδοντόβουρτσα|noun|||cepillo de dientes|casa,salud|Ξέχασα την οδοντόβουρτσα.|Olvidé el cepillo de dientes.|

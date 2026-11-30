@@ -61,6 +61,7 @@ class ContentRepository(private val context: Context) {
         m["lexemes"] = query("SELECT COUNT(*) FROM lexeme WHERE lang=?", arrayOf(lang.code)) { it.getInt(0) }.first()
         m["topics"] = query("SELECT COUNT(*) FROM grammar_topic WHERE lang=?", arrayOf(lang.code)) { it.getInt(0) }.first()
         m["preps"] = query("SELECT COUNT(*) FROM prep_gov WHERE lang=?", arrayOf(lang.code)) { it.getInt(0) }.first()
+        m["expressions"] = query("SELECT COUNT(*) FROM expression WHERE lang=?", arrayOf(lang.code)) { it.getInt(0) }.first()
         m["forms"] = query("SELECT COUNT(*) FROM form f JOIN lexeme l ON l.id=f.lexeme_id WHERE l.lang=?", arrayOf(lang.code)) { it.getInt(0) }.first()
         return m
     }
@@ -189,6 +190,17 @@ class ContentRepository(private val context: Context) {
         PrepGov(
             c.str("id")!!, c.str("preposition")!!, c.str("gov_case")!!, c.str("meaning_es")!!, c.str("note"),
             List(ex.length()) { i -> ex.getJSONObject(i).let { it.getString("text") to it.getString("es") } },
+        )
+    }
+
+    fun expressions(lang: Lang): List<Expression> = query(
+        "SELECT * FROM expression WHERE lang=? ORDER BY kind, text", arrayOf(lang.code)
+    ) { c ->
+        val prov = JSONObject(c.str("provenance") ?: "{}")
+        val ex = prov.optJSONObject("example")
+        Expression(
+            c.str("id")!!, c.str("kind")!!, c.str("text")!!, c.str("translit"), c.str("literal_es")!!, c.str("meaning_es")!!,
+            c.str("register"), ex?.optString("text"), ex?.optString("es"), Status.of(c.str("status")),
         )
     }
 

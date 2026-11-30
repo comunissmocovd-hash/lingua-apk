@@ -15,6 +15,9 @@ def _score(forms, H):
 
 
 def infer_noun(lemma, H):
+    if lemma[0].isupper():
+        r = infer_noun(lemma.lower(), {w.lower() for w in H if w[:1].isupper()} | H)
+        return r
     p = gr_strip(lemma)
     cands = []
     if p.endswith("ος"):
@@ -32,7 +35,7 @@ def infer_noun(lemma, H):
         if p.endswith("μα"):
             cands.insert(0, ("n-ma", {}))
     elif p.endswith("η"):
-        cands += [("f-i", {}), ("f-i-eis", {})]
+        cands += [("f-i-eis", {}), ("f-i", {})] if p[-2:] in ("ση", "ξη", "ψη", "θη") and gr_accent_pos(lemma) != 1 else [("f-i", {}), ("f-i-eis", {})]
     elif p.endswith("ο"):
         cands += [("n-o", {}), ("n-o", {"shift": False})]
     elif p.endswith("ι"):

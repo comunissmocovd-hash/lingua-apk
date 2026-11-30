@@ -35,6 +35,7 @@ import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.lingua.app.AppViewModel
 import com.lingua.app.data.Settings
+import com.lingua.app.ui.screens.ExpressionsScreen
 import com.lingua.app.ui.screens.GrammarListScreen
 import com.lingua.app.ui.screens.GrammarTopicScreen
 import com.lingua.app.ui.screens.HomeScreen
@@ -104,6 +105,7 @@ fun LinguaApp(vm: AppViewModel, settings: Settings) {
             composable("grammar") { GrammarListScreen(vm, settings, nav, onlyDifficulties = false) }
             composable("difficulties") { GrammarListScreen(vm, settings, nav, onlyDifficulties = true, onBack = nav::back) }
             composable("preps") { PrepositionsScreen(vm, settings, nav) }
+            composable("expressions") { ExpressionsScreen(vm, settings, nav) }
             composable("search") { SearchScreen(vm, settings, nav) }
             composable("settings") { SettingsScreen(vm, settings, nav) }
             composable("sources") { SourcesScreen(vm, settings, nav) }

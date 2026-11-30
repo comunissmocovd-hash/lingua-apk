@@ -1,0 +1,121 @@
+# Bloque 1 (a): palabras gramaticales y numerales
+ο|det|||el (artículo masculino)|gramatical|Ο φίλος μου είναι εδώ.|Mi amigo está aquí.|Declinación: ο, του, τον; pl. οι, των, τους.
+η|det|||la (artículo femenino)|gramatical|Η πόρτα είναι ανοιχτή.|La puerta está abierta.|Declinación: η, της, τη(ν); pl. οι, των, τις.
+το|det|||lo; el (artículo neutro)|gramatical|Το σπίτι είναι μεγάλο.|La casa es grande.|Declinación: το, του, το; pl. τα, των, τα.
+ένας|num|||uno; un (artículo indefinido)|numeros,gramatical|Ένας φίλος μου μένει εδώ.|Un amigo mío vive aquí.|Masc. ένας, fem. μία/μια, neutro ένα.
+εγώ|pron|||yo|gramatical,personas|Εγώ είμαι ο Νίκος.|Yo soy Nikos.|Átonos: με (acus.), μου (gen.). Se omite si no hay énfasis.
+εσύ|pron|||tú|gramatical,personas|Εσύ τι λες;|¿Y tú qué dices?|Átonos: σε, σου.
+αυτός|pron|a-os-i-o||él; este|gramatical,personas|Αυτός είναι ο πατέρας μου.|Este es mi padre.|Se declina como un adjetivo en -ος. Átonos: τον, τη(ν), το; του, της.
+εμείς|pron|||nosotros|gramatical,personas|Εμείς μένουμε εδώ.|Nosotros vivimos aquí.|Átonos: μας.
+εσείς|pron|||vosotros; usted|gramatical,personas|Εσείς από πού είστε;|¿Y usted de dónde es?|Cortesía con verbo en plural. Átonos: σας.
+μου|pron|||me; mi (átono)|gramatical|Δώσε μου το βιβλίο.|Dame el libro.|Pronombre átono genitivo; también posesivo pospuesto: ο φίλος μου.
+σου|pron|||te; tu (átono)|gramatical|Σου αρέσει;|¿Te gusta?|
+μας|pron|||nos; nuestro (átono)|gramatical|Το σπίτι μας είναι κοντά.|Nuestra casa está cerca.|
+σας|pron|||os; vuestro; le (usted)|gramatical|Σας ευχαριστώ πολύ.|Se lo agradezco mucho.|
+τι|pron|||qué|gramatical,comunicacion|Τι κάνεις;|¿Qué tal?|Invariable.
+ποιος|pron|||quién; cuál|gramatical,comunicacion|Ποιος είναι;|¿Quién es?|Fem. ποια, neutro ποιο.
+κάποιος|pron|a-os-a-o||alguien; alguno|gramatical|Κάποιος χτυπάει την πόρτα.|Alguien llama a la puerta.|
+κανένας|pron|||nadie; ninguno|gramatical|Δεν ήρθε κανένας.|No vino nadie.|También κανείς. Necesita δεν.
+τίποτα|pron|||nada|gramatical|Δεν θέλω τίποτα.|No quiero nada.|Necesita δεν. Τίποτα! = ¡de nada!
+κάτι|pron|||algo|gramatical|Θέλεις κάτι;|¿Quieres algo?|Invariable.
+όλος|pron|a-os-i-o||todo|gramatical,cantidad|Όλοι οι φίλοι μου ήρθαν.|Vinieron todos mis amigos.|Va con artículo: όλη η μέρα.
+άλλος|pron|a-os-i-o||otro|gramatical|Θέλω άλλο ένα.|Quiero otro más.|
+ίδιος|pron|a-os-a-o||mismo|gramatical|Έχουμε την ίδια ηλικία.|Tenemos la misma edad.|Fem. ίδια.
+μόνος|adj|a-os-i-o||solo|adjetivos_comunes|Ζει μόνος του.|Vive solo.|Μόνος μου = yo solo (por mí mismo).
+λίγος|adj|a-os-i-o||poco|adjetivos_comunes,cantidad|Θέλω λίγο νερό.|Quiero un poco de agua.|Λίγο = un poco (adverbio).
+κάθε|det|||cada|gramatical,cantidad|Κάθε μέρα πάω για τρέξιμο.|Cada día salgo a correr.|Invariable.
+που|pron|||que (relativo)|gramatical|Ο άνθρωπος που μιλάει είναι γιατρός.|El hombre que habla es médico.|Sin tilde = relativo; πού = dónde.
+πού|adv|||dónde|gramatical,lugares|Πού είναι η τουαλέτα;|¿Dónde está el aseo?|Con tilde: interrogativo.
+πώς|adv|||cómo|gramatical,comunicacion|Πώς σε λένε;|¿Cómo te llamas?|Con tilde: interrogativo; πως = que.
+πότε|adv|||cuándo|gramatical,tiempo|Πότε φεύγει το πλοίο;|¿Cuándo sale el barco?|
+γιατί|adv|||por qué; porque|gramatical|Γιατί δεν ήρθες;|¿Por qué no viniste?|Sirve para preguntar y para responder.
+πόσο|adv|||cuánto|gramatical,cantidad|Πόσο κάνει;|¿Cuánto cuesta?|
+και|conj|||y; también|gramatical|Εγώ και εσύ.|Tú y yo.|Ante vocal coloquial: κι.
+ή|conj|||o|gramatical|Καφέ ή τσάι;|¿Café o té?|Con tilde para distinguirlo del artículo η.
+αλλά|conj|||pero|gramatical|Είναι ακριβό, αλλά καλό.|Es caro, pero bueno.|
+ότι|conj|||que (completivo)|gramatical|Νομίζω ότι έχεις δίκιο.|Creo que tienes razón.|Sinónimo coloquial: πως.
+όταν|conj|||cuando|gramatical,tiempo|Όταν βρέχει, μένω σπίτι.|Cuando llueve, me quedo en casa.|
+αν|conj|||si (condicional)|gramatical|Αν θέλεις, έλα.|Si quieres, ven.|
+επειδή|conj|||porque|gramatical|Δεν ήρθα επειδή ήμουν άρρωστος.|No vine porque estaba enfermo.|
+ενώ|conj|||mientras; aunque|gramatical|Ενώ διάβαζα, χτύπησε το τηλέφωνο.|Mientras leía, sonó el teléfono.|
+ούτε|conj|||ni|gramatical|Ούτε εγώ ξέρω.|Ni yo lo sé.|
+όμως|conj|||sin embargo; pero|gramatical|Ήθελα να έρθω, όμως δεν μπορούσα.|Quería venir, pero no podía.|
+λοιπόν|adv|||pues; entonces|gramatical,comunicacion|Λοιπόν, τι κάνουμε;|Bueno, ¿qué hacemos?|
+δηλαδή|adv|||es decir|gramatical,comunicacion|Δηλαδή δεν έρχεσαι;|¿O sea, que no vienes?|
+να|part|||que; para (partícula de subjuntivo)|gramatical|Θέλω να φύγω.|Quiero irme.|Introduce el subjuntivo. Να! = ¡mira!
+θα|part|||(futuro / condicional)|gramatical,tiempo|Θα σε πάρω τηλέφωνο.|Te llamaré.|Partícula invariable.
+δεν|part|||no|gramatical|Δεν καταλαβαίνω.|No entiendo.|Con indicativo; con subjuntivo e imperativo: μην.
+μην|part|||no (con subjuntivo e imperativo)|gramatical|Μην ανησυχείς.|No te preocupes.|
+ας|part|||que (exhortativo)|gramatical|Ας πάμε!|¡Vamos!|
+ναι|adv|||sí|comunicacion|Ναι, βέβαια.|Sí, claro.|
+όχι|adv|||no|comunicacion|Όχι, ευχαριστώ.|No, gracias.|
+σε|prep|||en; a|gramatical,lugares|Πάμε σε ένα καφέ;|¿Vamos a un café?|+ acus.; se contrae con el artículo: στο, στη(ν), στον.
+από|prep|||de; desde|gramatical|Είμαι από την Ισπανία.|Soy de España.|+ acus.
+με|prep|||con|gramatical|Πάω με το λεωφορείο.|Voy en autobús.|+ acus.
+για|prep|||para; por; sobre|gramatical|Αυτό είναι για σένα.|Esto es para ti.|+ acus.
+χωρίς|prep|||sin|gramatical|Καφέ χωρίς ζάχαρη.|Café sin azúcar.|+ acus.
+μέχρι|prep|||hasta|gramatical,tiempo|Μέχρι αύριο.|Hasta mañana.|
+προς|prep|||hacia|gramatical,lugares|Πάμε προς τη θάλασσα.|Vamos hacia el mar.|
+κατά|prep|||hacia; durante; según|gramatical|Κατά τη γνώμη μου.|En mi opinión.|+ acus. o gen. según el sentido.
+μετά|adv|||después|adverbios,tiempo|Τα λέμε μετά.|Hablamos después.|Μετά από + acus. = después de.
+πριν|adv|||antes|adverbios,tiempo|Πριν από το φαγητό.|Antes de la comida.|
+μέσα|adv|||dentro|adverbios,lugares|Έλα μέσα.|Pasa dentro.|Μέσα σε + acus.
+έξω|adv|||fuera|adverbios,lugares|Πάμε έξω απόψε;|¿Salimos esta noche?|
+πάνω|adv|||arriba; encima|adverbios,lugares|Το βιβλίο είναι πάνω στο τραπέζι.|El libro está encima de la mesa.|
+κάτω|adv|||abajo; debajo|adverbios,lugares|Κάτω από το κρεβάτι.|Debajo de la cama.|
+δίπλα|adv|||al lado|adverbios,lugares|Κάθεται δίπλα μου.|Se sienta a mi lado.|
+κοντά|adv|||cerca|adverbios,lugares|Το σπίτι μου είναι κοντά.|Mi casa está cerca.|
+μακριά|adv|||lejos|adverbios,lugares|Η Αθήνα είναι μακριά.|Atenas está lejos.|
+μπροστά|adv|||delante|adverbios,lugares|Σε περιμένω μπροστά στο σινεμά.|Te espero delante del cine.|
+πίσω|adv|||detrás; atrás|adverbios,lugares|Πίσω από το σπίτι.|Detrás de la casa.|
+εκεί|adv|||allí|adverbios,lugares|Ποιος είναι εκεί;|¿Quién está ahí?|
+πια|adv|||ya (no)|adverbios,tiempo|Δεν μένει πια εδώ.|Ya no vive aquí.|
+ήδη|adv|||ya|adverbios,tiempo|Έφυγε ήδη.|Ya se ha ido.|
+μόνο|adv|||solo; solamente|adverbios|Μόνο ένα λεπτό.|Solo un minuto.|
+επίσης|adv|||también; igualmente|adverbios,comunicacion|Καλή σου μέρα! — Επίσης!|¡Buen día! — ¡Igualmente!|
+ίσως|adv|||quizá|adverbios|Ίσως έρθει αύριο.|Quizá venga mañana.|
+σχεδόν|adv|||casi|adverbios,cantidad|Είναι σχεδόν έτοιμο.|Está casi listo.|
+τόσο|adv|||tan; tanto|adverbios,cantidad|Είναι τόσο ωραίο!|¡Es tan bonito!|
+έτσι|adv|||así|adverbios|Έτσι είναι.|Así es.|
+κιόλας|adv|||ya; incluso|adverbios,tiempo|Ήρθες κιόλας;|¿Ya has llegado?|
+τότε|adv|||entonces|adverbios,tiempo|Τότε ήμουν παιδί.|Entonces yo era niño.|
+πάλι|adv|||otra vez|adverbios,tiempo|Πάλι εσύ;|¿Otra vez tú?|
+ξανά|adv|||de nuevo|adverbios,tiempo|Πες το ξανά.|Dilo otra vez.|
+νωρίς|adv|||temprano|adverbios,tiempo|Ξυπνάω νωρίς.|Me despierto temprano.|
+αργά|adv|||tarde; despacio|adverbios,tiempo|Είναι αργά.|Es tarde.|
+γρήγορα|adv|||rápido|adverbios|Έλα γρήγορα!|¡Ven rápido!|
+καλά|adv|||bien|adverbios|Είμαι καλά, ευχαριστώ.|Estoy bien, gracias.|
+μάλλον|adv|||probablemente; más bien|adverbios|Μάλλον θα βρέξει.|Probablemente llueva.|
+σίγουρα|adv|||seguro; sin duda|adverbios|Σίγουρα θα έρθει.|Seguro que vendrá.|
+φυσικά|adv|||claro; naturalmente|adverbios,comunicacion|Φυσικά!|¡Claro!|
+βέβαια|adv|||desde luego|adverbios,comunicacion|Ναι, βέβαια.|Sí, desde luego.|
+ακριβώς|adv|||exactamente|adverbios|Ακριβώς!|¡Exacto!|
+μαζί|adv|||juntos|adverbios|Ζούμε μαζί.|Vivimos juntos.|
+απόψε|adv|||esta noche|adverbios,tiempo|Τι κάνεις απόψε;|¿Qué haces esta noche?|
+φέτος|adv|||este año|adverbios,tiempo|Φέτος θα πάμε στην Κρήτη.|Este año iremos a Creta.|
+πέρσι|adv|||el año pasado|adverbios,tiempo|Πέρσι ήμασταν στη Ρόδο.|El año pasado estuvimos en Rodas.|
+συνήθως|adv|||normalmente|adverbios,tiempo|Συνήθως τρώω στις δύο.|Normalmente como a las dos.|
+συχνά|adv|||a menudo|adverbios,tiempo|Πηγαίνω συχνά στο θέατρο.|Voy a menudo al teatro.|
+καμιά φορά|adv|||a veces|adverbios,tiempo|Καμιά φορά βγαίνουμε για φαγητό.|A veces salimos a comer.|
+ευχαριστώ|interj|||gracias|comunicacion|Ευχαριστώ πολύ!|¡Muchas gracias!|También verbo: ευχαριστώ κάποιον.
+παρακαλώ|interj|||por favor; de nada|comunicacion|Ένα νερό, παρακαλώ.|Un agua, por favor.|También «¿diga?» al teléfono.
+γεια|interj|||hola; adiós|comunicacion|Γεια σου!|¡Hola! / ¡Adiós!|Γεια σας = forma de cortesía o plural.
+καλημέρα|interj|||buenos días|comunicacion|Καλημέρα σας!|¡Buenos días!|
+καλησπέρα|interj|||buenas tardes|comunicacion|Καλησπέρα, τι κάνετε;|Buenas tardes, ¿qué tal?|
+καληνύχτα|interj|||buenas noches (al despedirse)|comunicacion|Καληνύχτα, όνειρα γλυκά!|¡Buenas noches, felices sueños!|
+συγγνώμη|interj|||perdón|comunicacion|Συγγνώμη, πού είναι ο σταθμός;|Perdón, ¿dónde está la estación?|Variante συγνώμη.
+εντάξει|interj|||vale; de acuerdo|comunicacion|Εντάξει, πάμε.|Vale, vamos.|
+δύο|num|||dos|numeros|Δύο καφέδες, παρακαλώ.|Dos cafés, por favor.|Variante δυο. Invariable.
+τρεις|num|||tres|numeros|Τρεις μέρες.|Tres días.|Neutro τρία; gen. τριών.
+τέσσερις|num|||cuatro|numeros|Τέσσερις φίλοι.|Cuatro amigos.|Neutro τέσσερα.
+πέντε|num|||cinco|numeros|Πέντε λεπτά.|Cinco minutos.|Invariable.
+έξι|num|||seis|numeros|Έξι ώρες.|Seis horas.|
+επτά|num|||siete|numeros|Επτά μέρες.|Siete días.|Coloquial εφτά.
+οκτώ|num|||ocho|numeros|Οκτώ χρονών.|Ocho años de edad.|Coloquial οχτώ.
+εννέα|num|||nueve|numeros|Στις εννέα.|A las nueve.|Coloquial εννιά.
+δέκα|num|||diez|numeros|Δέκα ευρώ.|Diez euros.|
+είκοσι|num|||veinte|numeros|Είκοσι χρόνια.|Veinte años.|
+εκατό|num|||cien|numeros|Εκατό τοις εκατό.|Cien por cien.|
+χίλια|num|||mil|numeros|Χίλια ευρώ.|Mil euros.|Masc./fem. χίλιοι, χίλιες.
+δεύτερος|num|a-os-i-o||segundo|numeros|Ο δεύτερος όροφος.|El segundo piso.|
+τρίτος|num|a-os-i-o||tercero|numeros|Η τρίτη μέρα.|El tercer día.|

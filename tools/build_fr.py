@@ -85,7 +85,7 @@ def conjugate(lemma):
 
 
 import glob
-rows = [r for fp in sorted(glob.glob(os.path.join(SRC, "fr", "lexicon_*.txt"))) for r in read_pilot(fp, 7)]
+rows = [r for fp in sorted(glob.glob(os.path.join(SRC, "fr", "lexicon_*.txt")), key=lambda x: (0 if "pilot" in x else 1, x)) for r in read_pilot(fp, 7)]
 rows = dedupe(rows)
 lexemes, stats = [], collections.Counter()
 for lemma, pos, gl, cats, ex, ex_es, note in rows:

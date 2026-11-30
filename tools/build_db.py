@@ -111,10 +111,14 @@ def main():
         for p in pack["preposition_governance"]:
             db.execute("INSERT INTO prep_gov VALUES (?,?,?,?,?,?,?,?)", (
                 p["id"], lang, p["preposition"], p["case"], p["meaning_es"], p.get("note"), J(p["examples"]), p["provenance"]["status"]))
+        for e in pack.get("expressions", []):
+            db.execute("INSERT INTO expression VALUES (?,?,?,?,?,?,?,?,?,?,?,?)", (
+                e["id"], lang, e["kind"], e["text"], e.get("translit"), e.get("ipa"), e["literal_es"], e["meaning_es"],
+                e.get("register"), e.get("cefr"), e["provenance"]["status"], J({**e["provenance"], "example": e.get("example")})))
         counts[lang] = len(pack["lexemes"])
     for s in srcs.values():
         db.execute("INSERT INTO source VALUES (?,?,?,?,?)", (s["id"], s["name"], s.get("url"), s["license"], s.get("note")))
-    version = "0.1.0-pilot+" + digest.hexdigest()[:10]
+    version = "0.2.0-b01+" + digest.hexdigest()[:10]
     for k, v in (("schema_version", "1"), ("content_version", version), ("generated_at", datetime.datetime.now(datetime.timezone.utc).isoformat()),
                  ("counts", J(counts))):
         db.execute("INSERT INTO meta VALUES (?,?)", (k, v))

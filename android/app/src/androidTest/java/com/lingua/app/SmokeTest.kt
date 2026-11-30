@@ -38,7 +38,8 @@ class RepositoryTest {
     private val repo = ContentRepository(InstrumentationRegistry.getInstrumentation().targetContext)
 
     @Test fun countsPerLanguage() {
-        Lang.entries.forEach { assertEquals(150, repo.lexemes(it, LexiconFilter()).size) }
+        Lang.entries.forEach { assertTrue(repo.lexemes(it, LexiconFilter()).size >= 990) }
+        Lang.entries.forEach { assertTrue(repo.expressions(it).size >= 20) }
     }
 
     @Test fun searchByInflectedFormAndGloss() {
@@ -100,7 +101,7 @@ class UiSmokeTest {
         shot("01_inicio")
 
         rule.onNodeWithTag("tab_lexicon").performClick()
-        waitText("150 palabras")
+        waitText(" palabras")
         shot("02a_lexico_inicio")
         scrollListTo("άνθρωπος")
         shot("02_lexico_el")
@@ -163,5 +164,10 @@ class UiSmokeTest {
         shot("08_ficha_etre_oscuro")
         rule.onAllNodesWithText("Subjuntivo presente").onFirst().performScrollTo()
         shot("09_etre_subjuntivo")
+        rule.onNodeWithTag("tab_home").performClick()
+        waitText("Lingua ·")
+        rule.onAllNodesWithText("Expresiones y refranes").onFirst().performClick()
+        waitText("Refrán")
+        shot("10_expresiones_fr")
     }
 }

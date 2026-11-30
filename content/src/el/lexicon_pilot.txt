@@ -33,7 +33,7 @@
 ξενοδοχείο|noun|n-o||hotel|viajes|Το ξενοδοχείο είναι κοντά στη θάλασσα.|El hotel está cerca del mar.|
 ταξίδι|noun|n-i||viaje|viajes|Καλό ταξίδι!|¡Buen viaje!|
 θάλασσα|noun|f-a||mar|naturaleza,viajes|Το καλοκαίρι πηγαίνουμε στη θάλασσα.|En verano vamos al mar.|Femenino en griego (η θάλασσα).
-ήλιος|noun|m-os||sol|naturaleza|Ο ήλιος καίει σήμερα.|Hoy el sol quema.|Dos sílabas por sinizesis (ή-λιος).
+ήλιος|noun|m-os|synizesis=1|sol|naturaleza|Ο ήλιος καίει σήμερα.|Hoy el sol quema.|Dos sílabas por sinizesis (ή-λιος).
 καιρός|noun|m-os||tiempo (meteorológico); época|naturaleza,tiempo|Τι καιρό κάνει;|¿Qué tiempo hace?|No confundir con χρόνος (tiempo cronológico).
 νερό|noun|n-o||agua|comida,naturaleza|Ένα ποτήρι νερό, παρακαλώ.|Un vaso de agua, por favor.|Neutro (το νερό).
 ψωμί|noun|n-i||pan|comida|Αγόρασα φρέσκο ψωμί.|He comprado pan fresco.|
@@ -110,7 +110,7 @@
 αρχίζω|verb|A|aor=άρχισα|empezar; comenzar|verbos_comunes,tiempo|Το μάθημα αρχίζει στις εννιά.|La clase empieza a las nueve.|
 βοηθώ|verb|B1|aor=βοήθησα;pres_pass=1;aor_pass=βοηθήθηκα|ayudar|verbos_comunes|Μπορείς να με βοηθήσεις;|¿Puedes ayudarme?|Forma frecuente βοηθάω.
 ξεχνώ|verb|B1|aor=ξέχασα;pres_pass=1;aor_pass=ξεχάστηκα;part=ξεχασμένος|olvidar|verbos_comunes,abstracto|Μην το ξεχάσεις!|¡No lo olvides!|Forma frecuente ξεχνάω. Aoristo con -ασ-: ξέχασα (no *ξέχνησα).
-φτάνω|verb|A|aor=έφτασα|llegar; bastar|verbos_comunes,viajes|Φτάσαμε!|¡Hemos llegado!|Φτάνει! = ¡Basta!
+φτάνω|verb|A|aor=έφτασα;noinfer=1|llegar; bastar|verbos_comunes,viajes|Φτάσαμε!|¡Hemos llegado!|Φτάνει! = ¡Basta!
 ταξιδεύω|verb|A|aor=ταξίδεψα|viajar|verbos_comunes,viajes|Μου αρέσει να ταξιδεύω.|Me gusta viajar.|
 πιστεύω|verb|A|aor=πίστεψα;pres_pass=1;aor_pass=πιστεύτηκα|creer|verbos_comunes,abstracto|Δεν το πιστεύω!|¡No me lo creo!|
 παίζω|verb|A|aor=έπαιξα;pres_pass=1;aor_pass=παίχτηκα|jugar; tocar (instrumento)|verbos_comunes|Παίζεις κιθάρα;|¿Tocas la guitarra?|ζ → ξ en el aoristo (έπαιξα).

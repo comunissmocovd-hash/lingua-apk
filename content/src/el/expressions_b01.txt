@@ -1,0 +1,29 @@
+# tipo|texto|literal|significado|registro|ejemplo|traducción del ejemplo
+idiom|Χρόνια πολλά!|¡Muchos años!|¡Felicidades! (cumpleaños, santo, fiestas)|neutral|Χρόνια πολλά για τα γενέθλιά σου!|¡Feliz cumpleaños!
+idiom|Καλή όρεξη!|¡Buen apetito!|¡Que aproveche!|neutral|Το φαγητό είναι έτοιμο, καλή όρεξη!|La comida está lista, ¡que aproveche!
+idiom|Στην υγειά μας!|¡A nuestra salud!|¡Salud! (brindis)|neutral|Γεμίστε τα ποτήρια. Στην υγειά μας!|Llenad las copas. ¡Salud!
+idiom|Καλό ταξίδι!|¡Buen viaje!|¡Buen viaje!|neutral|Καλό ταξίδι και να μας τηλεφωνήσεις!|¡Buen viaje y llámanos!
+idiom|Περαστικά!|¡Que pase pronto!|¡Que te mejores!|neutral|Έμαθα ότι είσαι άρρωστος. Περαστικά!|Me he enterado de que estás enfermo. ¡Que te mejores!
+idiom|Τι να κάνουμε;|¿Qué le vamos a hacer?|Resignación: ¿qué le vamos a hacer?|coloquial|Έχασε το λεωφορείο. Τι να κάνουμε;|Ha perdido el autobús. ¿Qué le vamos a hacer?
+idiom|Δεν πειράζει.|No molesta.|No pasa nada; no importa.|neutral|Συγγνώμη που άργησα! — Δεν πειράζει.|¡Perdón por llegar tarde! — No pasa nada.
+idiom|Έλα ρε!|¡Ven, hombre!|¡Anda ya! / ¡No me digas! (sorpresa o incredulidad)|coloquial|Κέρδισα το λαχείο! — Έλα ρε!|¡Me ha tocado la lotería! — ¡No me digas!
+idiom|Σιγά σιγά.|Despacio despacio.|Poco a poco; sin prisa.|neutral|Σιγά σιγά θα μάθεις ελληνικά.|Poco a poco aprenderás griego.
+idiom|Τα λέμε!|¡Nos lo decimos!|¡Hasta luego! ¡Hablamos!|coloquial|Τα λέμε αύριο!|¡Hasta mañana!
+idiom|Κάνω το κορόιδο.|Hago el tonto.|Hacerse el tonto|coloquial|Μην κάνεις το κορόιδο, ξέρεις τι εννοώ.|No te hagas el tonto, sabes lo que quiero decir.
+idiom|Τα έκανα θάλασσα.|Lo hice mar.|Lo he estropeado todo|coloquial|Στις εξετάσεις τα έκανα θάλασσα.|En los exámenes la fastidié por completo.
+idiom|Δεν μου πέφτει λόγος.|No me cae palabra.|No es asunto mío; no tengo nada que decir|coloquial|Δεν μου πέφτει λόγος για τη ζωή του.|Su vida no es asunto mío.
+idiom|Έχω τα νεύρα μου.|Tengo mis nervios.|Estar de mal humor, irritado|coloquial|Μη μου μιλάς, έχω τα νεύρα μου.|No me hables, estoy de mal humor.
+idiom|Με το ζόρι.|Por la fuerza.|A duras penas; a regañadientes|coloquial|Ξύπνησε με το ζόρι.|Se despertó a duras penas.
+idiom|Του κόστισε τα μαλλιά της κεφαλής του.|Le costó los pelos de su cabeza.|Le costó un ojo de la cara|coloquial|Το σπίτι του κόστισε τα μαλλιά της κεφαλής του.|La casa le costó un ojo de la cara.
+proverb|Σιγά τα λάχανα!|¡Despacio las coles!|¡Vaya cosa! ¡Menuda tontería! (quitar importancia)|coloquial|Πήρε καινούργιο κινητό. Σιγά τα λάχανα!|Se ha comprado un móvil nuevo. ¡Vaya cosa!
+proverb|Η καλή μέρα από το πρωί φαίνεται.|El buen día se ve desde la mañana.|Por el principio se conoce el final|neutral|Ξεκινήσαμε καλά. Η καλή μέρα από το πρωί φαίνεται.|Hemos empezado bien. Por la mañana se ve el buen día.
+proverb|Όποιος βιάζεται σκοντάφτει.|Quien tiene prisa tropieza.|Vísteme despacio que tengo prisa|neutral|Μη βιάζεσαι, όποιος βιάζεται σκοντάφτει.|No te des prisa, que con prisas se tropieza.
+proverb|Τα πολλά λόγια είναι φτώχεια.|Las muchas palabras son pobreza.|Hablar demasiado no lleva a nada; menos palabras y más hechos|neutral|Τα πολλά λόγια είναι φτώχεια, πάμε να δουλέψουμε.|Menos palabras, vamos a trabajar.
+proverb|Κάλλιο αργά παρά ποτέ.|Mejor tarde que nunca.|Más vale tarde que nunca|neutral|Ήρθες επιτέλους! Κάλλιο αργά παρά ποτέ.|¡Por fin has venido! Más vale tarde que nunca.
+collocation|κάνω μπάνιο|hago baño|bañarse (en el mar); ducharse|neutral|Κάνουμε μπάνιο στη θάλασσα.|Nos bañamos en el mar.
+collocation|παίρνω τηλέφωνο|tomo teléfono|llamar por teléfono|neutral|Θα σε πάρω τηλέφωνο αύριο.|Te llamaré mañana.
+collocation|κάνω λάθος|hago error|equivocarse|neutral|Συγγνώμη, έκανα λάθος.|Perdón, me equivoqué.
+collocation|έχω δίκιο|tengo razón|tener razón|neutral|Έχεις δίκιο.|Tienes razón.
+collocation|κάνω υπομονή|hago paciencia|tener paciencia|neutral|Κάνε λίγη υπομονή.|Ten un poco de paciencia.
+slang|ρε|(vocativo)|tío; oye (muletilla de confianza)|coloquial|Έλα ρε φίλε!|¡Venga, tío!
+slang|φίλε|amigo (vocativo)|tío; colega|juvenil|Τι λες, φίλε;|¿Qué dices, tío?

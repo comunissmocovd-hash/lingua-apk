@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "lang": "ru",
- "generated_at": "2026-11-30T14:48:57+00:00",
+ "generated_at": "2026-11-30T15:11:24+00:00",
  "sources": [
   {
    "id": "claude",
@@ -173471,7 +173471,606 @@
    }
   }
  ],
- "expressions": [],
+ "expressions": [
+  {
+   "id": "ru:expr:idiom:1",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Ни пу́ха ни пера́!",
+   "literal_es": "¡Ni pelo ni pluma!",
+   "meaning_es": "¡Mucha suerte! (se responde «К чёрту!»)",
+   "register": "coloquial",
+   "example": {
+    "text": "За́втра экза́мен? Ни пу́ха ни пера́!",
+    "es": "¿Mañana tienes examen? ¡Mucha suerte!"
+   },
+   "translit": "ni púha ni perá!",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:2",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Прия́тного аппетита!",
+   "literal_es": "¡Agradable apetito!",
+   "meaning_es": "¡Que aproveche!",
+   "register": "neutral",
+   "example": {
+    "text": "Обе́д гото́в, прия́тного аппетита!",
+    "es": "La comida está lista, ¡que aproveche!"
+   },
+   "translit": "priấtnogo appetita!",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:3",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Не за что.",
+   "literal_es": "No hay por qué.",
+   "meaning_es": "De nada",
+   "register": "neutral",
+   "example": {
+    "text": "Спаси́бо! — Не за что.",
+    "es": "¡Gracias! — De nada."
+   },
+   "translit": "ne za čto.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:4",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Как де́ла?",
+   "literal_es": "¿Cómo van los asuntos?",
+   "meaning_es": "¿Qué tal?",
+   "register": "neutral",
+   "example": {
+    "text": "Приве́т! Как де́ла?",
+    "es": "¡Hola! ¿Qué tal?"
+   },
+   "translit": "kak déla?",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:5",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Ничего́ стра́шного.",
+   "literal_es": "Nada terrible.",
+   "meaning_es": "No pasa nada",
+   "register": "neutral",
+   "example": {
+    "text": "Я опозда́л. — Ничего́ стра́шного.",
+    "es": "He llegado tarde. — No pasa nada."
+   },
+   "translit": "ničegó strášnogo.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:6",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Ве́шать лапшу́ на у́ши",
+   "literal_es": "Colgar fideos en las orejas",
+   "meaning_es": "Contar trolas, engañar",
+   "register": "coloquial",
+   "example": {
+    "text": "Не ве́шай мне лапшу́ на у́ши!",
+    "es": "¡No me cuentes trolas!"
+   },
+   "translit": "véšatʹ lapšú na úši",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:7",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Бить баклу́ши",
+   "literal_es": "Golpear tarugos",
+   "meaning_es": "Holgazanear, rascarse la barriga",
+   "register": "coloquial",
+   "example": {
+    "text": "Хва́тит бить баклу́ши, пора́ рабо́тать.",
+    "es": "Deja de holgazanear, hay que trabajar."
+   },
+   "translit": "bitʹ baklúši",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:8",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Когда́ рак на горе́ сви́стнет",
+   "literal_es": "Cuando el cangrejo silbe en la montaña",
+   "meaning_es": "Cuando las ranas críen pelo",
+   "register": "coloquial",
+   "example": {
+    "text": "Он вернёт долг, когда́ рак на горе́ сви́стнет.",
+    "es": "Devolverá la deuda cuando las ranas críen pelo."
+   },
+   "translit": "kogdá rak na goré svístnet",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:9",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Как две ка́пли воды́",
+   "literal_es": "Como dos gotas de agua",
+   "meaning_es": "Idénticos",
+   "register": "neutral",
+   "example": {
+    "text": "Они́ похо́жи как две ка́пли воды́.",
+    "es": "Se parecen como dos gotas de agua."
+   },
+   "translit": "kak dve kápli vodý",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:10",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Душа́ в ду́шу",
+   "literal_es": "Alma con alma",
+   "meaning_es": "En perfecta armonía (convivir)",
+   "register": "neutral",
+   "example": {
+    "text": "Они́ живу́т душа́ в ду́шу.",
+    "es": "Viven en perfecta armonía."
+   },
+   "translit": "dušá v dúšu",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:11",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Сломя го́лову",
+   "literal_es": "Rompiendo la cabeza",
+   "meaning_es": "A toda prisa, como un loco",
+   "register": "neutral",
+   "example": {
+    "text": "Он бежа́л сломя го́лову.",
+    "es": "Corría a toda prisa."
+   },
+   "translit": "slomâ gólovu",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:12",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "С лёгким паро́м!",
+   "literal_es": "¡Con vapor ligero!",
+   "meaning_es": "¡Que te haya sentado bien el baño! (tras la sauna o el baño)",
+   "register": "coloquial",
+   "example": {
+    "text": "С лёгким паро́м! Как ба́ня?",
+    "es": "¡Que aproveche el baño! ¿Qué tal la sauna?"
+   },
+   "translit": "s lëgkim paróm!",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:idiom:13",
+   "lang": "ru",
+   "kind": "idiom",
+   "text": "Ру́ки не дохо́дят",
+   "literal_es": "Las manos no llegan",
+   "meaning_es": "No encontrar tiempo para algo",
+   "register": "coloquial",
+   "example": {
+    "text": "До ремо́нта ру́ки не дохо́дят.",
+    "es": "No encuentro tiempo para la reforma."
+   },
+   "translit": "rúki ne dohódât",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:proverb:14",
+   "lang": "ru",
+   "kind": "proverb",
+   "text": "Ти́ше е́дешь — да́льше бу́дешь.",
+   "literal_es": "Cuanto más despacio vas, más lejos llegarás.",
+   "meaning_es": "Vísteme despacio que tengo prisa",
+   "register": "neutral",
+   "example": {
+    "text": "Не торопи́сь: ти́ше е́дешь — да́льше бу́дешь.",
+    "es": "No te apresures: despacio se llega lejos."
+   },
+   "translit": "tíše édešʹ — dálʹše búdešʹ.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:proverb:15",
+   "lang": "ru",
+   "kind": "proverb",
+   "text": "Не име́й сто рубле́й, а име́й сто друзе́й.",
+   "literal_es": "No tengas cien rublos, ten cien amigos.",
+   "meaning_es": "Más vale tener amigos que dinero",
+   "register": "neutral",
+   "example": {
+    "text": "По́мни: не име́й сто рубле́й, а име́й сто друзе́й.",
+    "es": "Recuerda: más valen los amigos que el dinero."
+   },
+   "translit": "ne iméj sto rubléj, a iméj sto druzéj.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:proverb:16",
+   "lang": "ru",
+   "kind": "proverb",
+   "text": "Без труда́ не вы́тащишь и ры́бку из пруда́.",
+   "literal_es": "Sin esfuerzo no sacas ni un pececito del estanque.",
+   "meaning_es": "No hay atajo sin trabajo",
+   "register": "neutral",
+   "example": {
+    "text": "Учи́ сло́ва: без труда́ не вы́тащишь и ры́бку из пруда́.",
+    "es": "Estudia las palabras: sin esfuerzo no hay recompensa."
+   },
+   "translit": "bez trudá ne výtaŝišʹ i rýbku iz prudá.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:proverb:17",
+   "lang": "ru",
+   "kind": "proverb",
+   "text": "Лу́чше по́здно, чем никогда́.",
+   "literal_es": "Mejor tarde que nunca.",
+   "meaning_es": "Más vale tarde que nunca",
+   "register": "neutral",
+   "example": {
+    "text": "Ты пришёл! Лу́чше по́здно, чем никогда́.",
+    "es": "¡Has venido! Más vale tarde que nunca."
+   },
+   "translit": "lúčše pózdno, čem nikogdá.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:proverb:18",
+   "lang": "ru",
+   "kind": "proverb",
+   "text": "У́тро ве́чера мудрене́е.",
+   "literal_es": "La mañana es más sabia que la tarde.",
+   "meaning_es": "Consúltalo con la almohada",
+   "register": "neutral",
+   "example": {
+    "text": "Ложи́сь спать, у́тро ве́чера мудрене́е.",
+    "es": "Vete a dormir, consúltalo con la almohada."
+   },
+   "translit": "útro véčera mudrenée.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:proverb:19",
+   "lang": "ru",
+   "kind": "proverb",
+   "text": "В гостя́х хорошо́, а до́ма лу́чше.",
+   "literal_es": "De visita se está bien, pero en casa mejor.",
+   "meaning_es": "Como en casa, en ningún sitio",
+   "register": "neutral",
+   "example": {
+    "text": "О́тпуск был чуде́сный, но в гостя́х хорошо́, а до́ма лу́чше.",
+    "es": "Las vacaciones fueron estupendas, pero como en casa en ningún sitio."
+   },
+   "translit": "v gostấh horošó, a dóma lúčše.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:proverb:20",
+   "lang": "ru",
+   "kind": "proverb",
+   "text": "Аппети́т прихо́дит во вре́мя еды́.",
+   "literal_es": "El apetito llega mientras se come.",
+   "meaning_es": "El comer y el rascar todo es empezar",
+   "register": "neutral",
+   "example": {
+    "text": "Снача́ла не хоте́л, но аппети́т прихо́дит во вре́мя еды́.",
+    "es": "Al principio no quería, pero el apetito viene comiendo."
+   },
+   "translit": "appetít prihódit vo vrémâ edý.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:collocation:21",
+   "lang": "ru",
+   "kind": "collocation",
+   "text": "принима́ть душ",
+   "literal_es": "tomar ducha",
+   "meaning_es": "ducharse",
+   "register": "neutral",
+   "example": {
+    "text": "Я принима́ю душ у́тром.",
+    "es": "Me ducho por la mañana."
+   },
+   "translit": "prinimátʹ duš",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:collocation:22",
+   "lang": "ru",
+   "kind": "collocation",
+   "text": "зада́ть вопро́с",
+   "literal_es": "poner una pregunta",
+   "meaning_es": "hacer una pregunta",
+   "register": "neutral",
+   "example": {
+    "text": "Мо́жно зада́ть вопро́с?",
+    "es": "¿Puedo hacer una pregunta?"
+   },
+   "translit": "zadátʹ voprós",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:collocation:23",
+   "lang": "ru",
+   "kind": "collocation",
+   "text": "приня́ть реше́ние",
+   "literal_es": "aceptar decisión",
+   "meaning_es": "tomar una decisión",
+   "register": "neutral",
+   "example": {
+    "text": "Мы при́няли реше́ние.",
+    "es": "Hemos tomado una decisión."
+   },
+   "translit": "prinấtʹ rešénie",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:collocation:24",
+   "lang": "ru",
+   "kind": "collocation",
+   "text": "игра́ть роль",
+   "literal_es": "jugar papel",
+   "meaning_es": "desempeñar un papel",
+   "register": "neutral",
+   "example": {
+    "text": "Э́то игра́ет бо́льшую роль.",
+    "es": "Esto desempeña un papel importante."
+   },
+   "translit": "igrátʹ rolʹ",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:slang:25",
+   "lang": "ru",
+   "kind": "slang",
+   "text": "блин",
+   "literal_es": "crepe",
+   "meaning_es": "¡vaya!, ¡jo! (eufemismo)",
+   "register": "coloquial",
+   "example": {
+    "text": "Блин, я забы́л ключи́!",
+    "es": "¡Jo, me he olvidado las llaves!"
+   },
+   "translit": "blin",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  },
+  {
+   "id": "ru:expr:slang:26",
+   "lang": "ru",
+   "kind": "slang",
+   "text": "клёво",
+   "literal_es": "—",
+   "meaning_es": "guay, chulo",
+   "register": "juvenil",
+   "example": {
+    "text": "Клёво! Пойдём вме́сте.",
+    "es": "¡Guay! Vamos juntos."
+   },
+   "translit": "klëvo",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "todas las palabras existen en el diccionario de control"
+    ]
+   }
+  }
+ ],
  "grammar_topics": [
   {
    "id": "ru:gram:kinship-irregular",

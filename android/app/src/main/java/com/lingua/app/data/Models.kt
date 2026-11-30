@@ -98,6 +98,15 @@ data class GrammarTopic(
 
 data class PrepGov(val id: String, val preposition: String, val case: String, val meaning: String, val note: String?, val examples: List<Pair<String, String>>)
 
+data class Expression(
+    val id: String, val kind: String, val text: String, val translit: String?, val literal: String, val meaning: String,
+    val register: String?, val exampleText: String?, val exampleEs: String?, val status: Status,
+) {
+    val kindLabel: String get() = when (kind) {
+        "idiom" -> "Frase hecha"; "proverb" -> "Refrán"; "collocation" -> "Colocación"; "slang" -> "Coloquial / argot"; else -> kind
+    }
+}
+
 data class SourceInfo(val id: String, val name: String, val url: String?, val license: String, val note: String?)
 
 data class LexiconFilter(
@@ -115,7 +124,8 @@ object Labels {
         "noun" to "Sustantivo", "verb" to "Verbo", "adj" to "Adjetivo", "adv" to "Adverbio", "pron" to "Pronombre",
         "prep" to "Preposición", "conj" to "Conjunción", "num" to "Numeral", "part" to "Partícula", "interj" to "Interjección", "det" to "Determinante",
     )
-    val posShort = mapOf("noun" to "sust.", "verb" to "verbo", "adj" to "adj.", "adv" to "adv.")
+    val posShort = mapOf("noun" to "sust.", "verb" to "verbo", "adj" to "adj.", "adv" to "adv.", "pron" to "pron.", "prep" to "prep.",
+        "conj" to "conj.", "num" to "num.", "part" to "part.", "interj" to "interj.", "det" to "det.")
     val gender = mapOf("m" to "masculino", "f" to "femenino", "n" to "neutro", "mf" to "común", "m/f" to "común")
     val aspect = mapOf("ipfv" to "imperfectivo", "pfv" to "perfectivo", "biasp" to "biaspectual")
     val category = mapOf(
@@ -125,6 +135,9 @@ object Labels {
         "cantidad" to "Cantidad", "abstracto" to "Conceptos abstractos", "transporte" to "Transporte", "compras" to "Compras",
         "sociedad" to "Sociedad", "verbos_comunes" to "Verbos comunes", "adjetivos_comunes" to "Adjetivos comunes",
         "adverbios" to "Adverbios", "ideograficas" to "Descripciones ideográficas",
+        "gramatical" to "Palabras gramaticales", "numeros" to "Números", "colores" to "Colores", "deporte" to "Deporte",
+        "tiempo_libre" to "Tiempo libre", "medios" to "Medios de comunicación", "tecnologia" to "Tecnología",
+        "economia" to "Economía", "cultura" to "Cultura", "ropa" to "Ropa",
     )
 
     fun category(c: String) = category[c] ?: c.replaceFirstChar { it.uppercase() }

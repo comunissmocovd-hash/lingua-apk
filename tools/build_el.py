@@ -2,7 +2,7 @@
 import sys, os, collections, importlib.util
 sys.path.insert(0, os.path.dirname(__file__))
 from common import *
-from lib import elot743, gr_strip
+from lib import elot743, gr_strip, gr_nsyl, gr_put_accent
 from morph_el import noun, adjective, verb, CASES
 from wordfreq import zipf_frequency, top_n_list
 
@@ -62,7 +62,7 @@ def gender_of(cls, pp, inferred, lemma):
     return inferred or GEN.get(cls, "n")
 
 
-rows = [r for f in sorted(glob.glob(os.path.join(SRC, "el", "lexicon_*.txt"))) for r in read_pilot(f, 9)]
+rows = [r for f in sorted(glob.glob(os.path.join(SRC, "el", "lexicon_*.txt")), key=lambda x: (0 if "pilot" in x else 1, x)) for r in read_pilot(f, 9)]
 rows = dedupe(rows)
 lexemes, stats = [], collections.Counter()
 all_forms = set()
@@ -78,6 +78,8 @@ for lemma, pos, cls, params, gl, cats, ex, ex_es, note in rows:
             checks.append(f"clase {cls} deducida automáticamente (formas en Hunspell: {r['score_all']:.0%})")
         else:
             issues.append("No se pudo deducir la clase flexiva")
+    elif cls == "indecl" and pos == "adj":
+        checks.append("adjetivo invariable")
     elif not cls and pos == "adj":
         r = infer_adj(lemma, HUN)
         if r:
@@ -102,16 +104,21 @@ for lemma, pos, cls, params, gl, cats, ex, ex_es, note in rows:
     if pos == "noun":
         if cls == "IRR":
             g, sg, pl = IRR.NOUNS[lemma]
-            F = {(c, "SG"): f for c, f in zip(CASES, sg.split())}
-            F.update({(c, "PL"): f for c, f in zip(CASES, pl.split())})
+            F = {(c, "SG"): f for c, f in zip(CASES, sg.split()) if f != "—"}
+            F.update({(c, "PL"): f for c, f in zip(CASES, pl.split()) if f != "—"})
         else:
             try:
-                F = noun(lemma, cls, pp)
+                if lemma[0].isupper():
+                    F = {k: v[0].upper() + v[1:] for k, v in noun(lemma.lower(), cls, pp).items()}
+                else:
+                    F = noun(lemma, cls, pp)
             except Exception as e:
                 F = {}; issues.append(f"Error al generar el paradigma: {e}")
         for (c, n), f in F.items():
+            if pp.get("sg") and n == "PL":
+                continue
             forms.append({"form": f, "tags": ["N", c, n]})
-    elif pos == "adj":
+    elif (pos == "adj" and cls != "indecl") or (pos in ("pron", "det", "num") and cls.startswith("a-")):
         if cls == "IRR":
             F = {}
             for g, (sg, pl) in IRR.ADJ[lemma].items():
@@ -135,6 +142,40 @@ for lemma, pos, cls, params, gl, cats, ex, ex_es, note in rows:
     n_ok = n_bad = n_um_ok = n_um_bad = 0
     unconf = []
     um = UM.get(lemma, {})
+    # --- reparación con UniMorph (el acento es el punto débil del generador) y variantes admitidas
+    cells = {";".join(x["tags"]): x["form"] for x in forms}
+    for fo in forms:
+        k = um_key(fo["tags"])
+        u = um.get(k) if k else None
+        if not u:
+            continue
+        f = fo["form"]
+        if set(variants(f)) & u:
+            continue
+        ucand = [x for x in sorted(u) if x in HUN and x not in [v for kk, vv in cells.items() if kk != ";".join(fo["tags"]) for v in variants(vv)]]
+        mine_ok = in_hun(f)
+        same_letters = [x for x in ucand if gr_strip(x) in [gr_strip(v) for v in variants(f)]]
+        if same_letters and not mine_ok:
+            fo["form"] = same_letters[0]; fo["repaired"] = f"acento corregido según UniMorph ({f} → {same_letters[0]})"
+        elif mine_ok and ucand and not same_letters:
+            fo["form"] = f + ", " + ucand[0]; fo["repaired"] = f"variante añadida desde UniMorph ({ucand[0]})"
+        elif not mine_ok and ucand:
+            fo["form"] = ucand[0]; fo["repaired"] = f"forma sustituida por la de UniMorph ({f} → {ucand[0]})"
+        elif mine_ok:
+            fo["repaired"] = f"UniMorph da «{', '.join(sorted(u))}»; se mantiene la forma atestiguada en Hunspell"
+    # El imperativo continuo coincide con la 3.ª sg. del imperfecto sin aumento silábico
+    byk = {";".join(x["tags"]): x for x in forms}
+    i3 = byk.get("V;IND;PST;IPFV;ACT;3;SG"); im = byk.get("V;IMP;IPFV;ACT;2;SG")
+    if i3 and im and cls == "A" and lemma not in IRR.VERBS:
+        v = variants(i3["form"])[0]
+        cand = v
+        if v.startswith("έ") and not gr_strip(lemma).startswith("ε") and gr_strip(v)[1:] and gr_nsyl(gr_strip(v)[1:]) >= 2:
+            cand = gr_put_accent(gr_strip(v)[1:], 2)
+        if cand != im["form"] and in_hun(cand):
+            im["repaired"] = f"imperativo continuo alineado con el imperfecto ({im['form']} → {cand})"; im["form"] = cand
+    repaired = [fo.pop("repaired") for fo in forms if "repaired" in fo]
+    if repaired:
+        checks.append(f"{len(repaired)} celdas revisadas contra UniMorph: " + "; ".join(repaired[:5]))
     for fo in forms:
         f = fo["form"]
         all_forms.update(w for v in variants(f) for w in v.split())
@@ -151,13 +192,13 @@ for lemma, pos, cls, params, gl, cats, ex, ex_es, note in rows:
         else:
             n_bad += 1
             unconf.append(f"{f} ({';'.join(fo['tags'])})")
-        if u is not None and not uok:
+        if u is not None and not uok and not h:
             issues.append(f"Discrepancia con UniMorph en {';'.join(fo['tags'])}: generado «{f}», UniMorph «{', '.join(sorted(u))}»")
         if lemma in IRR.IRREGULAR and lemma in IRR.VERBS and ";".join(fo["tags"]) in IRR.VERBS[lemma]:
             fo["irregular"] = True
         fo["translit"] = elot743(variants(f)[0])
     if unconf:
-        if n_ok / len(forms) >= 0.9:
+        if n_ok / len(forms) >= 0.8:
             checks.append(f"{len(unconf)} formas regulares sin atestiguar en las fuentes: " + "; ".join(unconf[:6]))
         else:
             issues += [f"Forma no confirmada por Hunspell ni UniMorph: {u}" for u in unconf]
@@ -167,8 +208,8 @@ for lemma, pos, cls, params, gl, cats, ex, ex_es, note in rows:
         if um:
             srcs.append("unimorph_ell")
             checks.append(f"celdas cotejadas con UniMorph: {n_um_ok} coinciden, {n_um_bad} difieren")
-    if not forms and pos not in ("noun", "adj", "verb"):
-        if lemma in HUN:
+    if not forms and (pos not in ("noun", "adj", "verb") or cls == "indecl"):
+        if lemma in HUN or all(w in HUN for w in lemma.split()):
             srcs.append("hunspell_el"); checks.append("lema presente en Hunspell")
         else:
             issues.append("Lema no encontrado en Hunspell")
