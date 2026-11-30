@@ -1,0 +1,89 @@
+# Bloque 4 (f): verbos (II)
+аплодировать|verb||aplaudir|cultura|Зрители аплодируют.|Los espectadores aplauden.|
+бодрствовать|verb||estar despierto; velar|salud|Он бодрствовал всю ночь.|Estuvo despierto toda la noche.|
+вдыхать|verb||inspirar; inhalar|salud|Вдыхайте глубоко.|Inspire hondo.|
+взрываться|verb||explotar|sociedad|Бомбы взрываются.|Las bombas explotan.|
+взрослеть|verb||madurar; crecer|familia|Дети быстро взрослеют.|Los niños crecen deprisa.|
+висеть|verb||estar colgado|casa|Картина висит на стене.|El cuadro cuelga en la pared.|
+владеть|verb||poseer; dominar|abstracto|Он владеет тремя' языками.|Domina tres idiomas.|
+возникать|verb||surgir|abstracto|Возникают вопросы.|Surgen preguntas.|
+восхищать|verb||fascinar|emociones|Меня восхищает её талант.|Me fascina su talento.|
+вредить|verb||perjudicar|salud|Курение вредит здоровью.|Fumar perjudica la salud.|
+выживать|verb||sobrevivir|salud|Как они выживают?|¿Cómo sobreviven?|
+выжить|verb||sobrevivir|salud|Он выжил в катастрофе.|Sobrevivió a la catástrofe.|
+выздороветь|verb||curarse|salud|Я выздоровел.|Me he curado.|
+выпускать|verb||soltar; producir; editar|economia|Завод выпускает машины.|La fábrica produce coches.|
+выслушать|verb||escuchar (hasta el final)|comunicacion|Выслушай меня.|Escúchame.|
+голодать|verb||pasar hambre; ayunar|salud|Он голодал три дня.|Ayunó tres días.|
+греть|verb||calentar|casa|Солнце греет.|El sol calienta.|
+дежурить|verb||estar de guardia|trabajo|Врач дежурит ночью.|El médico está de guardia por la noche.|
+диктовать|verb||dictar|educacion|Учитель диктует текст.|El profesor dicta el texto.|
+дрожать|verb||temblar|emociones|Он дрожит от холода.|Tiembla de frío.|
+загрязнять|verb||contaminar|naturaleza|Заводы загрязняют воздух.|Las fábricas contaminan el aire.|
+закаляться|verb||endurecerse; fortalecerse|salud|Он закаляется холодной водой.|Se fortalece con agua fría.|
+замёрзнуть|verb||congelarse; helarse|tiempo|Я замёрз.|Me he quedado helado.|
+запрещаться|verb||estar prohibido|sociedad|Здесь запрещается курить.|Aquí está prohibido fumar.|
+захватить|verb||capturar; llevarse|sociedad|Захватить власть.|Tomar el poder.|
+зевать|verb||bostezar|salud|Он зевает от скуки.|Bosteza de aburrimiento.|
+излагать|verb||exponer|comunicacion|Излагать мысли ясно.|Exponer las ideas con claridad.|
+изменяться|verb||cambiar (intr.)|abstracto|Мир изменяется.|El mundo cambia.|
+изучить|verb||estudiar (a fondo)|educacion|Изучить вопрос.|Estudiar la cuestión.|
+исполнять|verb||interpretar; cumplir|cultura|Исполнять песню.|Interpretar una canción.|
+колебаться|verb||dudar; oscilar|emociones|Он колеблется.|Duda.|
+командовать|verb||mandar|sociedad|Кто здесь командует?|¿Quién manda aquí?|
+краснеть|verb||ruborizarse|emociones|Она краснеет.|Se ruboriza.|
+лидировать|verb||liderar; ir en cabeza|deporte|Команда лидирует.|El equipo va en cabeza.|
+мелькать|verb||aparecer fugazmente|abstracto|За окном мелькают огни.|Tras la ventana parpadean luces.|
+морщиться|verb||fruncir el ceño|emociones|Он морщится от боли.|Hace muecas de dolor.|
+наслаждаться|verb||disfrutar|emociones|Наслаждаться жизнью.|Disfrutar de la vida.|
+недооценивать|verb||subestimar|abstracto|Не недооценивай его.|No lo subestimes.|
+нуждаться|verb||necesitar|abstracto|Он нуждается в помощи.|Necesita ayuda.|
+обнаружиться|verb||descubrirse|abstracto|Обнаружилась ошибка.|Se descubrió un error.|
+обрадоваться|verb||alegrarse|emociones|Он обрадовался подарку.|Se alegró con el regalo.|
+опускать|verb||bajar|verbos_comunes|Он опускает глаза.|Baja la mirada.|
+осознать|verb||darse cuenta|abstracto|Я осознал ошибку.|Me di cuenta del error.|
+отвлекаться|verb||distraerse|educacion|Не отвлекайся!|¡No te distraigas!|
+отрицать|verb||negar|comunicacion|Он отрицает вину'.|Niega la culpa.|
+очнуться|verb||volver en sí|salud|Он очнулся в больнице.|Volvió en sí en el hospital.|
+передумать|verb||cambiar de opinión|comunicacion|Я передумал.|He cambiado de opinión.|
+перекусить|verb||picar algo|comida|Давай перекусим.|Vamos a picar algo.|
+переночевать|verb||pasar la noche|viajes|Переночуем в гостинице.|Pasaremos la noche en un hotel.|
+поглощать|verb||absorber|abstracto|Губка поглощает воду.|La esponja absorbe el agua.|
+подтвердить|verb||confirmar|comunicacion|Подтвердите заказ.|Confirme el pedido.|
+покраснеть|verb||ruborizarse|emociones|Она покраснела.|Se ruborizó.|
+помешать|verb||molestar; impedir|abstracto|Дождь помешал прогулке.|La lluvia impidió el paseo.|
+поощрить|verb||recompensar|abstracto|Поощрить сотрудника.|Recompensar a un empleado.|
+поразить|verb||asombrar; golpear|emociones|Меня поразила его смелость.|Me asombró su valentía.|
+посоветоваться|verb||consultar|comunicacion|Посоветуйся с врачом.|Consulta con el médico.|
+пострадать|verb||sufrir daños|salud|Никто не пострадал.|Nadie resultó herido.|
+похвалить|verb||elogiar|comunicacion|Учитель похвалил ученика.|El profesor elogió al alumno.|
+приближаться|verb||acercarse|abstracto|Приближается зима.|Se acerca el invierno.|
+прислушаться|verb||escuchar con atención; hacer caso|comunicacion|Прислушайся к совету.|Haz caso del consejo.|
+проголодаться|verb||tener hambre|comida|Я проголодался.|Me ha entrado hambre.|
+прожить|verb||vivir (un tiempo)|tiempo|Он прожил здесь десять лет.|Vivió aquí diez años.|
+проявить|verb||mostrar; revelar|abstracto|Проявить интерес.|Mostrar interés.|
+пугаться|verb||asustarse|emociones|Не пугайся.|No te asustes.|
+раздеться|verb||desvestirse|ropa|Разденься и ложись.|Desvístete y acuéstate.|
+разозлиться|verb||enfadarse|emociones|Он разозлился.|Se enfadó.|
+рассчитывать|verb||contar con; calcular|abstracto|Рассчитывай на меня.|Cuenta conmigo.|
+расцвести|verb||florecer|naturaleza|Сирень расцвела.|Floreció la lila.|
+сближаться|verb||acercarse (relación)|personas|Мы сближаемся.|Nos estamos acercando.|
+светить|verb||iluminar; brillar|naturaleza|Луна светит.|La luna brilla.|
+сиять|verb||resplandecer|emociones|Она сияет от счастья.|Resplandece de felicidad.|
+скрываться|verb||esconderse|sociedad|Преступник скрывается.|El delincuente se esconde.|
+смириться|verb||resignarse|emociones|Я смирился.|Me resigné.|
+сочувствовать|verb||compadecer|emociones|Я тебе сочувствую.|Lo siento por ti.|
+стареть|verb||envejecer|personas|Мы все стареем.|Todos envejecemos.|
+страдать|verb||sufrir|salud|Он страдает от боли.|Sufre de dolor.|
+трудиться|verb||trabajar (duro)|trabajo|Он трудится с утра' до вечера.|Trabaja de la mañana a la noche.|
+тянуться|verb||extenderse; alargarse|abstracto|Время тянется медленно.|El tiempo pasa despacio.|
+уделять|verb||dedicar (atención, tiempo)|abstracto|Уделять внимание детям.|Prestar atención a los niños.|
+удерживать|verb||retener|abstracto|Удерживать позицию.|Mantener la posición.|
+улыбнуться|verb||sonreír|emociones|Улыбнись!|¡Sonríe!|
+унижать|verb||humillar|emociones|Не унижай людей.|No humilles a la gente.|
+упрекать|verb||reprochar|comunicacion|Не упрекай меня.|No me reproches.|
+утешать|verb||consolar|emociones|Мама утешает ребёнка.|La madre consuela al niño.|
+хмуриться|verb||fruncir el ceño|emociones|Не хмурься.|No frunzas el ceño.|
+цвести|verb||florecer|naturaleza|Яблони цветут.|Los manzanos florecen.|
+чувствоваться|verb||notarse|abstracto|Чувствуется весна.|Se nota la primavera.|
+шуметь|verb||hacer ruido|ciudad|Не шумите!|¡No hagan ruido!|

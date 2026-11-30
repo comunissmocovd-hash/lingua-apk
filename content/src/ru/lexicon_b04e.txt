@@ -1,0 +1,73 @@
+# Bloque 4 (e): sustantivos de la vida cotidiana y del trabajo (B2)
+авиакомпания|noun||compañía aérea|viajes|Российская авиакомпания.|Compañía aérea rusa.|
+аукцион|noun||subasta|economia|Картину про'дали на аукционе.|Vendieron el cuadro en una subasta.|
+бухгалтерия|noun||contabilidad|trabajo|Отдел бухгалтерии.|Departamento de contabilidad.|
+вахтёр|noun||conserje|trabajo|Вахтёр проверяет пропуска.|El conserje revisa los pases.|
+визитка|noun||tarjeta de visita|trabajo|Вот моя визитка.|Aquí tiene mi tarjeta.|
+делегация|noun||delegación|sociedad|Иностранная делегация.|Delegación extranjera.|
+делопроизводство|noun||gestión documental|trabajo|Курсы делопроизводства.|Cursos de gestión administrativa.|
+должник|noun||deudor|economia|Должник не платит.|El deudor no paga.|
+задание|noun||tarea|educacion|Домашнее задание.|Deberes.|
+заявка|noun||solicitud; pedido|trabajo|Пода'ть заявку.|Presentar una solicitud.|
+испытание|noun||prueba|abstracto|Тяжёлое испытание.|Una dura prueba.|
+командир|noun||comandante|sociedad|Командир полка.|El comandante del regimiento.|
+компенсация|noun||compensación|economia|Денежная компенсация.|Compensación económica.|
+консультант|noun||asesor|trabajo|Финансовый консультант.|Asesor financiero.|
+контракт|noun||contrato|trabajo|Подписать контракт.|Firmar un contrato.|
+корпорация|noun||corporación|economia|Крупная корпорация.|Una gran corporación.|
+льгота|noun||ventaja; descuento (social)|economia|Льготы для пенсионеров.|Descuentos para jubilados.|
+менеджер|noun||gerente; mánager|trabajo|Менеджер по продажам.|Jefe de ventas.|
+наём|noun||contratación; alquiler|trabajo|Работа по найму.|Trabajo por cuenta ajena.|
+надбавка|noun||plus; complemento (salarial)|trabajo|Надбавка к зарплате.|Complemento salarial.|
+наставник|noun||mentor|educacion|Мой наставник.|Mi mentor.|
+недвижимость|noun||bienes inmuebles|economia|Рынок недви'жимости.|Mercado inmobiliario.|
+обязательство|noun||compromiso; obligación|trabajo|Выполнить обязательства.|Cumplir los compromisos.|
+подрядчик|noun||contratista|trabajo|Строительный подрядчик.|Contratista de obras.|
+презентация|noun||presentación|trabajo|Презентация проекта.|Presentación del proyecto.|
+премия|noun||premio; prima|trabajo|Годовая премия.|Prima anual.|
+пропуск|noun||pase; ausencia|trabajo|Пропуск на завод.|Pase para la fábrica.|
+расписка|noun||recibo (firmado)|economia|Дать расписку.|Dar un recibo.|
+резолюция|noun||resolución|sociedad|Резолюция ООН.|Resolución de la ONU.|
+секретарь|noun||secretario|trabajo|Секретарь директора.|El secretario del director.|
+смена|noun||turno; cambio|trabajo|Ночная смена.|Turno de noche.|
+спрос|noun||demanda|economia|Высокий спрос.|Gran demanda.|
+стажёр|noun||becario; en prácticas|trabajo|Стажёр в банке.|Becario en un banco.|
+стажировка|noun||prácticas|trabajo|Стажировка за границей.|Prácticas en el extranjero.|
+страховка|noun||seguro|economia|Медицинская страховка.|Seguro médico.|
+тариф|noun||tarifa|economia|Новые тарифы.|Nuevas tarifas.|
+увольнять|verb||despedir|trabajo|Компания увольняет сотрудников.|La empresa despide empleados.|
+уволить|verb||despedir|trabajo|Его уволили.|Lo despidieron.|
+уволиться|verb||dejar el trabajo|trabajo|Я уволился с работы.|Dejé el trabajo.|
+устроить|verb||organizar; colocar|trabajo|Устроить вечеринку.|Organizar una fiesta.|
+финансист|noun||financiero|economia|Опытный финансист.|Un financiero experimentado.|
+частник|noun||particular; empresario privado|economia|Купить у частника.|Comprar a un particular.|
+штатный|adj||de plantilla|trabajo|Штатный сотрудник.|Empleado de plantilla.|
+ассортимент|noun||surtido|compras|Широкий ассортимент.|Amplio surtido.|
+гарантия|noun||garantía|compras|Гарантия на два года.|Garantía de dos años.|
+доставка|noun||entrega; reparto|compras|Бесплатная доставка.|Envío gratuito.|
+обмен|noun||cambio; intercambio|compras|Обмен валюты.|Cambio de divisas.|
+возврат|noun||devolución|compras|Возврат товара.|Devolución del producto.|
+распродажа|noun||rebajas; liquidación|compras|Летняя распродажа.|Rebajas de verano.|
+упаковка|noun||envase; embalaje|compras|Красивая упаковка.|Un envoltorio bonito.|
+этикетка|noun||etiqueta|compras|Посмотри на этикетку.|Mira la etiqueta.|
+витрина|noun||escaparate|compras|Платье в витрине.|El vestido del escaparate.|
+покупатель|noun||comprador; cliente|compras|Покупатели довольны.|Los clientes están contentos.|
+тележка|noun||carrito|compras|Тележка для покупок.|Carrito de la compra.|
+корзина|noun||cesta|compras|Корзина с фруктами.|Una cesta de fruta.|
+бренд|noun||marca|compras|Известный бренд.|Una marca conocida.|
+слоган|noun||eslogan|medios|Рекламный слоган.|Eslogan publicitario.|
+потребление|noun||consumo|economia|Потребление энергии.|Consumo de energía.|
+отрасль|noun||sector; rama|economia|Отрасль промышленности.|Rama de la industria.|
+промышленность|noun||industria|economia|Тяжёлая промышленность.|Industria pesada.|
+туризм|noun||turismo|viajes|Развитие туризма.|Desarrollo del turismo.|
+транспортировка|noun||transporte (acción)|transporte|Транспортировка грузов.|Transporte de mercancías.|
+груз|noun||carga|transporte|Тяжёлый груз.|Una carga pesada.|
+грузовик|noun||camión|transporte|Большой грузовик.|Un camión grande.|
+перевозка|noun||transporte; traslado|transporte|Перевозка пассажиров.|Transporte de pasajeros.|
+маршрут|noun||ruta; itinerario|transporte|Маршрут автобуса.|La ruta del autobús.|
+пересадка|noun||transbordo; escala|transporte|Рейс с пересадкой.|Vuelo con escala.|
+проездной|noun||abono de transporte|transporte|Месячный проездной.|Abono mensual.|Sustantivo de declinación adjetival.
+пробег|noun||kilometraje; carrera|transporte|Машина с большим пробегом.|Coche con muchos kilómetros.|
+шина|noun||neumático|transporte|Зимние шины.|Neumáticos de invierno.|
+фара|noun||faro (de coche)|transporte|Включи фары.|Enciende los faros.|
+двигатель|noun||motor|transporte|Двигатель не заводится.|El motor no arranca.|

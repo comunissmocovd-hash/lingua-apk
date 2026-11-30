@@ -1,0 +1,77 @@
+# Bloque 4 (k): vocabulario variado (naturaleza, cuerpo, sentidos, tiempo)
+берёзовый|adj||de abedul|naturaleza|Берёзовая роща.|Bosquecillo de abedules.|
+бугор|noun||montículo|naturaleza|Дом на бугре.|La casa en el montículo.|
+бурный|adj||tempestuoso; agitado|naturaleza|Бурная река.|Un río caudaloso.|
+ветерок|noun||brisa|tiempo|Лёгкий ветерок.|Una suave brisa.|
+влажность|noun||humedad|tiempo|Высокая влажность.|Alta humedad.|
+восход|noun||salida (del sol)|naturaleza|Восход солнца.|La salida del sol.|
+гнездо|noun||nido|naturaleza|Птичье гнездо.|Nido de pájaro.|
+дятел|noun||pájaro carpintero|naturaleza|Дятел стучит.|El pájaro carpintero golpea.|
+жаворонок|noun||alondra; madrugador|naturaleza|Я жаворонок.|Soy madrugador.|
+жук|noun||escarabajo|naturaleza|Майский жук.|Abejorro de mayo.|
+заря|noun||aurora|naturaleza|Утренняя заря.|La aurora.|
+зной|noun||bochorno; calor abrasador|tiempo|Летний зной.|El bochorno del verano.|
+иней|noun||escarcha|tiempo|Иней на траве.|Escarcha en la hierba.|
+камыш|noun||junco|naturaleza|Камыш у реки.|Juncos junto al río.|
+клён|noun||arce|naturaleza|Красный клён.|Arce rojo.|
+колос|noun||espiga|naturaleza|Колос пшеницы.|Espiga de trigo.|
+комета|noun||cometa|naturaleza|Яркая комета.|Un cometa brillante.|
+кора|noun||corteza|naturaleza|Кора дерева.|La corteza del árbol.|
+кузнечик|noun||saltamontes|naturaleza|Кузнечик в траве.|Un saltamontes en la hierba.|
+ландыш|noun||lirio de los valles|naturaleza|Букет ландышей.|Un ramo de muguetes.|
+липа|noun||tilo|naturaleza|Липа цветёт.|El tilo florece.|
+луг|noun||prado|naturaleza|Зелёный луг.|Un prado verde.|
+лужа|noun||charco|tiempo|Не прыгай по лужам.|No saltes en los charcos.|
+луна|noun||luna|naturaleza|Полная луна.|Luna llena.|
+мак|noun||amapola|naturaleza|Красные маки.|Amapolas rojas.|
+молния|noun||rayo; cremallera|tiempo|Ударила молния.|Cayó un rayo.|
+мох|noun||musgo|naturaleza|Мох на камнях.|Musgo en las piedras.|
+одуванчик|noun||diente de león|naturaleza|Жёлтые одуванчики.|Dientes de león amarillos.|
+орешник|noun||avellano|naturaleza|Кусты орешника.|Matorrales de avellano.|
+папоротник|noun||helecho|naturaleza|Папоротник в лесу'.|Helecho en el bosque.|
+пень|noun||tocón|naturaleza|Сесть на пень.|Sentarse en un tocón.|
+перо|noun||pluma|naturaleza|Птичье перо.|Pluma de pájaro.|
+песчаный|adj||de arena|naturaleza|Песчаный пляж.|Playa de arena.|
+плющ|noun||hiedra|naturaleza|Стена в плюще.|Pared cubierta de hiedra.|
+побег|noun||brote; fuga|naturaleza|Молодые побеги.|Brotes nuevos.|
+полнолуние|noun||luna llena|naturaleza|Ночь полнолуния.|Noche de luna llena.|
+прилив|noun||marea alta; afluencia|naturaleza|Прилив и отлив.|Marea alta y baja.|
+пчеловод|noun||apicultor|naturaleza|Пчеловод собирает мёд.|El apicultor recoge la miel.|
+роща|noun||bosquecillo|naturaleza|Берёзовая роща.|Un bosquecillo de abedules.|
+рябина|noun||serbal|naturaleza|Ягоды рябины.|Bayas de serbal.|
+саранча|noun||langosta (insecto)|naturaleza|Нашествие саранчи.|Plaga de langostas.|
+снегопад|noun||nevada|tiempo|Сильный снегопад.|Una fuerte nevada.|
+соловей|noun||ruiseñor|naturaleza|Поёт соловей.|Canta el ruiseñor.|
+стебель|noun||tallo|naturaleza|Стебель цветка.|El tallo de la flor.|
+стрекоза|noun||libélula|naturaleza|Стрекоза над водой.|Una libélula sobre el agua.|
+сумрак|noun||penumbra|naturaleza|В сумраке леса.|En la penumbra del bosque.|
+сухость|noun||sequedad|tiempo|Сухость воздуха.|Sequedad del aire.|
+тополь|noun||álamo|naturaleza|Пух тополя.|Pelusa de álamo.|
+тропинка|noun||sendero|naturaleza|Лесная тропинка.|Sendero del bosque.|
+туча|noun||nubarrón|tiempo|Чёрные тучи.|Nubarrones negros.|
+утёс|noun||peñasco|naturaleza|Высокий утёс.|Un alto peñasco.|
+хвоя|noun||agujas (de pino)|naturaleza|Запах хвои.|Olor a pino.|
+холмистый|adj||ondulado; con colinas|naturaleza|Холмистая местность.|Terreno ondulado.|
+цапля|noun||garza|naturaleza|Цапля на болоте.|Una garza en el pantano.|
+черника|noun||arándano|comida|Пирог с черникой.|Pastel de arándanos.|
+шиповник|noun||rosal silvestre; escaramujo|naturaleza|Чай из шиповника.|Té de escaramujo.|
+шмель|noun||abejorro|naturaleza|Шмель на цветке.|Un abejorro en la flor.|
+ягода|noun||baya|naturaleza|Лесные ягоды.|Frutos del bosque.|
+ясень|noun||fresno|naturaleza|Старый ясень.|Un viejo fresno.|
+дыхательный|adj||respiratorio|salud|Дыхательные упражнения.|Ejercicios respiratorios.|
+жест|noun||gesto|comunicacion|Жест рукой.|Un gesto con la mano.|
+жмуриться|verb||entornar los ojos|cuerpo|Он жмурится от солнца.|Entorna los ojos por el sol.|
+зрачок|noun||pupila|cuerpo|Расширенные зрачки.|Pupilas dilatadas.|
+кивнуть|verb||asentir con la cabeza|comunicacion|Он кивнул.|Asintió con la cabeza.|
+мимика|noun||expresión facial|comunicacion|Выразительная мимика.|Expresión facial elocuente.|
+морщина|noun||arruga|cuerpo|Глубокие морщины.|Arrugas profundas.|
+осанка|noun||porte; postura|cuerpo|Правильная осанка.|Postura correcta.|
+походка|noun||andares|cuerpo|Лёгкая походка.|Andar ligero.|
+прикосновение|noun||contacto; roce|cuerpo|Нежное прикосновение.|Un roce tierno.|
+румянец|noun||rubor|cuerpo|Румянец на щеках.|Rubor en las mejillas.|
+слюна|noun||saliva|cuerpo|Анализ слюны.|Análisis de saliva.|
+сутулиться|verb||encorvarse|cuerpo|Не сутулься!|¡No te encorves!|
+телосложение|noun||complexión|cuerpo|Крепкое телосложение.|Complexión robusta.|
+хромать|verb||cojear|salud|Он хромает на левую ногу.|Cojea de la pierna izquierda.|
+чихнуть|verb||estornudar|salud|Он громко чихнул.|Estornudó con fuerza.|
+шёпот|noun||susurro|comunicacion|Говорить шёпотом.|Hablar en susurros.|

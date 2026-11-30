@@ -1,0 +1,81 @@
+# Bloque 4 (a): sustantivos B2-C1 (sociedad, política, economía)
+автономия|noun||autonomía|sociedad|Широкая автономия.|Amplia autonomía.|
+агрессия|noun||agresión|sociedad|Военная агрессия.|Agresión militar.|
+администрация|noun||administración|sociedad|Администрация города.|La administración de la ciudad.|
+аргумент|noun||argumento|comunicacion|Веский аргумент.|Un argumento de peso.|
+бюрократия|noun||burocracia|sociedad|Борьба с бюрократией.|La lucha contra la burocracia.|
+вмешательство|noun||intervención; injerencia|sociedad|Вмешательство государства.|La intervención del Estado.|
+возрождение|noun||renacimiento|cultura|Возрождение традиций.|El renacimiento de las tradiciones.|
+восстание|noun||sublevación|sociedad|Народное восстание.|Sublevación popular.|
+выступление|noun||intervención; actuación|comunicacion|Яркое выступление.|Una intervención brillante.|
+господство|noun||dominio|sociedad|Мировое господство.|Dominio mundial.|
+гуманизм|noun||humanismo|cultura|Идеи гуманизма.|Las ideas del humanismo.|
+дефицит|noun||déficit; escasez|economia|Дефицит бюджета.|Déficit presupuestario.|
+диктатура|noun||dictadura|sociedad|Военная диктатура.|Dictadura militar.|
+дипломатия|noun||diplomacia|sociedad|Тонкая дипломатия.|Diplomacia sutil.|
+доверенность|noun||poder (notarial)|sociedad|Нотариальная доверенность.|Poder notarial.|
+законодательство|noun||legislación|sociedad|Российское законодательство.|La legislación rusa.|
+идеология|noun||ideología|sociedad|Государственная идеология.|Ideología de Estado.|
+избирательный|adj||electoral|sociedad|Избирательный участок.|Colegio electoral.|
+инициатива|noun||iniciativa|abstracto|По собственной инициативе.|Por iniciativa propia.|
+инвестиция|noun||inversión|economia|Иностранные инвестиции.|Inversiones extranjeras.|
+капитал|noun||capital|economia|Уставный капитал.|Capital social.|
+коалиция|noun||coalición|sociedad|Правящая коалиция.|La coalición gobernante.|
+компромисс|noun||compromiso; acuerdo|comunicacion|Найти компромисс.|Encontrar un término medio.|
+конституция|noun||constitución|sociedad|Статья конституции.|Artículo de la constitución.|
+конкурент|noun||competidor|economia|Главный конкурент.|El principal competidor.|
+консенсус|noun||consenso|sociedad|Достичь консенсуса.|Alcanzar el consenso.|
+кредитор|noun||acreedor|economia|Требования кредиторов.|Las exigencias de los acreedores.|
+либерализм|noun||liberalismo|sociedad|Экономический либерализм.|Liberalismo económico.|
+манипуляция|noun||manipulación|sociedad|Манипуляция общественным мнением.|Manipulación de la opinión pública.|
+мировоззрение|noun||cosmovisión|abstracto|Научное мировоззрение.|Cosmovisión científica.|
+монополия|noun||monopolio|economia|Государственная монополия.|Monopolio estatal.|
+налогоплательщик|noun||contribuyente|economia|Деньги налогоплательщиков.|El dinero de los contribuyentes.|
+нейтралитет|noun||neutralidad|sociedad|Политика нейтралитета.|Política de neutralidad.|
+неравенство|noun||desigualdad|sociedad|Социальное неравенство.|Desigualdad social.|
+общественность|noun||opinión pública; sociedad civil|sociedad|Внимание общественности.|La atención pública.|
+ограничение|noun||restricción; limitación|abstracto|Ограничение скорости.|Límite de velocidad.|
+оппонент|noun||oponente|comunicacion|Он не слушает оппонентов.|No escucha a sus oponentes.|
+отставка|noun||dimisión; retiro|trabajo|Министр по'дал в отставку.|El ministro presentó su dimisión.|
+парламентарий|noun||parlamentario|sociedad|Европейские парламентарии.|Los parlamentarios europeos.|
+пенсионный|adj||de pensiones|economia|Пенсионная реформа.|Reforma de las pensiones.|
+полномочие|noun||competencia; poder|sociedad|Полномочия президента.|Las competencias del presidente.|
+посредник|noun||intermediario; mediador|economia|Через посредника.|A través de un intermediario.|
+правосудие|noun||justicia (administración)|sociedad|Правосудие должно быть справедливым.|La justicia debe ser imparcial.|
+предприниматель|noun||empresario; emprendedor|economia|Молодой предприниматель.|Joven emprendedor.|
+прибыльный|adj||rentable|economia|Прибыльный бизнес.|Negocio rentable.|
+приватизация|noun||privatización|economia|Приватизация предприятий.|Privatización de empresas.|
+пропаганда|noun||propaganda|sociedad|Военная пропаганда.|Propaganda militar.|
+протест|noun||protesta|sociedad|Массовые протесты.|Protestas masivas.|
+регулирование|noun||regulación|economia|Государственное регулирование.|Regulación estatal.|
+референдум|noun||referéndum|sociedad|Провести референдум.|Celebrar un referéndum.|
+санкция|noun||sanción|sociedad|Экономические санкции.|Sanciones económicas.|
+сделка|noun||trato; transacción|economia|Выгодная сделка.|Un buen trato.|
+собственность|noun||propiedad|economia|Частная собственность.|Propiedad privada.|
+содействие|noun||colaboración; ayuda|sociedad|При содействии министерства.|Con la colaboración del ministerio.|
+соглашение|noun||acuerdo; convenio|sociedad|Подписать соглашение.|Firmar un acuerdo.|
+сокращение|noun||reducción; abreviatura|economia|Сокращение штатов.|Reducción de plantilla.|
+сотрудничество|noun||cooperación|sociedad|Международное сотрудничество.|Cooperación internacional.|
+спад|noun||caída; recesión|economia|Экономический спад.|Recesión económica.|
+спонсор|noun||patrocinador|economia|Генеральный спонсор.|Patrocinador principal.|
+стабильность|noun||estabilidad|economia|Финансовая стабильность.|Estabilidad financiera.|
+субсидия|noun||subvención|economia|Государственные субсидии.|Subvenciones estatales.|
+таможенный|adj||aduanero|economia|Таможенный контроль.|Control aduanero.|
+тенденция|noun||tendencia|abstracto|Общая тенденция.|Tendencia general.|
+толерантность|noun||tolerancia|sociedad|Религиозная толерантность.|Tolerancia religiosa.|
+убыток|noun||pérdida (económica)|economia|Компания понесла убытки.|La empresa sufrió pérdidas.|
+указ|noun||decreto|sociedad|Указ президента.|Decreto presidencial.|
+урегулирование|noun||resolución (de conflicto)|sociedad|Мирное урегулирование.|Solución pacífica.|
+устав|noun||estatutos; reglamento|sociedad|Устав организации.|Los estatutos de la organización.|
+федерализм|noun||federalismo|sociedad|Принцип федерализма.|El principio del federalismo.|
+феминизм|noun||feminismo|sociedad|Идеи феминизма.|Las ideas del feminismo.|
+финансирование|noun||financiación|economia|Финансирование проекта.|Financiación del proyecto.|
+фракция|noun||grupo parlamentario; facción|sociedad|Фракция в парламенте.|Grupo parlamentario.|
+цензура|noun||censura|sociedad|Отмена цензуры.|Abolición de la censura.|
+экспорт|noun||exportación|economia|Экспорт нефти.|Exportación de petróleo.|
+импорт|noun||importación|economia|Импорт товаров.|Importación de mercancías.|
+экстремизм|noun||extremismo|sociedad|Борьба с экстремизмом.|La lucha contra el extremismo.|
+электорат|noun||electorado|sociedad|Голоса электората.|Los votos del electorado.|
+эмиграция|noun||emigración|sociedad|Первая волна' эмиграции.|La primera ola de emigración.|
+этика|noun||ética|abstracto|Профессиональная этика.|Ética profesional.|
+юрисдикция|noun||jurisdicción|sociedad|В юрисдикции суда.|En la jurisdicción del tribunal.|

@@ -1,0 +1,94 @@
+# Bloque 4 (g): sustantivos variados (B2-C1)
+алтарь|noun||altar|cultura|Алтарь в церкви.|El altar de la iglesia.|
+амбиция|noun||ambición|personas|У него большие амбиции.|Tiene grandes ambiciones.|
+ансамбль|noun||conjunto (musical)|cultura|Ансамбль народного танца.|Conjunto de danza popular.|
+арена|noun||arena; escenario|deporte|Ледовая арена.|Pista de hielo.|
+афиша|noun||cartel|cultura|Театральная афиша.|Cartelera de teatro.|
+баланс|noun||equilibrio; saldo|economia|Баланс на счёте.|Saldo de la cuenta.|
+бедствие|noun||calamidad|naturaleza|Стихийное бедствие.|Catástrofe natural.|
+благодарность|noun||gratitud|emociones|Выражаю благодарность.|Expreso mi gratitud.|
+бдительность|noun||vigilancia|sociedad|Бдительность не помешает.|No sobra estar alerta.|
+бережливость|noun||ahorro (virtud)|economia|Бережливость — это добродетель.|El ahorro es una virtud.|
+беседа|noun||conversación; charla|comunicacion|Приятная беседа.|Una charla agradable.|
+благотворительность|noun||beneficencia|sociedad|Заниматься благотворительностью.|Dedicarse a la beneficencia.|
+вдохновение|noun||inspiración|cultura|Источник вдохновения.|Fuente de inspiración.|
+величина|noun||magnitud; tamaño|numeros|Величина ошибки.|La magnitud del error.|
+верховный|adj||supremo|sociedad|Верховный суд.|Tribunal Supremo.|
+взятка|noun||soborno|sociedad|Дать взятку.|Dar un soborno.|
+владелец|noun||propietario|economia|Владелец магазина.|El dueño de la tienda.|
+волнение|noun||emoción; nerviosismo|emociones|С волнением.|Con emoción.|
+воспитание|noun||educación (crianza)|familia|Хорошее воспитание.|Buena educación.|
+воспоминание|noun||recuerdo|emociones|Детские воспоминания.|Recuerdos de infancia.|
+восторг|noun||entusiasmo; encanto|emociones|Я в восторге!|¡Estoy encantado!|
+вывеска|noun||letrero|ciudad|Вывеска магазина.|El letrero de la tienda.|
+выносливость|noun||resistencia (física)|deporte|Тренировка выносливости.|Entrenamiento de resistencia.|
+гибель|noun||muerte; perdición|sociedad|Гибель корабля.|El naufragio del barco.|
+гипноз|noun||hipnosis|salud|Сеанс гипноза.|Sesión de hipnosis.|
+горизонт|noun||horizonte|naturaleza|На горизонте.|En el horizonte.|
+гордыня|noun||soberbia|personas|Гордыня — смертный грех.|La soberbia es un pecado capital.|
+гостеприимство|noun||hospitalidad|cultura|Русское гостеприимство.|La hospitalidad rusa.|
+грех|noun||pecado|cultura|Это грех.|Es pecado.|
+дар|noun||don; regalo|abstracto|Дар речи.|El don de la palabra.|
+дебаты|noun||debate|sociedad|Предвыборные дебаты.|Debates electorales.|Plural.
+деревенский|adj||rural; aldeano|lugares|Деревенская жизнь.|La vida rural.|
+добродетель|noun||virtud|personas|Терпение — добродетель.|La paciencia es una virtud.|
+дружелюбие|noun||amabilidad|personas|Дружелюбие местных жителей.|La amabilidad de la gente local.|
+жилище|noun||vivienda|casa|Скромное жилище.|Una vivienda modesta.|
+замысел|noun||idea; propósito|abstracto|Замысел романа.|La idea de la novela.|
+злость|noun||rabia|emociones|От злости.|De rabia.|
+зрелость|noun||madurez|personas|Зрелость мысли.|Madurez de pensamiento.|
+изгнание|noun||exilio|sociedad|Жить в изгнании.|Vivir en el exilio.|
+изобилие|noun||abundancia|economia|Рог изобилия.|Cuerno de la abundancia.|
+интуиция|noun||intuición|emociones|Доверяй интуиции.|Confía en tu intuición.|
+искушение|noun||tentación|emociones|Не поддавайся искушению.|No cedas a la tentación.|
+катастрофа|noun||catástrofe|naturaleza|Экологическая катастрофа.|Catástrofe ecológica.|
+клевета|noun||calumnia|sociedad|Это клевета!|¡Es una calumnia!|
+комфорт|noun||comodidad|casa|Домашний комфорт.|Comodidad del hogar.|
+кругозор|noun||horizontes; cultura general|educacion|Широкий кругозор.|Amplia cultura general.|
+кумир|noun||ídolo|cultura|Кумир молодёжи.|Ídolo de la juventud.|
+лидерство|noun||liderazgo|sociedad|Борьба за лидерство.|Lucha por el liderazgo.|
+мастерство|noun||maestría|trabajo|Мастерство художника.|La maestría del pintor.|
+милость|noun||gracia; favor|cultura|Сделайте милость.|Hágame el favor.|
+мнительность|noun||aprensión|emociones|Излишняя мнительность.|Excesiva aprensión.|
+мудрость|noun||sabiduría|personas|Народная мудрость.|Sabiduría popular.|
+наглость|noun||descaro|personas|Какая наглость!|¡Qué descaro!|
+наслаждение|noun||placer|emociones|С наслаждением.|Con placer.|
+недоверие|noun||desconfianza|emociones|Взгляд недоверия.|Mirada de desconfianza.|
+недоразумение|noun||malentendido|comunicacion|Это недоразумение.|Es un malentendido.|
+ненависть|noun||odio|emociones|Ненависть разрушает.|El odio destruye.|
+нищета|noun||miseria|sociedad|Жить в нищете.|Vivir en la miseria.|
+обаяние|noun||encanto|personas|Личное обаяние.|Encanto personal.|
+обстановка|noun||ambiente; mobiliario|casa|Спокойная обстановка.|Ambiente tranquilo.|
+озабоченность|noun||preocupación|emociones|Выразить озабоченность.|Expresar preocupación.|
+отвага|noun||valentía|personas|Отвага и честь.|Valor y honor.|
+отвращение|noun||asco; aversión|emociones|Чувство отвращения.|Sensación de asco.|
+отчуждение|noun||alienación; distanciamiento|emociones|Отчуждение в семье.|Distanciamiento familiar.|
+очарование|noun||encanto|emociones|Очарование старого города.|El encanto de la ciudad vieja.|
+переворот|noun||golpe (de Estado); vuelco|sociedad|Государственный переворот.|Golpe de Estado.|
+перемирие|noun||tregua|sociedad|Заключить перемирие.|Firmar una tregua.|
+подвиг|noun||hazaña|sociedad|Совершить подвиг.|Realizar una hazaña.|
+подлость|noun||vileza|personas|Это подлость.|Es una vileza.|
+пожертвование|noun||donativo|sociedad|Пожертвование на храм.|Donativo para el templo.|
+покаяние|noun||arrepentimiento; penitencia|cultura|Искреннее покая'ние.|Arrepentimiento sincero.|
+порок|noun||vicio; defecto|personas|Порок сердца.|Cardiopatía congénita.|
+предрассудок|noun||prejuicio|sociedad|Старые предрассудки.|Viejos prejuicios.|
+прихоть|noun||capricho|emociones|Это просто прихоть.|Es solo un capricho.|
+простор|noun||amplitud; espacio abierto|naturaleza|Степные просторы.|Las extensiones de la estepa.|
+пустота|noun||vacío|emociones|Чувство пустоты.|Sensación de vacío.|
+равнодушие|noun||indiferencia|emociones|Равнодушие убивает.|La indiferencia mata.|
+рассудок|noun||razón; juicio|abstracto|Потерять рассудок.|Perder el juicio.|
+раскаяние|noun||arrepentimiento|emociones|Искреннее раскаяние.|Arrepentimiento sincero.|
+расточительство|noun||despilfarro|economia|Расточительство ресурсов.|Despilfarro de recursos.|
+самолюбие|noun||amor propio|personas|Задеть самолюбие.|Herir el amor propio.|
+самообладание|noun||autocontrol|emociones|Сохранять самообладание.|Mantener el autocontrol.|
+сострадание|noun||compasión|emociones|Чувство сострадания.|Sentimiento de compasión.|
+стойкость|noun||firmeza; entereza|personas|Стойкость духа.|Entereza de espíritu.|
+стыдливость|noun||pudor|personas|Девичья стыдливость.|Pudor juvenil.|
+суета|noun||ajetreo|tiempo|Предпраздничная суета.|El ajetreo previo a las fiestas.|
+суеверие|noun||superstición|cultura|Старое суеверие.|Una vieja superstición.|
+тщеславие|noun||vanidad|personas|Из тщеславия.|Por vanidad.|
+упорство|noun||tesón|personas|Упорство в учёбе.|Tesón en los estudios.|
+усердие|noun||esmero; celo|trabajo|С большим усердием.|Con gran esmero.|
+утрата|noun||pérdida|emociones|Тяжёлая утрата.|Una dura pérdida.|
+уют|noun||confort; ambiente acogedor|casa|Домашний уют.|Calidez del hogar.|
+энтузиазм|noun||entusiasmo|emociones|С энтузиазмом.|Con entusiasmo.|

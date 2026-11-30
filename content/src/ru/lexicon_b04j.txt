@@ -1,0 +1,73 @@
+# Bloque 4 (j): verbos y sustantivos B2-C1 (III)
+благоприятствовать|verb||favorecer|abstracto|Погода благоприятствует урожаю.|El tiempo favorece la cosecha.|
+бунтовать|verb||rebelarse|sociedad|Подростки бунтуют.|Los adolescentes se rebelan.|
+вербовать|verb||reclutar|sociedad|Вербовать сторонников.|Reclutar partidarios.|
+вещать|verb||emitir; sentenciar|medios|Радио вещает круглосуточно.|La radio emite las 24 horas.|
+внушать|verb||inspirar; inculcar|emociones|Он внушает доверие.|Inspira confianza.|
+возражение|noun||objeción|comunicacion|У вас есть возражения?|¿Tiene alguna objeción?|
+вооружение|noun||armamento|sociedad|Современное вооружение.|Armamento moderno.|
+выбраться|verb||salir; lograr salir|abstracto|Выбраться из кризиса.|Salir de la crisis.|
+вымысел|noun||ficción; invención|cultura|Правда и вымысел.|Realidad y ficción.|
+выразительный|adj||expresivo|comunicacion|Выразительное чтение.|Lectura expresiva.|
+голословный|adj||infundado|comunicacion|Голословное обвинение.|Una acusación infundada.|
+дефицитный|adj||escaso; difícil de conseguir|economia|Дефицитный товар.|Producto escaso.|
+диалог|noun||diálogo|comunicacion|Открытый диалог.|Diálogo abierto.|
+довод|noun||argumento|comunicacion|Убедительный довод.|Argumento convincente.|
+дотация|noun||subvención|economia|Государственная дотация.|Subvención estatal.|
+заверить|verb||asegurar; certificar|comunicacion|Он заверил нас в успехе.|Nos aseguró el éxito.|
+заимствование|noun||préstamo (lingüístico)|educacion|Заимствования из английского.|Préstamos del inglés.|
+запрет|noun||prohibición|sociedad|Запрет на курение.|Prohibición de fumar.|
+зависимость|noun||dependencia; adicción|salud|Зависимость от телефона.|Dependencia del móvil.|
+зарубежный|adj||extranjero|lugares|Зарубежные страны.|Países extranjeros.|
+избавиться|verb||librarse|abstracto|Избавиться от привычки.|Librarse de un hábito.|
+излишний|adj||excesivo; superfluo|abstracto|Излишняя осторожность.|Prudencia excesiva.|
+иммигрант|noun||inmigrante|sociedad|Иммигранты из А'зии.|Inmigrantes de Asia.|
+инстинкт|noun||instinto|abstracto|Инстинкт самосохранения.|Instinto de conservación.|
+интерпретация|noun||interpretación|cultura|Новая интерпретация.|Una nueva interpretación.|
+исповедь|noun||confesión|cultura|Исповедь в церкви.|Confesión en la iglesia.|
+кампания|noun||campaña|sociedad|Предвыборная кампания.|Campaña electoral.|
+колония|noun||colonia|sociedad|Бывшая колония.|Antigua colonia.|
+комментарий|noun||comentario|comunicacion|Без комментариев.|Sin comentarios.|
+компетенция|noun||competencia|trabajo|Это не в моей компетенции.|No es de mi competencia.|
+концепция|noun||concepto; planteamiento|abstracto|Новая концепция.|Un nuevo planteamiento.|
+лозунг|noun||lema; consigna|sociedad|Политический лозунг.|Consigna política.|
+навязывать|verb||imponer|abstracto|Не навязывай своё мнение.|No impongas tu opinión.|
+надзор|noun||supervisión|sociedad|Под надзором врача.|Bajo supervisión médica.|
+намерение|noun||intención|abstracto|С добрыми намерениями.|Con buenas intenciones.|
+нарушение|noun||infracción; violación|sociedad|Нарушение пра'вил.|Infracción de las normas.|
+обвинение|noun||acusación|sociedad|Серьёзное обвинение.|Una acusación grave.|
+обещание|noun||promesa|comunicacion|Сдержать обещание.|Cumplir una promesa.|
+обзор|noun||reseña; panorama|medios|Обзор новостей.|Resumen de noticias.|
+оговорка|noun||reserva; lapsus|comunicacion|С оговоркой.|Con reservas.|
+опровержение|noun||desmentido|comunicacion|Опубликовать опровержение.|Publicar un desmentido.|
+оратор|noun||orador|comunicacion|Талантливый оратор.|Un orador talentoso.|
+очерк|noun||ensayo; reportaje|cultura|Исторический очерк.|Ensayo histórico.|
+парадокс|noun||paradoja|abstracto|Это парадокс.|Es una paradoja.|
+полемика|noun||polémica|comunicacion|Острая полемика.|Una polémica encendida.|
+посягательство|noun||atentado; ataque (contra derechos)|sociedad|Посягательство на свободу.|Atentado contra la libertad.|
+правомерный|adj||legítimo|sociedad|Правомерное требование.|Una exigencia legítima.|
+предпосылка|noun||premisa; requisito|abstracto|Необходимая предпосылка.|Requisito necesario.|
+претензия|noun||reclamación; pretensión|comunicacion|У меня претензия.|Tengo una queja.|
+приоритет|noun||prioridad|abstracto|Главный приоритет.|Prioridad principal.|
+провокация|noun||provocación|sociedad|Это провокация!|¡Es una provocación!|
+противник|noun||adversario|sociedad|Политический противник.|Adversario político.|
+публицистика|noun||periodismo de opinión|medios|Политическая публицистика.|Ensayo político.|
+разногласие|noun||desacuerdo|comunicacion|Серьёзные разногласия.|Serios desacuerdos.|
+резонанс|noun||repercusión|medios|Широкий резонанс.|Amplia repercusión.|
+реплика|noun||réplica; intervención breve|comunicacion|Короткая реплика.|Una breve intervención.|
+репутация|noun||reputación|abstracto|Хорошая репутация.|Buena reputación.|
+сатира|noun||sátira|cultura|Политическая сатира.|Sátira política.|
+сенсация|noun||sensación; noticia bomba|medios|Настоящая сенсация.|Una auténtica bomba informativa.|
+сплетня|noun||chisme; cotilleo|comunicacion|Не верь сплетням.|No creas los chismes.|
+спорный|adj||discutible|abstracto|Спорный вопрос.|Una cuestión discutible.|
+стереотип|noun||estereotipo|sociedad|Ломать стереотипы.|Romper estereotipos.|
+сторонник|noun||partidario|sociedad|Сторонники реформы.|Los partidarios de la reforma.|
+тезис|noun||tesis; afirmación|comunicacion|Основной тезис.|La tesis principal.|
+трактовка|noun||interpretación|cultura|Новая трактовка.|Una nueva interpretación.|
+утверждение|noun||afirmación; aprobación|comunicacion|Спорное утверждение.|Una afirmación discutible.|
+фальсификация|noun||falsificación|sociedad|Фальсификация выборов.|Fraude electoral.|
+цитата|noun||cita|cultura|Известная цитата.|Una cita famosa.|
+цитировать|verb||citar|cultura|Он цитирует Пу'шкина.|Cita a Pushkin.|
+шантаж|noun||chantaje|sociedad|Это шантаж!|¡Es chantaje!|
+эпизод|noun||episodio|medios|Эпизод сериала.|Episodio de la serie.|
+юмористический|adj||humorístico|emociones|Юмористическая передача.|Programa de humor.|

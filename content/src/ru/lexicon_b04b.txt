@@ -1,0 +1,88 @@
+# Bloque 4 (b): verbos B2-C1
+аргументировать|verb||argumentar|comunicacion|Аргументируйте свой ответ.|Argumente su respuesta.|
+вдохновить|verb||inspirar|cultura|Его вдохновила музыка.|Le inspiró la música.|
+внедрить|verb||implantar|trabajo|Внедрить новую систему.|Implantar un nuevo sistema.|
+возглавлять|verb||encabezar; dirigir|sociedad|Он возглавляет компанию.|Dirige la empresa.|
+возмещать|verb||indemnizar; compensar|economia|Компания возмещает ущерб.|La empresa compensa los daños.|
+воздержаться|verb||abstenerse|sociedad|Он воздержался от голосования.|Se abstuvo en la votación.|
+вооружиться|verb||armarse|sociedad|Вооружиться терпением.|Armarse de paciencia.|
+выдвинуть|verb||proponer; presentar|sociedad|Выдвинуть кандидата.|Presentar un candidato.|
+выявить|verb||revelar; detectar|abstracto|Проверка выявила ошибки.|La revisión detectó errores.|
+гарантировать|verb||garantizar|abstracto|Мы гарантируем качество.|Garantizamos la calidad.|
+господствовать|verb||dominar; imperar|sociedad|В стране господствовал страх.|En el país imperaba el miedo.|
+дискутировать|verb||debatir|comunicacion|Мы долго дискутировали.|Debatimos largo rato.|
+добиваться|verb||procurar conseguir|abstracto|Он добивается своего.|Se sale con la suya.|
+добиться|verb||conseguir|abstracto|Она добилась успеха.|Consiguió el éxito.|
+доказать|verb||demostrar|comunicacion|Докажи это!|¡Demuéstralo!|
+доказывать|verb||demostrar; intentar probar|comunicacion|Он доказывает свою правоту.|Intenta demostrar que tiene razón.|
+допускать|verb||admitir; permitir|abstracto|Я допускаю такую возможность.|Admito esa posibilidad.|
+допустить|verb||admitir; cometer (error)|abstracto|Он допустил ошибку.|Cometió un error.|
+задержать|verb||detener; retrasar|sociedad|Полиция задержала подозрева'емого.|La policía detuvo al sospechoso.|
+заключить|verb||concluir; firmar (contrato)|economia|Заключить договор.|Firmar un contrato.|
+затрагивать|verb||afectar; tocar (un tema)|abstracto|Реформа затрагивает всех.|La reforma afecta a todos.|
+защищаться|verb||defenderse|sociedad|Он защищался как мог.|Se defendió como pudo.|
+игнорировать|verb||ignorar|abstracto|Не игнорируй проблему.|No ignores el problema.|
+изобличить|verb||desenmascarar|sociedad|Журналист изобличил коррупцию.|El periodista destapó la corrupción.|
+инвестировать|verb||invertir|economia|Инвестировать в образование.|Invertir en educación.|
+интересоваться|verb||interesarse|emociones|Он интересуется историей.|Le interesa la historia.|
+истолковать|verb||interpretar|comunicacion|Он неправильно истолковал мои слова.|Interpretó mal mis palabras.|
+констатировать|verb||constatar|abstracto|Врач констатировал смерть.|El médico certificó la muerte.|
+контролировать|verb||controlar|abstracto|Контролировать расходы.|Controlar los gastos.|
+критиковать|verb||criticar|comunicacion|Он критикует правительство.|Critica al gobierno.|
+лишить|verb||privar|sociedad|Его лишили прав.|Le retiraron el carné.|
+манипулировать|verb||manipular|sociedad|Манипулировать людьми.|Manipular a la gente.|
+модернизировать|verb||modernizar|tecnologia|Модернизировать производство.|Modernizar la producción.|
+наблюдаться|verb||observarse|abstracto|Наблюдается рост цен.|Se observa una subida de precios.|
+назначить|verb||nombrar; fijar|trabajo|Его назначили директором.|Lo nombraron director.|
+обеспечить|verb||garantizar; proporcionar|abstracto|Обеспечить безопасность.|Garantizar la seguridad.|
+обеспечивать|verb||proporcionar; mantener|economia|Он обеспечивает семью.|Mantiene a su familia.|
+обладать|verb||poseer|abstracto|Обладать талантом.|Poseer talento.|
+обнаруживать|verb||descubrir|abstracto|Учёные обнаруживают новые виды.|Los científicos descubren nuevas especies.|
+обобщить|verb||generalizar; resumir|educacion|Обобщите результаты.|Resuman los resultados.|
+обосновать|verb||fundamentar|comunicacion|Обоснуйте ваше мнение.|Fundamente su opinión.|
+обострить|verb||agudizar; agravar|abstracto|Кризис обострил проблемы.|La crisis agravó los problemas.|
+опасаться|verb||temer|emociones|Я опасаюсь худшего.|Me temo lo peor.|
+опровергнуть|verb||desmentir; refutar|comunicacion|Министерство опровергло слухи.|El ministerio desmintió los rumores.|
+осуществить|verb||llevar a cabo|abstracto|Осуществить мечту.|Hacer realidad un sueño.|
+осуществлять|verb||llevar a cabo; ejercer|abstracto|Осуществлять контроль.|Ejercer el control.|
+отразить|verb||reflejar; repeler|abstracto|Фильм отразил эпоху.|La película reflejó la época.|
+оценивать|verb||evaluar; valorar|educacion|Как вы оцениваете ситуацию?|¿Cómo valora la situación?|
+оценить|verb||evaluar; apreciar|educacion|Я оценил твою помощь.|Aprecié tu ayuda.|
+пересмотреть|verb||revisar; reconsiderar|abstracto|Пересмотреть решение.|Reconsiderar la decisión.|
+побуждать|verb||incitar; motivar|abstracto|Что побуждает его к этому?|¿Qué le mueve a ello?|
+повлиять|verb||influir|abstracto|Это повлияло на моё решение.|Eso influyó en mi decisión.|
+подвергнуть|verb||someter|abstracto|Подвергнуть критике.|Someter a crítica.|
+подразумевать|verb||implicar; querer decir|comunicacion|Что ты подразумеваешь?|¿Qué quieres decir?|
+подчеркнуть|verb||subrayar|comunicacion|Он подчеркнул важность вопроса.|Subrayó la importancia de la cuestión.|
+поощрять|verb||fomentar; premiar|abstracto|Поощрять инициативу.|Fomentar la iniciativa.|
+посвящать|verb||dedicar|abstracto|Он посвящает время семье.|Dedica tiempo a la familia.|
+потребовать|verb||exigir|abstracto|Он потребовал объяснений.|Exigió explicaciones.|
+превышать|verb||superar; exceder|abstracto|Не превышайте скорость.|No superen el límite de velocidad.|
+предоставить|verb||proporcionar; conceder|abstracto|Предоставить информацию.|Facilitar información.|
+предполагать|verb||suponer; prever|abstracto|Я предполагаю, что он прав.|Supongo que tiene razón.|
+предпринять|verb||emprender; tomar (medidas)|abstracto|Предпринять меры.|Tomar medidas.|
+преодолеть|verb||superar|abstracto|Преодолеть трудности.|Superar las dificultades.|
+пренебрегать|verb||desdeñar; descuidar|abstracto|Не пренебрегай здоровьем.|No descuides la salud.|
+препятствовать|verb||obstaculizar|abstracto|Препятствовать расследованию.|Obstaculizar la investigación.|
+приветствовать|verb||saludar; acoger con agrado|comunicacion|Мы приветствуем это решение.|Acogemos con agrado esta decisión.|
+придерживаться|verb||atenerse a; mantener|abstracto|Придерживаться пра'вил.|Atenerse a las normas.|
+признавать|verb||reconocer|comunicacion|Он признаёт свои ошибки.|Reconoce sus errores.|
+применять|verb||aplicar|abstracto|Применять знания на практике.|Aplicar los conocimientos en la práctica.|
+присоединиться|verb||unirse|sociedad|Он присоединился к нам.|Se unió a nosotros.|
+противостоять|verb||hacer frente; oponerse|sociedad|Противостоять давлению.|Hacer frente a la presión.|
+разоблачить|verb||desenmascarar|sociedad|Разоблачить обман.|Desenmascarar el engaño.|
+разрабатывать|verb||elaborar; desarrollar|trabajo|Разрабатывать новый продукт.|Desarrollar un nuevo producto.|
+распространять|verb||difundir; distribuir|comunicacion|Распространять информацию.|Difundir información.|
+рассматривать|verb||examinar; considerar|abstracto|Суд рассматривает дело.|El tribunal examina el caso.|
+расследовать|verb||investigar|sociedad|Полиция расследует преступление.|La policía investiga el delito.|
+реализовать|verb||realizar; vender|economia|Реализовать проект.|Llevar a cabo el proyecto.|
+сдерживать|verb||contener|emociones|Он сдерживал слёзы.|Contenía las lágrimas.|
+содержать|verb||contener; mantener|economia|Он содержит семью.|Mantiene a la familia.|
+сопровождать|verb||acompañar|personas|Гид сопровождает туристов.|El guía acompaña a los turistas.|
+сосредоточиться|verb||concentrarse|educacion|Сосредоточься на задаче.|Concéntrate en la tarea.|
+спровоцировать|verb||provocar|sociedad|Это спровоцировало конфликт.|Eso provocó el conflicto.|
+стимулировать|verb||estimular|economia|Стимулировать экономику.|Estimular la economía.|
+столкнуться|verb||chocar; enfrentarse|abstracto|Мы столкнулись с проблемой.|Nos topamos con un problema.|
+устранить|verb||eliminar; subsanar|abstracto|Устранить недостатки.|Subsanar las deficiencias.|
+утверждать|verb||afirmar; aprobar|comunicacion|Он утверждает, что прав.|Afirma que tiene razón.|
+характеризовать|verb||caracterizar|abstracto|Это характеризует его как человека.|Esto lo caracteriza como persona.|

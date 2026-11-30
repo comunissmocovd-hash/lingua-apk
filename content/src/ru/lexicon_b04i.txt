@@ -1,0 +1,67 @@
+# Bloque 4 (i): sustantivos concretos (B2)
+аккумулятор|noun||batería; acumulador|tecnologia|Аккумулятор сел.|Se ha descargado la batería.|
+антенна|noun||antena|tecnologia|Спутниковая антенна.|Antena parabólica.|
+бетон|noun||hormigón|casa|Стены из бетона.|Paredes de hormigón.|
+бинокль|noun||prismáticos|tiempo_libre|Смотреть в бинокль.|Mirar con prismáticos.|
+бочка|noun||barril|casa|Бочка вина.|Un barril de vino.|
+брелок|noun||llavero|compras|Брелок для ключей.|Llavero.|
+ведомость|noun||nómina; registro|trabajo|Платёжная ведомость.|Nómina.|
+вентилятор|noun||ventilador|casa|Включи вентилятор.|Enciende el ventilador.|
+вешалка|noun||percha|casa|Повесь пальто на вешалку.|Cuelga el abrigo en la percha.|
+водопровод|noun||cañería; agua corriente|casa|Старый водопровод.|Cañerías viejas.|
+гараж|noun||garaje|casa|Машина в гараже.|El coche está en el garaje.|
+гвоздика|noun||clavel; clavo (especia)|naturaleza|Букет гвоздик.|Un ramo de claveles.|
+глина|noun||arcilla|naturaleza|Горшок из глины.|Una vasija de arcilla.|
+гранит|noun||granito|naturaleza|Памятник из гранита.|Monumento de granito.|
+грядка|noun||bancal|naturaleza|Грядка с морковью.|Bancal de zanahorias.|
+дверца|noun||puertecilla|casa|Дверца шкафа.|La puerta del armario.|
+дрель|noun||taladro|trabajo|Электрическая дрель.|Taladro eléctrico.|
+жалюзи|noun||persianas|casa|Опусти жалюзи.|Baja las persianas.|Indeclinable.
+зонтик|noun||sombrilla; paraguas pequeño|tiempo|Пляжный зонтик.|Sombrilla de playa.|
+кабель|noun||cable|tecnologia|Сетевой кабель.|Cable de red.|
+калитка|noun||portillo; cancela|casa|Закрой калитку.|Cierra la cancela.|
+канализация|noun||alcantarillado|casa|Проблема с канализацией.|Problema con el alcantarillado.|
+кирпич|noun||ladrillo|casa|Дом из кирпича.|Casa de ladrillo.|
+клумба|noun||parterre|naturaleza|Клумба с цветами.|Un parterre con flores.|
+ковш|noun||cazo; cucharón|casa|Ковш воды.|Un cazo de agua.|
+комод|noun||cómoda|casa|Бельё в комоде.|La ropa interior está en la cómoda.|
+крыльцо|noun||porche; escalinata|casa|Сидеть на крыльце.|Sentarse en el porche.|
+крючок|noun||gancho; anzuelo|casa|Повесь на крючок.|Cuélgalo en el gancho.|
+лейка|noun||regadera|naturaleza|Полей цветы из лейки.|Riega las flores con la regadera.|
+линейка|noun||regla|educacion|Возьми линейку.|Coge la regla.|
+люстра|noun||lámpara de techo|casa|Хрустальная люстра.|Lámpara de cristal.|
+матрас|noun||colchón|casa|Новый матрас.|Un colchón nuevo.|
+мебельный|adj||de muebles|casa|Мебельный магазин.|Tienda de muebles.|
+мусоропровод|noun||bajante de basuras|casa|Выброси в мусоропровод.|Tíralo por el bajante.|
+навес|noun||tejadillo; cobertizo|casa|Под навесом.|Bajo el tejadillo.|
+наволочка|noun||funda de almohada|casa|Чистая наволочка.|Funda de almohada limpia.|
+обои|noun||papel pintado|casa|Новые обои.|Papel pintado nuevo.|Solo plural.
+палуба|noun||cubierta (de barco)|transporte|На палубе корабля.|En la cubierta del barco.|
+перила|noun||barandilla|casa|Держись за перила.|Agárrate a la barandilla.|Solo plural.
+печка|noun||estufa; horno|casa|Русская печка.|Estufa rusa.|
+пила|noun||sierra|trabajo|Острая пила.|Una sierra afilada.|
+плитка|noun||azulejo; tableta|casa|Плитка в ванной.|Azulejos del baño.|
+подвал|noun||sótano|casa|Вино в подвале.|El vino está en el sótano.|
+подушечка|noun||almohadilla|casa|Подушечка для иголок.|Acerico.|
+покрывало|noun||colcha|casa|Покрывало на кровати.|Colcha en la cama.|
+полотно|noun||lienzo; tela|cultura|Полотно художника.|El lienzo del pintor.|
+прожектор|noun||foco|tecnologia|Свет прожектора.|La luz del foco.|
+решётка|noun||reja; parrilla|casa|Решётка на окне.|Reja en la ventana.|
+рукоятка|noun||mango|casa|Рукоятка ножа.|El mango del cuchillo.|
+сарай|noun||cobertizo|casa|Дрова в сарае.|La leña está en el cobertizo.|
+сейф|noun||caja fuerte|economia|Деньги в сейфе.|El dinero está en la caja fuerte.|
+скамья|noun||banco|ciudad|Скамья в парке.|Banco en el parque.|
+скатерть|noun||mantel|casa|Белая скатерть.|Mantel blanco.|
+табурет|noun||taburete|casa|Сядь на табурет.|Siéntate en el taburete.|
+термос|noun||termo|casa|Чай в термосе.|Té en el termo.|
+тумбочка|noun||mesilla|casa|Книга на тумбочке.|El libro está en la mesilla.|
+унитаз|noun||inodoro|casa|Сломался унитаз.|Se rompió el inodoro.|
+фартук|noun||delantal|casa|Кухонный фартук.|Delantal de cocina.|
+фонарик|noun||linterna|casa|Возьми фонарик.|Coge la linterna.|
+фонарь|noun||farol; farola|ciudad|Уличный фонарь.|Farola.|
+шкатулка|noun||joyero; cajita|casa|Шкатулка для украшений.|Joyero.|
+шланг|noun||manguera|casa|Полей из шланга.|Riega con la manguera.|
+шуруп|noun||tornillo|trabajo|Закрути шуруп.|Atornilla el tornillo.|
+щётка|noun||cepillo|casa|Зубная щётка.|Cepillo de dientes.|
+этажерка|noun||estantería|casa|Книги на этажерке.|Libros en la estantería.|
+ящик|noun||cajón; caja|casa|Почтовый ящик.|Buzón.|

@@ -1,0 +1,68 @@
+# Bloque 4 (h): adverbios, adjetivos y sustantivos complementarios
+безупречно|adv||impecablemente|adverbios|Он говорит безупречно.|Habla impecablemente.|
+бесспорно|adv||indiscutiblemente|adverbios|Бесспорно, он лучший.|Indiscutiblemente, es el mejor.|
+благополучно|adv||sin contratiempos|adverbios|Мы благополучно доехали.|Llegamos sin contratiempos.|
+взаимовыгодный|adj||mutuamente beneficioso|economia|Взаимовыгодное сотрудничество.|Cooperación mutuamente beneficiosa.|
+вкратце|adv||en resumen|comunicacion|Расскажи вкратце.|Cuéntalo en resumen.|
+впоследствии|adv||posteriormente|tiempo|Впоследствии он стал врачом.|Posteriormente se hizo médico.|
+вплотную|adv||muy de cerca; de lleno|adverbios|Заняться вопросом вплотную.|Ocuparse de lleno del asunto.|
+всецело|adv||por completo|adverbios|Я всецело согласен.|Estoy completamente de acuerdo.|
+вынужденно|adv||por obligación|adverbios|Он вынужденно ушёл.|Se fue obligado.|
+грубо|adv||groseramente; aproximadamente|adverbios|Грубо говоря'.|A grandes rasgos.|
+досконально|adv||a fondo|adverbios|Изучить досконально.|Estudiar a fondo.|
+единогласно|adv||por unanimidad|sociedad|Решение принято единогласно.|La decisión se tomó por unanimidad.|
+заблаговременно|adv||con antelación|tiempo|Сообщите заблаговременно.|Comuníquelo con antelación.|
+закономерно|adv||lógicamente|adverbios|Закономерно возникает вопрос.|Lógicamente surge la pregunta.|
+заметно|adv||notablemente|adverbios|Цены заметно выросли.|Los precios subieron notablemente.|
+исключительно|adv||exclusivamente; excepcionalmente|adverbios|Исключительно для членов клуба.|Exclusivamente para socios.|
+мимоходом|adv||de pasada|adverbios|Он упомянул это мимоходом.|Lo mencionó de pasada.|
+напрасно|adv||en vano|adverbios|Ты напрасно волнуешься.|Te preocupas en vano.|
+неизменно|adv||invariablemente|adverbios|Он неизменно вежлив.|Es invariablemente educado.|
+непременно|adv||sin falta|adverbios|Я непременно приду.|Vendré sin falta.|
+непрерывно|adv||ininterrumpidamente|tiempo|Дождь шёл непрерывно.|Llovía sin parar.|
+несомненно|adv||sin duda|adverbios|Несомненно, это успех.|Sin duda, es un éxito.|
+однозначный|adj||unívoco; claro|abstracto|Однозначный ответ.|Respuesta clara.|
+поочерёдно|adv||por turnos|tiempo|Поочерёдно дежурить.|Hacer guardia por turnos.|
+преимущественно|adv||preferentemente|adverbios|Преимущественно молодёжь.|Sobre todo gente joven.|
+принципиально|adv||por principio|adverbios|Я принципиально не курю.|Por principio no fumo.|
+равномерно|adv||uniformemente|adverbios|Распределить равномерно.|Distribuir uniformemente.|
+своевременно|adv||a tiempo; oportunamente|tiempo|Своевременно оплатить счёт.|Pagar la factura a tiempo.|
+систематически|adv||sistemáticamente|adverbios|Систематически опаздывает.|Llega tarde sistemáticamente.|
+соответственно|adv||en consecuencia; respectivamente|adverbios|Соответственно, цены выросли.|En consecuencia, los precios subieron.|
+умышленно|adv||intencionadamente|sociedad|Он сделал это умышленно.|Lo hizo intencionadamente.|
+фактически|adv||de hecho|adverbios|Фактически работа зако'нчена.|De hecho, el trabajo está terminado.|
+бескорыстный|adj||desinteresado|personas|Бескорыстная помощь.|Ayuda desinteresada.|
+беспомощный|adj||indefenso|personas|Беспомощный ребёнок.|Un niño indefenso.|
+бессмысленный|adj||absurdo; sin sentido|abstracto|Бессмысленный спор.|Una discusión absurda.|
+вдумчивый|adj||reflexivo|personas|Вдумчивый читатель.|Un lector reflexivo.|
+ветхий|adj||ruinoso; viejo|casa|Ветхий дом.|Una casa ruinosa.|
+вспыльчивый|adj||irascible|personas|Вспыльчивый характер.|Carácter irascible.|
+выдающийся|adj||destacado|personas|Выдающийся учёный.|Un científico destacado.|
+грандиозный|adj||grandioso|adjetivos_comunes|Грандиозный успех.|Un éxito grandioso.|
+дальновидный|adj||previsor; con visión|personas|Дальновидный политик.|Un político con visión.|
+жалкий|adj||lamentable; patético|emociones|Жалкий вид.|Aspecto lamentable.|
+заурядный|adj||mediocre; corriente|abstracto|Заурядный фильм.|Una película mediocre.|
+изысканный|adj||refinado; exquisito|cultura|Изысканный вкус.|Gusto refinado.|
+коварный|adj||pérfido; traicionero|personas|Коварный план.|Un plan pérfido.|
+красноречивый|adj||elocuente|comunicacion|Красноречивый оратор.|Un orador elocuente.|
+мнительный|adj||aprensivo|personas|Мнительный человек.|Una persona aprensiva.|
+мстительный|adj||vengativo|personas|Мстительный характер.|Carácter vengativo.|
+назойливый|adj||pesado; insistente|personas|Назойливый продавец.|Un vendedor pesado.|
+невозмутимый|adj||imperturbable|personas|Невозмутимый вид.|Aspecto imperturbable.|
+непредсказуемый|adj||impredecible|abstracto|Непредсказуемый результат.|Resultado impredecible.|
+обаятельный|adj||encantador|personas|Обаятельная улыбка.|Una sonrisa encantadora.|
+обидчивый|adj||susceptible|personas|Обидчивый ребёнок.|Un niño susceptible.|
+отзывчивый|adj||servicial; atento|personas|Отзывчивый сосед.|Un vecino servicial.|
+пренебрежительный|adj||despectivo|comunicacion|Пренебрежительный тон.|Tono despectivo.|
+привередливый|adj||quisquilloso|personas|Привередливый в еде.|Quisquilloso con la comida.|
+проницательный|adj||perspicaz|personas|Проницательный взгляд.|Mirada perspicaz.|
+равнодушный|adj||indiferente|emociones|Равнодушный ответ.|Respuesta indiferente.|
+рассеянный|adj||distraído|personas|Рассеянный профессор.|Un profesor distraído.|
+самоуверенный|adj||engreído; demasiado seguro|personas|Самоуверенный тон.|Tono engreído.|
+стеснительный|adj||tímido|personas|Стеснительная девушка.|Una chica tímida.|
+тщеславный|adj||vanidoso|personas|Тщеславный человек.|Una persona vanidosa.|
+уравновешенный|adj||equilibrado|personas|Уравновешенный характер.|Carácter equilibrado.|
+усидчивый|adj||constante; aplicado|personas|Усидчивый ученик.|Un alumno aplicado.|
+хладнокровный|adj||de sangre fría|personas|Хладнокровный водитель.|Un conductor sereno.|
+целеустремлённость|noun||determinación|personas|Его целеустремлённость поражает.|Su determinación es asombrosa.|
+чопорный|adj||estirado; formal|personas|Чопорная дама.|Una dama estirada.|

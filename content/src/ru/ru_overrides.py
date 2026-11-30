@@ -81,3 +81,11 @@ OVERRIDES.update({
     "невестка": {"why": "Animado: acusativo plural = genitivo (неве́сток).", "SET": {("N", "ACC", "PL"): "неве́сток"}},
     "компьютерный": {"why": "Errata en OpenRussian: instrumental компью́терным.", "SET": {("ADJ", "INS", "MASC", "SG"): "компью́терным", ("ADJ", "INS", "NEUT", "SG"): "компью́терным"}},
 })
+OVERRIDES.update({
+    "отражать": {"why": "Errata en OpenRussian (отража́тл): pasado отража́л, -а, -о, -и.",
+                 "SET": {("V", "PST", "MASC", "SG"): "отража́л", ("V", "PST", "FEM", "SG"): "отража́ла", ("V", "PST", "NEUT", "SG"): "отража́ло", ("V", "PST", "PL"): "отража́ли"}},
+    "взвешенный": {"why": "Errata en OpenRussian (взве́шеннюу): acusativo femenino взве́шенную.", "SET": {("ADJ", "ACC", "FEM", "SG"): "взве́шенную"}},
+})
+OVERRIDES.update({"подрядчик": {"why": "Animado: acusativo = genitivo (подря́дчика, подря́дчиков).", "SET": {("N", "ACC", "SG"): "подря́дчика", ("N", "ACC", "PL"): "подря́дчиков"}}})
+OVERRIDES.update({"мастерство": {"why": "Sin plural de uso.", "DROP": _PL}})
+MANUAL_ACCENT.update({"досконально": "доскона́льно", "закономерно": "закономе́рно"})

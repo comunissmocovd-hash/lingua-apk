@@ -1,0 +1,69 @@
+# Bloque 4 (d): sustantivos (ciencia, salud, cultura, medio ambiente)
+анализ|noun||análisis|salud|Анализ крови.|Análisis de sangre.|
+антибиотик|noun||antibiótico|salud|Курс антибиотиков.|Tratamiento antibiótico.|
+астрономия|noun||astronomía|educacion|Любитель астрономии.|Aficionado a la astronomía.|
+атом|noun||átomo|educacion|Ядро атома.|El núcleo del átomo.|
+бактерия|noun||bacteria|salud|Полезные бактерии.|Bacterias beneficiosas.|
+биология|noun||biología|educacion|Учебник биологии.|Libro de biología.|
+вещество|noun||sustancia|educacion|Химическое вещество.|Sustancia química.|
+вакцина|noun||vacuna|salud|Вакцина от гриппа.|Vacuna contra la gripe.|
+выброс|noun||emisión; vertido|naturaleza|Выбросы углекислого газа.|Emisiones de dióxido de carbono.|
+гипотеза|noun||hipótesis|educacion|Научная гипотеза.|Hipótesis científica.|
+грант|noun||subvención (beca de investigación)|educacion|Исследовательский грант.|Subvención de investigación.|
+депрессия|noun||depresión|salud|Он страдает депрессией.|Sufre depresión.|
+жанр|noun||género (artístico)|cultura|Литературный жанр.|Género literario.|
+заболевание|noun||enfermedad|salud|Хроническое заболевание.|Enfermedad crónica.|
+закономерность|noun||regularidad; ley|educacion|Выявить закономерность.|Detectar una pauta.|
+заповедник|noun||reserva natural|naturaleza|Природный запове'дник.|Reserva natural.|
+иммунитет|noun||inmunidad|salud|Укрепить иммунитет.|Reforzar la inmunidad.|
+инфекция|noun||infección|salud|Вирусная инфекция.|Infección vírica.|
+искусствовед|noun||historiador del arte|cultura|Известный искусствовед.|Un historiador del arte famoso.|
+кислород|noun||oxígeno|naturaleza|Не хватает кислорода.|Falta oxígeno.|
+климатический|adj||climático|naturaleza|Климатические изменения.|Cambios climáticos.|
+композитор|noun||compositor|cultura|Русский композитор.|Compositor ruso.|
+лечение|noun||tratamiento|salud|Курс лечения.|Tratamiento.|
+литератор|noun||literato|cultura|Известный литератор.|Un literato conocido.|
+медицина|noun||medicina|salud|Современная медицина.|Medicina moderna.|
+метафора|noun||metáfora|cultura|Яркая метафора.|Una metáfora brillante.|
+микроб|noun||microbio|salud|Микробы на руках.|Microbios en las manos.|
+молекула|noun||molécula|educacion|Молекула воды.|Molécula de agua.|
+наследие|noun||legado; patrimonio|cultura|Культурное наследие.|Patrimonio cultural.|
+нефть|noun||petróleo|economia|Цены на нефть.|Precios del petróleo.|
+обследование|noun||reconocimiento médico; estudio|salud|Медицинское обследование.|Reconocimiento médico.|
+озоновый|adj||de ozono|naturaleza|Озоновый слой.|La capa de ozono.|
+оркестровый|adj||orquestal|cultura|Оркестровая музыка.|Música orquestal.|
+пандемия|noun||pandemia|salud|Во время пандемии.|Durante la pandemia.|
+повесть|noun||novela corta|cultura|Повесть Гоголя.|Una novela corta de Gógol.|
+поэма|noun||poema (largo)|cultura|Поэма Пу'шкина.|Poema de Pushkin.|
+психолог|noun||psicólogo|salud|Консультация психолога.|Consulta con el psicólogo.|
+психология|noun||psicología|educacion|Детская психология.|Psicología infantil.|
+радиация|noun||radiación|naturaleza|Уровень радиации.|Nivel de radiación.|
+реабилитация|noun||rehabilitación|salud|Курс реабилитации.|Rehabilitación.|
+симптом|noun||síntoma|salud|Симптомы гриппа.|Síntomas de la gripe.|
+скульптор|noun||escultor|cultura|Известный скульптор.|Un escultor famoso.|
+стих|noun||verso|cultura|Стихи о любви.|Versos de amor.|
+теорема|noun||teorema|educacion|Доказать теорему.|Demostrar un teorema.|
+терапия|noun||terapia|salud|Физическая терапия.|Fisioterapia.|
+топливо|noun||combustible|naturaleza|Ископаемое топливо.|Combustible fósil.|
+углерод|noun||carbono|naturaleza|Выбросы углерода.|Emisiones de carbono.|
+физик|noun||físico|educacion|Известный физик.|Un físico famoso.|
+философ|noun||filósofo|educacion|Греческий философ.|Filósofo griego.|
+философия|noun||filosofía|educacion|История философии.|Historia de la filosofía.|
+химик|noun||químico|educacion|Химик проводит опыт.|El químico realiza un experimento.|
+хирургия|noun||cirugía|salud|Пластическая хирургия.|Cirugía plástica.|
+экология|noun||ecología|naturaleza|Проблемы экологии.|Problemas ecológicos.|
+экосистема|noun||ecosistema|naturaleza|Хрупкая экосистема.|Un ecosistema frágil.|
+электричество|noun||electricidad|tecnologia|Счёт за электричество.|Factura de la luz.|
+энергетика|noun||energía (sector)|economia|Атомная энергетика.|Energía nuclear.|
+эпидемия|noun||epidemia|salud|Эпидемия гриппа.|Epidemia de gripe.|
+эксперимент|noun||experimento|educacion|Провести эксперимент.|Realizar un experimento.|
+эссе|noun||ensayo|cultura|Написать эссе.|Escribir un ensayo.|Indeclinable.
+ядро|noun||núcleo|educacion|Ядро клетки.|El núcleo de la célula.|
+клетка|noun||célula; jaula; cuadro|educacion|Живая клетка.|Una célula viva.|
+ген|noun||gen|salud|Ген болезни.|El gen de la enfermedad.|
+генетика|noun||genética|educacion|Современная генетика.|Genética moderna.|
+математик|noun||matemático|educacion|Великий математик.|Un gran matemático.|
+алгоритм|noun||algoritmo|tecnologia|Алгоритм поиска.|Algoritmo de búsqueda.|
+сервер|noun||servidor|tecnologia|Сервер не отвечает.|El servidor no responde.|
+изобретатель|noun||inventor|tecnologia|Талантливый изобретатель.|Un inventor talentoso.|
+исследователь|noun||investigador|educacion|Молодой исследователь.|Un joven investigador.|

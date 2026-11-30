@@ -1,0 +1,82 @@
+# Bloque 4 (c): adjetivos B2-C1
+абстрактный|adj||abstracto|abstracto|Абстрактное искусство.|Arte abstracto.|
+агрессивный|adj||agresivo|personas|Агрессивное поведение.|Comportamiento agresivo.|
+актуальный|adj||de actualidad; relevante|abstracto|Актуальная тема.|Un tema de actualidad.|Falso amigo: no significa «actual» sin más.
+альтернативный|adj||alternativo|abstracto|Альтернативная энергия.|Energía alternativa.|
+бдительный|adj||vigilante; alerta|personas|Будьте бдительны.|Estén alerta.|
+безнадёжный|adj||desesperado; sin esperanza|emociones|Безнадёжная ситуация.|Una situación desesperada.|
+беспрецедентный|adj||sin precedentes|abstracto|Беспрецедентный случай.|Un caso sin precedentes.|
+беспристрастный|adj||imparcial|sociedad|Беспристрастный судья.|Un juez imparcial.|
+благородный|adj||noble|personas|Благородный поступок.|Un acto noble.|
+весомый|adj||de peso|abstracto|Весомый аргумент.|Un argumento de peso.|
+взвешенный|adj||ponderado|abstracto|Взвешенное решение.|Una decisión ponderada.|
+влиятельный|adj||influyente|sociedad|Влиятельный политик.|Un político influyente.|
+вынужденный|adj||forzoso; obligado|abstracto|Вынужденная посадка.|Aterrizaje forzoso.|
+глобальный|adj||global|abstracto|Глобальное потепление.|Calentamiento global.|
+гуманный|adj||humano; humanitario|sociedad|Гуманное отношение.|Trato humano.|
+двусмысленный|adj||ambiguo|comunicacion|Двусмысленный ответ.|Una respuesta ambigua.|
+демократический|adj||democrático|sociedad|Демократические выборы.|Elecciones democráticas.|
+дипломатический|adj||diplomático|sociedad|Дипломатические отношения.|Relaciones diplomáticas.|
+добросовестный|adj||concienzudo|personas|Добросовестный работник.|Un trabajador concienzudo.|
+достоверный|adj||fidedigno|abstracto|Достоверная информация.|Información fidedigna.|
+жизнерадостный|adj||alegre; vital|emociones|Жизнерадостный человек.|Una persona alegre.|
+закономерный|adj||lógico; previsible|abstracto|Закономерный результат.|Un resultado lógico.|
+значительный|adj||considerable|abstracto|Значительная сумма.|Una suma considerable.|
+идеальный|adj||ideal|abstracto|Идеальный вариант.|La opción ideal.|
+изящный|adj||elegante; grácil|personas|Изящная фигура.|Una figura grácil.|
+индивидуальный|adj||individual|abstracto|Индивидуальный подход.|Enfoque individual.|
+интеллектуальный|adj||intelectual|educacion|Интеллектуальная собственность.|Propiedad intelectual.|
+искусственный|adj||artificial|tecnologia|Искусственный интеллект.|Inteligencia artificial.|
+категорический|adj||categórico|comunicacion|Категорический отказ.|Una negativa categórica.|
+конкретный|adj||concreto|abstracto|Конкретный пример.|Un ejemplo concreto.|
+конструктивный|adj||constructivo|comunicacion|Конструктивная критика.|Crítica constructiva.|
+критический|adj||crítico|abstracto|Критическая ситуация.|Situación crítica.|
+легкомысленный|adj||frívolo|personas|Легкомысленный поступок.|Un acto irreflexivo.|
+лицемерный|adj||hipócrita|personas|Лицемерный человек.|Una persona hipócrita.|
+логичный|adj||lógico|abstracto|Логичный вывод.|Una conclusión lógica.|
+массовый|adj||masivo; de masas|sociedad|Средства массовой информации.|Medios de comunicación de masas.|
+многообещающий|adj||prometedor|abstracto|Многообещающий проект.|Un proyecto prometedor.|
+мощный|adj||potente|abstracto|Мощный двигатель.|Un motor potente.|
+неизбежный|adj||inevitable|abstracto|Неизбежные последствия.|Consecuencias inevitables.|
+неоднозначный|adj||ambiguo; controvertido|abstracto|Неоднозначная оценка.|Una valoración controvertida.|
+неотложный|adj||urgente|tiempo|Неотложная помощь.|Atención de urgencia.|
+непосредственный|adj||directo; espontáneo|abstracto|Непосредственный начальник.|Jefe directo.|
+неприемлемый|adj||inaceptable|abstracto|Неприемлемое условие.|Una condición inaceptable.|
+нравственный|adj||moral|abstracto|Нравственные ценности.|Valores morales.|
+обоснованный|adj||fundado|abstracto|Обоснованная критика.|Crítica fundada.|
+объективный|adj||objetivo|abstracto|Объективная оценка.|Evaluación objetiva.|
+субъективный|adj||subjetivo|abstracto|Субъективное мнение.|Opinión subjetiva.|
+ограниченный|adj||limitado|abstracto|Ограниченное время.|Tiempo limitado.|
+оригинальный|adj||original|abstracto|Оригинальная идея.|Una idea original.|
+очевидный|adj||evidente|abstracto|Очевидный факт.|Un hecho evidente.|
+парадоксальный|adj||paradójico|abstracto|Парадоксальная ситуация.|Situación paradójica.|
+пассивный|adj||pasivo|personas|Пассивное отношение.|Actitud pasiva.|
+перспективный|adj||prometedor|abstracto|Перспективный студент.|Un estudiante prometedor.|
+плодотворный|adj||fructífero|abstracto|Плодотворное сотрудничество.|Colaboración fructífera.|
+поверхностный|adj||superficial|abstracto|Поверхностные знания.|Conocimientos superficiales.|
+подлинный|adj||auténtico|abstracto|Подлинный документ.|Documento auténtico.|
+последовательный|adj||coherente; consecuente|abstracto|Последовательная политика.|Política coherente.|
+практичный|adj||práctico|abstracto|Практичный подарок.|Un regalo práctico.|
+предвзятый|adj||parcial; con prejuicios|sociedad|Предвзятое мнение.|Opinión parcial.|
+преимущественный|adj||predominante; preferente|abstracto|Преимущественное право.|Derecho preferente.|
+принципиальный|adj||de principios; fundamental|personas|Принципиальный человек.|Una persona de principios.|
+противоречивый|adj||contradictorio|abstracto|Противоречивые све'дения.|Datos contradictorios.|
+радикальный|adj||radical|sociedad|Радикальные перемены.|Cambios radicales.|
+рациональный|adj||racional|abstracto|Рациональное использование.|Uso racional.|
+сдержанный|adj||reservado; contenido|personas|Сдержанный ответ.|Una respuesta comedida.|
+снисходительный|adj||condescendiente; indulgente|personas|Снисходительный тон.|Tono condescendiente.|
+сомнительный|adj||dudoso|abstracto|Сомнительная репутация.|Reputación dudosa.|
+сосредоточенный|adj||concentrado|personas|Сосредоточенный взгляд.|Mirada concentrada.|
+стабильный|adj||estable|economia|Стабильный доход.|Ingresos estables.|
+стратегический|adj||estratégico|trabajo|Стратегический партнёр.|Socio estratégico.|
+существенный|adj||sustancial|abstracto|Существенная разница.|Diferencia sustancial.|
+тактичный|adj||discreto; con tacto|personas|Тактичный человек.|Una persona con tacto.|
+тщательный|adj||minucioso|abstracto|Тщательная проверка.|Revisión minuciosa.|
+убедительный|adj||convincente|comunicacion|Убедительный довод.|Argumento convincente.|
+устойчивый|adj||estable; sostenible|naturaleza|Устойчивое развитие.|Desarrollo sostenible.|
+уязвимый|adj||vulnerable|sociedad|Уязвимое место.|Punto vulnerable.|
+фундаментальный|adj||fundamental|abstracto|Фундаментальная наука.|Ciencia fundamental.|
+целесообразный|adj||conveniente; oportuno|abstracto|Целесообразное решение.|Una decisión oportuna.|
+циничный|adj||cínico|personas|Циничный ответ.|Respuesta cínica.|
+эмоциональный|adj||emocional|emociones|Эмоциональная реакция.|Reacción emocional.|
+этичный|adj||ético|abstracto|Этичное поведение.|Comportamiento ético.|
