@@ -55,8 +55,8 @@ class RepositoryTest {
         val lx = repo.lexeme(id)!!
         assertTrue(lx.forms.any { it.form == "ма́терью" })
         val topics = repo.topics(Lang.EL)
-        assertTrue(topics.size >= 19)
-        assertTrue(Lang.entries.all { repo.topics(it).count { t -> t.isDifficulty } >= 6 })
+        assertTrue(topics.size >= 44)
+        assertTrue(Lang.entries.all { repo.topics(it).count { t -> t.isDifficulty } >= 20 })
         assertTrue(repo.topic(topics.first().id)!!.tables.isNotEmpty())
     }
 }

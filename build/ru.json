@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "lang": "ru",
- "generated_at": "2026-11-30T22:40:23+00:00",
+ "generated_at": "2026-11-30T23:11:32+00:00",
  "sources": [
   {
    "id": "claude",
@@ -911134,6 +911134,2230 @@
     ],
     "issues": []
    }
+  },
+  {
+   "id": "ru:gram:aspect-imperative-future",
+   "lang": "ru",
+   "title": "El aspecto en el futuro, el imperativo y tras verbos de fase",
+   "cefr": "B1",
+   "skills": [
+    "Formar los dos futuros",
+    "Elegir aspecto en el imperativo",
+    "Usar imperfectivo tras verbos de fase"
+   ],
+   "is_difficulty": true,
+   "body_md": "**Futuro**: el imperfectivo forma un futuro **compuesto** (*бу́ду чита́ть*); el perfectivo, un futuro **simple** con las desinencias del presente (*прочита́ю*). *За́втра я бу́ду писа́ть весь день / За́втра я напишу́ письмо́.*\n\n**Imperativo**: el **perfectivo** pide una acción concreta (*Закро́й окно́*); el **imperfectivo** invita a empezar, insiste o expresa cortesía (*Сади́тесь! Входи́те!*). En **negativo** se usa casi siempre el **imperfectivo**: *Не закрыва́й окно́!* El perfectivo negativo es una advertencia: *Не упади́!* (¡no te vayas a caer!).\n\n**Tras verbos de fase** (*начина́ть, конча́ть, продолжа́ть, перестава́ть*) y tras *устава́ть, привыка́ть, нра́виться* (gusto habitual) el infinitivo es **imperfectivo**: *Я на́чал чита́ть.*\n\n**Tras нельзя́**: imperfectivo = prohibido (*Здесь нельзя́ кури́ть*); perfectivo = imposible (*Э́ту дверь нельзя́ откры́ть*).",
+   "tables": [
+    "ru:table:aspect-pairs"
+   ],
+   "common_errors": [
+    {
+     "wrong": "Я буду прочитать.",
+     "right": "Я прочита́ю. / Я бу́ду чита́ть.",
+     "why": "El perfectivo no se combina con бу́ду."
+    },
+    {
+     "wrong": "Я начал прочитать книгу.",
+     "right": "Я на́чал чита́ть кни́гу.",
+     "why": "Tras начина́ть: imperfectivo."
+    },
+    {
+     "wrong": "Не закрой окно! (prohibición)",
+     "right": "Не закрыва́й окно́!",
+     "why": "Prohibición: imperfectivo."
+    }
+   ],
+   "examples": [
+    {
+     "text": "За́втра я бу́ду рабо́тать весь день.",
+     "es": "Mañana trabajaré todo el día.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Он переста́л кури́ть.",
+     "es": "Dejó de fumar.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Не опа́здывай!",
+     "es": "¡No llegues tarde!",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:начинать:verb:1",
+    "ru:перестать:verb:1",
+    "ru:нельзя:adv:1"
+   ],
+   "exam_competences": [
+    "TORFL I (B1): uso del aspecto"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 330-360",
+    "Рассудова, Употребление видов глагола в русском языке (1982)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:prefixed-motion",
+   "lang": "ru",
+   "title": "Verbos de movimiento con prefijo",
+   "cefr": "B1",
+   "skills": [
+    "Elegir prefijo y preposición",
+    "Formar los pares prefijados",
+    "Distinguir пришёл / приходи́л"
+   ],
+   "is_difficulty": true,
+   "body_md": "Al añadir un **prefijo** al par идти́ / ходи́ть se obtiene un **par aspectual**:\n\n- prefijo + verbo unidireccional → **perfectivo**: *прийти́, уйти́, вы́йти*.\n- prefijo + verbo multidireccional → **imperfectivo**: *приходи́ть, уходи́ть, выходи́ть*.\n\nCon е́хать / е́здить el imperfectivo usa **-езжа́ть**: *прие́хать / приезжа́ть*.\n\nEl prefijo aporta la dirección (ver tabla) y exige **preposiciones** concretas: *войти́ в ко́мнату, вы́йти из до́ма, подойти́ к окну́, отойти́ от окна́, перейти́ (че́рез) у́лицу, дойти́ до угла́*.\n\n**Pasado**: *Он пришёл* (llegó y está aquí) / *Он приходи́л* (vino y se fue: «estuvo aquí»). Este «resultado anulado» del imperfectivo es típico de los verbos de movimiento y de *брать, открыва́ть, включа́ть*.",
+   "tables": [
+    "ru:table:motion-prefixes"
+   ],
+   "common_errors": [
+    {
+     "wrong": "Он вышел в дома.",
+     "right": "Он вы́шел из до́ма.",
+     "why": "вы- se construye con из."
+    },
+    {
+     "wrong": "Я подошёл в окну.",
+     "right": "Я подошёл к окну́.",
+     "why": "под- se construye con к."
+    },
+    {
+     "wrong": "Он приехивал.",
+     "right": "Он приезжа́л.",
+     "why": "Imperfectivo de прие́хать: приезжа́ть."
+    },
+    {
+     "wrong": "Ко мне пришёл брат (y ya se fue).",
+     "right": "Ко мне приходи́л брат.",
+     "why": "Ida y vuelta: imperfectivo."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Когда́ ты придёшь домо́й?",
+     "es": "¿Cuándo llegarás a casa?",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Он вы́шел из ко́мнаты.",
+     "es": "Salió de la habitación.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Вчера́ ко мне приходи́л друг.",
+     "es": "Ayer vino a verme un amigo.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:прийти:verb:1",
+    "ru:уйти:verb:1",
+    "ru:выйти:verb:1",
+    "ru:войти:verb:1",
+    "ru:перейти:verb:1",
+    "ru:подойти:verb:1",
+    "ru:приехать:verb:1",
+    "ru:уехать:verb:1"
+   ],
+   "exam_competences": [
+    "TORFL I (B1): desplazamientos"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 411-430",
+    "Muravyova, Verbs of Motion in Russian"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:reflexive-verbs",
+   "lang": "ru",
+   "title": "Verbos en -ся",
+   "cefr": "B1",
+   "skills": [
+    "Reconocer los valores de -ся",
+    "Usar el régimen de los verbos en -ся"
+   ],
+   "is_difficulty": false,
+   "body_md": "El sufijo **-ся** (**-сь** tras vocal) tiene varios valores:\n\n- **Reflexivo**: *мы́ться, одева́ться* (lavarse, vestirse).\n- **Recíproco**: *встреча́ться, целова́ться, ссо́риться* (encontrarse, besarse, pelearse).\n- **Pasivo** (con imperfectivos): *Дом стро́ится* (la casa se está construyendo).\n- **Medio / emocional**: *ра́доваться, боя́ться, удивля́ться, нра́виться*.\n- **Impersonal**: *Мне не спи́тся* (no consigo dormir), *Мне хо́чется пить* (me apetece beber).\n- **Solo con -ся** (sin forma simple): *смея́ться, боя́ться, улыба́ться, наде́яться*.\n\nLos verbos en -ся son **intransitivos**: no tienen complemento directo en acusativo. Muchos rigen otros casos: *боя́ться* + genitivo, *ра́доваться* + dativo, *интересова́ться* + instrumental.\n\nPronunciación: **-ться / -тся** se leen [tsə].",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Я боюсь собаку.",
+     "right": "Я бою́сь соба́к. / Я бою́сь э́той соба́ки.",
+     "why": "боя́ться rige genitivo."
+    },
+    {
+     "wrong": "Он радуется подарок.",
+     "right": "Он ра́дуется пода́рку.",
+     "why": "ра́доваться rige dativo."
+    },
+    {
+     "wrong": "Я хочется пить.",
+     "right": "Мне хо́чется пить.",
+     "why": "Construcción impersonal con dativo."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Мы встре́тились в кафе́.",
+     "es": "Nos encontramos en el café.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Он интересу́ется исто́рией.",
+     "es": "Le interesa la historia.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Мне не спи́тся.",
+     "es": "No consigo dormir.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:бояться:verb:1",
+    "ru:радоваться:verb:1",
+    "ru:интересоваться:verb:1",
+    "ru:смеяться:verb:1",
+    "ru:встречаться:verb:1"
+   ],
+   "exam_competences": [
+    "TORFL I"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 370-380",
+    "Шведова (ред.), Русская грамматика (АН СССР, 1980), §§ 1450-1470"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:comparison",
+   "lang": "ru",
+   "title": "Comparativo y superlativo",
+   "cefr": "B1",
+   "skills": [
+    "Formar comparativos sintéticos y analíticos",
+    "Construir el segundo término"
+   ],
+   "is_difficulty": false,
+   "body_md": "**Comparativo sintético** (invariable, predicativo): **-ее / -ей**: *нове́е, интере́снее*. Con alternancia consonántica, **-е**: *доро́же, деше́вле, ле́гче, бли́же*. Irregulares: **лу́чше, ху́же, бо́льше, ме́ньше, ста́рше, мла́дше**.\n\n**Comparativo analítico**: **бо́лее / ме́нее** + adjetivo (declinable): *бо́лее интере́сная кни́га*. Necesario cuando el adjetivo es atributivo y se declina.\n\n**Segundo término**: **чем** + nominativo (*Он вы́ше, чем я*) o **genitivo** sin preposición tras el comparativo sintético (*Он вы́ше меня́*).\n\n**Superlativo**: **са́мый** + adjetivo (*са́мый большо́й го́род*), o sintético en **-ейший / -айший** (culto: *краси́вейший, ближа́йший*). Absoluto: *лу́чше всех* (mejor que todos), *бо́льше всего́* (más que nada).\n\n**Cuantificación**: *гора́здо / намно́го лу́чше* (mucho mejor), *чуть-чу́ть* (un poco).",
+   "tables": [
+    "ru:table:comparatives"
+   ],
+   "common_errors": [
+    {
+     "wrong": "более лучше",
+     "right": "лу́чше",
+     "why": "No se combinan бо́лее y la forma sintética."
+    },
+    {
+     "wrong": "Он выше чем меня.",
+     "right": "Он вы́ше, чем я. / Он вы́ше меня́.",
+     "why": "Tras чем: nominativo; sin чем: genitivo."
+    },
+    {
+     "wrong": "самый лучший (en registro cuidado)",
+     "right": "са́мый хоро́ший / лу́чший",
+     "why": "Evitar el pleonasmo en registro formal."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Москва́ бо́льше Петербу́рга.",
+     "es": "Moscú es más grande que San Petersburgo.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Э́то са́мый интере́сный фильм.",
+     "es": "Es la película más interesante.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Сего́дня гора́здо тепле́е, чем вчера́.",
+     "es": "Hoy hace mucho más calor que ayer.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:лучше:adv:1",
+    "ru:хуже:adv:1",
+    "ru:больше:adv:1",
+    "ru:меньше:adv:1",
+    "ru:самый:adj:1",
+    "ru:гораздо:adv:1"
+   ],
+   "exam_competences": [
+    "TORFL I"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 201-215"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:conditional-byl",
+   "lang": "ru",
+   "title": "El condicional con бы",
+   "cefr": "B1",
+   "skills": [
+    "Formar el condicional con бы",
+    "Distinguir condicional real e irreal"
+   ],
+   "is_difficulty": true,
+   "body_md": "El modo condicional (сослага́тельное наклоне́ние) se forma con el **pasado + бы** y no distingue tiempo:\n\n- **Irreal**: *Е́сли бы у меня́ бы́ло вре́мя, я бы пое́хал на мо́ре.* (si tuviera / hubiera tenido tiempo, iría / habría ido al mar). El contexto decide si es presente o pasado.\n- **Cortesía y deseo**: *Я бы хоте́л спроси́ть… Ты бы отдохну́л.* (deberías descansar).\n- **Condicional real** (sin бы): **е́сли** + futuro / presente: *Е́сли бу́дет дождь, мы оста́немся до́ма.* A diferencia del inglés, se usa el **futuro** tras е́сли.\n\n**бы** puede ir tras cualquier palabra, pero no al principio: *Я бы пошёл / Я пошёл бы.*\n\n**Чтобы** = что + бы (para que, que + subjuntivo): se ve en su propio tema.",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Если будет время, я бы поехал (irreal).",
+     "right": "Е́сли бы бы́ло вре́мя, я бы пое́хал.",
+     "why": "Irreal: бы en ambas partes con pasado."
+    },
+    {
+     "wrong": "Если завтра идёт дождь (futuro)",
+     "right": "Е́сли за́втра пойдёт дождь",
+     "why": "Condición futura: futuro tras е́сли."
+    },
+    {
+     "wrong": "Бы я хотел…",
+     "right": "Я бы хоте́л…",
+     "why": "бы no va al principio."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Я бы хоте́л заказа́ть сто́лик.",
+     "es": "Quisiera reservar una mesa.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Е́сли бы я знал, я бы тебе́ сказа́л.",
+     "es": "Si lo hubiera sabido, te lo habría dicho.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Е́сли бу́дет хоро́шая пого́да, мы пойдём гуля́ть.",
+     "es": "Si hace buen tiempo, iremos a pasear.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:бы:part:1",
+    "ru:если:conj:1"
+   ],
+   "exam_competences": [
+    "TORFL I: hipótesis"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 340-345"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:chtoby",
+   "lang": "ru",
+   "title": "Чтобы: finalidad y deseo",
+   "cefr": "B1",
+   "skills": [
+    "Usar чтобы con infinitivo o pasado",
+    "Distinguir что y чтобы"
+   ],
+   "is_difficulty": true,
+   "body_md": "**чтобы** introduce:\n\n- **Finalidad**: con el **mismo sujeto** + infinitivo: *Я пришёл, что́бы помо́чь.* Con **distinto sujeto** + **pasado**: *Я пришёл, что́бы ты не скуча́л.*\n- **Deseo, orden, petición** de que otro haga algo, tras *хоте́ть, проси́ть, сказа́ть, ва́жно, ну́жно*: *Я хочу́, что́бы ты пришёл.* (quiero que vengas). El verbo va **siempre en pasado**, aunque el sentido sea futuro.\n\nCompárese: *Он сказа́л, что ты придёшь* (informa: dijo que vendrías) / *Он сказа́л, что́бы ты пришёл* (ordena: dijo que vinieras).\n\nPara la finalidad con verbos de movimiento puede omitirse чтобы: *Я пришёл помо́чь.*",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Я хочу, чтобы ты придёшь.",
+     "right": "Я хочу́, что́бы ты пришёл.",
+     "why": "Tras что́бы con otro sujeto: pasado."
+    },
+    {
+     "wrong": "Я хочу, что ты пришёл.",
+     "right": "Я хочу́, что́бы ты пришёл.",
+     "why": "Deseo: что́бы."
+    },
+    {
+     "wrong": "Я пришёл, чтобы я помог.",
+     "right": "Я пришёл, что́бы помо́чь.",
+     "why": "Mismo sujeto: infinitivo."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Ма́ма попроси́ла, что́бы я купи́л хлеб.",
+     "es": "Mamá me pidió que comprara pan.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Я учу́ ру́сский, что́бы чита́ть То́лстого.",
+     "es": "Estudio ruso para leer a Tolstói.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:чтобы:conj:1",
+    "ru:просить:verb:1",
+    "ru:хотеть:verb:1"
+   ],
+   "exam_competences": [
+    "TORFL I"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 540-545"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:kotoryj",
+   "lang": "ru",
+   "title": "Oraciones de relativo con который",
+   "cefr": "B1",
+   "skills": [
+    "Declinar который según su función",
+    "Usar кто / что tras тот / всё"
+   ],
+   "is_difficulty": true,
+   "body_md": "**кото́рый** concuerda en **género y número** con su antecedente, pero toma el **caso** que exige su función en la oración de relativo:\n\n- *Э́то студе́нт, кото́рый живёт ря́дом.* (sujeto, nom.)\n- *Э́то студе́нтка, кото́рую я ви́дел.* (objeto, ac. fem.)\n- *Э́то друг, кото́рому я звони́л.* (dat.)\n- *Э́то дом, в кото́ром я живу́.* (prep. con в)\n- *Э́то писа́тель, кни́ги кото́рого я чита́ю.* (genitivo posesivo, **detrás** del sustantivo)\n\nSe escribe **siempre coma** delante. Tras **тот, то, всё** se usa **кто / что**: *Тот, кто зна́ет…; Всё, что ты сказа́л…*. **где / куда́** pueden sustituir a *в кото́ром*: *го́род, где я роди́лся*.",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Девушка, который я видел.",
+     "right": "Де́вушка, кото́рую я ви́дел.",
+     "why": "Concordancia fem. y caso acusativo."
+    },
+    {
+     "wrong": "Дом, который я живу.",
+     "right": "Дом, в кото́ром я живу́.",
+     "why": "Preposición + caso exigido."
+    },
+    {
+     "wrong": "Все, который знают…",
+     "right": "Все, кто зна́ет…",
+     "why": "Tras все: кто (con verbo en singular)."
+    },
+    {
+     "wrong": "писатель, которого книги",
+     "right": "писа́тель, кни́ги кото́рого",
+     "why": "Genitivo posesivo detrás del sustantivo."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Э́то кни́га, кото́рую я тебе́ обеща́л.",
+     "es": "Este es el libro que te prometí.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Го́род, в кото́ром я живу́, о́чень краси́вый.",
+     "es": "La ciudad en la que vivo es muy bonita.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Всё, что ты сказа́л, пра́вда.",
+     "es": "Todo lo que dijiste es verdad.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:который:pron:1",
+    "ru:кто:pron:1",
+    "ru:что:pron:1"
+   ],
+   "exam_competences": [
+    "TORFL I"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 550-555",
+    "Розенталь, Справочник по правописанию и стилистике (ред. 2018)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:time-expressions",
+   "lang": "ru",
+   "title": "Expresiones de tiempo",
+   "cefr": "B1",
+   "skills": [
+    "Elegir preposición y caso para las expresiones temporales",
+    "Distinguir за y на"
+   ],
+   "is_difficulty": true,
+   "body_md": "El ruso usa **distintas preposiciones y casos** según la unidad temporal (ver tabla). Puntos difíciles para hispanohablantes:\n\n- **в + acusativo** para días y horas (*в сре́ду, в пять часо́в*), pero **в + preposicional** para meses y años (*в ию́ле, в 1990 году́*) y **на + preposicional** para semanas (*на про́шлой неде́ле*).\n- **за + acusativo** = tiempo empleado en completar algo (con perfectivo): *Я написа́л статью́ за два часа́.*\n- **на + acusativo** = duración prevista tras la acción: *Я уезжа́ю на ме́сяц.* (me voy por un mes)\n- **Duración simple**: acusativo **sin preposición**: *Я жил там год. Мы ждали два часа́.*\n- **Fechas** en genitivo: *Я роди́лся пя́того ма́рта.*",
+   "tables": [
+    "ru:table:time-expressions"
+   ],
+   "common_errors": [
+    {
+     "wrong": "в прошлой неделе",
+     "right": "на про́шлой неде́ле",
+     "why": "Semanas: на + prep."
+    },
+    {
+     "wrong": "Я прочитал книгу в два дня.",
+     "right": "Я прочита́л кни́гу за два дня.",
+     "why": "Tiempo empleado: за + ac."
+    },
+    {
+     "wrong": "Я уехал за месяц.",
+     "right": "Я уе́хал на ме́сяц.",
+     "why": "Duración prevista: на + ac."
+    },
+    {
+     "wrong": "в понедельнике",
+     "right": "в понеде́льник",
+     "why": "Días: в + acusativo."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Я роди́лся в ма́е.",
+     "es": "Nací en mayo.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Че́рез неде́лю у нас экза́мен.",
+     "es": "Dentro de una semana tenemos examen.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Он прие́хал на три дня.",
+     "es": "Ha venido para tres días.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:через:prep:1",
+    "ru:назад:adv:1",
+    "ru:неделя:noun:1",
+    "ru:месяц:noun:1"
+   ],
+   "exam_competences": [
+    "TORFL Базовый-I"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 470-490"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:indefinite-pronouns",
+   "lang": "ru",
+   "title": "Pronombres indefinidos: -то, -нибудь, кое-, ни-, не-",
+   "cefr": "B1",
+   "skills": [
+    "Elegir entre -то y -нибудь",
+    "Usar ни- y не́- con preposición"
+   ],
+   "is_difficulty": true,
+   "body_md": "Los indefinidos se forman con los interrogativos (кто, что, где, куда́, когда́, как, како́й, чей) y partículas:\n\n- **-то**: existe, pero no se sabe o no se dice cuál: *Кто́-то звони́л.* (llamó alguien). Típico en pasado y presente.\n- **-нибудь**: cualquiera, sin determinar; en preguntas, futuro, imperativo, condiciones: *Позвони́ кому́-нибудь. Ты что́-нибудь ви́дел?*\n- **кое-**: el hablante sabe pero no lo dice: *Я тебе́ ко́е-что принёс.*\n- **ни-** + не: negación (*никто́ не знал*). Con preposición, esta va **en medio**: *ни с кем, ни о чём*.\n- **не́-** (tónico) + infinitivo en dativo: *Мне не́куда идти́* (no tengo adónde ir), *Не́чего де́лать.*",
+   "tables": [
+    "ru:table:indefinite"
+   ],
+   "common_errors": [
+    {
+     "wrong": "Кто-нибудь звонил вчера (sé que alguien llamó).",
+     "right": "Кто́-то звони́л вчера́.",
+     "why": "Hecho real en pasado: -то."
+    },
+    {
+     "wrong": "Купи что-то.",
+     "right": "Купи́ что́-нибудь.",
+     "why": "Imperativo: -нибудь."
+    },
+    {
+     "wrong": "Я не говорил с никем.",
+     "right": "Я ни с кем не говори́л.",
+     "why": "La preposición va entre ни y el pronombre."
+    },
+    {
+     "wrong": "Мне нечего делать (= no quiero)",
+     "right": "Мне не́чего де́лать (= no tengo nada que hacer)",
+     "why": "не́- indica ausencia de objeto."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Кто-то оста́вил тебе́ запи́ску.",
+     "es": "Alguien te dejó una nota.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Ты куда́-нибудь пое́дешь ле́том?",
+     "es": "¿Irás a algún sitio en verano?",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Мне не́куда спеши́ть.",
+     "es": "No tengo prisa por ir a ningún sitio.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:никто:pron:1",
+    "ru:ничего:pron:1"
+   ],
+   "exam_competences": [
+    "TORFL I"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 155-160"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:impersonal",
+   "lang": "ru",
+   "title": "Oraciones impersonales",
+   "cefr": "B1",
+   "skills": [
+    "Construir impersonales con dativo",
+    "Usar мо́жно, нельзя́, пора́"
+   ],
+   "is_difficulty": true,
+   "body_md": "El ruso construye muchas oraciones **sin sujeto en nominativo**; la persona afectada va en **dativo**:\n\n- **Predicativos en -о**: *Мне хо́лодно, ве́село, ску́чно, интере́сно, тру́дно.* Pasado y futuro con было / бу́дет: *Мне бы́ло ску́чно.*\n- **Modales**: *мо́жно* (se puede), *нельзя́* (no se puede / está prohibido), *на́до / ну́жно* (hay que), *пора́* (es hora de): *Нам пора́ идти́.*\n- **Verbos impersonales**: *Мне везёт* (tengo suerte), *Мне не хвата́ет вре́мени* (me falta tiempo, + genitivo), *Его́ тошни́т* (+ acusativo).\n- **Fenómenos naturales**: *Темне́ет. Холода́ет.* Y la forma neutra pasada: *Дорогу́ занесло́ сне́гом* (la nieve cubrió la carretera).\n- **Infinitivo + dativo** (obligación, fatalidad, duda): *Что мне де́лать? Тебе́ не поня́ть.*",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Я холодно.",
+     "right": "Мне хо́лодно.",
+     "why": "Estado: dativo + predicativo."
+    },
+    {
+     "wrong": "Мне не хватает время.",
+     "right": "Мне не хвата́ет вре́мени.",
+     "why": "не хвата́ет + genitivo."
+    },
+    {
+     "wrong": "Мне было нужна помощь.",
+     "right": "Мне была́ нужна́ по́мощь.",
+     "why": "нужна́ concuerda con по́мощь (fem.)."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Нам пора́ идти́.",
+     "es": "Es hora de irnos.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Мне бы́ло о́чень интере́сно.",
+     "es": "Me pareció muy interesante.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Здесь нельзя́ кури́ть.",
+     "es": "Aquí no se puede fumar.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:можно:adv:1",
+    "ru:нельзя:adv:1",
+    "ru:надо:adv:1",
+    "ru:пора:noun:1",
+    "ru:холодно:adv:1",
+    "ru:хватать:verb:1"
+   ],
+   "exam_competences": [
+    "TORFL I"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 500-515",
+    "Шведова (ред.), Русская грамматика (АН СССР, 1980), §§ 2370-2400"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:participles",
+   "lang": "ru",
+   "title": "Participios",
+   "cefr": "B2",
+   "skills": [
+    "Formar los cuatro participios",
+    "Usar las formas cortas pasivas",
+    "Transformar participio ↔ который"
+   ],
+   "is_difficulty": true,
+   "body_md": "Los **participios** (прича́стия) son adjetivos verbales; se declinan y concuerdan con el sustantivo. Hay cuatro (ver tabla):\n\n- **Activo de presente**: *чита́ющий студе́нт* (el estudiante que lee).\n- **Activo de pasado**: *чита́вший / прочита́вший* (que leía / que leyó).\n- **Pasivo de presente** (solo imperfectivos transitivos, escaso en el habla): *люби́мый, уважа́емый*.\n- **Pasivo de pasado** (perfectivos): *прочи́танная кни́га, закры́тая дверь, решённая зада́ча*.\n\nLas **formas cortas pasivas** forman la **voz pasiva** perfectiva: *Магази́н закры́т. Пробле́ма решена́. Дом был постро́ен в 1900 году́.*\n\nSon propios de la lengua escrita; en el habla se prefiere **который**: *студе́нт, кото́рый чита́ет*. El **participio con complementos** (оборо́т) va entre comas si sigue al sustantivo: *Студе́нт, сидя́щий у окна́, мой брат.*",
+   "tables": [
+    "ru:table:participles"
+   ],
+   "common_errors": [
+    {
+     "wrong": "прочитаная книга",
+     "right": "прочи́танная кни́га",
+     "why": "Participio pasivo pleno: -нн-."
+    },
+    {
+     "wrong": "Магазин закрытый (estado ahora).",
+     "right": "Магази́н закры́т.",
+     "why": "Predicado de estado: forma corta."
+    },
+    {
+     "wrong": "Задача решенна.",
+     "right": "Зада́ча решена́.",
+     "why": "Forma corta: una sola н."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Студе́нт, сидя́щий у окна́, мой брат.",
+     "es": "El estudiante sentado junto a la ventana es mi hermano.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Дверь была́ закры́та.",
+     "es": "La puerta estaba cerrada.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Э́то решённый вопро́с.",
+     "es": "Es una cuestión resuelta.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:закрытый:adj:1",
+    "ru:любимый:adj:1"
+   ],
+   "exam_competences": [
+    "TORFL II (B2): textos escritos"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 430-450",
+    "Розенталь, Справочник по правописанию и стилистике (ред. 2018)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:gerunds",
+   "lang": "ru",
+   "title": "Gerundios (деепричастия)",
+   "cefr": "B2",
+   "skills": [
+    "Formar gerundios imperfectivos y perfectivos",
+    "Respetar la regla del mismo sujeto"
+   ],
+   "is_difficulty": true,
+   "body_md": "El **gerundio** (деепричастие) es invariable y expresa una acción secundaria **del mismo sujeto** que la principal:\n\n- **Imperfectivo** (-я / -а, sobre la raíz del presente): simultaneidad: *Чита́я, он улыба́лся.* (leyendo / mientras leía, sonreía).\n- **Perfectivo** (-в / -вши / -вшись): anterioridad: *Прочита́в письмо́, он улыбну́лся.* (tras leer la carta, sonrió).\n\n**Regla del mismo sujeto**: es un error clásico usarlo con sujetos distintos: ✗ *Подъезжа́я к ста́нции, у меня́ слете́ла шля́па* (ejemplo célebre de Chéjov como error).\n\nAlgunos verbos no tienen gerundio imperfectivo (*писа́ть, есть, ждать*: se usa una subordinada). Forma de **быть**: *бу́дучи*.\n\nGerundios lexicalizados: *благодаря́* (gracias a), *несмотря́ на* (a pesar de), *спустя́* (al cabo de), *су́дя по* (a juzgar por).",
+   "tables": [
+    "ru:table:participles"
+   ],
+   "common_errors": [
+    {
+     "wrong": "Прочитая письмо, он ушёл.",
+     "right": "Прочита́в письмо́, он ушёл.",
+     "why": "Anterioridad: gerundio perfectivo en -в."
+    },
+    {
+     "wrong": "Гуляя по парку, пошёл дождь.",
+     "right": "Когда́ мы гуля́ли по па́рку, пошёл дождь.",
+     "why": "Sujetos distintos: no se usa gerundio."
+    },
+    {
+     "wrong": "Пиша письмо…",
+     "right": "Когда́ он писа́л письмо́…",
+     "why": "писа́ть no tiene gerundio imperfectivo."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Верну́вшись домо́й, она́ позвони́ла ма́тери.",
+     "es": "Al volver a casa, llamó a su madre.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Он слу́шал му́зыку, чита́я газе́ту.",
+     "es": "Escuchaba música mientras leía el periódico.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Су́дя по всему́, он прав.",
+     "es": "A juzgar por todo, tiene razón.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:благодаря:prep:1"
+   ],
+   "exam_competences": [
+    "TORFL II"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 451-460",
+    "Розенталь, Справочник по правописанию и стилистике (ред. 2018)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:aspect-nuances",
+   "lang": "ru",
+   "title": "Matices del aspecto: valor general-factual y resultado anulado",
+   "cefr": "B2",
+   "skills": [
+    "Usar el imperfectivo general-factual",
+    "Reconocer el resultado anulado",
+    "Elegir aspecto en la negación"
+   ],
+   "is_difficulty": true,
+   "body_md": "Más allá de «acción completa / en curso», el **imperfectivo** tiene usos que desconciertan al hispanohablante:\n\n- **Valor general-factual** (общефакти́ческое): solo se afirma que la acción **ocurrió alguna vez**, sin interés por el resultado: *Ты чита́л «Войну́ и мир»? — Чита́л.* (¿Has leído…? — Sí). *Кто писа́л э́то письмо́?* (¿quién escribió esta carta?).\n- **Resultado anulado**: la acción se hizo pero su resultado ya no existe: *Я открыва́л окно́* (abrí la ventana y luego se cerró) frente a *Я откры́л окно́* (y sigue abierta).\n- **Negación**: *Я не чита́л э́ту кни́гу* (no la he leído nunca) / *Я не прочита́л э́ту кни́гу* (no la terminé, o no lo hice cuando se esperaba).\n- **Presente histórico y narrativo**: el imperfectivo presente narra en pasado con viveza.\n\nEl **perfectivo** marca además **sucesión** de acciones (*Он встал, оде́лся и вы́шел*) y **potencialidad** en el futuro (*Он всё смо́жет*).",
+   "tables": [
+    "ru:table:aspect-pairs"
+   ],
+   "common_errors": [
+    {
+     "wrong": "Ты прочитал «Анну Каренину»? (¿la has leído alguna vez?)",
+     "right": "Ты чита́л «А́нну Каре́нину»?",
+     "why": "Pregunta por la experiencia: imperfectivo."
+    },
+    {
+     "wrong": "Я не прочитал эту книгу никогда.",
+     "right": "Я никогда́ не чита́л э́ту кни́гу.",
+     "why": "Negación de la experiencia: imperfectivo."
+    },
+    {
+     "wrong": "Он вставал, оделся и вышел (sucesión).",
+     "right": "Он встал, оде́лся и вы́шел.",
+     "why": "Sucesión de acciones: perfectivo."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Ты был в Петербу́рге? — Был, три го́да наза́д.",
+     "es": "¿Has estado en San Petersburgo? — Sí, hace tres años.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Кто брал мою́ ру́чку?",
+     "es": "¿Quién ha cogido mi bolígrafo?",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:читать:verb:1",
+    "ru:прочитать:verb:1",
+    "ru:открывать:verb:1",
+    "ru:открыть:verb:1"
+   ],
+   "exam_competences": [
+    "TORFL II"
+   ],
+   "references": [
+    "Рассудова, Употребление видов глагола в русском языке",
+    "Падучева, Семантические исследования (1996)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:numerals-declension",
+   "lang": "ru",
+   "title": "Declinación de los numerales",
+   "cefr": "B2",
+   "skills": [
+    "Declinar numerales cardinales",
+    "Usar colectivos y о́ба / о́бе"
+   ],
+   "is_difficulty": true,
+   "body_md": "Fuera del nominativo y el acusativo inanimado, número y sustantivo **concuerdan en caso** y el sustantivo va en **plural**:\n\n- *с пятью́ друзья́ми, о двух бра́тьях, к трём часа́м, без десяти́ мину́т*.\n- **два / три / четы́ре**: gen./prep. **двух, трёх, четырёх**; dat. **двум, трём**; instr. **двумя́, тремя́, четырьмя́**.\n- **5–20, 30**: como sustantivos femeninos en -ь: *пяти́, пятью́*.\n- **40, 90, 100**: solo dos formas: *сорок / сорока́, девяно́сто / девяно́ста, сто / ста*.\n- **Centenas**: ambas partes se declinan: *двухсо́т, пятиста́м*.\n- **Compuestos**: se declinan **todas** las palabras: *с двадцатью́ пятью́ рубля́ми*.\n\n**Colectivos** (*дво́е, тро́е, че́тверо*) para personas masculinas, niños, pluralia tantum: *дво́е дете́й, тро́е су́ток*. **о́ба / о́бе** (ambos) concuerdan en género.",
+   "tables": [
+    "ru:table:numerals-nouns"
+   ],
+   "common_errors": [
+    {
+     "wrong": "с пять друзьями",
+     "right": "с пятью́ друзья́ми",
+     "why": "En instrumental se declina también el número."
+    },
+    {
+     "wrong": "двое девушек",
+     "right": "две де́вушки",
+     "why": "Los colectivos no se usan con femeninos."
+    },
+    {
+     "wrong": "оба сестры",
+     "right": "о́бе сестры́",
+     "why": "о́бе para femenino."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Я говори́л с двумя́ студе́нтами.",
+     "es": "Hablé con dos estudiantes.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "У нас дво́е дете́й.",
+     "es": "Tenemos dos hijos.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Без десяти́ пять.",
+     "es": "Las cinco menos diez.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:два:num:1",
+    "ru:три:num:1",
+    "ru:пять:num:1",
+    "ru:оба:num:1",
+    "ru:двое:num:1"
+   ],
+   "exam_competences": [
+    "TORFL II"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 216-245",
+    "Розенталь, Справочник по правописанию и стилистике (ред. 2018)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:cause-prepositions",
+   "lang": "ru",
+   "title": "Preposiciones de causa y finalidad",
+   "cefr": "B2",
+   "skills": [
+    "Elegir preposición de causa",
+    "Expresar finalidad formal"
+   ],
+   "is_difficulty": true,
+   "body_md": "El ruso distingue la causa según su **valoración** y **naturaleza**:\n\n- **из-за** + genitivo: causa negativa: *Из-за дождя́ матч отмени́ли.*\n- **благодаря́** + dativo: causa positiva: *Благодаря́ тебе́ я сдал экза́мен.*\n- **от** + genitivo: causa física o emocional involuntaria: *дрожа́ть от хо́лода, пла́кать от ра́дости.*\n- **из** + genitivo: motivo interno consciente: *из любопы́тства, из уваже́ния.*\n- **по** + dativo: causa de un error o descuido, y formal: *по оши́бке, по боле́зни, по слу́чаю пра́здника.*\n- **в связи́ с** + instrumental, **всле́дствие** + genitivo (formales).\n\n**Finalidad**: **для** + genitivo (*для дете́й*), **ра́ди** (por el bien de), **с це́лью** + genitivo / infinitivo (formal).",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Благодаря дождю матч отменили.",
+     "right": "Из-за дождя́ матч отмени́ли.",
+     "why": "Causa negativa: из-за."
+    },
+    {
+     "wrong": "плакать из радости",
+     "right": "пла́кать от ра́дости",
+     "why": "Emoción involuntaria: от."
+    },
+    {
+     "wrong": "из ошибки",
+     "right": "по оши́бке",
+     "why": "Error, descuido: по."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Благодаря́ ва́шей по́мощи мы зако́нчили во́время.",
+     "es": "Gracias a su ayuda terminamos a tiempo.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Он сде́лал э́то из любопы́тства.",
+     "es": "Lo hizo por curiosidad.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Она́ дрожа́ла от хо́лода.",
+     "es": "Temblaba de frío.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:благодаря:prep:1",
+    "ru:связь:noun:1"
+   ],
+   "exam_competences": [
+    "TORFL II"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 600-610",
+    "Розенталь, Справочник по правописанию и стилистике (ред. 2018)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:verb-government",
+   "lang": "ru",
+   "title": "Régimen verbal",
+   "cefr": "B2",
+   "skills": [
+    "Usar el régimen de verbos frecuentes"
+   ],
+   "is_difficulty": true,
+   "body_md": "Muchos verbos rusos rigen un caso o preposición distinto de su equivalente español. Grupos útiles:\n\n- **Genitivo**: *боя́ться, избега́ть, достига́ть, жела́ть, тре́бовать, ждать* (genitivo con objetos abstractos: *ждать по́мощи*), *каса́ться*.\n- **Dativo**: *помога́ть, звони́ть, ве́рить* (creer a alguien), *меша́ть* (molestar), *сове́товать, учи́ться* (aprender algo: *учи́ться му́зыке*), *ра́доваться*.\n- **Instrumental**: *занима́ться, интересова́ться, по́льзоваться, руководи́ть, владе́ть, горди́ться, боле́ть* (padecer).\n- **Preposición**: *ве́рить в* + ac. (creer en), *ду́мать о*, *серди́ться на*, *жа́ловаться на*, *наде́яться на*, *отвеча́ть на*, *влюби́ться в*, *жени́ться на* (casarse un hombre) / *вы́йти за́муж за* (casarse una mujer).",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Я помогаю брата.",
+     "right": "Я помога́ю бра́ту.",
+     "why": "помога́ть rige dativo."
+    },
+    {
+     "wrong": "Он руководит компанию.",
+     "right": "Он руководи́т компа́нией.",
+     "why": "руководи́ть rige instrumental."
+    },
+    {
+     "wrong": "Она женилась на Иване.",
+     "right": "Она́ вы́шла за́муж за Ива́на.",
+     "why": "Mujer: вы́йти за́муж за + ac."
+    },
+    {
+     "wrong": "Я надеюсь в тебя.",
+     "right": "Я наде́юсь на тебя́.",
+     "why": "наде́яться на + ac."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Я ве́рю в тебя́.",
+     "es": "Creo en ti.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Он по́льзуется компью́тером ка́ждый день.",
+     "es": "Usa el ordenador cada día.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Не меша́й мне рабо́тать!",
+     "es": "¡No me molestes mientras trabajo!",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:помогать:verb:1",
+    "ru:руководить:verb:1",
+    "ru:пользоваться:verb:1",
+    "ru:надеяться:verb:1",
+    "ru:мешать:verb:1",
+    "ru:жениться:verb:1"
+   ],
+   "exam_competences": [
+    "TORFL II: léxico-gramática"
+   ],
+   "references": [
+    "Розенталь, Управление в русском языке (словарь-справочник)",
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 90-135"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:word-order",
+   "lang": "ru",
+   "title": "Orden de palabras y estructura informativa",
+   "cefr": "B2",
+   "skills": [
+    "Ordenar tema y rema",
+    "Expresar definitud con el orden"
+   ],
+   "is_difficulty": false,
+   "body_md": "El ruso tiene un orden **libre** gracias a los casos, pero no arbitrario: lo conocido (**тема**) va al principio y lo nuevo (**рема**) al final, donde recae el acento de la frase.\n\n- *Кни́гу взял Ива́н.* (fue Iván quien cogió el libro) / *Ива́н взял кни́гу.* (Iván cogió el libro).\n- *В ко́мнату вошла́ же́нщина.* (entró una mujer: sujeto nuevo al final) / *Же́нщина вошла́ в ко́мнату.* (la mujer, ya mencionada, entró).\n\nEl ruso **no tiene artículos**: el orden de palabras cumple a menudo su función (nuevo ≈ «un», conocido ≈ «el»).\n\nEn la lengua hablada la **entonación** puede marcar el foco en cualquier posición (ИК-2, ИК-3 de la entonación rusa: ver TORFL).",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Женщина вошла в комнату (presentando a alguien nuevo).",
+     "right": "В ко́мнату вошла́ же́нщина.",
+     "why": "Información nueva al final."
+    },
+    {
+     "wrong": "Иван взял книгу (respuesta a «¿quién cogió el libro?»).",
+     "right": "Кни́гу взял Ива́н.",
+     "why": "Lo preguntado va al final."
+    },
+    {
+     "wrong": "Это есть мой брат.",
+     "right": "Э́то мой брат.",
+     "why": "No se usa есть como cópula."
+    }
+   ],
+   "examples": [
+    {
+     "text": "На столе́ лежи́т письмо́.",
+     "es": "Sobre la mesa hay una carta.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Письмо́ лежи́т на столе́.",
+     "es": "La carta está sobre la mesa.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:лежать:verb:1",
+    "ru:войти:verb:1"
+   ],
+   "exam_competences": [
+    "TORFL II"
+   ],
+   "references": [
+    "Ковтунова, Современный русский язык: порядок слов и актуальное членение (1976)",
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 620-630"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:conjunctions",
+   "lang": "ru",
+   "title": "Conjunciones subordinantes compuestas",
+   "cefr": "B2",
+   "skills": [
+    "Usar conjunciones compuestas con то",
+    "Construir correlativos о том, что"
+   ],
+   "is_difficulty": false,
+   "body_md": "El ruso escrito usa conjunciones compuestas con **то**: el demostrativo se declina según el verbo principal y la conjunción **что / чтобы** introduce la subordinada:\n\n- **Causa**: *потому́ что, так как, поско́льку, и́з-за того́ что, благодаря́ тому́ что, в связи́ с тем что*.\n- **Concesión**: *хотя́, несмотря́ на то что, пусть* (aunque sea).\n- **Finalidad**: *для того́ что́бы, с тем что́бы*.\n- **Tiempo**: *пока́* (mientras), *пока́ не* (hasta que), *как то́лько* (en cuanto), *до того́ как* (antes de que), *по́сле того́ как* (después de que), *с тех пор как* (desde que).\n- **Correlativos con verbos**: *Я ду́маю о том, что…; Де́ло в том, что…* (la cuestión es que…); *Я согла́сен с тем, что…*\n\nAtención a **пока́ не** = hasta que (con perfectivo): *Жди, пока́ я не приду́.*",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Я думаю, что о том…",
+     "right": "Я ду́маю о том, что…",
+     "why": "El correlativo va en el caso que pide el verbo."
+    },
+    {
+     "wrong": "Несмотря что он устал…",
+     "right": "Несмотря́ на то что он уста́л…",
+     "why": "Fórmula completa."
+    },
+    {
+     "wrong": "Жди, пока я приду.",
+     "right": "Жди, пока́ я не приду́.",
+     "why": "«hasta que»: пока́ не."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Де́ло в том, что у меня́ нет вре́мени.",
+     "es": "La cuestión es que no tengo tiempo.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "По́сле того́ как он ушёл, ста́ло ти́хо.",
+     "es": "Después de que se fuera, todo quedó en silencio.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Несмотря́ на то что шёл дождь, мы гуля́ли.",
+     "es": "Aunque llovía, paseamos.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:поскольку:conj:1",
+    "ru:хотя:conj:1",
+    "ru:пока:adv:1"
+   ],
+   "exam_competences": [
+    "TORFL II"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 560-590",
+    "Розенталь, Справочник по правописанию и стилистике (ред. 2018)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:short-adjectives-adv",
+   "lang": "ru",
+   "title": "Formas cortas: uso avanzado",
+   "cefr": "B2",
+   "skills": [
+    "Elegir forma corta o larga",
+    "Construir formas cortas con complemento"
+   ],
+   "is_difficulty": false,
+   "body_md": "Las **formas cortas** de los adjetivos tienen usos propios en B2:\n\n- **Estado temporal o relativo** frente a cualidad permanente: *Он бо́лен* (está enfermo) / *Он больно́й челове́к* (es una persona enfermiza).\n- **Exceso relativo a algo**: *Ту́фли мне велики́ / малы́* (los zapatos me quedan grandes / pequeños).\n- **Con complemento**: *Он гото́в к экза́мену. Я дово́лен результа́том. Она́ похо́жа на мать.* Solo la forma corta admite complemento.\n- **Obligatorias**: *рад, до́лжен, на́мерен, согла́сен, ну́жен*.\n- **Registro**: la forma corta es más categórica y libresca: *Зада́ча сложна́.*\n\nLa forma corta neutra coincide con el **adverbio** y con el **predicativo**: *Ему́ ве́село* (predicativo), *Он ве́село поёт* (adverbio).",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Ботинки мне большие (me quedan grandes).",
+     "right": "Боти́нки мне велики́.",
+     "why": "Tamaño relativo: forma corta (велики́)."
+    },
+    {
+     "wrong": "Он похожий на отца.",
+     "right": "Он похо́ж на отца́.",
+     "why": "Con complemento: forma corta."
+    },
+    {
+     "wrong": "Я довольный результатом.",
+     "right": "Я дово́лен результа́том.",
+     "why": "Con complemento: forma corta."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Я гото́в помо́чь.",
+     "es": "Estoy dispuesto a ayudar.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Она́ о́чень похо́жа на мать.",
+     "es": "Se parece mucho a su madre.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Э́то пла́тье тебе́ ма́ло.",
+     "es": "Este vestido te queda pequeño.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:готовый:adj:1",
+    "ru:довольный:adj:1",
+    "ru:похожий:adj:1",
+    "ru:больной:adj:1"
+   ],
+   "exam_competences": [
+    "TORFL II"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 186-200",
+    "Виноградов, Русский язык: грамматическое учение о слове"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:particles",
+   "lang": "ru",
+   "title": "Partículas modales",
+   "cefr": "C1",
+   "skills": [
+    "Usar же, ведь, -то, ли",
+    "Distinguir ли y если"
+   ],
+   "is_difficulty": true,
+   "body_md": "Las **partículas** (части́цы) son clave para sonar natural; expresan actitud y no se traducen palabra por palabra (ver tabla):\n\n- **же**: énfasis, evidencia, reproche: *Я же говори́л!* (¡ya te lo dije!). Con interrogativos: *Где же он?* (¿pero dónde está?). Identidad: *тот же, там же*.\n- **ведь**: apela a algo sabido por ambos: *Ведь ты обеща́л!* (¡pero si lo prometiste!).\n- **-то**: tópico contrastivo: *Москва́-то большо́й го́род, а…*.\n- **ра́зве / неуже́ли**: duda / asombro: *Ра́зве э́то возмо́жно?*.\n- **ли**: interrogación culta y en indirectas: *Не зна́ю, придёт ли он.* No se usa **если** en interrogativas indirectas.\n- **ну, вот, да́же, ведь, уж, -ка** (*Иди́-ка сюда́*: suaviza la orden).\n\nSu posición es fija: **же, ли, -то, бы** son enclíticas (tras la palabra afectada).",
+   "tables": [
+    "ru:table:particles"
+   ],
+   "common_errors": [
+    {
+     "wrong": "Я не знаю, если он придёт.",
+     "right": "Я не зна́ю, придёт ли он.",
+     "why": "Interrogativa indirecta: ли."
+    },
+    {
+     "wrong": "Же я говорил!",
+     "right": "Я же говори́л!",
+     "why": "же es enclítica."
+    },
+    {
+     "wrong": "Разве это правда! (asombro positivo)",
+     "right": "Неуже́ли э́то пра́вда!",
+     "why": "Asombro: неуже́ли; duda: ра́зве."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Я же тебе́ говори́л!",
+     "es": "¡Ya te lo dije!",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Ведь мы договори́лись.",
+     "es": "Pero si habíamos quedado en eso.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Неуже́ли ты не знал?",
+     "es": "¿De verdad no lo sabías?",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:же:part:1",
+    "ru:ведь:part:1",
+    "ru:разве:part:1",
+    "ru:неужели:part:1",
+    "ru:ли:part:1"
+   ],
+   "exam_competences": [
+    "TORFL III (C1): comprensión del habla espontánea"
+   ],
+   "references": [
+    "Николаева, Функции частиц в высказывании (1985)",
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011), §§ 640-660"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:officialese",
+   "lang": "ru",
+   "title": "Estilo formal y lengua administrativa",
+   "cefr": "C1",
+   "skills": [
+    "Reconocer y usar el estilo formal",
+    "Evitar el канцеляри́т en registro neutro"
+   ],
+   "is_difficulty": true,
+   "body_md": "El ruso escrito formal (официа́льно-делово́й и нау́чный стиль) se caracteriza por:\n\n- **Nominalización**: *произвести́ ремо́нт* (en vez de *отремонти́ровать*), *осуществля́ть контро́ль, принима́ть уча́стие, оказа́ть по́мощь*.\n- **Cadenas de genitivos**: *повыше́ние эффекти́вности испо́льзования ресу́рсов*.\n- **Preposiciones denominales**: *в тече́ние, в связи́ с, в соотве́тствии с, в це́лях, по ме́ре, в отноше́нии, на основа́нии*.\n- **Participios y gerundios** en lugar de subordinadas.\n- **Pasiva** con -ся y formas cortas: *Рассма́тривается вопро́с… Реше́ние при́нято.*\n\nChukovski llamó **канцеляри́т** al abuso de este estilo en la lengua general; un buen texto C1 lo usa **solo donde corresponde** y evita *в ча́сти, на сего́дняшний день, име́ет ме́сто* fuera de documentos.",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "в течении года",
+     "right": "в тече́ние го́да",
+     "why": "Preposición: в тече́ние (con -е)."
+    },
+    {
+     "wrong": "в связи с этим вопрос (prep.)",
+     "right": "в связи́ с э́тим вопро́сом",
+     "why": "в связи́ с + instrumental."
+    },
+    {
+     "wrong": "согласно приказа",
+     "right": "согла́сно прика́зу",
+     "why": "согла́сно rige dativo."
+    }
+   ],
+   "examples": [
+    {
+     "text": "В соотве́тствии с зако́ном реше́ние бы́ло при́нято.",
+     "es": "De acuerdo con la ley, se tomó la decisión.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "В тече́ние го́да мы при́няли уча́стие в трёх конфере́нциях.",
+     "es": "A lo largo del año participamos en tres congresos.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:соответствие:noun:1",
+    "ru:участие:noun:1",
+    "ru:течение:noun:1"
+   ],
+   "exam_competences": [
+    "TORFL III: textos oficiales"
+   ],
+   "references": [
+    "Чуковский, Живой как жизнь (1962)",
+    "Розенталь, Справочник по правописанию и стилистике (ред. 2018)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:stress-patterns",
+   "lang": "ru",
+   "title": "Patrones acentuales",
+   "cefr": "C1",
+   "skills": [
+    "Reconocer patrones de acento móvil",
+    "Aplicar la norma académica en verbos y sustantivos discutidos"
+   ],
+   "is_difficulty": true,
+   "body_md": "El acento ruso es **libre y móvil**. No hay reglas sencillas, pero sí **patrones** frecuentes:\n\n- **Sustantivos**: (a) fijo en la raíz (*кни́га*); (b) fijo en la terminación (*стол, стола́*); (c) móvil: raíz en singular, terminación en plural (*сло́во → слова́*), o al revés (*окно́ → о́кна*); (d) acento en la terminación salvo el acusativo singular (*рука́ → ру́ку, голова́ → го́лову, зима́ → зи́му*).\n- **Verbos**: en el **pasado** muchos verbos monosilábicos acentúan el femenino en la terminación: *жил, жила́, жи́ло, жи́ли; дал, дала́; взял, взяла́*. En el **presente**, el tipo *писа́ть: пишу́, пи́шешь*.\n- **Formas cortas**: *прав, права́, пра́во, пра́вы; мо́лод, молода́*.\n\n**Errores normativos** muy discutidos: *звони́т* (no *зво́нит*), *кварта́л, тво́рог / творо́г, договор (догово́р)*. La norma académica prefiere **звони́т, догово́р, кварта́л**.",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Он звонит (con acento en la raíz)",
+     "right": "он звони́т",
+     "why": "Norma: acento en la terminación."
+    },
+    {
+     "wrong": "договор (con acento en la segunda o)",
+     "right": "догово́р",
+     "why": "Norma: догово́р."
+    },
+    {
+     "wrong": "она была (acento en la raíz)",
+     "right": "она́ была́",
+     "why": "Femenino de pasado con acento final."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Он звони́т мне ка́ждый день.",
+     "es": "Me llama cada día.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Мы подписа́ли догово́р.",
+     "es": "Firmamos el contrato.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:звонить:verb:1",
+    "ru:договор:noun:1",
+    "ru:квартал:noun:1",
+    "ru:рука:noun:1",
+    "ru:зима:noun:1"
+   ],
+   "exam_competences": [
+    "TORFL III: corrección fonética"
+   ],
+   "references": [
+    "Зарва, Словарь ударений (2001)",
+    "Зализняк, Грамматический словарь русского языка"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:punctuation",
+   "lang": "ru",
+   "title": "Puntuación",
+   "cefr": "C1",
+   "skills": [
+    "Colocar comas en subordinadas y construcciones participiales",
+    "Usar la raya entre sujeto y predicado"
+   ],
+   "is_difficulty": false,
+   "body_md": "La puntuación rusa es **gramatical** y más estricta que la española:\n\n- **Coma antes de toda subordinada**: *Я зна́ю, что он придёт. Ска́жи, где ты живёшь.*\n- **Oraciones de participio y de gerundio**: el participio pospuesto y todo gerundio con complementos van entre comas: *Студе́нт, сда́вший экза́мен, ушёл. Прочита́в письмо́, он ушёл.*\n- **Coma ante а, но, одна́ко**, y entre oraciones coordinadas con **и** si cada una tiene sujeto propio.\n- **Incisos**: *коне́чно, наве́рное, ка́жется, к сожале́нию, во-пе́рвых* van entre comas.\n- **Raya** (тире́) entre sujeto y predicado nominal cuando ambos son sustantivos: *Москва́ — столи́ца Росси́и.*\n- **Comillas** «ёлочки» en la escritura estándar.",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Я знаю что он придёт.",
+     "right": "Я зна́ю, что он придёт.",
+     "why": "Coma antes de la subordinada."
+    },
+    {
+     "wrong": "Москва столица России.",
+     "right": "Москва́ — столи́ца Росси́и.",
+     "why": "Raya entre dos sustantivos."
+    },
+    {
+     "wrong": "Он наверное прав.",
+     "right": "Он, наве́рное, прав.",
+     "why": "Inciso entre comas."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Москва́ — столи́ца Росси́и.",
+     "es": "Moscú es la capital de Rusia.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Он, к сожале́нию, не пришёл.",
+     "es": "Por desgracia, no vino.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:наверное:adv:1",
+    "ru:конечно:adv:1"
+   ],
+   "exam_competences": [
+    "TORFL III: producción escrita"
+   ],
+   "references": [
+    "Розенталь, Справочник по правописанию и стилистике (ред. 2018)",
+    "Правила русской орфографии и пунктуации (2006)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:word-formation",
+   "lang": "ru",
+   "title": "Formación de palabras",
+   "cefr": "C1",
+   "skills": [
+    "Deducir el significado por los formantes",
+    "Usar prefijos verbales con matiz"
+   ],
+   "is_difficulty": false,
+   "body_md": "Conocer los formantes permite deducir y producir vocabulario culto:\n\n**Sufijos nominales**: **-ость** (cualidad: *сло́жность*), **-ние / -ение** (acción: *реше́ние, чте́ние*), **-тель** (agente: *писа́тель*), **-ник / -щик / -чик** (profesión: *рабо́тник, перево́дчик*), **-ство** (estado, colectivo: *де́тство, руково́дство*), **-изм** (*капитали́зм*).\n\n**Sufijos adjetivales**: **-н-** (*дома́шний, весе́нний*), **-ск-** (*ру́сский, городско́й*), **-ов- / -ев-** (*берёзовый*), **-лив-** (*счастли́вый*), **-оват-** (atenuación: *белова́тый*).\n\n**Prefijos verbales** que forman perfectivos y matizan: **по-** (un rato: *погуля́ть*), **за-** (inicio: *запе́ть*), **про-** (duración: *прожи́ть год*), **пере-** (rehacer / exceso: *переписа́ть, перее́сть*), **до-** (completar: *дочита́ть*), **недо-** (insuficiente: *недооцени́ть*), **раз-/рас-** (dispersión: *разда́ть*).\n\n**Diminutivos**: *-ик, -чик, -очк-, -еньк-* (*до́мик, ча́шечка, хоро́шенький*), con valor afectivo.",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "переводитель",
+     "right": "перево́дчик",
+     "why": "Sufijo agentivo correcto: -чик."
+    },
+    {
+     "wrong": "Я почитал книгу весь день.",
+     "right": "Я чита́л кни́гу весь день. / Я почита́л немно́го.",
+     "why": "по- = un rato, no una duración larga."
+    },
+    {
+     "wrong": "недоценить",
+     "right": "недооцени́ть",
+     "why": "Prefijo недо- + оцени́ть."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Он дочита́л кни́гу до конца́.",
+     "es": "Terminó de leer el libro hasta el final.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Дава́й немно́го погуля́ем.",
+     "es": "Vamos a pasear un rato.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:переводчик:noun:1",
+    "ru:писатель:noun:1",
+    "ru:решение:noun:1",
+    "ru:сложность:noun:1"
+   ],
+   "exam_competences": [
+    "TORFL III: léxico"
+   ],
+   "references": [
+    "Тихонов, Словообразовательный словарь русского языка",
+    "Шведова (ред.), Русская грамматика (АН СССР, 1980), §§ 200-600"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:colloquial-register",
+   "lang": "ru",
+   "title": "Registro coloquial",
+   "cefr": "C1",
+   "skills": [
+    "Reconocer rasgos del ruso hablado",
+    "Adecuar el registro"
+   ],
+   "is_difficulty": false,
+   "body_md": "El ruso hablado espontáneo difiere notablemente del escrito:\n\n- **Reducción fonética**: *сейча́с* [ɕːas], *здра́вствуйте* [ˈzdrastʲɪ], *ты́сяча* [ˈtɨɕːə], *что* [ʂto] / [ʂə].\n- **Vocativo truncado**: *Ма́м! Са́ш! Тань!* (de ма́ма, Са́ша, Та́ня).\n- **Elipsis**: *Я в магази́н.* (me voy a la tienda), *Ты куда́?*\n- **Partículas y muletillas**: *ну, вот, как бы, ти́па, ко́роче, зна́чит, слу́шай*.\n- **Sufijos expresivos**: *-ух-, -ищ-, -к-* (*мужи́к, руча́ища, ко́мпик*).\n- **Préstamos y argot juvenil**: *клёво, кру́то, прико́льно, ле́нь*.\n\nUn hablante C1 **entiende** este registro y sabe **cuándo no usarlo** (entrevistas, escritos, desconocidos de más edad).",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Здрасте, господин директор!",
+     "right": "Здра́вствуйте, господи́н дире́ктор!",
+     "why": "En situación formal, la forma plena."
+    },
+    {
+     "wrong": "Типа, я пришёл… (en un examen oral)",
+     "right": "Я пришёл…",
+     "why": "Evitar muletillas en registro formal."
+    },
+    {
+     "wrong": "Мама! (llamada afectuosa en casa)",
+     "right": "Мам!",
+     "why": "El vocativo truncado es natural en familia."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Ты куда́? — Я в магази́н.",
+     "es": "¿Adónde vas? — A la tienda.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Мам, ты где?",
+     "es": "Mamá, ¿dónde estás?",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:круто:adv:1"
+   ],
+   "exam_competences": [
+    "TORFL III: comprensión oral"
+   ],
+   "references": [
+    "Земская, Русская разговорная речь (1987)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:aspect-imperative-polite",
+   "lang": "ru",
+   "title": "Aspecto, cortesía y pragmática",
+   "cefr": "C1",
+   "skills": [
+    "Usar el aspecto para la cortesía",
+    "Formular peticiones indirectas"
+   ],
+   "is_difficulty": true,
+   "body_md": "La elección del aspecto tiene **consecuencias pragmáticas** que un hablante C1 debe dominar:\n\n- **Imperativo imperfectivo** en invitaciones esperadas: *Проходи́те, раздева́йтесь, сади́тесь!* (pasen, quítense el abrigo, siéntense) es cortés; el perfectivo *Сади́тесь* vs *Ся́дьте* suena a orden.\n- **Imperativo perfectivo** atenuado con *пожа́луйста, -ка, будьте добры́*: *Переда́йте, пожа́луйста, соль.*\n- **Preguntas con не + perfectivo** como petición cortés: *Вы не ска́жете, кото́рый час?* (¿me podría decir…?), *Вы не подска́жете, где метро́?*\n- **Infinitivo + не** como advertencia: *Не опозда́ть бы!* (¡ojalá no lleguemos tarde!).\n- **Infinitivo imperfectivo tras не на́до** = no hace falta / no lo hagas: *Не на́до звони́ть.*",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Скажите, который час? (a un desconocido, algo seco)",
+     "right": "Вы не ска́жете, кото́рый час?",
+     "why": "Petición indirecta: не + perfectivo."
+    },
+    {
+     "wrong": "Сядьте! (a un invitado)",
+     "right": "Сади́тесь, пожа́луйста!",
+     "why": "Invitación: imperfectivo."
+    },
+    {
+     "wrong": "Не надо позвонить.",
+     "right": "Не на́до звони́ть.",
+     "why": "Tras не на́до: imperfectivo."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Вы не подска́жете, где метро́?",
+     "es": "¿Podría indicarme dónde está el metro?",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Прохо́дите, сади́тесь!",
+     "es": "¡Pasen, siéntense!",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:садиться:verb:1",
+    "ru:проходить:verb:1"
+   ],
+   "exam_competences": [
+    "TORFL III: interacción"
+   ],
+   "references": [
+    "Формановская, Речевой этикет и культура общения (1989)",
+    "Рассудова, Употребление видов глагола"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:complex-syntax",
+   "lang": "ru",
+   "title": "Sintaxis compleja: oraciones con correlativos y construcciones libres",
+   "cefr": "C1",
+   "skills": [
+    "Usar concesivas con ни",
+    "Construir чем… тем…",
+    "Reconocer condicionales con imperativo"
+   ],
+   "is_difficulty": true,
+   "body_md": "En C1 se espera dominio de estructuras sintácticas complejas:\n\n- **Oraciones concesivas generalizadoras** con **ни**: *Что бы он ни говори́л, я ему́ не ве́рю.* (diga lo que diga). *Как бы ты ни стара́лся…* (por mucho que te esfuerces). Ojo: **ни**, no не.\n- **Condicionales con imperativo**: *Приди́ он во́время, ничего́ бы не случи́лось.* (si hubiera llegado a tiempo…), propio del registro literario.\n- **Construcciones de infinitivo**: *Быть беде́!* (¡habrá problemas!), *Не вида́ть тебе́ э́того!*\n- **Comparativas**: *чем…, тем…* (cuanto más…, más): *Чем бо́льше чита́ешь, тем бо́льше зна́ешь.*\n- **Inversión en narración**: *Прихо́дит он домо́й и ви́дит…* (presente narrativo con verbo inicial).",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Что бы он не говорил…",
+     "right": "Что бы он ни говори́л…",
+     "why": "Concesiva generalizadora: ни."
+    },
+    {
+     "wrong": "Чем больше читаешь, больше знаешь.",
+     "right": "Чем бо́льше чита́ешь, тем бо́льше зна́ешь.",
+     "why": "Correlativo obligatorio тем."
+    },
+    {
+     "wrong": "Куда он не пойдёт…",
+     "right": "Куда́ он ни пойдёт…",
+     "why": "Concesiva: ни."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Что бы ни случи́лось, я бу́ду ря́дом.",
+     "es": "Pase lo que pase, estaré a tu lado.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Чем ра́ньше, тем лу́чше.",
+     "es": "Cuanto antes, mejor.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:чем:conj:1"
+   ],
+   "exam_competences": [
+    "TORFL III"
+   ],
+   "references": [
+    "Розенталь, Справочник по правописанию и стилистике (ред. 2018)",
+    "Шведова (ред.), Русская грамматика (АН СССР, 1980), §§ 2900-3000"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
   }
  ],
  "tables": [
@@ -918046,6 +920270,541 @@
     }
    ],
    "note": "Para la dirección (¿adónde?) se usan las mismas preposiciones con acusativo: в шко́лу, на рабо́ту. Desde dónde: из / с + genitivo.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "tabla redactada; ejemplos comprobados contra el léxico"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:comparatives",
+   "lang": "ru",
+   "title": "Comparativos sintéticos del léxico",
+   "columns": [
+    "Comparativo"
+   ],
+   "rows": [
+    {
+     "label": "но́вый",
+     "cells": [
+      "нове́е"
+     ]
+    },
+    {
+     "label": "хоро́ший",
+     "cells": [
+      "лу́чше"
+     ]
+    },
+    {
+     "label": "плохо́й",
+     "cells": [
+      "ху́же"
+     ]
+    },
+    {
+     "label": "большо́й",
+     "cells": [
+      "бо́льше, бо́льший"
+     ]
+    },
+    {
+     "label": "ма́ленький",
+     "cells": [
+      "ме́ньше, ме́ньший"
+     ]
+    },
+    {
+     "label": "молодо́й",
+     "cells": [
+      "моло́же"
+     ]
+    },
+    {
+     "label": "ста́рый",
+     "cells": [
+      "ста́рше, старе́е"
+     ]
+    },
+    {
+     "label": "высо́кий",
+     "cells": [
+      "вы́ше"
+     ]
+    },
+    {
+     "label": "просто́й",
+     "cells": [
+      "про́ще"
+     ]
+    },
+    {
+     "label": "дорого́й",
+     "cells": [
+      "доро́же"
+     ]
+    },
+    {
+     "label": "дешёвый",
+     "cells": [
+      "деше́вле"
+     ]
+    },
+    {
+     "label": "интере́сный",
+     "cells": [
+      "интере́снее"
+     ]
+    },
+    {
+     "label": "лёгкий",
+     "cells": [
+      "ле́гче"
+     ]
+    },
+    {
+     "label": "тяжёлый",
+     "cells": [
+      "тяжеле́е"
+     ]
+    },
+    {
+     "label": "бли́зкий",
+     "cells": [
+      "бли́же"
+     ]
+    }
+   ],
+   "note": "Formas tomadas del léxico validado (OpenRussian / OpenCorpora). Irregulares: лу́чше, ху́же, бо́льше, ме́ньше, ста́рше, мла́дше.",
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "openrussian",
+     "opencorpora"
+    ],
+    "checks": [
+     "celdas tomadas de las formas validadas"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:motion-prefixes",
+   "lang": "ru",
+   "title": "Prefijos de los verbos de movimiento",
+   "columns": [
+    "Significado",
+    "Perfectivo / imperfectivo",
+    "Preposiciones"
+   ],
+   "rows": [
+    {
+     "label": "при-",
+     "cells": [
+      "llegar",
+      "прийти́ / приходи́ть; прие́хать / приезжа́ть",
+      "в, на, к"
+     ]
+    },
+    {
+     "label": "у-",
+     "cells": [
+      "irse, marcharse",
+      "уйти́ / уходи́ть; уе́хать / уезжа́ть",
+      "из, с, от"
+     ]
+    },
+    {
+     "label": "в- (во-)",
+     "cells": [
+      "entrar",
+      "войти́ / входи́ть; въе́хать / въезжа́ть",
+      "в"
+     ]
+    },
+    {
+     "label": "вы-",
+     "cells": [
+      "salir",
+      "вы́йти / выходи́ть; вы́ехать / выезжа́ть",
+      "из, с"
+     ]
+    },
+    {
+     "label": "пере-",
+     "cells": [
+      "cruzar; mudarse",
+      "перейти́ / переходи́ть",
+      "через (o acusativo)"
+     ]
+    },
+    {
+     "label": "под-",
+     "cells": [
+      "acercarse",
+      "подойти́ / подходи́ть",
+      "к"
+     ]
+    },
+    {
+     "label": "от-",
+     "cells": [
+      "alejarse",
+      "отойти́ / отходи́ть",
+      "от"
+     ]
+    },
+    {
+     "label": "до-",
+     "cells": [
+      "llegar hasta",
+      "дойти́ / доходи́ть",
+      "до"
+     ]
+    },
+    {
+     "label": "за-",
+     "cells": [
+      "pasar por; entrar un momento",
+      "зайти́ / заходи́ть",
+      "в, к, за"
+     ]
+    },
+    {
+     "label": "про-",
+     "cells": [
+      "pasar de largo; recorrer",
+      "пройти́ / проходи́ть",
+      "ми́мо, че́рез"
+     ]
+    },
+    {
+     "label": "об- (обо-)",
+     "cells": [
+      "rodear",
+      "обойти́ / обходи́ть",
+      "вокру́г"
+     ]
+    },
+    {
+     "label": "с- (со-)",
+     "cells": [
+      "bajar; ir y volver",
+      "сойти́ / сходи́ть",
+      "с"
+     ]
+    }
+   ],
+   "note": "Con prefijo, идти́ pasa a -йти́ y е́здить a -езжа́ть. El verbo unidireccional prefijado es perfectivo; el multidireccional prefijado, imperfectivo.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "tabla redactada; ejemplos comprobados contra el léxico"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:participles",
+   "lang": "ru",
+   "title": "Participios y gerundios",
+   "columns": [
+    "Formación",
+    "Ejemplo"
+   ],
+   "rows": [
+    {
+     "label": "Participio activo de presente (imperf.)",
+     "cells": [
+      "3.ª pl. sin -т + -щий",
+      "чита́ть → чита́ющий; говори́ть → говоря́щий"
+     ]
+    },
+    {
+     "label": "Participio activo de pasado",
+     "cells": [
+      "raíz del pasado + -вший / -ший",
+      "чита́ть → чита́вший; принести́ → принёсший"
+     ]
+    },
+    {
+     "label": "Participio pasivo de presente (imperf.)",
+     "cells": [
+      "1.ª pl. + -ый",
+      "чита́ть → чита́емый; люби́ть → люби́мый"
+     ]
+    },
+    {
+     "label": "Participio pasivo de pasado (perf.)",
+     "cells": [
+      "-нный / -енный / -тый",
+      "прочита́ть → прочи́танный; реши́ть → решённый; закры́ть → закры́тый"
+     ]
+    },
+    {
+     "label": "Forma corta pasiva",
+     "cells": [
+      "-н, -на, -но, -ны / -т",
+      "Кни́га прочи́тана. Дверь закры́та."
+     ]
+    },
+    {
+     "label": "Gerundio imperfectivo",
+     "cells": [
+      "raíz del presente + -я / -а",
+      "чита́ть → чита́я; говори́ть → говоря́"
+     ]
+    },
+    {
+     "label": "Gerundio perfectivo",
+     "cells": [
+      "raíz del pasado + -в (-вшись)",
+      "прочита́ть → прочита́в; верну́ться → верну́вшись"
+     ]
+    }
+   ],
+   "note": "Los participios se declinan como adjetivos; los gerundios son invariables.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "tabla redactada; ejemplos comprobados contra el léxico"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:indefinite",
+   "lang": "ru",
+   "title": "Pronombres indefinidos",
+   "columns": [
+    "Matiz",
+    "Ejemplos"
+   ],
+   "rows": [
+    {
+     "label": "-то",
+     "cells": [
+      "alguien concreto pero desconocido o no mencionado",
+      "кто́-то звони́л; где́-то здесь"
+     ]
+    },
+    {
+     "label": "-нибудь",
+     "cells": [
+      "cualquiera, no determinado (preguntas, futuro, imperativo)",
+      "Кто́-нибудь звони́л? Купи́ что́-нибудь."
+     ]
+    },
+    {
+     "label": "кое-",
+     "cells": [
+      "algo concreto que el hablante conoce pero no dice",
+      "Мне на́до ко́е-что сказа́ть."
+     ]
+    },
+    {
+     "label": "ни-",
+     "cells": [
+      "negación (con не)",
+      "никто́ не звони́л"
+     ]
+    },
+    {
+     "label": "не́- (acentuado)",
+     "cells": [
+      "no hay quien / nada que (+ infinitivo)",
+      "Не́кому звони́ть. Не́чего де́лать."
+     ]
+    }
+   ],
+   "note": "-то y -нибудь se escriben con guion; кое- también (salvo con preposición: кое с кем).",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "tabla redactada; ejemplos comprobados contra el léxico"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:time-expressions",
+   "lang": "ru",
+   "title": "Expresiones de tiempo",
+   "columns": [
+    "Construcción",
+    "Ejemplo"
+   ],
+   "rows": [
+    {
+     "label": "Día de la semana",
+     "cells": [
+      "в + acusativo",
+      "в понеде́льник"
+     ]
+    },
+    {
+     "label": "Mes, año",
+     "cells": [
+      "в + preposicional",
+      "в ма́е, в 2020 году́"
+     ]
+    },
+    {
+     "label": "Semana",
+     "cells": [
+      "на + preposicional",
+      "на э́той неде́ле"
+     ]
+    },
+    {
+     "label": "Fecha",
+     "cells": [
+      "genitivo",
+      "пе́рвого ма́я"
+     ]
+    },
+    {
+     "label": "Hora",
+     "cells": [
+      "в + acusativo",
+      "в три часа́"
+     ]
+    },
+    {
+     "label": "Hace",
+     "cells": [
+      "acusativo + наза́д",
+      "два го́да наза́д"
+     ]
+    },
+    {
+     "label": "Dentro de",
+     "cells": [
+      "че́рез + acusativo",
+      "че́рез неде́лю"
+     ]
+    },
+    {
+     "label": "Durante (resultado)",
+     "cells": [
+      "за + acusativo",
+      "Он прочита́л кни́гу за день."
+     ]
+    },
+    {
+     "label": "Para (plazo previsto)",
+     "cells": [
+      "на + acusativo",
+      "Я прие́хал на неде́лю."
+     ]
+    },
+    {
+     "label": "Antes / después de",
+     "cells": [
+      "до / по́сле + genitivo",
+      "до обе́да, по́сле рабо́ты"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "tabla redactada; ejemplos comprobados contra el léxico"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:particles",
+   "lang": "ru",
+   "title": "Partículas modales frecuentes",
+   "columns": [
+    "Valor",
+    "Ejemplo"
+   ],
+   "rows": [
+    {
+     "label": "же",
+     "cells": [
+      "énfasis, evidencia, insistencia",
+      "Я же тебе́ говори́л!"
+     ]
+    },
+    {
+     "label": "ведь",
+     "cells": [
+      "pues, es que (evidencia compartida)",
+      "Ведь ты зна́ешь."
+     ]
+    },
+    {
+     "label": "-то",
+     "cells": [
+      "tópico contrastivo",
+      "Я-то зна́ю, а он нет."
+     ]
+    },
+    {
+     "label": "ли",
+     "cells": [
+      "interrogación; si (indirecta)",
+      "Не зна́ю, придёт ли он."
+     ]
+    },
+    {
+     "label": "ра́зве",
+     "cells": [
+      "¿acaso? (sorpresa, duda)",
+      "Ра́зве ты не зна́ешь?"
+     ]
+    },
+    {
+     "label": "неуже́ли",
+     "cells": [
+      "¿de verdad? (asombro)",
+      "Неуже́ли э́то пра́вда?"
+     ]
+    },
+    {
+     "label": "да́же",
+     "cells": [
+      "incluso",
+      "Он да́же не позвони́л."
+     ]
+    },
+    {
+     "label": "вот / вон",
+     "cells": [
+      "aquí está / allí está",
+      "Вот мой дом."
+     ]
+    },
+    {
+     "label": "ну",
+     "cells": [
+      "bueno; pues",
+      "Ну, пошли́!"
+     ]
+    },
+    {
+     "label": "ведь / же en imperativo",
+     "cells": [
+      "suavizan o urgen",
+      "Иди́ же!"
+     ]
+    }
+   ],
    "provenance": {
     "status": "ai_draft",
     "sources": [

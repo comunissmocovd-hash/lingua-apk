@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "lang": "fr",
- "generated_at": "2026-11-30T22:40:28+00:00",
+ "generated_at": "2026-11-30T23:15:23+00:00",
  "sources": [
   {
    "id": "claude",
@@ -1055241,6 +1055241,2253 @@
     ],
     "issues": []
    }
+  },
+  {
+   "id": "fr:gram:subjonctif-present",
+   "lang": "fr",
+   "title": "El subjuntivo presente: formación y usos básicos",
+   "cefr": "B1",
+   "skills": [
+    "Formar el subjuntivo presente",
+    "Usarlo tras voluntad, necesidad y sentimiento"
+   ],
+   "is_difficulty": true,
+   "body_md": "**Formación**: raíz de la **3.ª plural del presente** (*ils parl-ent, ils finiss-ent, ils prenn-ent*) + **-e, -es, -e, -ions, -iez, -ent**. Las formas *nous / vous* coinciden con el imperfecto.\n\n**Irregulares** imprescindibles (ver tablas): *être* (que je sois), *avoir* (que j'aie), *aller* (que j'aille), *faire* (que je fasse), *pouvoir* (que je puisse), *savoir* (que je sache), *vouloir* (que je veuille).\n\n**Usos básicos**: siempre en subordinada con **que**, tras expresiones de **voluntad** (*vouloir, souhaiter, demander que*), **necesidad** (*il faut que*), **sentimiento** (*être content que, avoir peur que*) y ciertas conjunciones (*pour que, avant que, bien que*).\n\nDiferencias con el español: **espérer que** lleva **indicativo** (*J'espère qu'il viendra*). Con **el mismo sujeto** se usa infinitivo: *Je veux partir.*",
+   "tables": [
+    "fr:table:subj-être",
+    "fr:table:subj-avoir",
+    "fr:table:subj-aller",
+    "fr:table:subj-faire",
+    "fr:table:subj-pouvoir",
+    "fr:table:subj-savoir",
+    "fr:table:subj-vouloir",
+    "fr:table:subj-venir",
+    "fr:table:subj-prendre",
+    "fr:table:subj-finir"
+   ],
+   "common_errors": [
+    {
+     "wrong": "Il faut que tu fais attention.",
+     "right": "Il faut que tu fasses attention.",
+     "why": "il faut que + subjuntivo."
+    },
+    {
+     "wrong": "J'espère qu'il vienne.",
+     "right": "J'espère qu'il viendra.",
+     "why": "espérer que + indicativo."
+    },
+    {
+     "wrong": "Je veux que je parte.",
+     "right": "Je veux partir.",
+     "why": "Mismo sujeto: infinitivo."
+    },
+    {
+     "wrong": "que j'ai (subj.)",
+     "right": "que j'aie",
+     "why": "Subjuntivo de avoir: aie."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Je voudrais que tu viennes avec moi.",
+     "es": "Me gustaría que vinieras conmigo.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Il faut que nous partions tôt.",
+     "es": "Tenemos que irnos temprano.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Je suis content que tu sois là.",
+     "es": "Me alegro de que estés aquí.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:falloir:verb:1",
+    "fr:vouloir:verb:1",
+    "fr:souhaiter:verb:1",
+    "fr:espérer:verb:1"
+   ],
+   "exam_competences": [
+    "DELF B1: expresar deseo, obligación y sentimientos"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 1124-1135",
+    "Bescherelle"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:conditionnel",
+   "lang": "fr",
+   "title": "El condicional presente",
+   "cefr": "B1",
+   "skills": [
+    "Formar el condicional",
+    "Usarlo para cortesía, consejo e hipótesis"
+   ],
+   "is_difficulty": true,
+   "body_md": "**Formación**: raíz del **futuro** + terminaciones del **imperfecto**: *je parlerais, tu parlerais, il parlerait, nous parlerions, vous parleriez, ils parleraient*. Las raíces irregulares son las del futuro: *serais, aurais, irais, ferais, pourrais, voudrais, devrais, viendrais*.\n\n**Usos**:\n- **Cortesía**: *Je voudrais un café. Pourriez-vous m'aider ?*\n- **Deseo**: *J'aimerais voyager.*\n- **Consejo**: *Tu devrais te reposer.*\n- **Hipótesis** con si + imperfecto: *Si j'avais de l'argent, j'achèterais une maison.*\n- **Información no confirmada** (prensa): *Le président serait malade.* (estaría enfermo, según fuentes).\n- **Futuro en el pasado**: *Il a dit qu'il viendrait.*\n\nAtención a la pronunciación: *je parlerai* [e] (futuro) / *je parlerais* [ɛ] (condicional); muchos hablantes ya no lo distinguen.",
+   "tables": [
+    "fr:table:subj-être",
+    "fr:table:subj-avoir",
+    "fr:table:subj-pouvoir",
+    "fr:table:subj-vouloir"
+   ],
+   "common_errors": [
+    {
+     "wrong": "Si j'aurais le temps…",
+     "right": "Si j'avais le temps…",
+     "why": "Tras si: imperfecto, no condicional."
+    },
+    {
+     "wrong": "Je voulais un café (pidiendo en un bar).",
+     "right": "Je voudrais un café.",
+     "why": "Cortesía: condicional."
+    },
+    {
+     "wrong": "Il a dit qu'il viendra.",
+     "right": "Il a dit qu'il viendrait.",
+     "why": "Futuro en el pasado: condicional."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Pourriez-vous répéter, s'il vous plaît ?",
+     "es": "¿Podría repetir, por favor?",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Tu devrais dormir plus.",
+     "es": "Deberías dormir más.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "À ta place, je partirais.",
+     "es": "En tu lugar, me iría.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:vouloir:verb:1",
+    "fr:pouvoir:verb:1",
+    "fr:devoir:verb:1",
+    "fr:aimer:verb:1"
+   ],
+   "exam_competences": [
+    "DELF B1: pedir, aconsejar, hacer hipótesis"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 889-890",
+    "Riegel, Pellat, Rioul, Grammaire méthodique du français (PUF, 7.ª ed.), cap. X"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:relatives",
+   "lang": "fr",
+   "title": "Pronombres relativos simples: qui, que, où, dont",
+   "cefr": "B1",
+   "skills": [
+    "Elegir qui, que, où o dont",
+    "Usar ce qui / ce que / ce dont"
+   ],
+   "is_difficulty": true,
+   "body_md": "- **qui**: sujeto (personas y cosas): *Le train qui part à midi.*\n- **que**: complemento directo: *Le livre que tu m'as prêté.* (y concordancia del participio: *les lettres que j'ai écrites*).\n- **où**: lugar y **tiempo**: *la maison où je suis né; le jour où je t'ai rencontré* (el español usa «en que / cuando»).\n- **dont**: sustituye a **de + complemento**: con verbos (*parler de → le film dont je parle*), adjetivos (*fier de → le travail dont je suis fier*), sustantivos (*le père de l'ami → l'ami dont le père…*).\n\nCon **ce** = «lo que»: *ce qui* (sujeto), *ce que* (objeto), *ce dont* (de lo que): *Ce dont j'ai besoin, c'est de dormir.*",
+   "tables": [
+    "fr:table:relatives"
+   ],
+   "common_errors": [
+    {
+     "wrong": "Le film que je parle.",
+     "right": "Le film dont je parle.",
+     "why": "parler de → dont."
+    },
+    {
+     "wrong": "Le jour que je suis arrivé.",
+     "right": "Le jour où je suis arrivé.",
+     "why": "Tiempo: où."
+    },
+    {
+     "wrong": "C'est ce que m'intéresse.",
+     "right": "C'est ce qui m'intéresse.",
+     "why": "Sujeto: ce qui."
+    },
+    {
+     "wrong": "L'homme qui je connais.",
+     "right": "L'homme que je connais.",
+     "why": "Complemento directo: que."
+    }
+   ],
+   "examples": [
+    {
+     "text": "C'est le livre dont tout le monde parle.",
+     "es": "Es el libro del que todo el mundo habla.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "La ville où j'habite est petite.",
+     "es": "La ciudad en la que vivo es pequeña.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Dis-moi ce que tu veux.",
+     "es": "Dime lo que quieres.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:dont:pron:1",
+    "fr:qui:pron:1",
+    "fr:que:pron:1",
+    "fr:où:pron:1"
+   ],
+   "exam_competences": [
+    "DELF B1"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 717-730",
+    "Riegel, Pellat, Rioul, Grammaire méthodique du français (PUF, 7.ª ed.), cap. XVI"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:plus-que-parfait",
+   "lang": "fr",
+   "title": "Pluscuamperfecto y anterioridad en el relato",
+   "cefr": "B1",
+   "skills": [
+    "Formar el plus-que-parfait",
+    "Expresar anterioridad en un relato"
+   ],
+   "is_difficulty": false,
+   "body_md": "**Plus-que-parfait** = auxiliar en **imperfecto** + participio: *j'avais mangé, elle était partie*. Expresa una acción **anterior** a otra pasada: *Quand je suis arrivé, le film avait déjà commencé.*\n\nUsos:\n- Anterioridad en el relato.\n- Estilo indirecto en pasado: *Il m'a dit qu'il avait fini.*\n- Hipótesis irreal de pasado: *Si j'avais su…*\n- Reproche o lamento: *Si seulement tu m'avais écouté !*\n\nLas mismas reglas de **avoir / être** y de **concordancia** del passé composé valen aquí.\n\n**Expresiones de anterioridad**: *déjà, auparavant, la veille* (la víspera), *l'année précédente, plus tôt*.",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Quand je suis arrivé, le film a déjà commencé.",
+     "right": "Quand je suis arrivé, le film avait déjà commencé.",
+     "why": "Acción anterior a otra pasada: plus-que-parfait."
+    },
+    {
+     "wrong": "Elle avait parti.",
+     "right": "Elle était partie.",
+     "why": "partir va con être."
+    },
+    {
+     "wrong": "Il m'a dit qu'il a fini (estilo indirecto en pasado).",
+     "right": "Il m'a dit qu'il avait fini.",
+     "why": "Concordancia de tiempos."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Il avait déjà mangé quand je l'ai appelé.",
+     "es": "Ya había comido cuando lo llamé.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Si seulement tu m'avais écouté !",
+     "es": "¡Si me hubieras hecho caso!",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:déjà:adv:1",
+    "fr:veille:noun:1"
+   ],
+   "exam_competences": [
+    "DELF B1: relatar"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), § 893",
+    "Bescherelle"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:indirect-speech",
+   "lang": "fr",
+   "title": "Estilo indirecto y concordancia de tiempos",
+   "cefr": "B1",
+   "skills": [
+    "Transformar estilo directo en indirecto",
+    "Aplicar la concordancia de tiempos"
+   ],
+   "is_difficulty": true,
+   "body_md": "Al transmitir palabras ajenas cambian **personas, tiempos y referencias**:\n\n- **Verbo introductor en presente**: sin cambio de tiempos: *Il dit qu'il est fatigué.*\n- **Verbo introductor en pasado**: presente → **imperfecto**; passé composé → **plus-que-parfait**; futuro → **condicional**; futuro anterior → condicional pasado. *Il a dit : « Je viendrai. » → Il a dit qu'il viendrait.*\n- **Preguntas**: *si* para las totales (*Il demande si tu viens*); *ce qui / ce que* para «qué»: *Il demande ce que tu fais*; los demás interrogativos se mantienen (*où, quand, pourquoi*). **Sin inversión ni est-ce que**.\n- **Órdenes**: *de* + infinitivo: *Il m'a dit de partir.*\n- **Referencias temporales**: *aujourd'hui → ce jour-là, demain → le lendemain, hier → la veille, ici → là*.",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Il m'a demandé qu'est-ce que je faisais.",
+     "right": "Il m'a demandé ce que je faisais.",
+     "why": "Interrogativa indirecta: ce que, sin est-ce que."
+    },
+    {
+     "wrong": "Il a dit qu'il viendra demain.",
+     "right": "Il a dit qu'il viendrait le lendemain.",
+     "why": "Futuro → condicional; demain → le lendemain."
+    },
+    {
+     "wrong": "Il m'a dit que je parte.",
+     "right": "Il m'a dit de partir.",
+     "why": "Orden indirecta: de + infinitivo."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Elle m'a demandé si j'étais libre.",
+     "es": "Me preguntó si estaba libre.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Il nous a dit de ne pas l'attendre.",
+     "es": "Nos dijo que no lo esperáramos.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:demander:verb:1",
+    "fr:dire:verb:1",
+    "fr:lendemain:noun:1",
+    "fr:veille:noun:1"
+   ],
+   "exam_competences": [
+    "DELF B1-B2: transmitir información"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 418-422",
+    "Riegel, Pellat, Rioul, Grammaire méthodique du français (PUF, 7.ª ed.), cap. XXIII"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:comparison",
+   "lang": "fr",
+   "title": "Comparativo y superlativo",
+   "cefr": "B1",
+   "skills": [
+    "Comparar adjetivos, sustantivos y verbos",
+    "Distinguir meilleur y mieux"
+   ],
+   "is_difficulty": true,
+   "body_md": "- **Adjetivos y adverbios**: *plus / moins / aussi* + adjetivo + *que*: *Il est plus grand que moi.*\n- **Sustantivos**: *plus de / moins de / autant de* + sustantivo + *que*: *J'ai autant de travail que toi.*\n- **Verbos**: verbo + *plus / moins / autant* (*que*): *Il travaille plus que moi.*\n\n**Irregulares**: *bon → meilleur* (adjetivo) / *bien → mieux* (adverbio); *mauvais → pire* o *plus mauvais*; *mal → pis* (raro; se dice *plus mal*); *petit → moindre* (abstracto: *le moindre problème*).\n\n**Superlativo**: *le / la / les plus* + adjetivo (+ *de*): *la plus belle ville du monde*. Si el adjetivo va detrás del sustantivo, se repite el artículo: *le film le plus intéressant*.\n\n**meilleur / mieux** es una dificultad clásica: *C'est meilleur* (sabe mejor) / *C'est mieux* (está mejor, es preferible).",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "plus bon",
+     "right": "meilleur",
+     "why": "bon tiene comparativo irregular."
+    },
+    {
+     "wrong": "Il parle meilleur que moi.",
+     "right": "Il parle mieux que moi.",
+     "why": "Con verbo: mieux (adverbio)."
+    },
+    {
+     "wrong": "le film plus intéressant",
+     "right": "le film le plus intéressant",
+     "why": "Superlativo pospuesto: se repite el artículo."
+    },
+    {
+     "wrong": "autant que travail",
+     "right": "autant de travail",
+     "why": "Con sustantivo: autant de."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Ce gâteau est meilleur que l'autre.",
+     "es": "Este pastel está más rico que el otro.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "C'est la plus belle ville du monde.",
+     "es": "Es la ciudad más bonita del mundo.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Il vaut mieux attendre.",
+     "es": "Más vale esperar.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:meilleur:adj:1",
+    "fr:mieux:adv:1",
+    "fr:pire:adj:1",
+    "fr:moindre:adj:1"
+   ],
+   "exam_competences": [
+    "DELF B1"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 990-995"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:gerondif-participe",
+   "lang": "fr",
+   "title": "Gerundio y participio presente",
+   "cefr": "B1",
+   "skills": [
+    "Formar participio presente y gerundio",
+    "Distinguir el adjetivo verbal"
+   ],
+   "is_difficulty": true,
+   "body_md": "**Participio presente**: raíz de *nous* del presente + **-ant**: *parlant, finissant, prenant*. Irregulares: *étant, ayant, sachant*. Es **invariable** y propio de la escritura: *Les étudiants ayant réussi l'examen…*\n\n**Gerundio** = **en** + participio presente: *en parlant*. Su sujeto es el de la oración principal. Expresa:\n- **Simultaneidad**: *Il chante en se douchant.*\n- **Modo o medio**: *Il est entré en courant. On apprend en pratiquant.*\n- **Condición**: *En partant maintenant, tu arriveras à l'heure.*\n- **Oposición** con *tout en*: *Tout en étant riche, il vit simplement.*\n\n**Adjetivo verbal**: concuerda y a veces cambia de ortografía: *fatigant* (adj.) / *fatiguant* (participio); *convaincant / convainquant; différent / différant; négligent / négligeant*.",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Il est entré courant.",
+     "right": "Il est entré en courant.",
+     "why": "Gerundio: en + -ant."
+    },
+    {
+     "wrong": "En sortant du métro, la pluie a commencé.",
+     "right": "Quand je suis sorti du métro, la pluie a commencé.",
+     "why": "Gerundio: mismo sujeto."
+    },
+    {
+     "wrong": "un travail fatiguant",
+     "right": "un travail fatigant",
+     "why": "Adjetivo verbal: fatigant."
+    }
+   ],
+   "examples": [
+    {
+     "text": "J'écoute la radio en cuisinant.",
+     "es": "Escucho la radio mientras cocino.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "C'est en forgeant qu'on devient forgeron.",
+     "es": "La práctica hace al maestro.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Tout en travaillant beaucoup, il trouve du temps pour sa famille.",
+     "es": "Aunque trabaja mucho, encuentra tiempo para su familia.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:fatigant:adj:1",
+    "fr:convaincant:adj:1",
+    "fr:différent:adj:1"
+   ],
+   "exam_competences": [
+    "DELF B1-B2"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 920-930"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:passive",
+   "lang": "fr",
+   "title": "La voz pasiva",
+   "cefr": "B1",
+   "skills": [
+    "Formar la pasiva y su agente",
+    "Usar on, la pasiva pronominal y se faire"
+   ],
+   "is_difficulty": false,
+   "body_md": "**Pasiva** = **être** conjugado + **participio** concordado con el sujeto: *La maison a été construite en 1900. Les résultats seront publiés demain.*\n\nEl **agente** va con **par** (acción) o **de** (estado, sentimiento, descripción): *Il a été arrêté par la police. Il est aimé de tous. La ville est entourée de murs.*\n\nAlternativas frecuentes a la pasiva:\n- **on** + activa: *On a construit la maison en 1900.* (la más usual en el habla).\n- **Pronominal pasiva**: *Ce livre se vend bien. Le vin blanc se boit frais.*\n- **se faire + infinitivo**: *Il s'est fait voler son portefeuille.* (le robaron la cartera).\n\nSolo los verbos con **complemento directo** admiten pasiva: no se dice *«il a été obéi»* salvo excepciones arcaicas.",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "La maison a été construit.",
+     "right": "La maison a été construite.",
+     "why": "El participio concuerda con el sujeto."
+    },
+    {
+     "wrong": "Il est aimé par tous (registro cuidado).",
+     "right": "Il est aimé de tous.",
+     "why": "Verbos de sentimiento: de."
+    },
+    {
+     "wrong": "Il a été volé son portefeuille.",
+     "right": "Il s'est fait voler son portefeuille.",
+     "why": "Para la víctima: se faire + infinitivo."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Le musée a été fondé en 1793.",
+     "es": "El museo fue fundado en 1793.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "On parle français au Québec.",
+     "es": "En Quebec se habla francés.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Ce plat se mange chaud.",
+     "es": "Este plato se come caliente.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:construire:verb:1",
+    "fr:fonder:verb:1",
+    "fr:voler:verb:1"
+   ],
+   "exam_competences": [
+    "DELF B1-B2: textos informativos"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 772-777",
+    "Riegel, Pellat, Rioul, Grammaire méthodique du français (PUF, 7.ª ed.), cap. XII"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:adverbs-ment",
+   "lang": "fr",
+   "title": "Adverbios en -ment y su posición",
+   "cefr": "B1",
+   "skills": [
+    "Formar adverbios en -ment",
+    "Colocarlos en tiempos compuestos"
+   ],
+   "is_difficulty": false,
+   "body_md": "**Formación**: femenino del adjetivo + **-ment**: *lent → lentement, heureux → heureusement*.\n- Adjetivo terminado en **vocal**: masculino + -ment: *vrai → vraiment, poli → poliment*.\n- **-ant / -ent** → **-amment / -emment** (ambos [amɑ̃]): *constant → constamment, évident → évidemment*.\n- Irregulares: *gentil → gentiment, bref → brièvement*, y con **-ément**: *précis → précisément, énorme → énormément, profond → profondément*.\n\n**Posición**: tras el verbo conjugado (*Il parle lentement*); en tiempos compuestos, los adverbios cortos y frecuentes van **entre auxiliar y participio** (*Il a bien mangé, j'ai déjà fini, tu as beaucoup travaillé*), los largos en -ment suelen ir al final.",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "évidentement",
+     "right": "évidemment",
+     "why": "-ent → -emment."
+    },
+    {
+     "wrong": "J'ai mangé bien.",
+     "right": "J'ai bien mangé.",
+     "why": "Adverbio corto entre auxiliar y participio."
+    },
+    {
+     "wrong": "gentillement",
+     "right": "gentiment",
+     "why": "Forma irregular."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Parlez plus lentement, s'il vous plaît.",
+     "es": "Hable más despacio, por favor.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Évidemment, il a oublié.",
+     "es": "Evidentemente, se le ha olvidado.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "J'ai déjà fini.",
+     "es": "Ya he terminado.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:évidemment:adv:1",
+    "fr:lentement:adv:1",
+    "fr:vraiment:adv:1",
+    "fr:précisément:adv:1"
+   ],
+   "exam_competences": [
+    "DELF B1"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 960-968"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:time-prepositions",
+   "lang": "fr",
+   "title": "Expresar el tiempo: depuis, il y a, pendant, en, dans",
+   "cefr": "B1",
+   "skills": [
+    "Elegir la preposición temporal adecuada"
+   ],
+   "is_difficulty": true,
+   "body_md": "- **il y a** + duración = **hace** (punto en el pasado): *Je suis arrivé il y a deux ans.*\n- **depuis** = **desde / desde hace** (acción que continúa) + **presente**: *J'habite ici depuis deux ans.* (= *Ça fait deux ans que j'habite ici*).\n- **pendant** = **durante** (duración cerrada): *J'ai dormi pendant deux heures.*\n- **pour** = duración **prevista**: *Je pars pour une semaine.*\n- **en** = tiempo **empleado** en hacer algo: *J'ai fini en une heure.* También meses, años, estaciones: *en mai, en 2020, en hiver* (pero *au printemps*).\n- **dans** = **dentro de** (futuro): *Je reviens dans dix minutes.*\n\nError típico: usar *depuis* con passé composé para una acción terminada.",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "J'habite ici il y a deux ans.",
+     "right": "J'habite ici depuis deux ans.",
+     "why": "Acción que continúa: depuis + presente."
+    },
+    {
+     "wrong": "Je reviens en dix minutes (= dentro de).",
+     "right": "Je reviens dans dix minutes.",
+     "why": "«dentro de» = dans."
+    },
+    {
+     "wrong": "en printemps",
+     "right": "au printemps",
+     "why": "Excepción: au printemps."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Je l'ai vu il y a trois jours.",
+     "es": "Lo vi hace tres días.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Il travaille ici depuis 2019.",
+     "es": "Trabaja aquí desde 2019.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "J'ai lu ce livre en deux jours.",
+     "es": "Me leí este libro en dos días.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:depuis:prep:1",
+    "fr:pendant:prep:1",
+    "fr:dans:prep:1"
+   ],
+   "exam_competences": [
+    "DELF A2-B1"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), § 1040"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:subj-vs-ind",
+   "lang": "fr",
+   "title": "Subjuntivo o indicativo: opinión, duda y conjunciones",
+   "cefr": "B2",
+   "skills": [
+    "Elegir modo tras verbos de opinión",
+    "Elegir modo tras conjunciones"
+   ],
+   "is_difficulty": true,
+   "body_md": "El reparto modal depende del **significado** del verbo o la conjunción (ver tabla):\n\n- **Opinión afirmativa** (*penser, croire, trouver, être sûr*) → **indicativo**: *Je crois qu'il a raison.*\n- **Opinión negada o interrogada por inversión** → **subjuntivo** (preferente): *Je ne crois pas qu'il ait raison. Crois-tu qu'il vienne ?*\n- **Probabilidad** (*il est probable que*) → indicativo; **posibilidad** (*il est possible que*) → subjuntivo.\n- **Conjunciones con subjuntivo**: *bien que, quoique, pour que, afin que, avant que, sans que, à condition que, à moins que, jusqu'à ce que, de peur que*.\n- **Conjunciones con indicativo**: *parce que, puisque, pendant que, alors que, après que* (¡indicativo en la norma!, aunque el subjuntivo se extiende), *depuis que, dès que*.\n\n**Subjuntivo en relativas**: tras superlativo o búsqueda de algo hipotético: *C'est le meilleur film que j'aie vu. Je cherche quelqu'un qui sache parler russe.*",
+   "tables": [
+    "fr:table:subj-triggers"
+   ],
+   "common_errors": [
+    {
+     "wrong": "Je pense qu'il soit malade.",
+     "right": "Je pense qu'il est malade.",
+     "why": "Opinión afirmativa: indicativo."
+    },
+    {
+     "wrong": "Bien qu'il est fatigué…",
+     "right": "Bien qu'il soit fatigué…",
+     "why": "bien que + subjuntivo."
+    },
+    {
+     "wrong": "Après qu'il soit parti (norma académica)",
+     "right": "Après qu'il est parti",
+     "why": "La norma exige indicativo tras après que."
+    },
+    {
+     "wrong": "Il est probable qu'il vienne.",
+     "right": "Il est probable qu'il viendra.",
+     "why": "Probabilidad: indicativo."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Je ne pense pas que ce soit une bonne idée.",
+     "es": "No creo que sea buena idea.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Je t'explique pour que tu comprennes.",
+     "es": "Te lo explico para que lo entiendas.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "C'est le meilleur livre que j'aie lu.",
+     "es": "Es el mejor libro que he leído.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:penser:verb:1",
+    "fr:croire:verb:1",
+    "fr:douter:verb:1"
+   ],
+   "exam_competences": [
+    "DELF B2: argumentar y matizar"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 1123-1137",
+    "Riegel, Pellat, Rioul, Grammaire méthodique du français (PUF, 7.ª ed.), cap. X § 2"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:hypothesis",
+   "lang": "fr",
+   "title": "Hipótesis y condicional pasado",
+   "cefr": "B2",
+   "skills": [
+    "Formar el condicional pasado",
+    "Construir hipótesis con si y alternativas"
+   ],
+   "is_difficulty": true,
+   "body_md": "**Condicional pasado** = auxiliar en condicional + participio: *j'aurais fait, elle serait venue*. Expresa lo que habría ocurrido, el reproche y la información no confirmada en pasado: *Tu aurais dû me prévenir. L'accident aurait fait trois victimes.*\n\n**Sistema hipotético con si** (ver tabla): nunca **futuro ni condicional** tras *si* condicional. Las combinaciones mixtas son posibles: *Si tu avais pris ce train, tu serais déjà là.*\n\n**Otras formas de expresar condición**:\n- **au cas où** + **condicional**: *Au cas où il pleuvrait, prends un parapluie.*\n- **à condition que / pourvu que / à moins que** + subjuntivo.\n- **à condition de / à moins de** + infinitivo (mismo sujeto).\n- **avec / sans** + sustantivo: *Sans ton aide, j'aurais échoué.*\n- **même si** + indicativo (concesiva-condicional): *Même s'il pleut, on sortira.*",
+   "tables": [
+    "fr:table:hypothesis"
+   ],
+   "common_errors": [
+    {
+     "wrong": "Si j'aurais su…",
+     "right": "Si j'avais su…",
+     "why": "Tras si: pluscuamperfecto."
+    },
+    {
+     "wrong": "Au cas où il pleut…",
+     "right": "Au cas où il pleuvrait…",
+     "why": "au cas où + condicional."
+    },
+    {
+     "wrong": "Tu aurais du me le dire.",
+     "right": "Tu aurais dû me le dire.",
+     "why": "Participio de devoir: dû (con acento)."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Si j'avais su, je ne serais pas venu.",
+     "es": "Si lo hubiera sabido, no habría venido.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Sans toi, je n'aurais jamais réussi.",
+     "es": "Sin ti, nunca lo habría conseguido.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "J'aurais aimé te voir.",
+     "es": "Me habría gustado verte.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:si:conj:1",
+    "fr:cas:noun:1",
+    "fr:condition:noun:1"
+   ],
+   "exam_competences": [
+    "DELF B2: hipótesis y reproches"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 1157-1160",
+    "Bescherelle"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:relatives-composes",
+   "lang": "fr",
+   "title": "Relativos compuestos: lequel, auquel, duquel",
+   "cefr": "B2",
+   "skills": [
+    "Usar lequel tras preposición",
+    "Contraer con à y de",
+    "Distinguir dont y duquel"
+   ],
+   "is_difficulty": true,
+   "body_md": "Tras **preposición**, el francés usa **lequel** (concordado: *lequel, laquelle, lesquels, lesquelles*) para cosas, y **qui** o *lequel* para personas:\n\n- *La raison pour laquelle je suis venu.* (la razón por la que vine)\n- *Le stylo avec lequel j'écris.*\n- *La personne avec qui (avec laquelle) je travaille.*\n\n**Contracciones** con **à** y **de**: *auquel, à laquelle, auxquels, auxquelles; duquel, de laquelle, desquels, desquelles*.\n- *Le projet auquel je pense.* (penser à)\n- *Le parc près duquel j'habite.* (près de: locución prepositiva → duquel, **no dont**)\n\n**dont / duquel**: *dont* para **de** simple (*le livre dont je parle*); *duquel* tras locuciones prepositivas con *de* (*au milieu duquel, à côté duquel, près duquel*).\n\n**quoi** tras preposición con antecedente neutro: *C'est ce à quoi je pense. Il n'a pas de quoi vivre.*",
+   "tables": [
+    "fr:table:relatives"
+   ],
+   "common_errors": [
+    {
+     "wrong": "Le projet à lequel je pense.",
+     "right": "Le projet auquel je pense.",
+     "why": "à + lequel = auquel."
+    },
+    {
+     "wrong": "Le parc près dont j'habite.",
+     "right": "Le parc près duquel j'habite.",
+     "why": "Tras locución prepositiva: duquel."
+    },
+    {
+     "wrong": "La raison pour que je suis venu.",
+     "right": "La raison pour laquelle je suis venu.",
+     "why": "Tras preposición: lequel."
+    },
+    {
+     "wrong": "C'est ce à que je pense.",
+     "right": "C'est ce à quoi je pense.",
+     "why": "Neutro tras preposición: quoi."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Voici l'entreprise pour laquelle je travaille.",
+     "es": "Esta es la empresa para la que trabajo.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Les questions auxquelles il a répondu étaient difficiles.",
+     "es": "Las preguntas a las que respondió eran difíciles.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:lequel:pron:1",
+    "fr:quoi:pron:1"
+   ],
+   "exam_competences": [
+    "DELF B2: textos complejos"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 723-728"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:mise-en-relief",
+   "lang": "fr",
+   "title": "Puesta de relieve y dislocación",
+   "cefr": "B2",
+   "skills": [
+    "Destacar con c'est … qui/que",
+    "Usar la dislocación oral",
+    "Concordar tras c'est moi qui"
+   ],
+   "is_difficulty": true,
+   "body_md": "El francés, de orden poco flexible, destaca elementos con **estructuras específicas**:\n\n- **C'est … qui** (sujeto) / **C'est … que** (otros): *C'est Marie qui a gagné. C'est demain que je pars. C'est à toi que je parle.*\n- **Ce qui / ce que … c'est**: *Ce qui m'énerve, c'est son retard. Ce que je veux, c'est partir.*\n- **Dislocación** (muy frecuente en el habla): el elemento se adelanta o retrasa y se retoma con un pronombre: *Mon frère, il habite à Lyon. Le café, je l'adore. J'y vais souvent, à Paris.*\n- **Voici / voilà ce que…**, **il y a … qui**: *Il y a quelqu'un qui t'attend.*\n\nConcordancia: tras **c'est moi qui**, el verbo concuerda con el pronombre: *C'est moi qui ai raison. C'est nous qui sommes venus.*",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "C'est moi qui a raison.",
+     "right": "C'est moi qui ai raison.",
+     "why": "El verbo concuerda con moi (1.ª sg.)."
+    },
+    {
+     "wrong": "C'est demain où je pars.",
+     "right": "C'est demain que je pars.",
+     "why": "Complemento destacado: que."
+    },
+    {
+     "wrong": "Ce que m'énerve, c'est…",
+     "right": "Ce qui m'énerve, c'est…",
+     "why": "Sujeto: ce qui."
+    }
+   ],
+   "examples": [
+    {
+     "text": "C'est toi qui l'as dit !",
+     "es": "¡Lo has dicho tú!",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Le chocolat, je l'adore.",
+     "es": "El chocolate, me encanta.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Ce que j'aime, c'est voyager.",
+     "es": "Lo que me gusta es viajar.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:ce:pron:1"
+   ],
+   "exam_competences": [
+    "DELF B2: oral"
+   ],
+   "references": [
+    "Riegel, Pellat, Rioul, Grammaire méthodique du français (PUF, 7.ª ed.), cap. XXIII (emphase)",
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 452-455"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:futur-anterieur",
+   "lang": "fr",
+   "title": "Futuro anterior y expresión de la anterioridad en el futuro",
+   "cefr": "B2",
+   "skills": [
+    "Formar el futuro anterior",
+    "Usarlo tras quand / dès que"
+   ],
+   "is_difficulty": true,
+   "body_md": "**Futuro anterior** = auxiliar en futuro + participio: *j'aurai fini, elle sera partie*.\n\nUsos:\n- **Acción futura anterior a otra futura**: *Quand tu auras fini, tu m'appelleras.* (cuando hayas terminado). El español usa subjuntivo; el francés, futuro anterior.\n- **Plazo**: *J'aurai terminé avant ce soir.*\n- **Suposición sobre el pasado**: *Il aura oublié.* (se le habrá olvidado).\n- **Balance**: *Il aura tout essayé.* (lo habrá intentado todo, en una vida).\n\n**Conjunciones**: *quand, lorsque, dès que, aussitôt que, après que, une fois que* + futuro anterior cuando la acción es anterior: *Dès que j'aurai reçu ta lettre, je te répondrai.*",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Quand tu as fini, appelle-moi (futuro).",
+     "right": "Quand tu auras fini, appelle-moi.",
+     "why": "Anterior a otra acción futura: futuro anterior."
+    },
+    {
+     "wrong": "Il oubliera, sans doute. (suposición sobre algo ya ocurrido)",
+     "right": "Il aura oublié.",
+     "why": "Suposición sobre el pasado: futuro anterior."
+    },
+    {
+     "wrong": "Dès que je recevrai ta lettre, je répondrai (anterioridad).",
+     "right": "Dès que j'aurai reçu ta lettre, je répondrai.",
+     "why": "Anterioridad en el futuro."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Je t'appellerai dès que je serai arrivé.",
+     "es": "Te llamaré en cuanto haya llegado.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Il n'est pas là ? Il aura raté son train.",
+     "es": "¿No está? Habrá perdido el tren.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:dès:prep:1",
+    "fr:lorsque:conj:1"
+   ],
+   "exam_competences": [
+    "DELF B2"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), § 888",
+    "Bescherelle"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:connecteurs",
+   "lang": "fr",
+   "title": "Conectores lógicos y argumentación",
+   "cefr": "B2",
+   "skills": [
+    "Elegir conectores según la relación lógica",
+    "Respetar su construcción"
+   ],
+   "is_difficulty": false,
+   "body_md": "El DELF B2 evalúa la **cohesión** del texto argumentativo. Aspectos clave (ver tabla):\n\n- **Causa**: *comme* va **al principio** (*Comme il pleuvait, nous sommes restés*); *car* (escrito) va en medio y no empieza frase; *puisque* presenta una causa conocida; *grâce à* (positiva) / *à cause de* (negativa) + sustantivo.\n- **Consecuencia**: *donc* (tras el verbo en tiempos compuestos: *Il a donc décidé*), *par conséquent*, *si bien que* + indicativo, *de sorte que* (+ indic. consecuencia / + subj. finalidad).\n- **Oposición**: *alors que, tandis que* (contraste) + indicativo; *pourtant, cependant, toutefois, néanmoins* (concesión) entre oraciones.\n- **Concesión**: *bien que, quoique* + subjuntivo; *même si* + indicativo; *malgré* + sustantivo; *avoir beau* + infinitivo (C1).\n\nEvitar **malgré que** en registro cuidado (se prefiere *bien que*).",
+   "tables": [
+    "fr:table:connectors"
+   ],
+   "common_errors": [
+    {
+     "wrong": "Car il pleuvait, nous sommes restés.",
+     "right": "Comme il pleuvait, nous sommes restés.",
+     "why": "Causa al inicio: comme."
+    },
+    {
+     "wrong": "Malgré qu'il soit malade…",
+     "right": "Bien qu'il soit malade…",
+     "why": "En registro cuidado: bien que."
+    },
+    {
+     "wrong": "Même s'il pleuve…",
+     "right": "Même s'il pleut…",
+     "why": "même si + indicativo."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Il est riche ; pourtant, il vit simplement.",
+     "es": "Es rico; sin embargo, vive con sencillez.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Comme il était tard, nous sommes partis.",
+     "es": "Como era tarde, nos fuimos.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Grâce à ton aide, j'ai réussi.",
+     "es": "Gracias a tu ayuda, lo conseguí.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:pourtant:adv:1",
+    "fr:cependant:adv:1",
+    "fr:néanmoins:adv:1",
+    "fr:car:conj:1",
+    "fr:grâce:prep:1"
+   ],
+   "exam_competences": [
+    "DELF B2: producción escrita argumentativa"
+   ],
+   "references": [
+    "Riegel, Pellat, Rioul, Grammaire méthodique du français (PUF, 7.ª ed.), cap. XVIII",
+    "France Éducation international, Référentiel DELF-DALF (descriptores B1-C1)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:accord-participe-avance",
+   "lang": "fr",
+   "title": "Concordancia del participio: casos difíciles",
+   "cefr": "B2",
+   "skills": [
+    "Concordar participios de verbos pronominales",
+    "Aplicar las excepciones de en, faire y laisser"
+   ],
+   "is_difficulty": true,
+   "body_md": "Además de las reglas básicas (être → sujeto; avoir → CD antepuesto):\n\n- **Verbos pronominales**: concuerdan con el **CD si va delante**. *Elle s'est lavée* (se = CD) / *Elle s'est lavé les mains* (CD = les mains, detrás) / *Les mains qu'elle s'est lavées*. Si **se** es **indirecto**, no hay concordancia: *Ils se sont parlé, ils se sont téléphoné, elles se sont souri.*\n- **Pronominales esenciales** concuerdan con el sujeto: *Elles se sont souvenues, ils se sont enfuis.*\n- **en** antepuesto: no hay concordancia: *Des pommes, j'en ai mangé.*\n- **fait + infinitivo**: invariable: *Elle s'est fait couper les cheveux.* *La maison qu'il a fait construire.*\n- **laissé + infinitivo**: invariable según la reforma de 1990 (aceptado): *Elle s'est laissé convaincre.*\n- **Participios de verbos impersonales** invariables: *les chaleurs qu'il a fait*.",
+   "tables": [
+    "fr:table:etre-verbs"
+   ],
+   "common_errors": [
+    {
+     "wrong": "Ils se sont parlés.",
+     "right": "Ils se sont parlé.",
+     "why": "parler à: se es indirecto, sin concordancia."
+    },
+    {
+     "wrong": "Elle s'est lavée les mains.",
+     "right": "Elle s'est lavé les mains.",
+     "why": "El CD (les mains) va detrás."
+    },
+    {
+     "wrong": "La maison qu'il a faite construire.",
+     "right": "La maison qu'il a fait construire.",
+     "why": "fait + infinitivo es invariable."
+    },
+    {
+     "wrong": "Des pommes, j'en ai mangées.",
+     "right": "Des pommes, j'en ai mangé.",
+     "why": "Con en, no hay concordancia."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Elle s'est souvenue de tout.",
+     "es": "Ella se acordó de todo.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Ils se sont téléphoné hier.",
+     "es": "Se llamaron ayer.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Elle s'est fait couper les cheveux.",
+     "es": "Se cortó el pelo (en la peluquería).",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:laver:verb:1",
+    "fr:parler:verb:1",
+    "fr:souvenir:verb:1",
+    "fr:faire:verb:1"
+   ],
+   "exam_competences": [
+    "DELF B2-DALF C1: corrección escrita"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 950-958",
+    "Rectifications de l'orthographe (Journal officiel, 1990)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:nominalisation",
+   "lang": "fr",
+   "title": "Nominalización",
+   "cefr": "B2",
+   "skills": [
+    "Transformar oraciones en grupos nominales",
+    "Conocer los sufijos nominales"
+   ],
+   "is_difficulty": false,
+   "body_md": "La escritura formal francesa prefiere **sustantivos** a oraciones verbales:\n\n- *Le gouvernement a décidé de réformer les retraites* → *la décision du gouvernement de réformer les retraites / la réforme des retraites*.\n- *Les prix ont augmenté* → *l'augmentation des prix*.\n\n**Sufijos frecuentes**: **-tion / -sion** (*réaliser → réalisation*), **-ment** (*développer → développement*), **-age** (*nettoyer → nettoyage*), **-ure** (*fermer → fermeture*), **-ance / -ence** (*résister → résistance*), **-ité** (*facile → facilité*), **-esse** (*tendre → tendresse*), **-eur** (*pâle → pâleur*). Y **sufijo cero** (*voler → le vol, choisir → le choix*).\n\nUso: titulares de prensa (*Hausse du chômage en mars*), resúmenes, informes, síntesis de documentos (DALF).",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "la augmentation des prix",
+     "right": "l'augmentation des prix",
+     "why": "Elisión ante vocal."
+    },
+    {
+     "wrong": "le choisissement",
+     "right": "le choix",
+     "why": "choisir → choix (sufijo cero)."
+    },
+    {
+     "wrong": "la fermation",
+     "right": "la fermeture",
+     "why": "fermer → fermeture."
+    }
+   ],
+   "examples": [
+    {
+     "text": "La fermeture de l'usine a provoqué des manifestations.",
+     "es": "El cierre de la fábrica provocó manifestaciones.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Hausse des prix de l'énergie.",
+     "es": "Subida de los precios de la energía.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:augmentation:noun:1",
+    "fr:fermeture:noun:1",
+    "fr:développement:noun:1",
+    "fr:choix:noun:1"
+   ],
+   "exam_competences": [
+    "DALF C1: síntesis de documentos"
+   ],
+   "references": [
+    "Riegel, Pellat, Rioul, Grammaire méthodique du français (PUF, 7.ª ed.), cap. XX (morphologie lexicale)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:pronoms-demonstratifs",
+   "lang": "fr",
+   "title": "Pronombres demostrativos y posesivos",
+   "cefr": "B2",
+   "skills": [
+    "Usar celui de / celui qui",
+    "Usar los pronombres posesivos"
+   ],
+   "is_difficulty": false,
+   "body_md": "**Demostrativos**: **celui, celle, ceux, celles**, nunca solos:\n- + **-ci / -là**: *Je préfère celui-ci.*\n- + **de**: *la voiture de Paul et celle de Marie*.\n- + **relativo**: *Ceux qui veulent partir peuvent partir. Celle dont je t'ai parlé.*\nNeutros: **ceci, cela, ça**: *Cela m'étonne.* (*ça* en el habla).\n\n**Posesivos**: **le mien, la mienne, les miens, les miennes; le tien…; le sien…; le nôtre, la nôtre, les nôtres; le vôtre…; le leur, la leur, les leurs**. Se contraen con à y de: *Je pense au mien. Il parle des siens.* *nôtre / vôtre* pronombres llevan **circunflejo** (frente al determinante *notre / votre*).",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Celui est très beau.",
+     "right": "Celui-ci est très beau.",
+     "why": "celui exige -ci/-là, de o relativo."
+    },
+    {
+     "wrong": "C'est la notre.",
+     "right": "C'est la nôtre.",
+     "why": "Pronombre: nôtre con circunflejo."
+    },
+    {
+     "wrong": "Je pense à le mien.",
+     "right": "Je pense au mien.",
+     "why": "à + le = au."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Ta voiture est plus rapide que la mienne.",
+     "es": "Tu coche es más rápido que el mío.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Ceux qui le souhaitent peuvent rester.",
+     "es": "Quienes lo deseen pueden quedarse.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:celui:pron:1",
+    "fr:cela:pron:1"
+   ],
+   "exam_competences": [
+    "DELF B2"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 671-700"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:passe-simple",
+   "lang": "fr",
+   "title": "Passé simple y subjuntivo imperfecto (comprensión)",
+   "cefr": "C1",
+   "skills": [
+    "Reconocer el passé simple",
+    "Reconocer el subjuntivo imperfecto"
+   ],
+   "is_difficulty": true,
+   "body_md": "El **passé simple** es el tiempo del **relato escrito** (novela, historia, biografía); no se usa en el habla. Un C1 debe **reconocerlo sin dudar** y poder usarlo en un relato literario.\n\n**Formación**: tres tipos de terminaciones:\n- **-ai**: verbos en -er: *je parlai, il parla, ils parlèrent*.\n- **-is**: casi todos en -ir y -re: *il finit, il prit, il fit, il dit*.\n- **-us**: *il fut, il eut, il put, il voulut, il sut, il lut*.\n- **-ins**: *venir, tenir*: *il vint, ils vinrent*.\n\nLa 3.ª persona (sg. y pl.) es la más frecuente.\n\nEl **subjuntivo imperfecto** (*qu'il fût, qu'il eût, qu'il parlât*) aparece en la literatura clásica por concordancia de tiempos; hoy se sustituye por el subjuntivo presente. *Il fallait qu'il partît* (literario) = *Il fallait qu'il parte* (estándar).",
+   "tables": [
+    "fr:table:ps-être",
+    "fr:table:ps-avoir",
+    "fr:table:ps-faire",
+    "fr:table:ps-parler",
+    "fr:table:ps-venir"
+   ],
+   "common_errors": [
+    {
+     "wrong": "il venit",
+     "right": "il vint",
+     "why": "venir: passé simple en -in-."
+    },
+    {
+     "wrong": "ils parlirent",
+     "right": "ils parlèrent",
+     "why": "Verbos en -er: -èrent."
+    },
+    {
+     "wrong": "Hier, je fus au cinéma (oral).",
+     "right": "Hier, je suis allé au cinéma.",
+     "why": "En el habla se usa el passé composé."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Il ouvrit la porte et sortit sans un mot.",
+     "es": "Abrió la puerta y salió sin decir palabra.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Ce fut une journée inoubliable.",
+     "es": "Fue un día inolvidable.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:être:verb:1",
+    "fr:avoir:verb:1",
+    "fr:faire:verb:1",
+    "fr:venir:verb:1"
+   ],
+   "exam_competences": [
+    "DALF C1: comprensión de textos literarios"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 857-870",
+    "Bescherelle"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:registres",
+   "lang": "fr",
+   "title": "Registros: familiar, corriente y cuidado",
+   "cefr": "C1",
+   "skills": [
+    "Identificar el registro",
+    "Mantener un registro coherente"
+   ],
+   "is_difficulty": true,
+   "body_md": "Un hablante C1 adapta **léxico, sintaxis y pronunciación** al contexto:\n\n| Familiar | Corriente | Cuidado |\n|---|---|---|\n| T'as vu ? | Tu as vu ? | As-tu vu ? |\n| J'sais pas. | Je ne sais pas. | Je l'ignore. |\n| On y va ? | Nous y allons ? | Allons-y. |\n| un mec, une nana | un homme, une femme | un individu, une dame |\n| bosser, bouffer | travailler, manger | œuvrer, se restaurer |\n| C'est super. | C'est très bien. | C'est remarquable. |\n\nRasgos del **familiar**: caída de *ne*, *on* por *nous*, *ça* por *cela*, dislocación, elisiones (*t'as*), **verlan** (*meuf, relou, chelou*) y abreviaciones (*le resto, la fac, l'appart*).\n\nRasgos del **cuidado**: inversión, *nous*, subjuntivo imperfecto en literatura, *ne* explétivo, léxico abstracto.\n\nEn los exámenes (DALF) el registro debe ser **coherente** a lo largo del texto.",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "J'sais pas (en una carta formal).",
+     "right": "Je ne sais pas.",
+     "why": "En lo escrito se mantiene ne."
+    },
+    {
+     "wrong": "On est allés (en un informe formal).",
+     "right": "Nous sommes allés.",
+     "why": "Registro formal: nous."
+    },
+    {
+     "wrong": "C'est super (en una disertación).",
+     "right": "C'est remarquable.",
+     "why": "Léxico adecuado al registro."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Je l'ignore, monsieur.",
+     "es": "Lo desconozco, señor.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "On se voit demain ?",
+     "es": "¿Nos vemos mañana?",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:mec:noun:1",
+    "fr:bosser:verb:1",
+    "fr:bouffer:verb:1",
+    "fr:boulot:noun:1"
+   ],
+   "exam_competences": [
+    "DALF C1: adecuación sociolingüística"
+   ],
+   "references": [
+    "Gadet, La variation sociale en français (Ophrys, 2007)",
+    "France Éducation international, Référentiel DELF-DALF (descriptores B1-C1)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:ne-expletif",
+   "lang": "fr",
+   "title": "El ne explétivo y la negación avanzada",
+   "cefr": "C1",
+   "skills": [
+    "Reconocer el ne explétivo",
+    "Usar negaciones de registro cuidado"
+   ],
+   "is_difficulty": true,
+   "body_md": "El **ne explétivo** es un *ne* **sin valor negativo** que aparece en registro cuidado tras:\n- **craindre, avoir peur, de peur que, de crainte que**: *Je crains qu'il ne soit trop tard.* (temo que sea demasiado tarde)\n- **avant que, à moins que**: *Partons avant qu'il ne pleuve.*\n- **comparativos de desigualdad**: *Il est plus intelligent qu'on ne le croit.*\n- **empêcher, éviter que**: *Évitez qu'il ne sorte.*\n\nEs **facultativo** y no debe confundirse con la negación (*qu'il ne soit pas*).\n\n**Negaciones avanzadas**:\n- **ne … guère** (apenas), **ne … point** (literario), **ne … nullement** (en absoluto), **ne … aucunement**.\n- **ne** solo (sin *pas*) con *cesser, oser, pouvoir, savoir* en registro cuidado: *Je ne saurais vous dire. Il n'ose répondre.*\n- **sans** + negativos sin *ne*: *sans rien dire, sans voir personne*.",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Je crains qu'il ne soit pas trop tard (= temo que sea tarde).",
+     "right": "Je crains qu'il ne soit trop tard.",
+     "why": "El ne explétivo no lleva pas."
+    },
+    {
+     "wrong": "Il est parti sans ne rien dire.",
+     "right": "Il est parti sans rien dire.",
+     "why": "Tras sans no se usa ne."
+    },
+    {
+     "wrong": "Je ne saurais pas vous dire (cuidado).",
+     "right": "Je ne saurais vous dire.",
+     "why": "Con savoir en condicional, ne solo."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Partons avant qu'il ne fasse nuit.",
+     "es": "Vámonos antes de que se haga de noche.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Il n'y a guère de monde.",
+     "es": "Apenas hay gente.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "C'est plus difficile qu'on ne le pense.",
+     "es": "Es más difícil de lo que se piensa.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:craindre:verb:1",
+    "fr:guère:adv:1",
+    "fr:oser:verb:1"
+   ],
+   "exam_competences": [
+    "DALF C1"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 1023-1025"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:concession-avancee",
+   "lang": "fr",
+   "title": "Concesión avanzada: avoir beau, quoique, si … que, quel que",
+   "cefr": "C1",
+   "skills": [
+    "Usar avoir beau",
+    "Distinguir quoique y quoi que",
+    "Concordar quel que"
+   ],
+   "is_difficulty": true,
+   "body_md": "Estructuras concesivas propias del C1:\n\n- **avoir beau** + infinitivo: *J'ai beau lui expliquer, il ne comprend pas.* (por más que se lo explico…)\n- **si / aussi / quelque** + adjetivo + **que** + subjuntivo: *Si intelligent qu'il soit, il a échoué.*\n- **quel que** + **être** en subjuntivo (concuerda con el sujeto): *Quelles que soient tes raisons…* (sean cuales sean).\n- **quoi que** (lo que sea que) / **quoique** (aunque): *Quoi que tu dises, je pars. Quoiqu'il soit tard, je reste.*\n- **où que, qui que**: *Où que tu ailles…*\n- **pour autant**: *Il est riche ; il n'est pas heureux pour autant.*\n- **toujours est-il que** (el caso es que), **n'empêche que** (aun así).",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Quelque soient tes raisons…",
+     "right": "Quelles que soient tes raisons…",
+     "why": "quel que concuerda con raisons."
+    },
+    {
+     "wrong": "Quoique tu dises, je pars.",
+     "right": "Quoi que tu dises, je pars.",
+     "why": "«lo que sea que» = quoi que."
+    },
+    {
+     "wrong": "J'ai beau d'essayer.",
+     "right": "J'ai beau essayer.",
+     "why": "avoir beau + infinitivo sin de."
+    }
+   ],
+   "examples": [
+    {
+     "text": "J'ai beau chercher, je ne trouve pas mes clés.",
+     "es": "Por más que busco, no encuentro mis llaves.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Quelles que soient les difficultés, nous continuerons.",
+     "es": "Sean cuales sean las dificultades, seguiremos.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:beau:adj:1"
+   ],
+   "exam_competences": [
+    "DALF C1: argumentación matizada"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 1145-1155"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:inversion",
+   "lang": "fr",
+   "title": "Inversión del sujeto",
+   "cefr": "C1",
+   "skills": [
+    "Invertir tras adverbios",
+    "Usar la inversión en incisos"
+   ],
+   "is_difficulty": false,
+   "body_md": "Además de en la interrogación, el sujeto se **invierte** en el francés cuidado:\n\n- **Tras ciertos adverbios** al principio de frase: *peut-être, sans doute, aussi* (= por eso), *ainsi, à peine, du moins, encore*: *Peut-être viendra-t-il. Aussi a-t-il décidé de partir. À peine était-il arrivé qu'il repartit.* (Inversión compleja con pronombre retomado si el sujeto es un nombre: *Sans doute Marie a-t-elle raison*.)\n- **Incisos de discurso**: *« Viens ! », dit-il. « Je ne sais pas », répondit Marie.*\n- **Relativas y comparativas** (estilística): *la maison où habitait mon grand-père; comme le dit le proverbe*.\n- **Subjuntivo de deseo**: *Puisse-t-il réussir ! Vive la France !*\n\n*Peut-être que* + orden normal es la alternativa corriente: *Peut-être qu'il viendra.*",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Peut-être il viendra.",
+     "right": "Peut-être viendra-t-il. / Peut-être qu'il viendra.",
+     "why": "Tras peut-être inicial: inversión o que."
+    },
+    {
+     "wrong": "« Viens ! », il dit.",
+     "right": "« Viens ! », dit-il.",
+     "why": "Inciso: inversión."
+    },
+    {
+     "wrong": "Aussi il a décidé de partir (= por eso).",
+     "right": "Aussi a-t-il décidé de partir.",
+     "why": "aussi consecutivo exige inversión."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Sans doute a-t-il oublié.",
+     "es": "Seguramente se le ha olvidado.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "« Je reviens », dit-elle en souriant.",
+     "es": "«Vuelvo», dijo ella sonriendo.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:peut-être:adv:1",
+    "fr:aussi:adv:1",
+    "fr:ainsi:adv:1"
+   ],
+   "exam_competences": [
+    "DALF C1: lectura de textos literarios y ensayísticos"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 386-394"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:accords-difficiles",
+   "lang": "fr",
+   "title": "Concordancias difíciles: tout, même, demi, couleurs",
+   "cefr": "C1",
+   "skills": [
+    "Concordar tout, même y demi",
+    "Concordar adjetivos de color y numerales"
+   ],
+   "is_difficulty": true,
+   "body_md": "- **tout**: adjetivo (*tout le monde, toute la journée*), pronombre (*tous* [tus]), adverbio = «totalmente», **invariable** salvo ante adjetivo femenino que empieza por consonante o h aspirada: *Ils sont tout contents. Elles sont tout émues. Elles sont toutes contentes* (= totalmente contentas).\n- **même**: adjetivo concordado (*les mêmes livres, eux-mêmes*) / adverbio invariable = «incluso» (*Même les enfants ont compris*).\n- **demi**: invariable delante con guion (*une demi-heure*), concuerda en género detrás (*deux heures et demie*).\n- **Colores**: concuerdan si son adjetivos simples (*des robes vertes*); **invariables** si son sustantivos usados como color (*des chaussures marron, orange*) o compuestos (*des yeux bleu clair*). Excepciones: *rose, mauve, pourpre* concuerdan.\n- **nu**: invariable delante (*nu-pieds*), concuerda detrás (*pieds nus*).\n- **Números**: *vingt* y *cent* toman -s cuando son multiplicados y no seguidos de otro número (*quatre-vingts, deux cents* / *deux cent un*); *mille* invariable.",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "des chaussures marrons",
+     "right": "des chaussures marron",
+     "why": "Color tomado de un sustantivo: invariable."
+    },
+    {
+     "wrong": "une demie-heure",
+     "right": "une demi-heure",
+     "why": "demi delante: invariable."
+    },
+    {
+     "wrong": "deux cent euros",
+     "right": "deux cents euros",
+     "why": "cent multiplicado y final: -s."
+    },
+    {
+     "wrong": "Elles sont tout contentes (= totalmente).",
+     "right": "Elles sont toutes contentes.",
+     "why": "tout varía ante femenino con consonante."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Il est rentré à minuit et demie.",
+     "es": "Volvió a las doce y media.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Même les experts se sont trompés.",
+     "es": "Incluso los expertos se equivocaron.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Elle a les yeux bleu clair.",
+     "es": "Tiene los ojos azul claro.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:tout:det:1",
+    "fr:même:adj:1",
+    "fr:marron:adj:1"
+   ],
+   "exam_competences": [
+    "DALF C1: corrección ortográfica"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 555-570, 640-660",
+    "Rectifications de l'orthographe (1990)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:faux-amis",
+   "lang": "fr",
+   "title": "Falsos amigos y calcos del español",
+   "cefr": "C1",
+   "skills": [
+    "Evitar falsos amigos frecuentes",
+    "Evitar calcos sintácticos del español"
+   ],
+   "is_difficulty": true,
+   "body_md": "La proximidad entre español y francés crea **falsos amigos** y **calcos** que persisten hasta niveles altos (ver tabla).\n\n**Calcos sintácticos frecuentes**:\n- Acción en curso: *Je suis en train de lire* (no *«je suis lisant»*).\n- *Ça me plaît* (me gusta, algo concreto) / *J'aime* (gustos generales).\n- *manquer à*: lo que falta es el sujeto y quien lo echa de menos, el complemento: *Tu me manques* = te echo de menos; *Il me manque un euro* = me falta un euro.\n- *Assister à* = asistir (presenciar) / *aider* = ayudar a alguien.\n- *Prendre une décision*, pero *faire attention, faire un effort, faire une promenade*.\n- *Je me suis rendu compte* (me di cuenta), no *«je me suis donné compte»*.\n- **Preposiciones**: *penser à* (pensar en), *rêver de* (soñar con), *dépendre de*, *se marier avec*, *tomber amoureux de* (enamorarse de).",
+   "tables": [
+    "fr:table:faux-amis"
+   ],
+   "common_errors": [
+    {
+     "wrong": "Je suis constipé (= resfriado).",
+     "right": "Je suis enrhumé.",
+     "why": "constipé = estreñido."
+    },
+    {
+     "wrong": "Elle est embarrassée (= embarazada).",
+     "right": "Elle est enceinte.",
+     "why": "embarrassé = incómodo."
+    },
+    {
+     "wrong": "Je pense en toi.",
+     "right": "Je pense à toi.",
+     "why": "penser à."
+    },
+    {
+     "wrong": "Tu manques à moi (calco).",
+     "right": "Tu me manques.",
+     "why": "manquer: lo que falta es el sujeto."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Tu me manques beaucoup.",
+     "es": "Te echo mucho de menos.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Je me suis rendu compte de mon erreur.",
+     "es": "Me di cuenta de mi error.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Il est tombé amoureux d'elle.",
+     "es": "Se enamoró de ella.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:manquer:verb:1",
+    "fr:enceinte:noun:1"
+   ],
+   "exam_competences": [
+    "DELF B2-DALF C1: precisión léxica"
+   ],
+   "references": [
+    "Kœssler & Derocquigny, Les faux amis (1928)",
+    "Thomas, Dictionnaire des difficultés de la langue française (Larousse)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:infinitif-syntaxe",
+   "lang": "fr",
+   "title": "Sintaxis del infinitivo y causativas",
+   "cefr": "C1",
+   "skills": [
+    "Usar causativas con faire y laisser",
+    "Usar el infinitivo pasado",
+    "Elegir la preposición ante infinitivo"
+   ],
+   "is_difficulty": true,
+   "body_md": "- **faire + infinitivo** (causativa): *Je fais réparer ma voiture.* El complemento del infinitivo pasa a ser CD y el agente, indirecto con **à / par**: *Je lui fais lire le texte. Je fais lire le texte à / par Marie.* Pronombres ante *faire*: *Je la fais réparer.*\n- **laisser + infinitivo**: *Laisse-moi parler. Je les laisse partir.*\n- **se faire / se laisser + infinitivo** (pasiva causativa): *Il s'est fait renvoyer. Elle s'est laissé convaincre.*\n- **Infinitivo pasado**: *après avoir mangé, après être parti* (mismo sujeto): *Après avoir fini, il est sorti.*\n- **Preposición ante infinitivo**: según el verbo: *commencer à, essayer de, décider de, réussir à, hésiter à, cesser de, s'habituer à*; sin preposición tras verbos de movimiento y percepción: *Je vais chercher du pain. Je l'entends chanter.*",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Je fais réparer elle.",
+     "right": "Je la fais réparer.",
+     "why": "El pronombre va delante de faire."
+    },
+    {
+     "wrong": "Après manger, il est sorti.",
+     "right": "Après avoir mangé, il est sorti.",
+     "why": "Tras après: infinitivo pasado."
+    },
+    {
+     "wrong": "J'ai décidé à partir.",
+     "right": "J'ai décidé de partir.",
+     "why": "décider de."
+    },
+    {
+     "wrong": "J'ai réussi de finir.",
+     "right": "J'ai réussi à finir.",
+     "why": "réussir à."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Je me suis fait couper les cheveux.",
+     "es": "Me he cortado el pelo (en la peluquería).",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Après avoir lu le livre, j'ai vu le film.",
+     "es": "Después de leer el libro, vi la película.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Laisse-moi réfléchir.",
+     "es": "Déjame pensar.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:faire:verb:1",
+    "fr:laisser:verb:1",
+    "fr:réussir:verb:1",
+    "fr:décider:verb:1",
+    "fr:essayer:verb:1"
+   ],
+   "exam_competences": [
+    "DALF C1"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016), §§ 902-918",
+    "Riegel, Pellat, Rioul, Grammaire méthodique du français (PUF, 7.ª ed.), cap. XII"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
   }
  ],
  "tables": [
@@ -1057209,6 +1059456,1377 @@
     }
    ],
    "note": "Ejemplos: Il me le donne. Je le lui dis. Il y en a. En el imperativo afirmativo van detrás, unidos por guion, y me/te → moi/toi: Donne-le-moi.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "tabla redactada; ejemplos comprobados contra el léxico"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:subj-être",
+   "lang": "fr",
+   "title": "être — subjuntivo presente y condicional",
+   "model_lexeme": "fr:être:verb:1",
+   "columns": [
+    "Subjuntivo presente",
+    "Condicional"
+   ],
+   "rows": [
+    {
+     "label": "(que) je",
+     "cells": [
+      "sois",
+      "serais"
+     ]
+    },
+    {
+     "label": "(que) tu",
+     "cells": [
+      "sois",
+      "serais"
+     ]
+    },
+    {
+     "label": "(qu') il / elle",
+     "cells": [
+      "soit",
+      "serait"
+     ]
+    },
+    {
+     "label": "(que) nous",
+     "cells": [
+      "soyons",
+      "serions"
+     ]
+    },
+    {
+     "label": "(que) vous",
+     "cells": [
+      "soyez",
+      "seriez"
+     ]
+    },
+    {
+     "label": "(que) ils / elles",
+     "cells": [
+      "soient",
+      "seraient"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "ipadict_fr",
+     "lexique",
+     "mlconjug3"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:subj-avoir",
+   "lang": "fr",
+   "title": "avoir — subjuntivo presente y condicional",
+   "model_lexeme": "fr:avoir:verb:1",
+   "columns": [
+    "Subjuntivo presente",
+    "Condicional"
+   ],
+   "rows": [
+    {
+     "label": "(que) je",
+     "cells": [
+      "aie",
+      "aurais"
+     ]
+    },
+    {
+     "label": "(que) tu",
+     "cells": [
+      "aies",
+      "aurais"
+     ]
+    },
+    {
+     "label": "(qu') il / elle",
+     "cells": [
+      "ait",
+      "aurait"
+     ]
+    },
+    {
+     "label": "(que) nous",
+     "cells": [
+      "ayons",
+      "aurions"
+     ]
+    },
+    {
+     "label": "(que) vous",
+     "cells": [
+      "ayez",
+      "auriez"
+     ]
+    },
+    {
+     "label": "(que) ils / elles",
+     "cells": [
+      "aient",
+      "auraient"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "ipadict_fr",
+     "lexique",
+     "mlconjug3",
+     "unimorph_fra"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:subj-aller",
+   "lang": "fr",
+   "title": "aller — subjuntivo presente y condicional",
+   "model_lexeme": "fr:aller:verb:1",
+   "columns": [
+    "Subjuntivo presente",
+    "Condicional"
+   ],
+   "rows": [
+    {
+     "label": "(que) je",
+     "cells": [
+      "aille",
+      "irais"
+     ]
+    },
+    {
+     "label": "(que) tu",
+     "cells": [
+      "ailles",
+      "irais"
+     ]
+    },
+    {
+     "label": "(qu') il / elle",
+     "cells": [
+      "aille",
+      "irait"
+     ]
+    },
+    {
+     "label": "(que) nous",
+     "cells": [
+      "allions",
+      "irions"
+     ]
+    },
+    {
+     "label": "(que) vous",
+     "cells": [
+      "alliez",
+      "iriez"
+     ]
+    },
+    {
+     "label": "(que) ils / elles",
+     "cells": [
+      "aillent",
+      "iraient"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "ipadict_fr",
+     "lexique",
+     "mlconjug3",
+     "unimorph_fra"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:subj-faire",
+   "lang": "fr",
+   "title": "faire — subjuntivo presente y condicional",
+   "model_lexeme": "fr:faire:verb:1",
+   "columns": [
+    "Subjuntivo presente",
+    "Condicional"
+   ],
+   "rows": [
+    {
+     "label": "(que) je",
+     "cells": [
+      "fasse",
+      "ferais"
+     ]
+    },
+    {
+     "label": "(que) tu",
+     "cells": [
+      "fasses",
+      "ferais"
+     ]
+    },
+    {
+     "label": "(qu') il / elle",
+     "cells": [
+      "fasse",
+      "ferait"
+     ]
+    },
+    {
+     "label": "(que) nous",
+     "cells": [
+      "fassions",
+      "ferions"
+     ]
+    },
+    {
+     "label": "(que) vous",
+     "cells": [
+      "fassiez",
+      "feriez"
+     ]
+    },
+    {
+     "label": "(que) ils / elles",
+     "cells": [
+      "fassent",
+      "feraient"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "ipadict_fr",
+     "lexique",
+     "mlconjug3"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:subj-pouvoir",
+   "lang": "fr",
+   "title": "pouvoir — subjuntivo presente y condicional",
+   "model_lexeme": "fr:pouvoir:verb:1",
+   "columns": [
+    "Subjuntivo presente",
+    "Condicional"
+   ],
+   "rows": [
+    {
+     "label": "(que) je",
+     "cells": [
+      "puisse",
+      "pourrais"
+     ]
+    },
+    {
+     "label": "(que) tu",
+     "cells": [
+      "puisses",
+      "pourrais"
+     ]
+    },
+    {
+     "label": "(qu') il / elle",
+     "cells": [
+      "puisse",
+      "pourrait"
+     ]
+    },
+    {
+     "label": "(que) nous",
+     "cells": [
+      "puissions",
+      "pourrions"
+     ]
+    },
+    {
+     "label": "(que) vous",
+     "cells": [
+      "puissiez",
+      "pourriez"
+     ]
+    },
+    {
+     "label": "(que) ils / elles",
+     "cells": [
+      "puissent",
+      "pourraient"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "ipadict_fr",
+     "lexique",
+     "mlconjug3"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:subj-savoir",
+   "lang": "fr",
+   "title": "savoir — subjuntivo presente y condicional",
+   "model_lexeme": "fr:savoir:verb:1",
+   "columns": [
+    "Subjuntivo presente",
+    "Condicional"
+   ],
+   "rows": [
+    {
+     "label": "(que) je",
+     "cells": [
+      "sache",
+      "saurais"
+     ]
+    },
+    {
+     "label": "(que) tu",
+     "cells": [
+      "saches",
+      "saurais"
+     ]
+    },
+    {
+     "label": "(qu') il / elle",
+     "cells": [
+      "sache",
+      "saurait"
+     ]
+    },
+    {
+     "label": "(que) nous",
+     "cells": [
+      "sachions",
+      "saurions"
+     ]
+    },
+    {
+     "label": "(que) vous",
+     "cells": [
+      "sachiez",
+      "sauriez"
+     ]
+    },
+    {
+     "label": "(que) ils / elles",
+     "cells": [
+      "sachent",
+      "sauraient"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "ipadict_fr",
+     "lexique",
+     "mlconjug3",
+     "unimorph_fra"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:subj-vouloir",
+   "lang": "fr",
+   "title": "vouloir — subjuntivo presente y condicional",
+   "model_lexeme": "fr:vouloir:verb:1",
+   "columns": [
+    "Subjuntivo presente",
+    "Condicional"
+   ],
+   "rows": [
+    {
+     "label": "(que) je",
+     "cells": [
+      "veuille",
+      "voudrais"
+     ]
+    },
+    {
+     "label": "(que) tu",
+     "cells": [
+      "veuilles",
+      "voudrais"
+     ]
+    },
+    {
+     "label": "(qu') il / elle",
+     "cells": [
+      "veuille",
+      "voudrait"
+     ]
+    },
+    {
+     "label": "(que) nous",
+     "cells": [
+      "voulions",
+      "voudrions"
+     ]
+    },
+    {
+     "label": "(que) vous",
+     "cells": [
+      "vouliez",
+      "voudriez"
+     ]
+    },
+    {
+     "label": "(que) ils / elles",
+     "cells": [
+      "veuillent",
+      "voudraient"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "ipadict_fr",
+     "lexique",
+     "mlconjug3",
+     "unimorph_fra"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:subj-venir",
+   "lang": "fr",
+   "title": "venir — subjuntivo presente y condicional",
+   "model_lexeme": "fr:venir:verb:1",
+   "columns": [
+    "Subjuntivo presente",
+    "Condicional"
+   ],
+   "rows": [
+    {
+     "label": "(que) je",
+     "cells": [
+      "vienne",
+      "viendrais"
+     ]
+    },
+    {
+     "label": "(que) tu",
+     "cells": [
+      "viennes",
+      "viendrais"
+     ]
+    },
+    {
+     "label": "(qu') il / elle",
+     "cells": [
+      "vienne",
+      "viendrait"
+     ]
+    },
+    {
+     "label": "(que) nous",
+     "cells": [
+      "venions",
+      "viendrions"
+     ]
+    },
+    {
+     "label": "(que) vous",
+     "cells": [
+      "veniez",
+      "viendriez"
+     ]
+    },
+    {
+     "label": "(que) ils / elles",
+     "cells": [
+      "viennent",
+      "viendraient"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "ipadict_fr",
+     "lexique",
+     "mlconjug3"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:subj-prendre",
+   "lang": "fr",
+   "title": "prendre — subjuntivo presente y condicional",
+   "model_lexeme": "fr:prendre:verb:1",
+   "columns": [
+    "Subjuntivo presente",
+    "Condicional"
+   ],
+   "rows": [
+    {
+     "label": "(que) je",
+     "cells": [
+      "prenne",
+      "prendrais"
+     ]
+    },
+    {
+     "label": "(que) tu",
+     "cells": [
+      "prennes",
+      "prendrais"
+     ]
+    },
+    {
+     "label": "(qu') il / elle",
+     "cells": [
+      "prenne",
+      "prendrait"
+     ]
+    },
+    {
+     "label": "(que) nous",
+     "cells": [
+      "prenions",
+      "prendrions"
+     ]
+    },
+    {
+     "label": "(que) vous",
+     "cells": [
+      "preniez",
+      "prendriez"
+     ]
+    },
+    {
+     "label": "(que) ils / elles",
+     "cells": [
+      "prennent",
+      "prendraient"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "ipadict_fr",
+     "lexique",
+     "mlconjug3"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:subj-finir",
+   "lang": "fr",
+   "title": "finir — subjuntivo presente y condicional",
+   "model_lexeme": "fr:finir:verb:1",
+   "columns": [
+    "Subjuntivo presente",
+    "Condicional"
+   ],
+   "rows": [
+    {
+     "label": "(que) je",
+     "cells": [
+      "finisse",
+      "finirais"
+     ]
+    },
+    {
+     "label": "(que) tu",
+     "cells": [
+      "finisses",
+      "finirais"
+     ]
+    },
+    {
+     "label": "(qu') il / elle",
+     "cells": [
+      "finisse",
+      "finirait"
+     ]
+    },
+    {
+     "label": "(que) nous",
+     "cells": [
+      "finissions",
+      "finirions"
+     ]
+    },
+    {
+     "label": "(que) vous",
+     "cells": [
+      "finissiez",
+      "finiriez"
+     ]
+    },
+    {
+     "label": "(que) ils / elles",
+     "cells": [
+      "finissent",
+      "finiraient"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "ipadict_fr",
+     "lexique",
+     "mlconjug3"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:ps-être",
+   "lang": "fr",
+   "title": "être — passé simple y subjuntivo imperfecto",
+   "model_lexeme": "fr:être:verb:1",
+   "columns": [
+    "Passé simple",
+    "Subj. imperfecto"
+   ],
+   "rows": [
+    {
+     "label": "je",
+     "cells": [
+      "fus",
+      "fusse"
+     ]
+    },
+    {
+     "label": "tu",
+     "cells": [
+      "fus",
+      "fusses"
+     ]
+    },
+    {
+     "label": "il / elle",
+     "cells": [
+      "fut",
+      "fût"
+     ]
+    },
+    {
+     "label": "nous",
+     "cells": [
+      "fûmes",
+      "fussions"
+     ]
+    },
+    {
+     "label": "vous",
+     "cells": [
+      "fûtes",
+      "fussiez"
+     ]
+    },
+    {
+     "label": "ils / elles",
+     "cells": [
+      "furent",
+      "fussent"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "ipadict_fr",
+     "lexique",
+     "mlconjug3"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:ps-avoir",
+   "lang": "fr",
+   "title": "avoir — passé simple y subjuntivo imperfecto",
+   "model_lexeme": "fr:avoir:verb:1",
+   "columns": [
+    "Passé simple",
+    "Subj. imperfecto"
+   ],
+   "rows": [
+    {
+     "label": "je",
+     "cells": [
+      "eus",
+      "eusse"
+     ]
+    },
+    {
+     "label": "tu",
+     "cells": [
+      "eus",
+      "eusses"
+     ]
+    },
+    {
+     "label": "il / elle",
+     "cells": [
+      "eut",
+      "eût"
+     ]
+    },
+    {
+     "label": "nous",
+     "cells": [
+      "eûmes",
+      "eussions"
+     ]
+    },
+    {
+     "label": "vous",
+     "cells": [
+      "eûtes",
+      "eussiez"
+     ]
+    },
+    {
+     "label": "ils / elles",
+     "cells": [
+      "eurent",
+      "eussent"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "ipadict_fr",
+     "lexique",
+     "mlconjug3",
+     "unimorph_fra"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:ps-faire",
+   "lang": "fr",
+   "title": "faire — passé simple y subjuntivo imperfecto",
+   "model_lexeme": "fr:faire:verb:1",
+   "columns": [
+    "Passé simple",
+    "Subj. imperfecto"
+   ],
+   "rows": [
+    {
+     "label": "je",
+     "cells": [
+      "fis",
+      "fisse"
+     ]
+    },
+    {
+     "label": "tu",
+     "cells": [
+      "fis",
+      "fisses"
+     ]
+    },
+    {
+     "label": "il / elle",
+     "cells": [
+      "fit",
+      "fît"
+     ]
+    },
+    {
+     "label": "nous",
+     "cells": [
+      "fîmes",
+      "fissions"
+     ]
+    },
+    {
+     "label": "vous",
+     "cells": [
+      "fîtes",
+      "fissiez"
+     ]
+    },
+    {
+     "label": "ils / elles",
+     "cells": [
+      "firent",
+      "fissent"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "ipadict_fr",
+     "lexique",
+     "mlconjug3"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:ps-parler",
+   "lang": "fr",
+   "title": "parler — passé simple y subjuntivo imperfecto",
+   "model_lexeme": "fr:parler:verb:1",
+   "columns": [
+    "Passé simple",
+    "Subj. imperfecto"
+   ],
+   "rows": [
+    {
+     "label": "je",
+     "cells": [
+      "parlai",
+      "parlasse"
+     ]
+    },
+    {
+     "label": "tu",
+     "cells": [
+      "parlas",
+      "parlasses"
+     ]
+    },
+    {
+     "label": "il / elle",
+     "cells": [
+      "parla",
+      "parlât"
+     ]
+    },
+    {
+     "label": "nous",
+     "cells": [
+      "parlâmes",
+      "parlassions"
+     ]
+    },
+    {
+     "label": "vous",
+     "cells": [
+      "parlâtes",
+      "parlassiez"
+     ]
+    },
+    {
+     "label": "ils / elles",
+     "cells": [
+      "parlèrent",
+      "parlassent"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "ipadict_fr",
+     "lexique",
+     "mlconjug3",
+     "unimorph_fra"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:ps-venir",
+   "lang": "fr",
+   "title": "venir — passé simple y subjuntivo imperfecto",
+   "model_lexeme": "fr:venir:verb:1",
+   "columns": [
+    "Passé simple",
+    "Subj. imperfecto"
+   ],
+   "rows": [
+    {
+     "label": "je",
+     "cells": [
+      "vins",
+      "vinsse"
+     ]
+    },
+    {
+     "label": "tu",
+     "cells": [
+      "vins",
+      "vinsses"
+     ]
+    },
+    {
+     "label": "il / elle",
+     "cells": [
+      "vint",
+      "vînt"
+     ]
+    },
+    {
+     "label": "nous",
+     "cells": [
+      "vînmes",
+      "vinssions"
+     ]
+    },
+    {
+     "label": "vous",
+     "cells": [
+      "vîntes",
+      "vinssiez"
+     ]
+    },
+    {
+     "label": "ils / elles",
+     "cells": [
+      "vinrent",
+      "vinssent"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "ipadict_fr",
+     "lexique",
+     "mlconjug3"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:relatives",
+   "lang": "fr",
+   "title": "Pronombres relativos",
+   "columns": [
+    "Función",
+    "Ejemplo"
+   ],
+   "rows": [
+    {
+     "label": "qui",
+     "cells": [
+      "sujeto",
+      "L'homme qui parle."
+     ]
+    },
+    {
+     "label": "que (qu')",
+     "cells": [
+      "complemento directo",
+      "Le livre que je lis."
+     ]
+    },
+    {
+     "label": "où",
+     "cells": [
+      "lugar y tiempo",
+      "La ville où je vis. Le jour où il est venu."
+     ]
+    },
+    {
+     "label": "dont",
+     "cells": [
+      "complemento con de",
+      "Le film dont je parle. L'ami dont le père est médecin."
+     ]
+    },
+    {
+     "label": "lequel, laquelle, lesquels, lesquelles",
+     "cells": [
+      "tras preposición (cosas; también personas)",
+      "La table sur laquelle…"
+     ]
+    },
+    {
+     "label": "auquel / à laquelle / auxquels",
+     "cells": [
+      "à + lequel",
+      "Le projet auquel je pense."
+     ]
+    },
+    {
+     "label": "duquel / de laquelle / desquels",
+     "cells": [
+      "de + lequel tras locución prepositiva",
+      "Le parc près duquel j'habite."
+     ]
+    },
+    {
+     "label": "préposition + qui",
+     "cells": [
+      "personas",
+      "La personne avec qui je travaille."
+     ]
+    }
+   ],
+   "note": "ce qui / ce que / ce dont = lo que: Ce qui m'intéresse… Ce que je veux… Ce dont j'ai besoin…",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "tabla redactada; ejemplos comprobados contra el léxico"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:hypothesis",
+   "lang": "fr",
+   "title": "La hipótesis con si",
+   "columns": [
+    "Subordinada",
+    "Principal",
+    "Ejemplo"
+   ],
+   "rows": [
+    {
+     "label": "Real",
+     "cells": [
+      "si + presente",
+      "presente / futuro / imperativo",
+      "S'il pleut, je reste."
+     ]
+    },
+    {
+     "label": "Potencial / irreal de presente",
+     "cells": [
+      "si + imperfecto",
+      "condicional presente",
+      "Si j'avais le temps, je voyagerais."
+     ]
+    },
+    {
+     "label": "Irreal de pasado",
+     "cells": [
+      "si + pluscuamperfecto",
+      "condicional pasado",
+      "Si j'avais su, je serais venu."
+     ]
+    },
+    {
+     "label": "Mixta",
+     "cells": [
+      "si + pluscuamperfecto",
+      "condicional presente",
+      "Si j'avais étudié, je serais médecin aujourd'hui."
+     ]
+    }
+   ],
+   "note": "Nunca futuro ni condicional tras si condicional. si + il → s'il; si + elle no se elide.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "tabla redactada; ejemplos comprobados contra el léxico"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:subj-triggers",
+   "lang": "fr",
+   "title": "¿Subjuntivo o indicativo?",
+   "columns": [
+    "Modo",
+    "Ejemplos"
+   ],
+   "rows": [
+    {
+     "label": "Voluntad, deseo, orden",
+     "cells": [
+      "subjuntivo",
+      "Je veux que tu viennes. J'exige qu'il parte."
+     ]
+    },
+    {
+     "label": "Sentimiento",
+     "cells": [
+      "subjuntivo",
+      "Je suis content que tu sois là."
+     ]
+    },
+    {
+     "label": "Necesidad, posibilidad",
+     "cells": [
+      "subjuntivo",
+      "Il faut que… Il est possible que…"
+     ]
+    },
+    {
+     "label": "Duda, negación de opinión",
+     "cells": [
+      "subjuntivo",
+      "Je doute que… Je ne pense pas qu'il ait raison."
+     ]
+    },
+    {
+     "label": "Opinión afirmativa, certeza, probabilidad",
+     "cells": [
+      "indicativo",
+      "Je pense qu'il a raison. Il est probable qu'il viendra."
+     ]
+    },
+    {
+     "label": "Conjunciones",
+     "cells": [
+      "subjuntivo",
+      "bien que, pour que, avant que, à condition que, sans que, jusqu'à ce que, à moins que"
+     ]
+    },
+    {
+     "label": "Conjunciones",
+     "cells": [
+      "indicativo",
+      "parce que, puisque, pendant que, après que, alors que, depuis que"
+     ]
+    }
+   ],
+   "note": "Con el mismo sujeto se prefiere el infinitivo: Je veux partir (no «je veux que je parte»).",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "tabla redactada; ejemplos comprobados contra el léxico"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:connectors",
+   "lang": "fr",
+   "title": "Conectores lógicos",
+   "columns": [
+    "Valor",
+    "Conectores"
+   ],
+   "rows": [
+    {
+     "label": "Causa",
+     "cells": [
+      "parce que, puisque, comme, car, étant donné que, vu que, grâce à, à cause de, en raison de"
+     ]
+    },
+    {
+     "label": "Consecuencia",
+     "cells": [
+      "donc, alors, c'est pourquoi, par conséquent, si bien que, de sorte que, d'où"
+     ]
+    },
+    {
+     "label": "Oposición / concesión",
+     "cells": [
+      "mais, cependant, pourtant, toutefois, néanmoins, alors que, tandis que, bien que, quoique, même si, malgré"
+     ]
+    },
+    {
+     "label": "Finalidad",
+     "cells": [
+      "pour (que), afin de / afin que, de peur que, en vue de"
+     ]
+    },
+    {
+     "label": "Adición",
+     "cells": [
+      "de plus, en outre, par ailleurs, d'ailleurs, non seulement… mais aussi"
+     ]
+    },
+    {
+     "label": "Conclusión",
+     "cells": [
+      "en somme, bref, en définitive, pour conclure, finalement"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "tabla redactada; ejemplos comprobados contra el léxico"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:faux-amis",
+   "lang": "fr",
+   "title": "Falsos amigos francés-español",
+   "columns": [
+    "Significa",
+    "No significa"
+   ],
+   "rows": [
+    {
+     "label": "constipé",
+     "cells": [
+      "estreñido",
+      "constipado (= enrhumé)"
+     ]
+    },
+    {
+     "label": "embarrassé",
+     "cells": [
+      "incómodo, apurado",
+      "embarazada (= enceinte)"
+     ]
+    },
+    {
+     "label": "sauvage",
+     "cells": [
+      "salvaje; huraño",
+      "—"
+     ]
+    },
+    {
+     "label": "la salade",
+     "cells": [
+      "lechuga; ensalada",
+      "—"
+     ]
+    },
+    {
+     "label": "le carton",
+     "cells": [
+      "caja de cartón",
+      "carta"
+     ]
+    },
+    {
+     "label": "demander",
+     "cells": [
+      "pedir; preguntar",
+      "demandar (= poursuivre en justice)"
+     ]
+    },
+    {
+     "label": "la tasse",
+     "cells": [
+      "taza",
+      "tasa (= le taux)"
+     ]
+    },
+    {
+     "label": "large",
+     "cells": [
+      "ancho",
+      "largo (= long)"
+     ]
+    },
+    {
+     "label": "la carte",
+     "cells": [
+      "tarjeta, mapa, carta de restaurante",
+      "carta postal (= la lettre)"
+     ]
+    },
+    {
+     "label": "éventuellement",
+     "cells": [
+      "posiblemente, si acaso",
+      "eventualmente (= de façon fortuite)"
+     ]
+    },
+    {
+     "label": "la nouvelle",
+     "cells": [
+      "noticia; relato corto",
+      "novela (= le roman)"
+     ]
+    },
+    {
+     "label": "rester",
+     "cells": [
+      "quedarse",
+      "restar (= soustraire)"
+     ]
+    },
+    {
+     "label": "le bureau",
+     "cells": [
+      "oficina; escritorio",
+      "buró"
+     ]
+    },
+    {
+     "label": "la librairie",
+     "cells": [
+      "librería (tienda)",
+      "biblioteca (= la bibliothèque)"
+     ]
+    }
+   ],
    "provenance": {
     "status": "ai_draft",
     "sources": [

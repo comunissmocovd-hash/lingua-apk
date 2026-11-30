@@ -118,7 +118,7 @@ def main():
         counts[lang] = len(pack["lexemes"])
     for s in srcs.values():
         db.execute("INSERT INTO source VALUES (?,?,?,?,?)", (s["id"], s["name"], s.get("url"), s["license"], s.get("note")))
-    version = "0.7.0-g1+" + digest.hexdigest()[:10]
+    version = "0.8.0-g4+" + digest.hexdigest()[:10]
     for k, v in (("schema_version", "1"), ("content_version", version), ("generated_at", datetime.datetime.now(datetime.timezone.utc).isoformat()),
                  ("counts", J(counts))):
         db.execute("INSERT INTO meta VALUES (?,?)", (k, v))

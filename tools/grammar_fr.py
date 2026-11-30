@@ -1,6 +1,6 @@
 from gram_common import *
 
-EXTRA = ["grammar_fr_a"]  # módulos de la fase 4, por nivel
+EXTRA = ["grammar_fr_a", "grammar_fr_bc"]  # módulos de la fase 4, por nivel
 
 P = [("je", "1", "SG"), ("tu", "2", "SG"), ("il/elle", "3", "SG"), ("nous", "1", "PL"), ("vous", "2", "PL"), ("ils/elles", "3", "PL")]
 

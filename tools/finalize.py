@@ -249,7 +249,7 @@ def finalize(lang, grammar_mod=None):
             bad = tokens_ok(lang, ex["text"], aux if lang != "ru" else None)
             bad += amb
             if lang == "ru":
-                bad += [w for w in re.findall(r"[А-Яа-яЁё\u0301]+", ex["text"]) if ru_vowels(w) > 1 and ru_count_stress(w) != 1]
+                bad += [w for w in re.findall(r"[А-Яа-яЁё\u0301]+", ex["text"]) if ru_vowels(w) > 1 and ru_count_stress(w) != 1 and w not in ("нибудь", "либо")]
             if bad:
                 gbad += 1
                 ex.setdefault("provenance", {"status": "ai_draft", "sources": ["claude"]})

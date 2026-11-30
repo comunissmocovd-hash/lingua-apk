@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "lang": "el",
- "generated_at": "2026-11-30T22:40:13+00:00",
+ "generated_at": "2026-11-30T23:07:05+00:00",
  "sources": [
   {
    "id": "claude",
@@ -1183215,6 +1183215,2155 @@
     ],
     "issues": []
    }
+  },
+  {
+   "id": "el:gram:passive-voice",
+   "lang": "el",
+   "title": "La voz medio-pasiva",
+   "cefr": "B1",
+   "skills": [
+    "Conjugar la voz medio-pasiva",
+    "Formar el aoristo pasivo",
+    "Introducir el agente con από"
+   ],
+   "is_difficulty": true,
+   "body_md": "Los verbos en **-ομαι / -ιέμαι / -ούμαι** tienen valor **pasivo** (*Το σπίτι χτίστηκε το 1990*), **reflexivo** (*ντύνομαι*, me visto), **recíproco** (*φιλιούνται*, se besan) o son **deponentes** sin activa (*έρχομαι, σκέφτομαι*).\n\n**Formación** (ver tablas):\n- Presente: γράφομαι, αγαπιέμαι / αγαπώμαι, θεωρούμαι.\n- Imperfecto: γραφόμουν, αγαπιόμουν, θεωρούμουν.\n- Aoristo: raíz pasiva + **-ηκα**: γράφτηκα, αγαπήθηκα, θεωρήθηκα, πληρώθηκα.\n- Subjuntivo perfectivo: **-τώ / -θώ** tónico: να γραφτώ, να αγαπηθώ.\n\n**El agente** se introduce con **από + acusativo**: *Το βιβλίο γράφτηκε από έναν νέο συγγραφέα.* En el habla se prefiere la activa.\n\nLos **deponentes en -άμαι** (θυμάμαι, φοβάμαι, κοιμάμαι, λυπάμαι) tienen un paradigma propio: θυμάμαι, θυμάσαι, θυμάται, θυμόμαστε, θυμάστε, θυμούνται.",
+   "tables": [
+    "el:table:pass-agapo",
+    "el:table:pass-theoro",
+    "el:table:pass-plirono",
+    "el:table:dep-thymamai",
+    "el:table:dep-fovamai",
+    "el:table:dep-koimamai"
+   ],
+   "common_errors": [
+    {
+     "wrong": "Το σπίτι χτίσθηκε.",
+     "right": "Το σπίτι χτίστηκε.",
+     "why": "La forma estándar moderna es -στ-; -σθ- es culta."
+    },
+    {
+     "wrong": "θυμάμε",
+     "right": "θυμόμαστε",
+     "why": "1.ª pl. de los verbos en -άμαι."
+    },
+    {
+     "wrong": "να αγαπήθω",
+     "right": "να αγαπηθώ",
+     "why": "El subjuntivo pasivo lleva el acento en la terminación."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Ο νόμος ψηφίστηκε χθες.",
+     "es": "La ley se aprobó ayer.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Δεν θυμάμαι το όνομά του.",
+     "es": "No recuerdo su nombre.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Φοβάμαι τα σκυλιά.",
+     "es": "Me dan miedo los perros.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "el:θυμάμαι:verb:1",
+    "el:φοβάμαι:verb:1",
+    "el:κοιμάμαι:verb:1",
+    "el:λυπάμαι:verb:1",
+    "el:έρχομαι:verb:1",
+    "el:σκέφτομαι:verb:1"
+   ],
+   "exam_competences": [
+    "Ellinomatheia B1: comprensión de textos informativos"
+   ],
+   "references": [
+    "Holton, Mackridge, Philippaki-Warburton, Greek: A Comprehensive Grammar (2.ª ed.), cap. 5",
+    "Triantafyllidis, Νεοελληνική Γραμματική (1941, reed.), §§ 560-620"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "el:gram:perfect-tenses",
+   "lang": "el",
+   "title": "Perfecto, pluscuamperfecto y futuro perfecto",
+   "cefr": "B1",
+   "skills": [
+    "Formar los tiempos compuestos",
+    "Elegir entre aoristo y perfecto"
+   ],
+   "is_difficulty": true,
+   "body_md": "Los tiempos compuestos se forman con **έχω** + una **forma invariable** (el antiguo infinitivo, απαρέμφατο), idéntica a la 3.ª persona del subjuntivo perfectivo: *έχω γράψει, έχει φύγει, έχουμε αγαπηθεί*.\n\n**Uso del perfecto**: se usa **mucho menos** que el pretérito perfecto español. Expresa un resultado presente o una experiencia: *Έχεις πάει στην Κρήτη;* (¿has estado en Creta?). Para hechos de hoy se prefiere el aoristo: *Σήμερα δούλεψα πολύ.*\n\n**Pluscuamperfecto**: *Όταν έφτασα, το τρένο είχε φύγει.*\n\n**Futuro perfecto**: *Ως τις οκτώ θα έχω τελειώσει.*\n\nExiste también una construcción **resultativa** con el participio pasivo: *Έχω το τραπέζι στρωμένο. Η πόρτα είναι κλειστή / κλειδωμένη.*",
+   "tables": [
+    "el:table:perfect-tenses"
+   ],
+   "common_errors": [
+    {
+     "wrong": "Έχω γράψω.",
+     "right": "Έχω γράψει.",
+     "why": "Tras έχω va la forma invariable en -ει."
+    },
+    {
+     "wrong": "Σήμερα έχω ξυπνήσει νωρίς (narración).",
+     "right": "Σήμερα ξύπνησα νωρίς.",
+     "why": "Para hechos concluidos de hoy se prefiere el aoristo."
+    },
+    {
+     "wrong": "Είχα φύγω.",
+     "right": "Είχα φύγει.",
+     "why": "Pluscuamperfecto: είχα + forma invariable."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Έχεις δει αυτή την ταινία;",
+     "es": "¿Has visto esta película?",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Όταν φτάσαμε, είχε ήδη φύγει.",
+     "es": "Cuando llegamos, ya se había ido.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Μέχρι αύριο θα έχω τελειώσει.",
+     "es": "Para mañana habré terminado.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "el:έχω:verb:1",
+    "el:ήδη:adv:1",
+    "el:ακόμα:adv:1"
+   ],
+   "exam_competences": [
+    "Ellinomatheia B1: narración con anterioridad"
+   ],
+   "references": [
+    "Holton, Mackridge, Philippaki-Warburton, Greek: A Comprehensive Grammar (2.ª ed.), cap. 4 § perfect"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "el:gram:participles-gerund",
+   "lang": "el",
+   "title": "Participio pasivo y gerundio",
+   "cefr": "B1",
+   "skills": [
+    "Formar y declinar el participio pasivo",
+    "Usar el gerundio con su mismo sujeto"
+   ],
+   "is_difficulty": false,
+   "body_md": "**Participio pasivo en -μένος, -μένη, -μένο**: se declina como un adjetivo y expresa estado resultante: *ανοιχτός / ανοιγμένος, γραμμένος, κουρασμένος, παντρεμένος*. Se forma sobre la raíz del aoristo pasivo: γράφτηκα → γραμμένος (con asimilación), πληρώθηκα → πληρωμένος, αγαπήθηκα → αγαπημένος.\n\n**Gerundio (μετοχή ενεργητική) en -οντας / -ώντας**: invariable, se forma sobre la raíz del **presente**: γράφοντας, αγαπώντας, μπορώντας. Indica simultaneidad, modo o causa, y su sujeto debe ser el de la oración principal: *Περπατώντας, σκεφτόμουν.* Los pronombres débiles van **detrás**: *Βλέποντάς τον, χάρηκα.*\n\nEn el registro culto aparecen participios activos de presente en **-ων, -ουσα, -ον** (ενδιαφέρων, μέλλων) y pasivos en **-όμενος** (ερχόμενος, επόμενος): se ven en C1.",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Ήρθε τρέχοντα.",
+     "right": "Ήρθε τρέχοντας.",
+     "why": "El gerundio es invariable."
+    },
+    {
+     "wrong": "Τον βλέποντας…",
+     "right": "Βλέποντάς τον…",
+     "why": "Con gerundio el débil va detrás (con acento de enclisis)."
+    },
+    {
+     "wrong": "Η πόρτα είναι ανοιγμένος.",
+     "right": "Η πόρτα είναι ανοιγμένη.",
+     "why": "El participio concuerda en género."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Είμαι πολύ κουρασμένος.",
+     "es": "Estoy muy cansado.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Μιλώντας με φίλους, ξεχνάω τα προβλήματα.",
+     "es": "Hablando con amigos, olvido los problemas.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Η αγαπημένη μου ταινία.",
+     "es": "Mi película favorita.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "el:κουρασμένος:adj:1",
+    "el:παντρεμένος:adj:1",
+    "el:αγαπημένος:adj:1",
+    "el:κλειστός:adj:1"
+   ],
+   "exam_competences": [
+    "Ellinomatheia B1"
+   ],
+   "references": [
+    "Holton, Mackridge, Philippaki-Warburton, Greek: A Comprehensive Grammar (2.ª ed.), cap. 5 (participles)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "el:gram:relative-clauses",
+   "lang": "el",
+   "title": "Oraciones de relativo: που, ο οποίος, όποιος, ό,τι",
+   "cefr": "B1",
+   "skills": [
+    "Usar που con pronombre de retoma",
+    "Usar ο οποίος tras preposición",
+    "Distinguir ό,τι y ότι"
+   ],
+   "is_difficulty": true,
+   "body_md": "**που** es el relativo general e invariable, para personas y cosas, sujeto u objeto: *Ο φίλος που ήρθε. Το βιβλίο που διαβάζω.* Cuando el relativo es complemento indirecto o genitivo, se **retoma con un pronombre débil**: *Ο φίλος που του έδωσα το βιβλίο* (el amigo al que di el libro).\n\n**ο οποίος, η οποία, το οποίο** se declina y es más formal; es obligatorio tras preposición: *Η εταιρεία για την οποία δουλεύω.* *Ο άνθρωπος με τον οποίο μίλησα.*\n\n**Relativos libres**: **όποιος** (quien, el que), **ό,τι** (lo que, todo lo que; con coma para distinguirlo de ότι «que»), **όπου** (donde), **όπως** (como), **όσος** (cuanto): *Όποιος θέλει, να έρθει. Κάνε ό,τι θέλεις.*",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Η εταιρεία για που δουλεύω.",
+     "right": "Η εταιρεία για την οποία δουλεύω.",
+     "why": "Tras preposición: ο οποίος."
+    },
+    {
+     "wrong": "Κάνε ότι θέλεις.",
+     "right": "Κάνε ό,τι θέλεις.",
+     "why": "«lo que» se escribe ό,τι."
+    },
+    {
+     "wrong": "Ο φίλος που έδωσα το βιβλίο.",
+     "right": "Ο φίλος που του έδωσα το βιβλίο.",
+     "why": "Complemento indirecto: se retoma con του."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Αυτή είναι η γυναίκα που σου είπα.",
+     "es": "Esta es la mujer de la que te hablé.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Όποιος βιάζεται σκοντάφτει.",
+     "es": "Quien tiene prisa tropieza.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Το σπίτι στο οποίο μένω είναι παλιό.",
+     "es": "La casa en la que vivo es vieja.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "el:που:pron:1",
+    "el:οποίος:pron:1",
+    "el:όποιος:pron:1",
+    "el:όπου:adv:1",
+    "el:όπως:conj:1"
+   ],
+   "exam_competences": [
+    "Ellinomatheia B1-B2: cohesión textual"
+   ],
+   "references": [
+    "Holton, Mackridge, Philippaki-Warburton, Greek: A Comprehensive Grammar (2.ª ed.), cap. 9 (relative clauses)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "el:gram:conditionals",
+   "lang": "el",
+   "title": "Oraciones condicionales",
+   "cefr": "B1",
+   "skills": [
+    "Formar condicionales reales e irreales",
+    "Evitar θα en la prótasis"
+   ],
+   "is_difficulty": true,
+   "body_md": "Las condicionales se introducen con **αν** (más culto: **εάν**). El sistema se basa en el **aspecto** y en el **imperfecto como irreal**:\n\n- **Real**: αν + presente / subjuntivo → presente / θα + subjuntivo: *Αν έρθεις, θα πάμε σινεμά.*\n- **Potencial e irreal de presente**: αν + **imperfecto** → θα + **imperfecto**: *Αν είχα χρόνο, θα διάβαζα περισσότερο.*\n- **Irreal de pasado**: αν + pluscuamperfecto → θα + pluscuamperfecto: *Αν είχες έρθει, θα τον είχες γνωρίσει.*\n\nAtención: a diferencia del español, **no hay subjuntivo imperfecto**; la irrealidad se marca con el imperfecto de indicativo. **θα** nunca aparece en la prótasis.\n\nOtras conjunciones: **εκτός αν** (a menos que), **σε περίπτωση που** (en caso de que), **φτάνει να** (con tal de que).",
+   "tables": [
+    "el:table:conditionals"
+   ],
+   "common_errors": [
+    {
+     "wrong": "Αν θα έρθεις, θα πάμε σινεμά.",
+     "right": "Αν έρθεις, θα πάμε σινεμά.",
+     "why": "θα no va tras αν."
+    },
+    {
+     "wrong": "Αν έχω λεφτά, θα αγόραζα αυτοκίνητο.",
+     "right": "Αν είχα λεφτά, θα αγόραζα αυτοκίνητο.",
+     "why": "Irreal: imperfecto en ambas partes."
+    },
+    {
+     "wrong": "Αν είχες έρθεις…",
+     "right": "Αν είχες έρθει…",
+     "why": "Pluscuamperfecto: είχα + forma invariable."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Αν βρέξει, δεν θα βγούμε.",
+     "es": "Si llueve, no saldremos.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Αν ήμουν στη θέση σου, θα το δεχόμουν.",
+     "es": "Si estuviera en tu lugar, lo aceptaría.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Εκτός αν αλλάξει ο καιρός.",
+     "es": "A menos que cambie el tiempo.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "el:αν:conj:1",
+    "el:εκτός:adv:1",
+    "el:περίπτωση:noun:1"
+   ],
+   "exam_competences": [
+    "Ellinomatheia B1-B2: formular hipótesis"
+   ],
+   "references": [
+    "Holton, Mackridge, Philippaki-Warburton, Greek: A Comprehensive Grammar (2.ª ed.), cap. 9 (conditional clauses)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "el:gram:complement-clauses",
+   "lang": "el",
+   "title": "Completivas y estilo indirecto: ότι, πως, να, αν",
+   "cefr": "B1",
+   "skills": [
+    "Elegir ότι, να, αν o που",
+    "Construir el estilo indirecto sin concordancia de tiempos"
+   ],
+   "is_difficulty": true,
+   "body_md": "- **ότι / πως** + indicativo: hechos, opiniones y estilo indirecto: *Λέει ότι είναι άρρωστος. Νομίζω πως έχεις δίκιο.*\n- **να** + subjuntivo: deseo, voluntad, mandato, capacidad: *Θέλω να έρθεις. Μου είπε να περιμένω.*\n- **αν** (si) + indicativo: interrogativas indirectas totales: *Ρώτησε αν θα έρθω.*\n- **που** tras verbos de emoción: *Χαίρομαι που ήρθες.* (me alegro de que hayas venido) — con indicativo, no con να.\n- **μήπως / μην** tras verbos de temor: *Φοβάμαι μήπως αργήσουμε.*\n\nEn el **estilo indirecto** griego **no hay concordancia de tiempos** obligatoria: *Είπε ότι είναι κουρασμένος* (dijo que estaba cansado) mantiene el presente.\n\n**λέω** cambia de significado: *λέω ότι* (digo que), *λέω να* (pienso / tengo intención de): *Λέω να φύγω.*",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Χαίρομαι να ήρθες.",
+     "right": "Χαίρομαι που ήρθες.",
+     "why": "Emoción sobre un hecho: που + indicativo."
+    },
+    {
+     "wrong": "Μου είπε ότι να περιμένω.",
+     "right": "Μου είπε να περιμένω.",
+     "why": "Mandato indirecto: να."
+    },
+    {
+     "wrong": "Ρώτησε ότι θα έρθω.",
+     "right": "Ρώτησε αν θα έρθω.",
+     "why": "Interrogativa indirecta: αν."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Νομίζω ότι έχεις δίκιο.",
+     "es": "Creo que tienes razón.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Χαίρομαι που σε βλέπω.",
+     "es": "Me alegro de verte.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Τον ρώτησα αν θέλει καφέ.",
+     "es": "Le pregunté si quería café.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "el:ότι:conj:1",
+    "el:νομίζω:verb:1",
+    "el:χαίρομαι:verb:1",
+    "el:μήπως:part:1"
+   ],
+   "exam_competences": [
+    "Ellinomatheia B1: transmitir información"
+   ],
+   "references": [
+    "Holton, Mackridge, Philippaki-Warburton, Greek: A Comprehensive Grammar (2.ª ed.), cap. 9"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "el:gram:temporal-causal",
+   "lang": "el",
+   "title": "Subordinadas temporales, causales y finales",
+   "cefr": "B1",
+   "skills": [
+    "Usar el subjuntivo en temporales de futuro",
+    "Expresar finalidad con για να"
+   ],
+   "is_difficulty": true,
+   "body_md": "**Temporales**: όταν (cuando), μόλις (en cuanto), αφού (después de que), πριν (να) (antes de que), ενώ / καθώς (mientras), ώσπου / μέχρι να (hasta que), από τότε που (desde que).\nCon **valor futuro** llevan **subjuntivo perfectivo**, nunca θα: *Όταν τελειώσω, θα σε πάρω τηλέφωνο.* Tras **πριν** y **μέχρι** va **να**: *Πριν να φύγεις, πες μου.*\n\n**Causales**: επειδή, γιατί, αφού (puesto que), καθώς, μια και (ya que). **αφού** es temporal (después de) o causal (puesto que) según el contexto.\n\n**Finales**: **για να** + subjuntivo (para): *Ήρθα για να σε δω.* Con el mismo o distinto sujeto: el verbo concuerda siempre. Más formal: **προκειμένου να**.\n\n**Consecutivas**: **ώστε (να)**, **που** tras τόσο: *Ήταν τόσο κουρασμένος που αποκοιμήθηκε.*",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Όταν θα τελειώσω, θα σε πάρω.",
+     "right": "Όταν τελειώσω, θα σε πάρω.",
+     "why": "Temporal de futuro: subjuntivo sin θα."
+    },
+    {
+     "wrong": "Ήρθα για σε δω.",
+     "right": "Ήρθα για να σε δω.",
+     "why": "Finalidad: για να."
+    },
+    {
+     "wrong": "Πριν θα φύγεις, πες μου.",
+     "right": "Πριν (να) φύγεις, πες μου.",
+     "why": "Tras πριν, subjuntivo sin θα."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Μόλις φτάσεις, στείλε μου μήνυμα.",
+     "es": "En cuanto llegues, mándame un mensaje.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Πήγα στην Αθήνα για να βρω δουλειά.",
+     "es": "Fui a Atenas para buscar trabajo.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Αφού δεν θέλεις, δεν θα πάμε.",
+     "es": "Puesto que no quieres, no iremos.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "el:όταν:conj:1",
+    "el:μόλις:adv:1",
+    "el:αφού:conj:1",
+    "el:επειδή:conj:1",
+    "el:ώστε:conj:1"
+   ],
+   "exam_competences": [
+    "Ellinomatheia B1: relatos y argumentos sencillos"
+   ],
+   "references": [
+    "Holton, Mackridge, Philippaki-Warburton, Greek: A Comprehensive Grammar (2.ª ed.), cap. 9"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "el:gram:adverbs",
+   "lang": "el",
+   "title": "Adverbios: formación y grados",
+   "cefr": "B1",
+   "skills": [
+    "Formar adverbios en -α y -ως",
+    "Comparar adverbios"
+   ],
+   "is_difficulty": false,
+   "body_md": "Los adverbios de modo se forman sobre el **neutro plural** del adjetivo: *καλός → καλά, ωραίος → ωραία, γρήγορος → γρήγορα*. Los adjetivos cultos en **-ής** y algunos otros forman adverbios en **-ώς**: *ακριβής → ακριβώς, σαφής → σαφώς, ευτυχής → ευτυχώς*. Algunos tienen las dos formas con matiz distinto: *απλά* (de manera sencilla) / *απλώς* (simplemente); *τελευταία* (últimamente) / *τελευταίως* (culto).\n\n**Comparación**: *πιο καλά / καλύτερα* (mejor), *πιο πολύ / περισσότερο* (más), *λιγότερο* (menos). Superlativo absoluto: *πάρα πολύ, άριστα, ελάχιστα*.\n\n**Posición**: el adverbio suele ir tras el verbo: *Μιλάει καλά ελληνικά.*",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Μιλάει καλός.",
+     "right": "Μιλάει καλά.",
+     "why": "El adverbio se forma con -α."
+    },
+    {
+     "wrong": "ακριβά (exactamente)",
+     "right": "ακριβώς",
+     "why": "ακριβά = caro; ακριβώς = exactamente."
+    },
+    {
+     "wrong": "πιο καλύτερα",
+     "right": "καλύτερα / πιο καλά",
+     "why": "No se combinan πιο y la forma sintética."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Ευτυχώς δεν έβρεξε.",
+     "es": "Por suerte no llovió.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Είναι ακριβώς στις οκτώ.",
+     "es": "Son exactamente las ocho.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Οδηγεί πολύ γρήγορα.",
+     "es": "Conduce muy rápido.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "el:καλά:adv:1",
+    "el:ακριβώς:adv:1",
+    "el:ευτυχώς:adv:1",
+    "el:απλώς:adv:1",
+    "el:γρήγορα:adv:1"
+   ],
+   "exam_competences": [
+    "Ellinomatheia B1"
+   ],
+   "references": [
+    "Holton, Mackridge, Philippaki-Warburton, Greek: A Comprehensive Grammar (2.ª ed.), cap. 7 (adverbs)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "el:gram:impersonal",
+   "lang": "el",
+   "title": "Verbos y construcciones impersonales",
+   "cefr": "B1",
+   "skills": [
+    "Usar πρέπει να en presente y pasado",
+    "Construir αρέσει y λείπει"
+   ],
+   "is_difficulty": true,
+   "body_md": "Varios verbos se usan solo en **3.ª persona del singular**, con una completiva como sujeto:\n\n- **πρέπει να** (hay que, tener que): *Πρέπει να φύγουμε.* Pasado: *έπρεπε να*. Probabilidad: *Πρέπει να είναι άρρωστος* (debe de estar enfermo).\n- **χρειάζεται να** (es necesario): *Δεν χρειάζεται να έρθεις.*\n- **φαίνεται ότι / πως** (parece que); **μου φαίνεται** (me parece).\n- **αξίζει να** (vale la pena); **συμφέρει** (conviene); **επιτρέπεται / απαγορεύεται** (se permite / se prohíbe).\n- **μου αρέσει** (me gusta), **μου λείπει** (lo echo de menos): la persona va en **genitivo débil** y lo que gusta es el sujeto: *Μου αρέσουν τα ταξίδια. Μου λείπεις.*\n\nFenómenos atmosféricos: *βρέχει, χιονίζει, φυσάει*.",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Πρέπουμε να φύγουμε.",
+     "right": "Πρέπει να φύγουμε.",
+     "why": "πρέπει es invariable."
+    },
+    {
+     "wrong": "Μου αρέσει τα ταξίδια.",
+     "right": "Μου αρέσουν τα ταξίδια.",
+     "why": "El verbo concuerda con lo que gusta."
+    },
+    {
+     "wrong": "Σε λείπω. (= te echo de menos)",
+     "right": "Μου λείπεις.",
+     "why": "Quien echa de menos va en genitivo débil; lo que falta es el sujeto."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Δεν χρειάζεται να ανησυχείς.",
+     "es": "No hace falta que te preocupes.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Μου λείπει η θάλασσα.",
+     "es": "Echo de menos el mar.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Αξίζει να δεις αυτή την ταινία.",
+     "es": "Vale la pena que veas esta película.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "el:πρέπει:verb:1",
+    "el:αρέσω:verb:1",
+    "el:λείπω:verb:1"
+   ],
+   "exam_competences": [
+    "Ellinomatheia B1"
+   ],
+   "references": [
+    "Holton, Mackridge, Philippaki-Warburton, Greek: A Comprehensive Grammar (2.ª ed.), cap. 8"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "el:gram:time-expressions",
+   "lang": "el",
+   "title": "Expresiones de tiempo y frecuencia",
+   "cefr": "B1",
+   "skills": [
+    "Expresar fechas, duración y frecuencia"
+   ],
+   "is_difficulty": false,
+   "body_md": "- **Fechas**: *στις 25 Μαρτίου* (el 25 de marzo; mes en genitivo), *το 1821* (en 1821), *τον Μάιο* (en mayo, acusativo sin preposición).\n- **Duración**: *για δύο ώρες*, *επί δέκα χρόνια* (culto). **εδώ και** = desde hace: *Μένω εδώ και τρία χρόνια.* Con presente, como en español.\n- **Hace**: *πριν από δύο μέρες / πριν δύο μέρες*.\n- **Dentro de**: *σε δύο μέρες, μέσα σε μια ώρα*.\n- **Frecuencia**: *κάθε μέρα, μια φορά τη βδομάδα, πότε πότε, σπάνια, συνήθως*.\n- Muchos complementos temporales van en **acusativo sin preposición**: *Το πρωί πίνω καφέ. Τη Δευτέρα δουλεύω.*",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Μένω εδώ από τρία χρόνια.",
+     "right": "Μένω εδώ εδώ και τρία χρόνια.",
+     "why": "«desde hace» = εδώ και."
+    },
+    {
+     "wrong": "στις 25 Μάρτιος",
+     "right": "στις 25 Μαρτίου",
+     "why": "El mes va en genitivo."
+    },
+    {
+     "wrong": "στη Δευτέρα (cada lunes)",
+     "right": "τη Δευτέρα",
+     "why": "Complemento temporal en acusativo sin σε."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Ήρθε πριν από δύο ώρες.",
+     "es": "Llegó hace dos horas.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Θα γυρίσω σε μια βδομάδα.",
+     "es": "Volveré dentro de una semana.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Πηγαίνω στο γυμναστήριο δύο φορές τη βδομάδα.",
+     "es": "Voy al gimnasio dos veces por semana.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "el:εδώ:adv:1",
+    "el:πριν:adv:1",
+    "el:φορά:noun:1",
+    "el:συνήθως:adv:1",
+    "el:σπάνια:adv:1"
+   ],
+   "exam_competences": [
+    "Ellinomatheia A2-B1"
+   ],
+   "references": [
+    "Holton, Mackridge, Philippaki-Warburton, Greek: A Comprehensive Grammar (2.ª ed.), cap. 6"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "el:gram:subjunctive-uses",
+   "lang": "el",
+   "title": "Usos avanzados del subjuntivo: ας, μήπως, να independiente",
+   "cefr": "B2",
+   "skills": [
+    "Expresar deseos realizables e irrealizables",
+    "Usar ας y μήπως"
+   ],
+   "is_difficulty": true,
+   "body_md": "El subjuntivo (να / ας + verbo) aparece también en **oraciones independientes**:\n\n- **Deseo**: *Να είσαι καλά!* (¡que estés bien!), *Να ζήσετε!* (fórmula de boda).\n- **Exhortación y concesión con ας**: *Ας πάμε! Ας έρθει, δεν με νοιάζει.* (que venga, me da igual).\n- **Deseo irrealizable**: **να** / **μακάρι να** + imperfecto o pluscuamperfecto: *Μακάρι να ήσουν εδώ!* (¡ojalá estuvieras aquí!). *Μακάρι να το είχα ξέρει!*\n- **Pregunta dubitativa**: *Τι να κάνω;* (¿qué voy a hacer?).\n- **Temor y sospecha con μήπως**: *Μήπως ξέρεις πού είναι;* (¿por casualidad sabes…?), *Φοβάμαι μήπως αργήσει.*\n- **Probabilidad en el pasado**: **θα** + aoristo / pluscuamperfecto: *Θα το ξέχασε.* (se le habrá olvidado).",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Μακάρι είσαι εδώ!",
+     "right": "Μακάρι να ήσουν εδώ!",
+     "why": "Deseo irreal: μακάρι να + imperfecto."
+    },
+    {
+     "wrong": "Ας δεν αργήσουμε.",
+     "right": "Ας μην αργήσουμε.",
+     "why": "Negación tras ας: μην."
+    },
+    {
+     "wrong": "Ξέρετε πού είναι; (algo brusco con desconocidos)",
+     "right": "Μήπως ξέρετε πού είναι;",
+     "why": "μήπως suaviza la pregunta."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Μακάρι να είχα περισσότερο χρόνο!",
+     "es": "¡Ojalá tuviera más tiempo!",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Ας ελπίσουμε ότι θα πάει καλά.",
+     "es": "Esperemos que salga bien.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Μήπως είδες τα κλειδιά μου;",
+     "es": "¿No habrás visto mis llaves?",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "el:ας:part:1",
+    "el:μήπως:part:1"
+   ],
+   "exam_competences": [
+    "Ellinomatheia B2: expresar actitud del hablante"
+   ],
+   "references": [
+    "Holton, Mackridge, Philippaki-Warburton, Greek: A Comprehensive Grammar (2.ª ed.), cap. 5 (subjunctive)",
+    "Κλαίρης & Μπαμπινιώτης, Γραμματική της Νέας Ελληνικής (Ελληνικά Γράμματα, 2004)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "el:gram:concessive-contrast",
+   "lang": "el",
+   "title": "Concesión y contraste",
+   "cefr": "B2",
+   "skills": [
+    "Expresar concesión real e hipotética",
+    "Usar παρά + acusativo"
+   ],
+   "is_difficulty": false,
+   "body_md": "- **αν και, παρόλο που, μολονότι, ενώ** + indicativo: *Αν και ήταν άρρωστος, ήρθε.* (aunque estaba enfermo, vino).\n- **έστω κι αν / ακόμα κι αν** + indicativo o subjuntivo: concesión hipotética: *Ακόμα κι αν βρέξει, θα πάμε.* (aunque llueva…).\n- **παρά** + acusativo (a pesar de): *Παρά τη βροχή, βγήκαμε.* **Παρά το γεγονός ότι** + indicativo (culto).\n- **όσο κι αν** (por mucho que): *Όσο κι αν προσπαθήσω, δεν μπορώ.*\n- **ωστόσο, όμως, εντούτοις, παρ' όλα αυτά** conectan oraciones independientes.\n\nDiferencia con el español: el griego distingue el hecho real (**αν και** + indicativo) del hipotético (**ακόμα κι αν**), no por el modo sino por la conjunción.",
+   "tables": [
+    "el:table:connectors"
+   ],
+   "common_errors": [
+    {
+     "wrong": "Παρά της βροχής",
+     "right": "Παρά τη βροχή",
+     "why": "παρά concesivo rige acusativo."
+    },
+    {
+     "wrong": "Αν και θα βρέξει, θα πάμε (hipotético).",
+     "right": "Ακόμα κι αν βρέξει, θα πάμε.",
+     "why": "Concesión hipotética: ακόμα κι αν."
+    },
+    {
+     "wrong": "Όσο και προσπαθήσω",
+     "right": "Όσο κι αν προσπαθήσω",
+     "why": "Fórmula fija: όσο κι αν."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Παρόλο που ήταν κουρασμένη, συνέχισε να δουλεύει.",
+     "es": "Aunque estaba cansada, siguió trabajando.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Παρά τις δυσκολίες, τα καταφέραμε.",
+     "es": "A pesar de las dificultades, lo conseguimos.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "el:ωστόσο:conj:1",
+    "el:εντούτοις:adv:1",
+    "el:παρά:prep:1"
+   ],
+   "exam_competences": [
+    "Ellinomatheia B2: textos argumentativos"
+   ],
+   "references": [
+    "Κλαίρης & Μπαμπινιώτης, Γραμματική της Νέας Ελληνικής (Ελληνικά Γράμματα, 2004)",
+    "Holton, Mackridge, Philippaki-Warburton, Greek: A Comprehensive Grammar (2.ª ed.), cap. 9"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "el:gram:word-formation",
+   "lang": "el",
+   "title": "Formación de palabras: prefijos y sufijos",
+   "cefr": "B2",
+   "skills": [
+    "Reconocer prefijos y sufijos productivos",
+    "Deducir el significado de palabras derivadas"
+   ],
+   "is_difficulty": false,
+   "body_md": "El griego forma vocabulario culto con gran regularidad; conocer los elementos multiplica la comprensión:\n\n**Prefijos frecuentes**: **α(ν)-** negación (*άγνωστος, ανίκανος*), **ξανα-** repetición (*ξαναλέω*), **παρα-** exceso (*παρατρώω*), **κακο-** / **καλο-** (*κακοπέρασα, καλοπερνάω*), **συν-** (*συνεργάζομαι*), **υπερ-** / **υπο-** (*υπερβολή, υποτιμώ*), **αντι-** (*αντίθετος*), **δια-, επι-, προ-, απο-, εκ-/εξ-**.\n\n**Sufijos**: **-της / -τρια** agente (*οδηγός → οδηγήτρια; ποδηλάτης*), **-ση / -ξη / -ψη** acción (*λύση, έκπληξη, σύλληψη*), **-μα** resultado (*γράμμα, πρόβλημα*), **-ότητα / -ία / -οσύνη** cualidad (*ταχύτητα, ελευθερία, καλοσύνη*), **-ικός / -ινός / -ένιος** adjetivos (*ιστορικός, πρωινός, ξύλινος, χρυσαφένιος*), **-άκι / -ίτσα / -ούλα** diminutivos.\n\n**Compuestos**: dos raíces unidas por **-ο-**: *αγριογούρουνο, νυχτοπούλι, ξενοδοχείο*.",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "ανκαθαρός",
+     "right": "ακάθαρτος",
+     "why": "α- privativo con la raíz culta."
+    },
+    {
+     "wrong": "ξαναλέω = decir mal",
+     "right": "ξαναλέω = volver a decir",
+     "why": "ξανα- indica repetición."
+    },
+    {
+     "wrong": "η καλοσύνη = la belleza",
+     "right": "η καλοσύνη = la bondad",
+     "why": "-οσύνη forma cualidades a partir de καλός (bueno)."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Είναι άγνωστο πού βρίσκεται.",
+     "es": "Se desconoce dónde está.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Δεν θέλω να το ξαναπώ.",
+     "es": "No quiero repetirlo.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Ευχαριστώ για την καλοσύνη σας.",
+     "es": "Gracias por su amabilidad.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "el:άγνωστος:adj:1",
+    "el:καλοσύνη:noun:1",
+    "el:ελευθερία:noun:1",
+    "el:λύση:noun:1"
+   ],
+   "exam_competences": [
+    "Ellinomatheia B2-C1: deducir vocabulario"
+   ],
+   "references": [
+    "Ράλλη, Μορφολογία (Πατάκης, 2005)",
+    "Holton, Mackridge, Philippaki-Warburton, Greek: A Comprehensive Grammar (2.ª ed.), cap. 11"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "el:gram:learned-declension",
+   "lang": "el",
+   "title": "Declinaciones cultas: -ος femenino, -ος neutro, -ον, -ων, -εως",
+   "cefr": "B2",
+   "skills": [
+    "Declinar femeninos y neutros en -ος",
+    "Reconocer genitivos cultos"
+   ],
+   "is_difficulty": true,
+   "body_md": "La lengua escrita y formal conserva **declinaciones heredadas de la katharévousa** que el estudiante de B2 debe reconocer y producir:\n\n- **Femeninos en -ος**: *η μέθοδος, η οδός, η είσοδος, η έξοδος, η περίοδος, η διάλεκτος*. Se declinan como masculinos en -ος pero con artículo femenino.\n- **Neutros en -ος** (*το μέγεθος, το πλήθος, το έθνος*): gen. *-ους*, pl. *-η*, gen. pl. *-ών*.\n- **Neutros en -ον / -όν / -ός** (*το καθήκον, το προϊόν, το γεγονός*): radical en **-οντ- / -οτ-**: του καθήκοντος, τα προϊόντα, τα γεγονότα.\n- **Genitivo culto en -εως** de los femeninos en -η / -ις: *της πόλεως, της τάξεως* en expresiones fijas: *εν τάξει, λόγω της θέσεως*.\n- **Adjetivos y participios en -ων, -ουσα, -ον**: *ενδιαφέρων, μέλλων, τρέχων*.",
+   "tables": [
+    "el:table:learned-declension"
+   ],
+   "common_errors": [
+    {
+     "wrong": "ο μέθοδος",
+     "right": "η μέθοδος",
+     "why": "μέθοδος es femenino."
+    },
+    {
+     "wrong": "του μεγέθου",
+     "right": "του μεγέθους",
+     "why": "Neutro en -ος: genitivo -ους."
+    },
+    {
+     "wrong": "τα γεγονός",
+     "right": "τα γεγονότα",
+     "why": "Plural con el radical -οτ-."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Η μέθοδος αυτή είναι αποτελεσματική.",
+     "es": "Este método es eficaz.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Τα προϊόντα της εταιρείας.",
+     "es": "Los productos de la empresa.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Είναι ένα ενδιαφέρον βιβλίο.",
+     "es": "Es un libro interesante.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "el:μέθοδος:noun:1",
+    "el:μέγεθος:noun:1",
+    "el:καθήκον:noun:1",
+    "el:προϊόν:noun:1",
+    "el:γεγονός:noun:1",
+    "el:ενδιαφέρων:adj:1"
+   ],
+   "exam_competences": [
+    "Ellinomatheia B2-C1: textos periodísticos y administrativos"
+   ],
+   "references": [
+    "Triantafyllidis, Νεοελληνική Γραμματική (1941, reed.), §§ 300-420",
+    "Holton, Mackridge, Philippaki-Warburton, Greek: A Comprehensive Grammar (2.ª ed.), cap. 2"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "el:gram:aspect-nuances",
+   "lang": "el",
+   "title": "Matices del aspecto",
+   "cefr": "B2",
+   "skills": [
+    "Elegir aspecto en imperativo, futuro y tras να"
+   ],
+   "is_difficulty": true,
+   "body_md": "La oposición **imperfectivo / perfectivo** recorre todo el verbo griego y tiene matices que van más allá del pasado:\n\n- **Imperativo**: el perfectivo es una orden puntual (*Κλείσε την πόρτα*); el imperfectivo, una instrucción general o insistente (*Κλείνε την πόρτα όταν βγαίνεις*; *Έλα, μίλα!*).\n- **Negación del imperativo**: *Μην ανοίξεις!* (no abras ahora) frente a *Μην ανοίγεις!* (deja de abrir / no abras nunca).\n- **Tras να**: *Μπορείς να μου γράψεις;* (una vez) / *Μπορείς να μου γράφεις;* (regularmente).\n- **Futuro**: *Θα σου τηλεφωνώ* (te llamaré a menudo) / *Θα σου τηλεφωνήσω* (te llamaré).\n- **Verbos de inicio y fin** (*αρχίζω, σταματώ, συνεχίζω*) van con **να + imperfectivo**: *Άρχισε να βρέχει.*",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Άρχισε να βρέξει.",
+     "right": "Άρχισε να βρέχει.",
+     "why": "Tras αρχίζω: imperfectivo."
+    },
+    {
+     "wrong": "Σταμάτα να φωνάξεις!",
+     "right": "Σταμάτα να φωνάζεις!",
+     "why": "Tras σταματώ: imperfectivo."
+    },
+    {
+     "wrong": "Θα σου τηλεφωνώ αύριο (una vez).",
+     "right": "Θα σου τηλεφωνήσω αύριο.",
+     "why": "Acción única: perfectivo."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Σταμάτησε να καπνίζει.",
+     "es": "Dejó de fumar.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Μην ανησυχείς, θα σου γράφω κάθε μέρα.",
+     "es": "No te preocupes, te escribiré cada día.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "el:αρχίζω:verb:1",
+    "el:σταματώ:verb:1",
+    "el:συνεχίζω:verb:1"
+   ],
+   "exam_competences": [
+    "Ellinomatheia B2"
+   ],
+   "references": [
+    "Holton, Mackridge, Philippaki-Warburton, Greek: A Comprehensive Grammar (2.ª ed.), cap. 4",
+    "Mackridge, The Modern Greek Language (OUP, 1985), cap. 5"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "el:gram:pronouns-indefinite",
+   "lang": "el",
+   "title": "Indefinidos y cuantificadores",
+   "cefr": "B2",
+   "skills": [
+    "Usar κάποιος / κανείς / τίποτα según la polaridad",
+    "Usar ο ίδιος y μόνος μου"
+   ],
+   "is_difficulty": false,
+   "body_md": "- **κάποιος** (alguien, algún), **κανείς / κανένας** (nadie, ningún; en preguntas y condicionales, «alguno»): *Ήρθε κανείς;* (¿ha venido alguien?), *Δεν ήρθε κανείς.*\n- **τίποτα** (nada; en preguntas, «algo»): *Θέλεις τίποτα;*\n- **κάτι** (algo), **κάθε** (cada, invariable), **καθένας** (cada uno), **όλος** (todo, con artículo: *όλη η μέρα*), **άλλος** (otro, sin indefinido: *άλλος ένας* = uno más).\n- **ο ίδιος** (el mismo; él mismo): *ο ίδιος άνθρωπος* / *το είπε ο ίδιος*.\n- **μόνος** (solo): *μόνος μου* (yo solo), *μόνο* (solamente).\n- **ο ένας τον άλλον** (el uno al otro): recíproco.\n\n**κανείς** con verbo negado requiere **δεν**, como en español.",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Δεν ήρθε κάποιος.",
+     "right": "Δεν ήρθε κανείς.",
+     "why": "Con negación: κανείς."
+    },
+    {
+     "wrong": "όλος μέρα",
+     "right": "όλη τη μέρα",
+     "why": "όλος concuerda y lleva artículo."
+    },
+    {
+     "wrong": "Το έκανα μόνος.",
+     "right": "Το έκανα μόνος μου.",
+     "why": "«yo solo» = μόνος μου."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Δεν είδα κανέναν.",
+     "es": "No vi a nadie.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Το είπε ο ίδιος ο υπουργός.",
+     "es": "Lo dijo el propio ministro.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Βοηθάμε ο ένας τον άλλον.",
+     "es": "Nos ayudamos el uno al otro.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "el:κάποιος:pron:1",
+    "el:τίποτα:pron:1",
+    "el:κάτι:pron:1",
+    "el:ίδιος:pron:1",
+    "el:μόνος:adj:1"
+   ],
+   "exam_competences": [
+    "Ellinomatheia B2"
+   ],
+   "references": [
+    "Holton, Mackridge, Philippaki-Warburton, Greek: A Comprehensive Grammar (2.ª ed.), cap. 3 (quantifiers)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "el:gram:verbs-prepositions",
+   "lang": "el",
+   "title": "Régimen verbal: casos y preposiciones",
+   "cefr": "B2",
+   "skills": [
+    "Usar el régimen correcto de verbos frecuentes"
+   ],
+   "is_difficulty": false,
+   "body_md": "Muchos verbos griegos tienen un régimen distinto del español:\n\n- **Acusativo directo** donde el español usa «a» o preposición: *τηλεφωνώ κάποιον* (llamar a alguien, también *σε κάποιον*), *ρωτάω κάποιον*, *βοηθάω κάποιον*.\n- **Genitivo débil** del destinatario: *Του μίλησα* (le hablé), *Της έστειλα γράμμα*.\n- **Dos acusativos**: *Τον ρώτησα την ώρα. Μου έμαθε ελληνικά / Με έμαθε ελληνικά* (ambas existen).\n- **Preposición fija**: *εξαρτάται από* (depende de), *συμμετέχω σε* (participo en), *ασχολούμαι με* (me ocupo de), *μοιάζω σε / με* (me parezco a), *πιστεύω σε* (creo en), *ενδιαφέρομαι για* (me intereso por).\n- **Verbos cultos con genitivo**: *ηγούμαι* (encabezar), *στερούμαι* (carecer de), *απολαμβάνω* (con acusativo en griego moderno).",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Ενδιαφέρομαι σε αυτό.",
+     "right": "Ενδιαφέρομαι γι' αυτό.",
+     "why": "ενδιαφέρομαι για."
+    },
+    {
+     "wrong": "Ασχολούμαι για την πολιτική.",
+     "right": "Ασχολούμαι με την πολιτική.",
+     "why": "ασχολούμαι με."
+    },
+    {
+     "wrong": "Μίλησα του.",
+     "right": "Του μίλησα.",
+     "why": "El débil va delante del verbo."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Εξαρτάται από τον καιρό.",
+     "es": "Depende del tiempo.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Συμμετέχω σε ένα πρόγραμμα.",
+     "es": "Participo en un programa.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Μοιάζει πολύ στη μητέρα του.",
+     "es": "Se parece mucho a su madre.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "el:ασχολούμαι:verb:1",
+    "el:ενδιαφέρομαι:verb:1",
+    "el:συμμετέχω:verb:1",
+    "el:μοιάζω:verb:1",
+    "el:πιστεύω:verb:1"
+   ],
+   "exam_competences": [
+    "Ellinomatheia B2"
+   ],
+   "references": [
+    "Κλαίρης & Μπαμπινιώτης, Γραμματική της Νέας Ελληνικής (Ελληνικά Γράμματα, 2004)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "el:gram:nominalisation",
+   "lang": "el",
+   "title": "Nominalización: το να, το ότι, το + adjetivo",
+   "cefr": "B2",
+   "skills": [
+    "Nominalizar con το να / το ότι",
+    "Usar sustantivos verbales en registro formal"
+   ],
+   "is_difficulty": false,
+   "body_md": "El artículo neutro **το** convierte en sustantivo cualquier elemento:\n\n- **το να** + subjuntivo (el hecho de + infinitivo): *Το να μαθαίνεις γλώσσες είναι χρήσιμο.* (aprender idiomas es útil).\n- **το ότι** + indicativo (el hecho de que): *Το ότι δεν ήρθε με στενοχώρησε.*\n- **το** + adjetivo (lo + adjetivo): *Το σημαντικό είναι να είσαι καλά.*\n- **το** + pregunta indirecta: *Το πού θα πάμε δεν έχει σημασία.*\n- **τα** + adverbio o expresión: *τα πάνω κάτω* (todo patas arriba).\n\nEn la escritura formal se prefieren los **sustantivos verbales** (-ση, -μός): *η αύξηση των τιμών* en vez de *ότι αυξάνονται οι τιμές*.",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Μαθαίνω γλώσσες είναι χρήσιμο.",
+     "right": "Το να μαθαίνεις γλώσσες είναι χρήσιμο.",
+     "why": "No hay infinitivo: το να + verbo."
+    },
+    {
+     "wrong": "Το ότι να έρθει…",
+     "right": "Το ότι ήρθε…",
+     "why": "το ότι + indicativo."
+    },
+    {
+     "wrong": "Σημαντικό είναι…",
+     "right": "Το σημαντικό είναι…",
+     "why": "«lo importante» lleva artículo."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Το να διαβάζεις κάθε μέρα βοηθάει.",
+     "es": "Leer cada día ayuda.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Το ότι έχεις δίκιο δεν σημαίνει ότι θα σε ακούσουν.",
+     "es": "Que tengas razón no significa que te vayan a escuchar.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "el:σημαντικός:adj:1",
+    "el:αύξηση:noun:1"
+   ],
+   "exam_competences": [
+    "Ellinomatheia B2-C1: textos formales"
+   ],
+   "references": [
+    "Holton, Mackridge, Philippaki-Warburton, Greek: A Comprehensive Grammar (2.ª ed.), cap. 9"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "el:gram:learned-verbs",
+   "lang": "el",
+   "title": "Verbos cultos: aumento interno y formas heredadas",
+   "cefr": "C1",
+   "skills": [
+    "Formar el pasado de verbos con aumento interno",
+    "Reconocer formas verbales cultas"
+   ],
+   "is_difficulty": true,
+   "body_md": "Los verbos compuestos con preposición culta (**απο-, δια-, εκ-, εν-, επι-, κατα-, παρα-, περι-, προ-, συν-, υπο-**) conservan el **aumento interno** en pasado: el aumento se coloca **entre el prefijo y la raíz** y la vocal final del prefijo cae o se transforma:\n\n- *διαθέτω → διέθεσα, εκθέτω → εξέθεσα, παραδίδω → παρέδωσα, συλλαμβάνω → συνέλαβα, υποβάλλω → υπέβαλα, εμπνέω → ενέπνευσα, εκλέγω → εξέλεξα*.\n- El aumento interno **solo** aparece cuando el acento caería sobre él; en formas largas desaparece: *παρέδωσα* pero *παραδώσαμε*. En el imperfecto se conserva a menudo en todas las personas: *περιείχε, κατείχαν*.\n\nOtros restos cultos: aoristo pasivo en **-ην** en fórmulas (*εξελέγη*, fue elegido), **-θηκε / -χθηκε** en vez de -στηκε / -χτηκε (*αναπτύχθηκε, εκλέχτηκε / εξελέγη*), verbos en **-ω contractos cultos** (*δέον, πρόκειται*).",
+   "tables": [
+    "el:table:principal-parts"
+   ],
+   "common_errors": [
+    {
+     "wrong": "εξεθέσαμε",
+     "right": "εκθέσαμε",
+     "why": "Si el acento no cae sobre el aumento, este desaparece."
+    },
+    {
+     "wrong": "διαθέτησα",
+     "right": "διέθεσα",
+     "why": "Aoristo culto con aumento interno."
+    },
+    {
+     "wrong": "παράδωσα",
+     "right": "παρέδωσα",
+     "why": "El aumento interno lleva el acento."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Η εταιρεία διέθεσε νέα προϊόντα.",
+     "es": "La empresa sacó al mercado nuevos productos.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Ο ζωγράφος εξέθεσε τα έργα του.",
+     "es": "El pintor expuso sus obras.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Η αστυνομία συνέλαβε τον ύποπτο.",
+     "es": "La policía detuvo al sospechoso.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "el:διαθέτω:verb:1",
+    "el:εκθέτω:verb:1",
+    "el:παραδίδω:verb:1",
+    "el:εμπνέω:verb:1"
+   ],
+   "exam_competences": [
+    "Ellinomatheia C1: comprensión de prensa y textos administrativos"
+   ],
+   "references": [
+    "Triantafyllidis, Νεοελληνική Γραμματική (1941, reed.), §§ 640-660",
+    "Holton, Mackridge, Philippaki-Warburton, Greek: A Comprehensive Grammar (2.ª ed.), cap. 5 (internal augment)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "el:gram:learned-participles",
+   "lang": "el",
+   "title": "Participios cultos y construcciones participiales",
+   "cefr": "C1",
+   "skills": [
+    "Reconocer participios cultos",
+    "Usar construcciones absolutas fijas"
+   ],
+   "is_difficulty": true,
+   "body_md": "En el registro escrito y formal aparecen participios heredados:\n\n- **Activos de presente en -ων, -ουσα, -ον** (gen. -οντος): *ο ενδιαφερόμενος / ο ενδιαφέρων, ο μέλλων, ο συντάξας (aoristo, solo en fórmulas)*. Muy frecuentes sustantivados: *οι παρόντες* (los presentes), *ο εκθέτων*.\n- **Pasivos de presente en -όμενος / -ούμενος / -ώμενος**: *ο επόμενος, ο ενδιαφερόμενος, τα δημοσιευόμενα στοιχεία, οι εμπλεκόμενοι*.\n- **Pasivos de perfecto con reduplicación**: *δεδομένος, πεπεισμένος, τετριμμένος, εκπεφρασμένος*.\n\n**Construcción absoluta**: *Δεδομένου ότι…* (dado que…), *Λαμβανομένου υπόψη…* (teniendo en cuenta), *Εξαιρουμένων των…* (exceptuando a…). Son genitivos absolutos fosilizados, propios de textos jurídicos y periodísticos.",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Δεδομένο ότι…",
+     "right": "Δεδομένου ότι…",
+     "why": "Fórmula fija en genitivo."
+    },
+    {
+     "wrong": "οι ενδιαφερομένοι",
+     "right": "οι ενδιαφερόμενοι",
+     "why": "Acento en la antepenúltima: -όμενοι."
+    },
+    {
+     "wrong": "Είμαι πεπεισμένο.",
+     "right": "Είμαι πεπεισμένος.",
+     "why": "El participio concuerda con el sujeto."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Οι ενδιαφερόμενοι μπορούν να υποβάλουν αίτηση.",
+     "es": "Los interesados pueden presentar una solicitud.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Δεδομένου ότι δεν υπάρχει χρόνος, θα αποφασίσουμε τώρα.",
+     "es": "Dado que no hay tiempo, decidiremos ahora.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Είμαι πεπεισμένος ότι έχεις δίκιο.",
+     "es": "Estoy convencido de que tienes razón.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "el:επόμενος:adj:1",
+    "el:ενδιαφέρων:adj:1"
+   ],
+   "exam_competences": [
+    "Ellinomatheia C1: textos administrativos"
+   ],
+   "references": [
+    "Triantafyllidis, Νεοελληνική Γραμματική (1941, reed.), §§ 680-700",
+    "Κλαίρης & Μπαμπινιώτης, Γραμματική της Νέας Ελληνικής (Ελληνικά Γράμματα, 2004)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "el:gram:register",
+   "lang": "el",
+   "title": "Registros: lengua popular y lengua culta",
+   "cefr": "C1",
+   "skills": [
+    "Elegir registro",
+    "Usar fórmulas cultas fijas",
+    "Reconocer marcas de lo coloquial"
+   ],
+   "is_difficulty": true,
+   "body_md": "El griego moderno estándar (**κοινή νεοελληνική**) integra elementos de la tradición **popular (δημοτική)** y de la **culta (καθαρεύουσα)**, abolida oficialmente en 1976 pero viva en el registro formal. Un hablante C1 elige entre dobletes según el contexto:\n\n| Coloquial | Formal |\n|---|---|\n| γιατί | διότι |\n| σπίτι | οικία |\n| νερό | ύδωρ (en compuestos: υδραυλικός) |\n| ψάρι | ιχθύς (en compuestos: ιχθυοπωλείο) |\n| μετά από | κατόπιν |\n| από τότε | έκτοτε |\n\n**Fórmulas fijas cultas** de uso corriente: *εν τω μεταξύ* (mientras tanto), *εν πάση περιπτώσει* (en cualquier caso), *εκ των υστέρων* (a posteriori), *κατά κύριο λόγο* (principalmente), *εν ολίγοις* (en pocas palabras), *επί τη ευκαιρία* (con ocasión de).\n\n**Registro coloquial**: elisión (*τ' αυτί, σ' αγαπώ*), formas largas (*ήτανε, έχουνε*), diminutivos afectivos (*καφεδάκι, ψωμάκι*), partículas (*ρε, μωρέ, βρε, δα*).",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Πάω στην οικία μου. (en una conversación)",
+     "right": "Πάω σπίτι μου.",
+     "why": "οικία es formal o administrativo."
+    },
+    {
+     "wrong": "διότι (en conversación informal)",
+     "right": "γιατί",
+     "why": "διότι es formal."
+    },
+    {
+     "wrong": "ρε κύριε (a un desconocido)",
+     "right": "κύριε",
+     "why": "ρε es coloquial y puede resultar descortés."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Εν τω μεταξύ, άρχισε να βρέχει.",
+     "es": "Mientras tanto, empezó a llover.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Εν πάση περιπτώσει, θα σε ενημερώσω.",
+     "es": "En cualquier caso, te informaré.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Θέλεις ένα καφεδάκι;",
+     "es": "¿Quieres un cafelito?",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "el:οικία:noun:1",
+    "el:έκτοτε:adv:1"
+   ],
+   "exam_competences": [
+    "Ellinomatheia C1: adecuación al registro"
+   ],
+   "references": [
+    "Mackridge, Language and National Identity in Greece, 1766-1976 (OUP, 2009)",
+    "Κλαίρης & Μπαμπινιώτης, Γραμματική της Νέας Ελληνικής (Ελληνικά Γράμματα, 2004)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "el:gram:spelling-difficulties",
+   "lang": "el",
+   "title": "Ortografía avanzada: homófonos y acentuación",
+   "cefr": "C1",
+   "skills": [
+    "Distinguir homófonos",
+    "Aplicar las reglas de la -ν final",
+    "Acentuar correctamente"
+   ],
+   "is_difficulty": true,
+   "body_md": "La ortografía histórica obliga a distinguir **homófonos** por la escritura:\n\n- **ότι** (que) / **ό,τι** (lo que); **όταν** / **ό, τι**; **πως** (que) / **πώς** (cómo).\n- **ή** (o) / **η** (la); **είναι / ήταν** frente a terminaciones **-ει / -ι**: *λύνει* (resuelve) / *λύνη* (no existe).\n- **-ω / -ο** en verbos y sustantivos: *να γράφω* (subj.) frente a *το γράφο* (no existe); *τον βλέπω* / *το βλέπω*.\n- **κλείνω** (cerrar) / **κλίνω** (inclinar, declinar); **λύρα / λίρα**; **τοίχος** (pared) / **τείχος** (muralla); **χήρα** (viuda) / **χείρα** (mano, culto).\n\n**Acentuación**: doble acento de enclisis (*ο δάσκαλός μου*), diéresis (*καΐκι, Μαΐου*), y **no acentuación** de los monosílabos (*μου, σου, να, θα, δεν*), salvo **πού, πώς, ή**.\n\n**La -ν final**: en el artículo y en **δεν, μην, τον, την, έναν** se mantiene ante vocal y ante oclusiva / africada (κ, π, τ, μπ, ντ, γκ, τσ, τζ, ξ, ψ).",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Κάνε ότι θέλεις.",
+     "right": "Κάνε ό,τι θέλεις.",
+     "why": "ό,τι = lo que."
+    },
+    {
+     "wrong": "τη πόρτα",
+     "right": "την πόρτα",
+     "why": "-ν final ante π."
+    },
+    {
+     "wrong": "Δε ξέρω.",
+     "right": "Δεν ξέρω.",
+     "why": "Ante ξ se mantiene la -ν de δεν."
+    },
+    {
+     "wrong": "ο τείχος του σπιτιού",
+     "right": "ο τοίχος του σπιτιού",
+     "why": "τοίχος = pared; τείχος = muralla."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Πού είναι το σπίτι που αγόρασες;",
+     "es": "¿Dónde está la casa que compraste?",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Κλείσε την πόρτα.",
+     "es": "Cierra la puerta.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Το τείχος της πόλης είναι αρχαίο.",
+     "es": "La muralla de la ciudad es antigua.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "el:ότι:conj:1",
+    "el:κλείνω:verb:1",
+    "el:τοίχος:noun:1"
+   ],
+   "exam_competences": [
+    "Ellinomatheia C1: producción escrita"
+   ],
+   "references": [
+    "Μπαμπινιώτης, Ορθογραφικό Λεξικό της Νέας Ελληνικής Γλώσσας",
+    "Triantafyllidis, Νεοελληνική Γραμματική (1941, reed.), §§ 70-120"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "el:gram:discourse-cohesion",
+   "lang": "el",
+   "title": "Cohesión y estructuración del discurso",
+   "cefr": "C1",
+   "skills": [
+    "Organizar un texto argumentativo",
+    "Usar referencias anafóricas"
+   ],
+   "is_difficulty": false,
+   "body_md": "Un texto C1 se organiza con conectores variados y precisos (ver tabla). Recursos clave:\n\n- **Introducir y ordenar**: *καταρχάς, αρχικά, στη συνέχεια, κατόπιν, τέλος, εν κατακλείδι*.\n- **Matizar**: *σε κάποιο βαθμό, κατά κάποιον τρόπο, ως έναν βαθμό, με την έννοια ότι*.\n- **Dar ejemplos**: *για παράδειγμα, λόγου χάρη (λ.χ.), όπως, ειδικότερα*.\n- **Resumir y concluir**: *συνοψίζοντας, συμπερασματικά, με λίγα λόγια*.\n- **Referencia anafórica**: *ο τελευταίος / ο πρώτος, το εν λόγω (el mencionado), το παραπάνω, τα ανωτέρω (culto)*.\n\nEn la **expresión escrita** del examen (Ellinomatheia C1) se valora la **variedad** de conectores, la adecuación del registro y la estructura en párrafos con frase temática.",
+   "tables": [
+    "el:table:connectors"
+   ],
+   "common_errors": [
+    {
+     "wrong": "Και επίσης και επιπλέον…",
+     "right": "Επιπλέον, …",
+     "why": "Evitar la acumulación de conectores."
+    },
+    {
+     "wrong": "Συμπερασματικά, στην αρχή…",
+     "right": "Αρχικά, … Συμπερασματικά, …",
+     "why": "Cada conector en su lugar del texto."
+    },
+    {
+     "wrong": "το εν λόγο",
+     "right": "το εν λόγω",
+     "why": "Fórmula culta con dativo fosilizado."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Συνοψίζοντας, θα έλεγα ότι η πρόταση είναι ρεαλιστική.",
+     "es": "En resumen, diría que la propuesta es realista.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Το εν λόγω σχέδιο δεν εγκρίθηκε.",
+     "es": "El plan mencionado no se aprobó.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "el:συνεπώς:adv:1",
+    "el:επιπλέον:adv:1",
+    "el:ωστόσο:conj:1",
+    "el:εντούτοις:adv:1"
+   ],
+   "exam_competences": [
+    "Ellinomatheia C1: producción escrita argumentativa"
+   ],
+   "references": [
+    "Κλαίρης & Μπαμπινιώτης, Γραμματική της Νέας Ελληνικής (Ελληνικά Γράμματα, 2004)",
+    "Centro de Lengua Griega (ΚΕΓ), descriptores del Certificado de Griego (Ellinomatheia)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "el:gram:diminutives-augmentatives",
+   "lang": "el",
+   "title": "Diminutivos, aumentativos y valor afectivo",
+   "cefr": "C1",
+   "skills": [
+    "Formar diminutivos",
+    "Interpretar el valor afectivo"
+   ],
+   "is_difficulty": false,
+   "body_md": "Los **diminutivos** son muy productivos y suavizan o expresan afecto, ironía o cortesía:\n\n- **-άκι** (neutro, el más productivo): *σπιτάκι, καφεδάκι, λεπτάκι* (un minutito).\n- **-ούλης / -ούλα / -ούλι**: *μικρούλης, γατούλα, μπαμπακούλης*.\n- **-ίτσα** (fem.): *κουκλίτσα, ωρίτσα*.\n- **-όπουλο** (cría o procedencia): *λυκόπουλο, ελληνόπουλο*.\n\n**Aumentativos** (a menudo peyorativos o humorísticos): **-άρα, -αρόνα**: *φωνάρα* (vozarrón), *μυαλάρα* (cerebrito, a menudo irónico), *σπιταρόνα* (casona).\n\n**Uso pragmático**: un camarero ofrece *ένα κρασάκι*, una tienda pide *ένα λεπτάκι*: no se refieren al tamaño, sino al tono amable.",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "το καφεδάκια μου",
+     "right": "τα καφεδάκια μου",
+     "why": "Los diminutivos en -άκι son neutros: plural -άκια."
+    },
+    {
+     "wrong": "η σπιτάκι",
+     "right": "το σπιτάκι",
+     "why": "-άκι es siempre neutro."
+    },
+    {
+     "wrong": "Ένα λεπτάκι = una hoja pequeña",
+     "right": "Ένα λεπτάκι = un minutito",
+     "why": "Valor pragmático de cortesía."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Μένουμε σε ένα σπιτάκι κοντά στη θάλασσα.",
+     "es": "Vivimos en una casita cerca del mar.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Πάμε για ένα καφεδάκι;",
+     "es": "¿Vamos a tomar un cafecito?",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "el:λεπτό:noun:1"
+   ],
+   "exam_competences": [
+    "Ellinomatheia C1: comprensión de matices"
+   ],
+   "references": [
+    "Holton, Mackridge, Philippaki-Warburton, Greek: A Comprehensive Grammar (2.ª ed.), cap. 11 (diminutives)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "el:gram:word-order-focus",
+   "lang": "el",
+   "title": "Orden de palabras, foco y tópico",
+   "cefr": "C1",
+   "skills": [
+    "Usar la duplicación de tópico",
+    "Expresar foco por posición"
+   ],
+   "is_difficulty": false,
+   "body_md": "El orden básico es **SVO**, pero el griego tiene un orden **muy flexible** regido por la información:\n\n- **Tópico** (lo ya sabido) al principio, a menudo **duplicado** con un débil: *Το βιβλίο το διάβασα.* (el libro, lo he leído).\n- **Foco contrastivo** delante del verbo, sin duplicación: *ΤΟ ΒΙΒΛΙΟ διάβασα, όχι το περιοδικό.*\n- **VSO** es natural en narración y noticias: *Έφτασε ο πρωθυπουργός στις Βρυξέλλες.*\n- El **sujeto pronominal** solo se expresa para contrastar: *Εγώ πάντως δεν πάω.*\n\nEl orden y la **entonación** sustituyen recursos que el español expresa con «es… quien», «lo que…»: *Ο Γιάννης το έσπασε* (fue Juan quien lo rompió).",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Το βιβλίο διάβασα (tema conocido, sin contraste).",
+     "right": "Το βιβλίο το διάβασα.",
+     "why": "Tópico antepuesto: se duplica con el débil."
+    },
+    {
+     "wrong": "Εγώ πάω στο σπίτι εγώ.",
+     "right": "Εγώ πάω στο σπίτι.",
+     "why": "El pronombre no se repite."
+    },
+    {
+     "wrong": "Ήταν ο Γιάννης που το έσπασε (calco).",
+     "right": "Ο Γιάννης το έσπασε.",
+     "why": "En griego basta el orden y la entonación."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Τη Μαρία την ξέρω από παλιά.",
+     "es": "A María la conozco desde hace tiempo.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Έφτασαν χθες οι φίλοι μας.",
+     "es": "Llegaron ayer nuestros amigos.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "el:ξέρω:verb:1",
+    "el:φτάνω:verb:1"
+   ],
+   "exam_competences": [
+    "Ellinomatheia C1"
+   ],
+   "references": [
+    "Holton, Mackridge, Philippaki-Warburton, Greek: A Comprehensive Grammar (2.ª ed.), cap. 12 (word order)",
+    "Alexiadou, Clitic doubling and topic (Lingua, 1997)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "el:gram:phrasal-idioms",
+   "lang": "el",
+   "title": "Locuciones verbales y expresiones idiomáticas",
+   "cefr": "C1",
+   "skills": [
+    "Usar locuciones con τα / τη / το"
+   ],
+   "is_difficulty": true,
+   "body_md": "El griego tiene muchas **construcciones verbales fijas** con pronombre débil neutro o femenino que no se traducen literalmente:\n\n- **τα καταφέρνω** (conseguirlo), **τα βγάζω πέρα** (arreglármelas), **τα παρατάω** (rendirme), **τα έχω χαμένα** (estar desconcertado), **τα βρίσκω με κάποιον** (llevarse bien, reconciliarse), **τα χαλάω με κάποιον** (enfadarse).\n- **την παθαίνω** (salir escaldado), **την πέφτω σε κάποιον** (ligar con, regañar), **τη βγάζω** (pasarlo, apañármelas): *Πώς τη βγάζεις;*\n- Con **το**: **το παίρνω απόφαση** (resignarse), **το ρίχνω στο διάβασμα** (ponerse a estudiar).\n\nEl pronombre es **invariable** y obligatorio; su posición sigue las reglas de los débiles: *Δεν τα κατάφερα. Μην τα παρατάς!*",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Δεν τις κατάφερα.",
+     "right": "Δεν τα κατάφερα.",
+     "why": "La locución usa el neutro plural τα."
+    },
+    {
+     "wrong": "Μην παρατάς τα!",
+     "right": "Μην τα παρατάς!",
+     "why": "Con μην el débil va delante."
+    },
+    {
+     "wrong": "Τα βρήκα με τον Γιάννη = encontré cosas",
+     "right": "Τα βρήκα με τον Γιάννη = me reconcilié con Juan",
+     "why": "Sentido idiomático."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Στο τέλος τα καταφέραμε.",
+     "es": "Al final lo conseguimos.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Μην τα παρατάς τώρα!",
+     "es": "¡No te rindas ahora!",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Τα έχω χαμένα με όλα αυτά.",
+     "es": "Estoy desconcertado con todo esto.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "el:καταφέρνω:verb:1",
+    "el:βρίσκω:verb:1"
+   ],
+   "exam_competences": [
+    "Ellinomatheia C1: comprensión oral de registro coloquial"
+   ],
+   "references": [
+    "Μπαμπινιώτης, Λεξικό της Νέας Ελληνικής Γλώσσας (4.ª ed.)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
   }
  ],
  "tables": [
@@ -1192506,6 +1194655,703 @@
     }
    ],
    "note": "El signo de interrogación griego es «;». No existe signo de apertura.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "tabla redactada; ejemplos comprobados contra el léxico"
+    ]
+   }
+  },
+  {
+   "id": "el:table:pass-agapo",
+   "lang": "el",
+   "title": "αγαπώ — voz medio-pasiva",
+   "model_lexeme": "el:αγαπώ:verb:1",
+   "columns": [
+    "Presente",
+    "Imperfecto",
+    "Aoristo",
+    "Subj. perf."
+   ],
+   "rows": [
+    {
+     "label": "1.ª sg.",
+     "cells": [
+      "αγαπιέμαι",
+      "αγαπιόμουν",
+      "αγαπήθηκα",
+      "αγαπηθώ"
+     ]
+    },
+    {
+     "label": "2.ª sg.",
+     "cells": [
+      "αγαπιέσαι",
+      "αγαπιόσουν",
+      "αγαπήθηκες",
+      "αγαπηθείς"
+     ]
+    },
+    {
+     "label": "3.ª sg.",
+     "cells": [
+      "αγαπιέται",
+      "αγαπιόταν",
+      "αγαπήθηκε",
+      "αγαπηθεί"
+     ]
+    },
+    {
+     "label": "1.ª pl.",
+     "cells": [
+      "αγαπιόμαστε",
+      "αγαπιόμασταν",
+      "αγαπηθήκαμε",
+      "αγαπηθούμε"
+     ]
+    },
+    {
+     "label": "2.ª pl.",
+     "cells": [
+      "αγαπιέστε",
+      "αγαπιόσασταν",
+      "αγαπηθήκατε",
+      "αγαπηθείτε"
+     ]
+    },
+    {
+     "label": "3.ª pl.",
+     "cells": [
+      "αγαπιούνται",
+      "αγαπιούνταν",
+      "αγαπήθηκαν",
+      "αγαπηθούν"
+     ]
+    }
+   ],
+   "note": "Participio pasivo: αγαπημένος.",
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "hunspell_el",
+     "unimorph_ell"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "el:table:pass-theoro",
+   "lang": "el",
+   "title": "θεωρώ — voz medio-pasiva",
+   "model_lexeme": "el:θεωρώ:verb:1",
+   "columns": [
+    "Presente",
+    "Imperfecto",
+    "Aoristo",
+    "Subj. perf."
+   ],
+   "rows": [
+    {
+     "label": "1.ª sg.",
+     "cells": [
+      "θεωρούμαι",
+      "θεωρούμουν",
+      "θεωρήθηκα",
+      "θεωρηθώ"
+     ]
+    },
+    {
+     "label": "2.ª sg.",
+     "cells": [
+      "θεωρείσαι",
+      "θεωρούσουν",
+      "θεωρήθηκες",
+      "θεωρηθείς"
+     ]
+    },
+    {
+     "label": "3.ª sg.",
+     "cells": [
+      "θεωρείται",
+      "θεωρούνταν",
+      "θεωρήθηκε",
+      "θεωρηθεί"
+     ]
+    },
+    {
+     "label": "1.ª pl.",
+     "cells": [
+      "θεωρούμαστε",
+      "θεωρούμασταν",
+      "θεωρηθήκαμε",
+      "θεωρηθούμε"
+     ]
+    },
+    {
+     "label": "2.ª pl.",
+     "cells": [
+      "θεωρείστε",
+      "θεωρούσασταν",
+      "θεωρηθήκατε",
+      "θεωρηθείτε"
+     ]
+    },
+    {
+     "label": "3.ª pl.",
+     "cells": [
+      "θεωρούνται",
+      "θεωρούνταν",
+      "θεωρήθηκαν",
+      "θεωρηθούν"
+     ]
+    }
+   ],
+   "note": "Participio pasivo: —.",
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "hunspell_el",
+     "unimorph_ell"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "el:table:pass-plirono",
+   "lang": "el",
+   "title": "πληρώνω — voz medio-pasiva",
+   "model_lexeme": "el:πληρώνω:verb:1",
+   "columns": [
+    "Presente",
+    "Imperfecto",
+    "Aoristo",
+    "Subj. perf."
+   ],
+   "rows": [
+    {
+     "label": "1.ª sg.",
+     "cells": [
+      "πληρώνομαι",
+      "πληρωνόμουν",
+      "πληρώθηκα",
+      "πληρωθώ"
+     ]
+    },
+    {
+     "label": "2.ª sg.",
+     "cells": [
+      "πληρώνεσαι",
+      "πληρωνόσουν",
+      "πληρώθηκες",
+      "πληρωθείς"
+     ]
+    },
+    {
+     "label": "3.ª sg.",
+     "cells": [
+      "πληρώνεται",
+      "πληρωνόταν",
+      "πληρώθηκε",
+      "πληρωθεί"
+     ]
+    },
+    {
+     "label": "1.ª pl.",
+     "cells": [
+      "πληρωνόμαστε",
+      "πληρωνόμασταν",
+      "πληρωθήκαμε",
+      "πληρωθούμε"
+     ]
+    },
+    {
+     "label": "2.ª pl.",
+     "cells": [
+      "πληρώνεστε",
+      "πληρωνόσασταν",
+      "πληρωθήκατε",
+      "πληρωθείτε"
+     ]
+    },
+    {
+     "label": "3.ª pl.",
+     "cells": [
+      "πληρώνονται",
+      "πληρώνονταν",
+      "πληρώθηκαν",
+      "πληρωθούν"
+     ]
+    }
+   ],
+   "note": "Participio pasivo: πληρωμένος.",
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "hunspell_el",
+     "unimorph_ell"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "el:table:dep-thymamai",
+   "lang": "el",
+   "title": "θυμάμαι — presente, imperfecto y aoristo",
+   "model_lexeme": "el:θυμάμαι:verb:1",
+   "columns": [
+    "Presente",
+    "Imperfecto",
+    "Aoristo"
+   ],
+   "rows": [
+    {
+     "label": "1.ª sg.",
+     "cells": [
+      "θυμάμαι",
+      "θυμόμουν",
+      "θυμήθηκα"
+     ]
+    },
+    {
+     "label": "2.ª sg.",
+     "cells": [
+      "θυμάσαι",
+      "θυμόσουν",
+      "θυμήθηκες"
+     ]
+    },
+    {
+     "label": "3.ª sg.",
+     "cells": [
+      "θυμάται",
+      "θυμόταν",
+      "θυμήθηκε"
+     ]
+    },
+    {
+     "label": "1.ª pl.",
+     "cells": [
+      "θυμόμαστε",
+      "θυμόμασταν",
+      "θυμηθήκαμε"
+     ]
+    },
+    {
+     "label": "2.ª pl.",
+     "cells": [
+      "θυμάστε",
+      "θυμόσασταν",
+      "θυμηθήκατε"
+     ]
+    },
+    {
+     "label": "3.ª pl.",
+     "cells": [
+      "θυμούνται",
+      "θυμόντουσαν",
+      "θυμήθηκαν"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "single_source",
+    "sources": [
+     "claude",
+     "hunspell_el"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "el:table:dep-fovamai",
+   "lang": "el",
+   "title": "φοβάμαι — presente, imperfecto y aoristo",
+   "model_lexeme": "el:φοβάμαι:verb:1",
+   "columns": [
+    "Presente",
+    "Imperfecto",
+    "Aoristo"
+   ],
+   "rows": [
+    {
+     "label": "1.ª sg.",
+     "cells": [
+      "φοβάμαι",
+      "φοβόμουν",
+      "φοβήθηκα"
+     ]
+    },
+    {
+     "label": "2.ª sg.",
+     "cells": [
+      "φοβάσαι",
+      "φοβόσουν",
+      "φοβήθηκες"
+     ]
+    },
+    {
+     "label": "3.ª sg.",
+     "cells": [
+      "φοβάται",
+      "φοβόταν",
+      "φοβήθηκε"
+     ]
+    },
+    {
+     "label": "1.ª pl.",
+     "cells": [
+      "φοβόμαστε",
+      "φοβόμασταν",
+      "φοβηθήκαμε"
+     ]
+    },
+    {
+     "label": "2.ª pl.",
+     "cells": [
+      "φοβάστε",
+      "φοβόσασταν",
+      "φοβηθήκατε"
+     ]
+    },
+    {
+     "label": "3.ª pl.",
+     "cells": [
+      "φοβούνται",
+      "φοβόντουσαν",
+      "φοβήθηκαν"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "hunspell_el",
+     "unimorph_ell"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "el:table:dep-koimamai",
+   "lang": "el",
+   "title": "κοιμάμαι — presente, imperfecto y aoristo",
+   "model_lexeme": "el:κοιμάμαι:verb:1",
+   "columns": [
+    "Presente",
+    "Imperfecto",
+    "Aoristo"
+   ],
+   "rows": [
+    {
+     "label": "1.ª sg.",
+     "cells": [
+      "κοιμάμαι",
+      "κοιμόμουν",
+      "κοιμήθηκα"
+     ]
+    },
+    {
+     "label": "2.ª sg.",
+     "cells": [
+      "κοιμάσαι",
+      "κοιμόσουν",
+      "κοιμήθηκες"
+     ]
+    },
+    {
+     "label": "3.ª sg.",
+     "cells": [
+      "κοιμάται",
+      "κοιμόταν",
+      "κοιμήθηκε"
+     ]
+    },
+    {
+     "label": "1.ª pl.",
+     "cells": [
+      "κοιμόμαστε",
+      "κοιμόμασταν",
+      "κοιμηθήκαμε"
+     ]
+    },
+    {
+     "label": "2.ª pl.",
+     "cells": [
+      "κοιμάστε",
+      "κοιμόσασταν",
+      "κοιμηθήκατε"
+     ]
+    },
+    {
+     "label": "3.ª pl.",
+     "cells": [
+      "κοιμούνται",
+      "κοιμόντουσαν",
+      "κοιμήθηκαν"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "hunspell_el",
+     "unimorph_ell"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "el:table:perfect-tenses",
+   "lang": "el",
+   "title": "Tiempos compuestos",
+   "columns": [
+    "Formación",
+    "Ejemplo"
+   ],
+   "rows": [
+    {
+     "label": "Perfecto",
+     "cells": [
+      "έχω + forma invariable (απαρέμφατο)",
+      "έχω γράψει, έχω γραφτεί"
+     ]
+    },
+    {
+     "label": "Pluscuamperfecto",
+     "cells": [
+      "είχα + forma invariable",
+      "είχα γράψει"
+     ]
+    },
+    {
+     "label": "Futuro perfecto",
+     "cells": [
+      "θα έχω + forma invariable",
+      "θα έχω γράψει"
+     ]
+    },
+    {
+     "label": "Perfecto resultativo (alternativo)",
+     "cells": [
+      "έχω / είμαι + participio pasivo",
+      "το έχω γραμμένο, είναι γραμμένο"
+     ]
+    }
+   ],
+   "note": "La forma invariable coincide con la 3.ª sg. del subjuntivo perfectivo: γράψει, αγαπήσει; pasiva: γραφτεί, αγαπηθεί.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "tabla redactada; ejemplos comprobados contra el léxico"
+    ]
+   }
+  },
+  {
+   "id": "el:table:conditionals",
+   "lang": "el",
+   "title": "Oraciones condicionales",
+   "columns": [
+    "Prótasis (αν / εάν)",
+    "Apódosis",
+    "Ejemplo"
+   ],
+   "rows": [
+    {
+     "label": "Real (presente / general)",
+     "cells": [
+      "αν + presente",
+      "presente / imperativo",
+      "Αν βρέχει, μένω σπίτι."
+     ]
+    },
+    {
+     "label": "Real (futuro)",
+     "cells": [
+      "αν + subjuntivo perf.",
+      "θα + subjuntivo perf.",
+      "Αν έρθεις, θα φάμε μαζί."
+     ]
+    },
+    {
+     "label": "Potencial / irreal de presente",
+     "cells": [
+      "αν + imperfecto",
+      "θα + imperfecto",
+      "Αν είχα λεφτά, θα αγόραζα σπίτι."
+     ]
+    },
+    {
+     "label": "Irreal de pasado",
+     "cells": [
+      "αν + pluscuamperfecto (o imperf.)",
+      "θα + pluscuamperfecto (o imperf.)",
+      "Αν είχες έρθει, θα τον είχες δει."
+     ]
+    }
+   ],
+   "note": "En el habla el irreal de pasado se forma a menudo con imperfecto en ambas partes: Αν ερχόσουν, θα τον έβλεπες.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "tabla redactada; ejemplos comprobados contra el léxico"
+    ]
+   }
+  },
+  {
+   "id": "el:table:connectors",
+   "lang": "el",
+   "title": "Conectores del discurso",
+   "columns": [
+    "Valor",
+    "Conectores"
+   ],
+   "rows": [
+    {
+     "label": "Adición",
+     "cells": [
+      "επίσης, επιπλέον, επιπροσθέτως, εξάλλου, ακόμη"
+     ]
+    },
+    {
+     "label": "Oposición",
+     "cells": [
+      "αλλά, όμως, ωστόσο, εντούτοις, αντίθετα, ενώ"
+     ]
+    },
+    {
+     "label": "Concesión",
+     "cells": [
+      "αν και, παρόλο που, μολονότι, έστω κι αν, παρά το γεγονός ότι"
+     ]
+    },
+    {
+     "label": "Causa",
+     "cells": [
+      "επειδή, γιατί, αφού, καθώς, διότι (culto)"
+     ]
+    },
+    {
+     "label": "Consecuencia",
+     "cells": [
+      "οπότε, επομένως, συνεπώς, άρα, γι' αυτό, ώστε"
+     ]
+    },
+    {
+     "label": "Finalidad",
+     "cells": [
+      "για να, ώστε να, προκειμένου να"
+     ]
+    },
+    {
+     "label": "Reformulación / conclusión",
+     "cells": [
+      "δηλαδή, με άλλα λόγια, εν κατακλείδι, συμπερασματικά"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "tabla redactada; ejemplos comprobados contra el léxico"
+    ]
+   }
+  },
+  {
+   "id": "el:table:learned-declension",
+   "lang": "el",
+   "title": "Declinaciones cultas frecuentes",
+   "columns": [
+    "Nom. sg.",
+    "Gen. sg.",
+    "Nom. pl.",
+    "Gen. pl."
+   ],
+   "rows": [
+    {
+     "label": "Femeninos en -ος",
+     "cells": [
+      "η μέθοδος",
+      "της μεθόδου",
+      "οι μέθοδοι",
+      "των μεθόδων"
+     ]
+    },
+    {
+     "label": "Femeninos en -η (culto)",
+     "cells": [
+      "η πόλη",
+      "της πόλης / πόλεως",
+      "οι πόλεις",
+      "των πόλεων"
+     ]
+    },
+    {
+     "label": "Neutros en -ος",
+     "cells": [
+      "το μέγεθος",
+      "του μεγέθους",
+      "τα μεγέθη",
+      "των μεγεθών"
+     ]
+    },
+    {
+     "label": "Neutros en -ον",
+     "cells": [
+      "το καθήκον",
+      "του καθήκοντος",
+      "τα καθήκοντα",
+      "των καθηκόντων"
+     ]
+    },
+    {
+     "label": "Neutros en -ός / -ώς",
+     "cells": [
+      "το γεγονός",
+      "του γεγονότος",
+      "τα γεγονότα",
+      "των γεγονότων"
+     ]
+    },
+    {
+     "label": "Adjetivos en -ων",
+     "cells": [
+      "ενδιαφέρων",
+      "ενδιαφέροντος",
+      "ενδιαφέροντες",
+      "ενδιαφερόντων"
+     ]
+    }
+   ],
+   "note": "Formas heredadas de la katharévousa, normales en la lengua escrita y en el registro formal oral.",
    "provenance": {
     "status": "ai_draft",
     "sources": [
