@@ -62,3 +62,22 @@ OVERRIDES.update({
              "SET": {("N", "ESS", "SG"): "пру́де"}, "ADD": [(("N", "LOC", "SG"), "пруду́")]},
     "мечта": {"why": "Genitivo plural sin uso normativo (OpenRussian da мечта́ний, que es de мечта́ние); se omite.", "DROP": [("N", "GEN", "PL")]},
 })
+_PL = [("N", c, "PL") for c in ("NOM", "GEN", "DAT", "ACC", "INS", "ESS")]
+OVERRIDES.update({
+    "выдержать": {"why": "Imperativo estándar вы́держи, вы́держите.", "SET": {("V", "IMP", "2", "SG"): "вы́держи", ("V", "IMP", "2", "PL"): "вы́держите"}},
+    "мелкий": {"why": "Acento del comparativo añadido (ме́льче).", "SET": {("ADJ", "CMPR"): "ме́льче"}},
+    "пол": {"why": "Preposicional о по́ле y locativo на полу́.", "SET": {("N", "ESS", "SG"): "по́ле"}, "ADD": [(("N", "LOC", "SG"), "полу́")]},
+    "тайга": {"why": "Sin plural de uso.", "DROP": _PL},
+    "насекомое": {"why": "Neutro animado: el acusativo singular coincide con el nominativo (насеко́мое).", "SET": {("N", "ACC", "SG"): "насеко́мое"}},
+    "сирень": {"why": "Inanimado: acusativo plural сире́ни.", "SET": {("N", "ACC", "PL"): "сире́ни"}},
+    "ничья": {"why": "Plural sin uso habitual; se omite.", "DROP": _PL},
+    "лыжник": {"why": "Animado: acusativo = genitivo (лы́жника, лы́жников).", "SET": {("N", "ACC", "SG"): "лы́жника", ("N", "ACC", "PL"): "лы́жников"}},
+})
+MANUAL_ACCENT.update({"голубь": "го́лубь"})
+OVERRIDES.update({"промокнуть": {"why": "Errata en OpenRussian: futuro 2.ª sg. промо́кнешь.", "SET": {("V", "FUT", "2", "SG"): "промо́кнешь"}}})
+MANUAL_ACCENT.update({"издалека": "издалека́"})
+OVERRIDES.update({
+    "подружка": {"why": "Animado: acusativo plural = genitivo (подру́жек).", "SET": {("N", "ACC", "PL"): "подру́жек"}},
+    "невестка": {"why": "Animado: acusativo plural = genitivo (неве́сток).", "SET": {("N", "ACC", "PL"): "неве́сток"}},
+    "компьютерный": {"why": "Errata en OpenRussian: instrumental компью́терным.", "SET": {("ADJ", "INS", "MASC", "SG"): "компью́терным", ("ADJ", "INS", "NEUT", "SG"): "компью́терным"}},
+})

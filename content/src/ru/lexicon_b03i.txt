@@ -1,0 +1,82 @@
+# Bloque 3 (i): sustantivos y adjetivos complementarios
+анкета|noun||cuestionario; formulario|comunicacion|Заполните анкету.|Rellene el formulario.|
+справка|noun||certificado; información|comunicacion|Справка от врача.|Justificante médico.|
+удостоверение|noun||carné; certificado|sociedad|Удостоверение личности.|Documento de identidad.|
+квитанция|noun||recibo|economia|Квитанция об оплате.|Recibo de pago.|
+договорённость|noun||acuerdo|comunicacion|У нас есть договорённость.|Tenemos un acuerdo.|
+переписка|noun||correspondencia|comunicacion|Деловая переписка.|Correspondencia comercial.|
+соседка|noun||vecina|personas|Моя соседка.|Mi vecina.|
+подружка|noun||amiguita; amiga|personas|Подружки болтают.|Las amigas charlan.|
+приятель|noun||amigo; conocido|personas|Старый приятель.|Un viejo amigo.|
+знакомство|noun||conocimiento (de alguien)|personas|Приятное знакомство.|Un placer conocerle.|
+возлюбленный|noun||amado|emociones|Её возлюбленный.|Su amado.|Sustantivo de declinación adjetival.
+супруг|noun||esposo|familia|Её супруг.|Su esposo.|
+супруга|noun||esposa|familia|Его супруга.|Su esposa.|
+отчим|noun||padrastro|familia|Отчим воспитал его.|Su padrastro lo crió.|
+мачеха|noun||madrastra|familia|Злая мачеха.|La madrastra mala.|
+зять|noun||yerno; cuñado|familia|Мой зять.|Mi yerno.|
+невестка|noun||nuera; cuñada|familia|Моя невестка.|Mi nuera.|
+тесть|noun||suegro (padre de la esposa)|familia|Тесть приехал.|Ha venido el suegro.|
+свёкор|noun||suegro (padre del marido)|familia|Свёкор живёт с нами.|El suegro vive con nosotros.|
+наследство|noun||herencia|familia|Он получил наследство.|Recibió una herencia.|
+поколение|noun||generación|sociedad|Молодое поколение.|La generación joven.|
+предок|noun||antepasado|familia|Наши предки.|Nuestros antepasados.|
+потомок|noun||descendiente|familia|Потомки Пу'шкина.|Los descendientes de Pushkin.|
+младенец|noun||bebé|familia|Новорождённый младенец.|Un bebé recién nacido.|
+малыш|noun||pequeño; peque|familia|Малыш спит.|El peque duerme.|
+няня|noun||niñera|familia|Няня гуляет с детьми.|La niñera pasea con los niños.|
+коляска|noun||carrito de bebé|familia|Детская коляска.|Carrito de bebé.|
+пелёнка|noun||pañal (de tela)|familia|Поменять пелёнку.|Cambiar el pañal.|
+соска|noun||chupete|familia|Малыш с соской.|El bebé con chupete.|
+колыбель|noun||cuna|familia|Колыбельная песня.|Canción de cuna.|
+сказочник|noun||cuentista|cultura|Знаменитый сказочник.|Un famoso cuentista.|
+волшебник|noun||mago|cultura|Добрый волшебник.|Un mago bueno.|
+принцесса|noun||princesa|cultura|Сказка о принцессе.|Un cuento sobre una princesa.|
+королева|noun||reina|sociedad|Английская королева.|La reina de Inglaterra.|
+царь|noun||zar|sociedad|Русский царь.|El zar ruso.|
+дворянин|noun||noble|sociedad|Он был дворянином.|Era noble.|
+крестьянин|noun||campesino|sociedad|Русские крестьяне.|Los campesinos rusos.|Plural крестья́не.
+купец|noun||mercader|economia|Богатый купец.|Un mercader rico.|
+революция|noun||revolución|sociedad|Октябрьская революция.|La Revolución de Octubre.|
+империя|noun||imperio|sociedad|Российская империя.|El Imperio ruso.|
+блокада|noun||bloqueo; sitio|sociedad|Блокада Ленингра'да.|El sitio de Leningrado.|
+мемориал|noun||memorial|cultura|Военный мемориал.|Memorial de guerra.|
+архив|noun||archivo|cultura|Государственный архив.|Archivo estatal.|
+документальный|adj||documental|medios|Документальный фильм.|Documental.|
+культурный|adj||cultural; culto|cultura|Культурный человек.|Una persona culta.|
+литературный|adj||literario|cultura|Литературный язык.|Lengua literaria.|
+музыкальный|adj||musical|cultura|Музыкальная школа.|Escuela de música.|
+художественный|adj||artístico|cultura|Художественный фильм.|Largometraje de ficción.|
+театральный|adj||teatral|cultura|Театральный сезон.|Temporada teatral.|
+религиозный|adj||religioso|cultura|Религиозный праздник.|Fiesta religiosa.|
+православный|adj||ortodoxo|cultura|Православная церковь.|La Iglesia ortodoxa.|
+праздничный|adj||festivo|cultura|Праздничный у'жин.|Cena festiva.|
+новогодний|adj||de Año Nuevo|cultura|Новогодняя ёлка.|Árbol de Año Nuevo.|
+семейный|adj||familiar|familia|Семейный праздник.|Fiesta familiar.|
+школьный|adj||escolar|educacion|Школьная форма.|Uniforme escolar.|
+студенческий|adj||estudiantil|educacion|Студенческий билет.|Carné de estudiante.|
+университетский|adj||universitario|educacion|Университетский городок.|Campus universitario.|
+профессиональный|adj||profesional|trabajo|Профессиональный спорт.|Deporte profesional.|
+финансовый|adj||financiero|economia|Финансовый кризис.|Crisis financiera.|
+банковский|adj||bancario|economia|Банковская карта.|Tarjeta bancaria.|
+торговый|adj||comercial|economia|Торговый центр.|Centro comercial.|
+промышленный|adj||industrial|economia|Промышленный город.|Ciudad industrial.|
+железнодорожный|adj||ferroviario|transporte|Железнодорожный вокзал.|Estación de ferrocarril.|
+пассажирский|adj||de pasajeros|transporte|Пассажирский поезд.|Tren de pasajeros.|
+лечебный|adj||curativo|salud|Лечебные травы.|Hierbas medicinales.|
+компьютерный|adj||informático|tecnologia|Компьютерная игра.|Videojuego.|
+цифровой|adj||digital|tecnologia|Цифровая камера.|Cámara digital.|
+электронный|adj||electrónico|tecnologia|Электронная почта.|Correo electrónico.|
+мобильный|adj||móvil|tecnologia|Мобильный телефон.|Teléfono móvil.|
+сетевой|adj||de red|tecnologia|Сетевой магазин.|Cadena de tiendas.|
+лесной|adj||forestal; del bosque|naturaleza|Лесная дорога.|Camino del bosque.|
+речной|adj||fluvial|naturaleza|Речной порт.|Puerto fluvial.|
+горный|adj||de montaña|naturaleza|Горный воздух.|Aire de montaña.|
+полевой|adj||de campo|naturaleza|Полевые цветы.|Flores silvestres.|
+дикий|adj||salvaje|naturaleza|Дикие животные.|Animales salvajes.|
+солнечный|adj||soleado|tiempo|Солнечный день.|Un día soleado.|
+дождливый|adj||lluvioso|tiempo|Дождливая погода.|Tiempo lluvioso.|
+снежный|adj||nevado|tiempo|Снежная зима.|Un invierno con mucha nieve.|
+ветреный|adj||ventoso|tiempo|Ветреный день.|Un día ventoso.|
+облачный|adj||nublado|tiempo|Облачное не'бо.|Cielo nublado.|
+морозный|adj||helado|tiempo|Морозное утро.|Una mañana helada.|

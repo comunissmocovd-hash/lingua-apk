@@ -1,0 +1,103 @@
+# Bloque 3 (a): sustantivos abstractos y de sociedad (B1-B2)
+беспокойство|noun||preocupación; inquietud|emociones|Простите за беспокойство.|Perdone la molestia.|
+благополучие|noun||bienestar|abstracto|Благополучие семьи.|El bienestar de la familia.|
+бедность|noun||pobreza|sociedad|Борьба с бедностью.|La lucha contra la pobreza.|
+богатство|noun||riqueza|economia|Природные богатства.|Riquezas naturales.|
+вера|noun||fe; creencia|cultura|Вера в Бога.|La fe en Dios.|
+верность|noun||fidelidad|emociones|Соба'чья верность.|Fidelidad canina.|
+вина|noun||culpa|emociones|Это не твоя вина.|No es culpa tuya.|
+внешность|noun||aspecto físico|personas|Приятная внешность.|Un aspecto agradable.|
+возмущение|noun||indignación|emociones|Это вызвало возмущение.|Eso provocó indignación.|
+воображение|noun||imaginación|abstracto|У него богатое воображение.|Tiene mucha imaginación.|
+впечатление|noun||impresión|emociones|Какое впечатление?|¿Qué impresión te ha causado?|
+выгода|noun||beneficio; provecho|economia|Это большая выгода для всех.|Es una gran ventaja para todos.|
+гнев|noun||ira|emociones|Он не скрывал гнева.|No ocultaba su ira.|
+голосование|noun||votación|sociedad|Голосование прошло спокойно.|La votación transcurrió con calma.|
+грусть|noun||tristeza|emociones|Лёгкая грусть.|Una ligera tristeza.|
+доброта|noun||bondad|personas|Спасибо за доброту'.|Gracias por tu bondad.|
+достоинство|noun||dignidad; virtud|personas|У каждого есть свои достоинства.|Cada uno tiene sus virtudes.|
+доказательство|noun||prueba|sociedad|У вас есть доказательства?|¿Tiene pruebas?|
+жадность|noun||codicia; avaricia|personas|Жадность — это порок.|La avaricia es un vicio.|
+жестокость|noun||crueldad|sociedad|Жестокость к животным.|Crueldad con los animales.|
+забота|noun||cuidado; preocupación|emociones|Спасибо за заботу.|Gracias por preocuparte.|
+заявление|noun||solicitud; declaración|trabajo|Напишите заявление.|Escriba una solicitud.|
+здравоохранение|noun||sanidad|salud|Система здравоохранения.|El sistema sanitario.|
+знание|noun||conocimiento|educacion|Знание — сила.|El conocimiento es poder.|
+зрение|noun||vista (sentido)|salud|У меня плохое зрение.|Tengo mala vista.|
+изобретение|noun||invento|tecnologia|Великое изобретение.|Un gran invento.|
+искренность|noun||sinceridad|personas|Ценю твою искренность.|Valoro tu sinceridad.|
+исключение|noun||excepción|abstracto|Нет пра'вил без исключений.|No hay regla sin excepción.|
+конкуренция|noun||competencia|economia|Сильная конкуренция.|Fuerte competencia.|
+конфликт|noun||conflicto|sociedad|Военный конфликт.|Un conflicto armado.|
+коррупция|noun||corrupción|sociedad|Борьба с коррупцией.|La lucha contra la corrupción.|
+кризис|noun||crisis|economia|Экономический кризис.|Crisis económica.|
+критика|noun||crítica|comunicacion|Он не любит критику.|No le gusta la crítica.|
+лень|noun||pereza|personas|Мне лень идти.|Me da pereza ir.|мне лень = me da pereza.
+ложь|noun||mentira|comunicacion|Это ложь!|¡Es mentira!|
+любопытство|noun||curiosidad|emociones|Из любопытства.|Por curiosidad.|
+меньшинство|noun||minoría|sociedad|Национальные меньшинства.|Minorías nacionales.|
+милосердие|noun||misericordia; caridad|cultura|Сестра милосердия.|Hermana de la caridad.|
+мужество|noun||valentía|personas|Нужно мужество.|Hace falta valor.|
+насилие|noun||violencia|sociedad|Нет насилию!|¡No a la violencia!|
+независимость|noun||independencia|sociedad|День независимости.|Día de la independencia.|
+неудача|noun||fracaso; mala suerte|abstracto|Это была неудача.|Fue un fracaso.|
+обида|noun||ofensa; resentimiento|emociones|Он забыл обиду.|Olvidó la ofensa.|
+обязанность|noun||obligación; deber|trabajo|Мои обязанности.|Mis obligaciones.|
+одиночество|noun||soledad|emociones|Он боится одиночества.|Teme la soledad.|
+окружение|noun||entorno|abstracto|Его окружение.|Su entorno.|
+оптимизм|noun||optimismo|emociones|Смотреть с оптимизмом.|Mirar con optimismo.|
+ответственность|noun||responsabilidad|trabajo|Это моя ответственность.|Es mi responsabilidad.|
+отчаяние|noun||desesperación|emociones|В отчаянии.|Desesperado.|
+паника|noun||pánico|emociones|Без паники!|¡Sin pánico!|
+переговоры|noun||negociaciones|sociedad|Переговоры продолжаются.|Las negociaciones continúan.|Solo plural.
+поведение|noun||comportamiento|personas|Хорошее поведение.|Buen comportamiento.|
+подозрение|noun||sospecha|sociedad|Он под подозрением.|Está bajo sospecha.|
+понимание|noun||comprensión|comunicacion|Спасибо за понимание.|Gracias por su comprensión.|
+потребность|noun||necesidad|abstracto|Основные потребности.|Necesidades básicas.|
+предательство|noun||traición|emociones|Это предательство!|¡Es una traición!|
+предупреждение|noun||advertencia|comunicacion|Последнее предупреждение.|Último aviso.|
+привилегия|noun||privilegio|sociedad|Это большая привилегия.|Es un gran privilegio.|
+признак|noun||señal; síntoma|abstracto|Признаки болезни.|Síntomas de la enfermedad.|
+противоречие|noun||contradicción|abstracto|Здесь есть противоречие.|Aquí hay una contradicción.|
+развлечение|noun||diversión|tiempo_libre|Развлечения для детей.|Diversiones para niños.|
+раздражение|noun||irritación|emociones|Он говорил с раздражением.|Hablaba con irritación.|
+разнообразие|noun||variedad|abstracto|Большое разнообразие.|Gran variedad.|
+разочарование|noun||decepción|emociones|Какое разочарование!|¡Qué decepción!|
+расизм|noun||racismo|sociedad|Нет расизму!|¡No al racismo!|
+реформа|noun||reforma|sociedad|Реформа образования.|Reforma educativa.|
+решимость|noun||determinación|personas|Он полон решимости.|Está lleno de determinación.|
+риск|noun||riesgo|abstracto|Это большой риск.|Es un gran riesgo.|
+свидание|noun||cita (romántica)|personas|У них свидание.|Tienen una cita.|
+скромность|noun||modestia|personas|Ложная скромность.|Falsa modestia.|
+слабость|noun||debilidad|salud|Чувствую слабость.|Siento debilidad.|
+слух|noun||oído; rumor|salud|Ходят слухи.|Corren rumores.|
+смелость|noun||valentía; audacia|personas|Наберись смелости.|Ármate de valor.|
+сомнение|noun||duda|abstracto|Без сомнения.|Sin duda.|
+сочувствие|noun||compasión; condolencia|emociones|Примите моё сочувствие.|Le acompaño en el sentimiento.|
+спокойствие|noun||calma|emociones|Сохраняйте спокойствие.|Mantengan la calma.|
+справедливость|noun||justicia|sociedad|Где справедливость?|¿Dónde está la justicia?|
+стремление|noun||aspiración; afán|abstracto|Стремление к знаниям.|Afán de conocimiento.|
+тайна|noun||secreto; misterio|comunicacion|Это тайна.|Es un secreto.|
+талант|noun||talento|personas|У неё талант.|Tiene talento.|
+творчество|noun||creación; obra (artística)|cultura|Творчество Пу'шкина.|La obra de Pushkin.|
+терроризм|noun||terrorismo|sociedad|Борьба с терроризмом.|La lucha contra el terrorismo.|
+толпа|noun||multitud|ciudad|Большая толпа.|Una gran multitud.|
+тревога|noun||alarma; ansiedad|emociones|Ложная тревога.|Falsa alarma.|
+угроза|noun||amenaza|sociedad|Угроза здоровью.|Amenaza para la salud.|
+удача|noun||suerte|emociones|Удачи!|¡Suerte!|
+удовольствие|noun||placer|emociones|С удовольствием!|¡Con mucho gusto!|
+ужас|noun||horror|emociones|Какой ужас!|¡Qué horror!|
+уверенность|noun||seguridad; confianza|emociones|Уверенность в себе.|Confianza en uno mismo.|
+умение|noun||habilidad|trabajo|Умение слушать.|La habilidad de escuchar.|
+упрямство|noun||terquedad|personas|Его упрямство.|Su terquedad.|
+усталость|noun||cansancio|salud|Я чувствую усталость.|Siento cansancio.|
+уступка|noun||concesión|comunicacion|Пойти на уступки.|Hacer concesiones.|
+хитрость|noun||astucia|personas|Военная хитрость.|Estratagema.|
+храбрость|noun||valentía|personas|Он показал храбрость.|Mostró valentía.|
+ценность|noun||valor|abstracto|Семейные ценности.|Valores familiares.|
+чудо|noun||milagro|cultura|Это чудо!|¡Es un milagro!|
+щедрость|noun||generosidad|personas|Спасибо за щедрость.|Gracias por la generosidad.|
+эгоизм|noun||egoísmo|personas|Это чистый эгоизм.|Es puro egoísmo.|
+юмор|noun||humor|emociones|Чувство юмора.|Sentido del humor.|
+явление|noun||fenómeno|abstracto|Природное явление.|Fenómeno natural.|
+ярость|noun||furia|emociones|В ярости.|Furioso.|

@@ -1,0 +1,118 @@
+# Bloque 3 (d): sustantivos concretos (B1-B2)
+аптечка|noun||botiquín|salud|Аптечка в машине.|Botiquín en el coche.|
+бинт|noun||venda|salud|Перевяжи рану бинтом.|Venda la herida.|
+витамин|noun||vitamina|salud|Витамины для детей.|Vitaminas para niños.|
+диета|noun||dieta|salud|Я на диете.|Estoy a dieta.|
+диагноз|noun||diagnóstico|salud|Врач поставил диагноз.|El médico dio el diagnóstico.|
+градусник|noun||termómetro|salud|Поставь градусник.|Ponte el termómetro.|
+поликлиника|noun||ambulatorio|salud|Я иду в поликлинику.|Voy al ambulatorio.|
+прививка|noun||vacuna|salud|Сделать прививку.|Vacunarse.|
+хирург|noun||cirujano|salud|Опытный хирург.|Un cirujano experimentado.|
+стоматолог|noun||dentista|salud|Запись к стоматологу.|Cita con el dentista.|
+терапевт|noun||médico de cabecera|salud|Сначала к терапевту.|Primero al médico de cabecera.|
+травма|noun||lesión; trauma|salud|Спортивная травма.|Lesión deportiva.|
+перелом|noun||fractura|salud|Перелом руки.|Fractura de brazo.|
+синяк|noun||moratón|salud|У меня синяк на ноге.|Tengo un moratón en la pierna.|
+ожог|noun||quemadura|salud|Ожог от солнца.|Quemadura solar.|
+бессонница|noun||insomnio|salud|У меня бессонница.|Tengo insomnio.|
+пот|noun||sudor|cuerpo|Он весь в поту.|Está empapado en sudor.|
+дыхание|noun||respiración|cuerpo|Задержи дыхание.|Contén la respiración.|
+сердцебиение|noun||latido del corazón|salud|Учащённое сердцебиение.|Taquicardia.|
+пятка|noun||talón|cuerpo|Болит пятка.|Me duele el talón.|
+локоть|noun||codo|cuerpo|Ушиб локтя.|Golpe en el codo.|
+запястье|noun||muñeca (anatomía)|cuerpo|Часы на запястье.|Reloj en la muñeca.|
+ресница|noun||pestaña|cuerpo|Длинные ресницы.|Pestañas largas.|
+борода|noun||barba|cuerpo|У него борода.|Tiene barba.|
+усы|noun||bigote|cuerpo|Дедушка с усами.|El abuelo con bigote.|Solo plural.
+причёска|noun||peinado|cuerpo|Новая причёска.|Un peinado nuevo.|
+косметика|noun||cosmética; maquillaje|cuerpo|Она не пользуется косметикой.|No usa maquillaje.|
+мыло|noun||jabón|casa|Вымой руки с мылом.|Lávate las manos con jabón.|
+полотенце|noun||toalla|casa|Чистое полотенце.|Una toalla limpia.|
+расчёска|noun||peine|casa|Где моя расчёска?|¿Dónde está mi peine?|
+ножницы|noun||tijeras|casa|Дай ножницы.|Dame las tijeras.|Solo plural.
+веник|noun||escoba|casa|Подмети веником.|Barre con la escoba.|
+ведро|noun||cubo|casa|Ведро воды.|Un cubo de agua.|
+тряпка|noun||trapo|casa|Вытри стол тряпкой.|Limpia la mesa con un trapo.|
+порошок|noun||polvo; detergente|casa|Стиральный порошок.|Detergente.|
+кран|noun||grifo; grúa|casa|Закрой кран.|Cierra el grifo.|
+потолок|noun||techo|casa|Высокий потолок.|Techo alto.|
+пол|noun||suelo; sexo|casa|Мой пол.|Friega el suelo.|
+подоконник|noun||alféizar|casa|Цветы на подоконнике.|Flores en el alféizar.|
+камин|noun||chimenea|casa|Мы сидим у камина.|Estamos junto a la chimenea.|
+кладовка|noun||despensa; trastero|casa|Банки в кладовке.|Los tarros están en la despensa.|
+прихожая|noun||recibidor|casa|Обувь в прихожей.|Los zapatos están en el recibidor.|Sustantivo de declinación adjetival.
+спальня|noun||dormitorio|casa|Спальня на втором этаже.|El dormitorio está en el segundo piso.|
+гостиная|noun||sala de estar|casa|Мы в гостиной.|Estamos en la sala.|Sustantivo de declinación adjetival.
+квартплата|noun||gastos de comunidad y suministros|casa|Квартплата выросла.|Han subido los gastos del piso.|
+хозяин|noun||dueño; anfitrión|casa|Хозяин квартиры.|El dueño del piso.|Plural хозя́ева.
+хозяйка|noun||dueña; anfitriona; ama de casa|casa|Хозяйка дома.|La anfitriona.|
+жилец|noun||inquilino|casa|Новые жильцы.|Nuevos inquilinos.|
+ремонт|noun||reforma; reparación|casa|Мы делаем ремонт.|Estamos de reformas.|
+инструмент|noun||herramienta; instrumento|trabajo|Ящик с инструментами.|Caja de herramientas.|
+молоток|noun||martillo|trabajo|Дай молоток.|Dame el martillo.|
+гвоздь|noun||clavo|trabajo|Забей гвоздь.|Clava el clavo.|
+отвёртка|noun||destornillador|trabajo|Нужна отвёртка.|Hace falta un destornillador.|
+верёвка|noun||cuerda|trabajo|Длинная верёвка.|Una cuerda larga.|
+клей|noun||pegamento|trabajo|Тюбик клея.|Un tubo de pegamento.|
+краска|noun||pintura|casa|Банка краски.|Un bote de pintura.|
+кисть|noun||pincel; mano|cultura|Художник держит кисть.|El pintor sostiene el pincel.|
+холст|noun||lienzo|cultura|Картина на холсте.|Cuadro sobre lienzo.|
+рамка|noun||marco|casa|Фото в рамке.|Foto enmarcada.|
+ваза|noun||jarrón|casa|Цветы в вазе.|Flores en el jarrón.|
+свеча|noun||vela|casa|Зажги свечу.|Enciende una vela.|
+спичка|noun||cerilla|casa|Коробок спичек.|Una caja de cerillas.|
+зажигалка|noun||mechero|casa|У тебя есть зажигалка?|¿Tienes mechero?|
+сигарета|noun||cigarrillo|salud|Пачка сигарет.|Un paquete de cigarrillos.|
+пепельница|noun||cenicero|casa|Где пепельница?|¿Dónde está el cenicero?|
+кофеварка|noun||cafetera|casa|Новая кофеварка.|Una cafetera nueva.|
+чайник|noun||tetera; hervidor|casa|Поставь чайник.|Pon el hervidor.|
+морозилка|noun||congelador|casa|Мясо в морозилке.|La carne está en el congelador.|
+духовка|noun||horno|casa|Пирог в духовке.|La empanada está en el horno.|
+посудомойка|noun||lavavajillas|casa|Поставь посуду в посудомойку.|Mete los platos en el lavavajillas.|
+крупа|noun||cereal (grano)|comida|Гречневая крупа.|Trigo sarraceno.|
+гречка|noun||trigo sarraceno|comida|Гречка с молоком.|Trigo sarraceno con leche.|
+овсянка|noun||copos de avena; gachas|comida|Овсянка на завтрак.|Gachas de avena para desayunar.|
+рис|noun||arroz|comida|Рис с овощами.|Arroz con verduras.|
+макароны|noun||pasta|comida|Макароны с сыром.|Pasta con queso.|Solo plural.
+котлета|noun||filete ruso; croqueta de carne|comida|Котлеты с пюре.|Filetes rusos con puré.|
+пюре|noun||puré|comida|Карто'фельное пюре.|Puré de patatas.|Indeclinable.
+бутерброд|noun||bocadillo; tosta|comida|Бутерброд с сыром.|Tosta de queso.|
+салат|noun||ensalada|comida|Салат из помидоров.|Ensalada de tomate.|
+борщ|noun||borsch|comida|Тарелка борща.|Un plato de borsch.|
+щи|noun||sopa de col (shchi)|comida|Щи да каша — пища наша.|La sopa de col y las gachas son nuestro alimento.|Solo plural.
+икра|noun||caviar; huevas|comida|Красная икра.|Huevas de salmón.|
+селёдка|noun||arenque|comida|Селёдка под шубой.|Arenque bajo abrigo (ensalada).|
+лосось|noun||salmón|comida|Жареный лосось.|Salmón a la plancha.|
+креветка|noun||gamba|comida|Креветки с чесноком.|Gambas al ajillo.|
+говядина|noun||carne de ternera|comida|Суп из говядины.|Sopa de ternera.|
+свинина|noun||carne de cerdo|comida|Жареная свинина.|Cerdo asado.|
+баранина|noun||carne de cordero|comida|Шашлык из баранины.|Brochetas de cordero.|
+корица|noun||canela|comida|Булочка с корицей.|Bollo de canela.|
+горчица|noun||mostaza|comida|Сосиски с горчицей.|Salchichas con mostaza.|
+майонез|noun||mayonesa|comida|Салат с майонезом.|Ensalada con mayonesa.|
+мёд|noun||miel|comida|Чай с мёдом.|Té con miel.|
+лимонад|noun||limonada; refresco|comida|Холодный лимонад.|Limonada fría.|
+квас|noun||kvas|comida,cultura|Летом пьют квас.|En verano se bebe kvas.|
+водка|noun||vodka|comida|Рюмка водки.|Un chupito de vodka.|
+коньяк|noun||coñac|comida|Бутылка коньяка.|Una botella de coñac.|
+рюмка|noun||copita|comida|Рюмка коньяка.|Una copita de coñac.|
+бокал|noun||copa|comida|Бокал вина.|Una copa de vino.|
+кружка|noun||taza grande; jarra|comida|Кружка пива.|Una jarra de cerveza.|
+поднос|noun||bandeja|comida|Официант с подносом.|Un camarero con una bandeja.|
+салфетка|noun||servilleta|comida|Дайте салфетку.|Deme una servilleta.|
+чаевые|noun||propina|comida|Оставить чаевые.|Dejar propina.|Sustantivo de declinación adjetival, plural.
+столовая|noun||comedor; cantina|comida|Студенческая столовая.|Comedor universitario.|Sustantivo de declinación adjetival.
+буфет|noun||cafetería; aparador|comida|Буфет в театре.|La cafetería del teatro.|
+ярмарка|noun||feria|compras|Новогодняя ярмарка.|Mercadillo de Año Nuevo.|
+ларёк|noun||quiosco; puesto|compras|Газетный ларёк.|Quiosco de prensa.|
+универмаг|noun||grandes almacenes|compras|Мы ходили в универмаг.|Fuimos a los grandes almacenes.|
+примерочная|noun||probador|compras|Где примерочная?|¿Dónde está el probador?|Sustantivo de declinación adjetival.
+чек|noun||tique; recibo|compras|Возьмите чек.|Coja el tique.|
+наличные|noun||efectivo|economia|Только наличные.|Solo efectivo.|Sustantivo de declinación adjetival, plural.
+банкомат|noun||cajero automático|economia|Где банкомат?|¿Dónde hay un cajero?|
+валюта|noun||divisa|economia|Обмен валюты.|Cambio de divisa.|
+вклад|noun||depósito; contribución|economia|Вклад в банке.|Depósito bancario.|
+бюджет|noun||presupuesto|economia|Семейный бюджет.|Presupuesto familiar.|
+инфляция|noun||inflación|economia|Инфляция растёт.|La inflación sube.|
+акционер|noun||accionista|economia|Собрание акционеров.|Junta de accionistas.|
+биржа|noun||bolsa (de valores)|economia|Фо'ндовая биржа.|Bolsa de valores.|

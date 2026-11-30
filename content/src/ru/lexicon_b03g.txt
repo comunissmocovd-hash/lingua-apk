@@ -1,0 +1,94 @@
+# Bloque 3 (g): vocabulario variado (B1-B2)
+абзац|noun||párrafo|educacion|Прочитайте первый абзац.|Lean el primer párrafo.|
+алфавит|noun||alfabeto|educacion|Русский алфавит.|El alfabeto ruso.|
+аспирант|noun||doctorando|educacion|Аспирант пишет диссертацию.|El doctorando escribe su tesis.|
+бакалавр|noun||graduado (grado)|educacion|Степень бакалавра.|Título de grado.|
+магистр|noun||máster (titulado)|educacion|Степень магистра.|Título de máster.|
+диссертация|noun||tesis|educacion|Защита диссертации.|Defensa de la tesis.|
+грамматика|noun||gramática|educacion|Русская грамматика.|La gramática rusa.|
+лексика|noun||léxico|educacion|Новая лексика.|Vocabulario nuevo.|
+произношение|noun||pronunciación|educacion|У него хорошее произношение.|Tiene buena pronunciación.|
+ударение|noun||acento (tónico)|educacion|Где ударение?|¿Dónde va el acento?|
+глагол|noun||verbo|educacion|Глаголы движения.|Verbos de movimiento.|
+существительное|noun||sustantivo|educacion|Существительное женского рода.|Sustantivo femenino.|Sustantivo de declinación adjetival.
+местоимение|noun||pronombre|educacion|Личное местоимение.|Pronombre personal.|
+предлог|noun||preposición; pretexto|educacion|Предлог «в».|La preposición «в».|
+одноклассник|noun||compañero de clase|educacion|Мой одноклассник.|Mi compañero de clase.|
+однокурсник|noun||compañero de curso (universidad)|educacion|Мы однокурсники.|Somos compañeros de curso.|
+общежитие|noun||residencia de estudiantes|educacion|Я живу в общежитии.|Vivo en una residencia.|
+стипендиат|noun||becario|educacion|Он стипендиат фонда.|Es becario de la fundación.|
+ректор|noun||rector|educacion|Ректор университета.|El rector de la universidad.|
+декан|noun||decano|educacion|Декан факультета.|El decano de la facultad.|
+профессор|noun||catedrático|educacion|Профессор истории.|Catedrático de historia.|
+доцент|noun||profesor titular|educacion|Доцент кафедры.|Profesor titular del departamento.|
+кафедра|noun||departamento; cátedra|educacion|Кафедра русского языка.|Departamento de lengua rusa.|
+лаборатория|noun||laboratorio|educacion|Работать в лаборатории.|Trabajar en un laboratorio.|
+вывод|noun||conclusión|abstracto|Сделать вывод.|Sacar una conclusión.|
+доклад|noun||ponencia; informe|educacion|Он сделал доклад.|Presentó una ponencia.|
+статистика|noun||estadística|numeros|По статистике.|Según la estadística.|
+цифра|noun||cifra|numeros|Последняя цифра.|La última cifra.|
+четверть|noun||cuarto; trimestre|numeros|Четверть часа'.|Un cuarto de hora.|
+десяток|noun||decena|numeros|Десяток яиц.|Una decena de huevos.|
+сотня|noun||centenar|numeros|Сотни людей.|Cientos de personas.|
+длина|noun||longitud|numeros|Длина реки.|La longitud del río.|
+ширина|noun||anchura|numeros|Ширина улицы.|La anchura de la calle.|
+высота|noun||altura|numeros|Высота горы.|La altura de la montaña.|
+глубина|noun||profundidad|numeros|Глубина озера.|La profundidad del lago.|
+расстояние|noun||distancia|lugares|На большом расстоянии.|A gran distancia.|
+поворот|noun||giro; curva|transporte|Крутой поворот.|Una curva cerrada.|
+угол|noun||esquina; ángulo|ciudad|На углу улицы.|En la esquina de la calle.|
+местность|noun||terreno; zona|lugares|Горная местность.|Zona montañosa.|
+пейзаж|noun||paisaje|naturaleza|Красивый пейзаж.|Un paisaje bonito.|
+закат|noun||puesta de sol|naturaleza|Красивый закат.|Una puesta de sol bonita.|
+рассвет|noun||amanecer|naturaleza|На рассвете.|Al amanecer.|
+сумерки|noun||crepúsculo|tiempo|Наступили сумерки.|Cayó el crepúsculo.|Solo plural.
+полночь|noun||medianoche|tiempo|В полночь.|A medianoche.|
+полдень|noun||mediodía|tiempo|В полдень.|A mediodía.|
+эпоха|noun||época|tiempo|Эпоха Возрожде'ния.|El Renacimiento.|
+юбилей|noun||aniversario (redondo)|cultura|Юбилей школы.|Aniversario del colegio.|
+годовщина|noun||aniversario|cultura|Годовщина свадьбы.|Aniversario de boda.|
+торжество|noun||celebración; triunfo|cultura|Семейное торжество.|Celebración familiar.|
+обряд|noun||rito|cultura|Свадебный обряд.|Rito nupcial.|
+церемония|noun||ceremonia|cultura|Церемония открытия.|Ceremonia de inauguración.|
+икона|noun||icono|cultura|Старинная икона.|Un icono antiguo.|
+храм|noun||templo|cultura|Храм Христа' Спасителя.|La catedral de Cristo Salvador.|
+монастырь|noun||monasterio|cultura|Древний монастырь.|Un monasterio antiguo.|
+священник|noun||sacerdote|cultura|Священник читает молитву.|El sacerdote reza.|
+молитва|noun||oración|cultura|Утренняя молитва.|Oración de la mañana.|
+пасха|noun||Pascua; pastel de Pascua|cultura|Куличи на Пасху.|Kulichi para Pascua.|
+масленица|noun||Maslenitsa (carnaval ruso)|cultura|На Масленицу едят блины.|En Maslenitsa se comen blinis.|
+фольклор|noun||folclore|cultura|Русский фольклор.|El folclore ruso.|
+легенда|noun||leyenda|cultura|Древняя легенда.|Una leyenda antigua.|
+миф|noun||mito|cultura|Греческие мифы.|Los mitos griegos.|
+сюжет|noun||argumento; trama|cultura|Сюжет фильма.|El argumento de la película.|
+персонаж|noun||personaje|cultura|Главный персонаж.|El personaje principal.|
+режиссёр|noun||director (cine, teatro)|cultura|Известный режиссёр.|Un director famoso.|
+премьера|noun||estreno|cultura|Премьера спектакля.|El estreno de la obra.|
+спектакль|noun||función; obra de teatro|cultura|Мы смотрели спектакль.|Vimos una obra de teatro.|
+антракт|noun||entreacto|cultura|В антракте.|En el entreacto.|
+аплодисменты|noun||aplausos|cultura|Громкие аплодисменты.|Fuertes aplausos.|Solo plural.
+билетёр|noun||acomodador; taquillero|cultura|Билетёр проверяет билеты.|El acomodador revisa las entradas.|
+гардероб|noun||guardarropa; armario|cultura|Сдайте пальто в гардероб.|Dejen el abrigo en el guardarropa.|
+экскурсовод|noun||guía|viajes|Экскурсовод рассказывает историю.|El guía cuenta la historia.|
+путеводитель|noun||guía (libro)|viajes|Путеводитель по Москве.|Guía de Moscú.|
+сувенир|noun||recuerdo; souvenir|viajes|Сувениры из России.|Recuerdos de Rusia.|
+открытка|noun||postal|viajes|Пришли мне открытку.|Mándame una postal.|
+марка|noun||sello; marca|comunicacion|Почтовая ма'рка.|Sello de correos.|
+конверт|noun||sobre|comunicacion|Положи письмо в конверт.|Mete la carta en el sobre.|
+посылка|noun||paquete|comunicacion|Я получил посылку.|Recibí un paquete.|
+почтальон|noun||cartero|comunicacion|Почтальон принёс письмо.|El cartero trajo una carta.|
+подписка|noun||suscripción|medios|Подписка на журнал.|Suscripción a una revista.|
+заголовок|noun||titular; título|medios|Заголовок статьи.|El titular del artículo.|
+журналистика|noun||periodismo|medios|Он изучает журналистику.|Estudia periodismo.|
+интервью|noun||entrevista|medios|Дать интервью.|Conceder una entrevista.|Indeclinable.
+ведущий|noun||presentador|medios|Ведущий программы.|El presentador del programa.|Sustantivo de declinación adjetival.
+блог|noun||blog|tecnologia|Она ведёт блог.|Tiene un blog.|
+ссылка|noun||enlace; referencia; destierro|tecnologia|Пришли ссылку.|Mándame el enlace.|
+загрузка|noun||descarga; carga|tecnologia|Загрузка файла.|Descarga del archivo.|
+обновление|noun||actualización|tecnologia|Установить обновление.|Instalar la actualización.|
+вирус|noun||virus|tecnologia,salud|Компьютерный вирус.|Virus informático.|
+принтер|noun||impresora|tecnologia|Принтер не печатает.|La impresora no imprime.|
+наушники|noun||auriculares|tecnologia|Беспроводные наушники.|Auriculares inalámbricos.|Plural.
+колонка|noun||altavoz; columna|tecnologia|Музыкальная колонка.|Altavoz.|
+пульт|noun||mando a distancia|tecnologia|Где пульт?|¿Dónde está el mando?|
+провод|noun||cable|tecnologia|Про'вод от зарядки.|El cable del cargador.|

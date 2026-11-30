@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "lang": "el",
- "generated_at": "2026-11-30T18:17:06+00:00",
+ "generated_at": "2026-11-30T18:18:09+00:00",
  "sources": [
   {
    "id": "claude",
@@ -725005,20 +725005,18 @@
    "forms": [],
    "examples": [
     {
-     "text": "Τελείωσε γρηγορότερα απ' ό,τι περίμενα.",
-     "es": "Terminó más rápido de lo que esperaba.",
-     "translit": "teleíose grigorótera ap' ó,ti perímena.",
+     "text": "Τελείωσε γρηγορότερα από μένα.",
+     "es": "Terminó más rápido que yo.",
+     "translit": "teleíose grigorótera apó ména.",
      "highlight": "γρηγορότερα",
      "provenance": {
-      "status": "pending",
+      "status": "ai_draft",
       "sources": [
        "claude"
       ],
       "checks": [
-       "contiene una forma del lema"
-      ],
-      "issues": [
-       "Palabras no reconocidas por el diccionario de control: ό"
+       "contiene una forma del lema",
+       "todas las palabras existen en el diccionario de control"
       ]
      }
     }

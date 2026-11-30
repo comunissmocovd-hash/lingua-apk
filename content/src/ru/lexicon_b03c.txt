@@ -1,0 +1,84 @@
+# Bloque 3 (c): adjetivos (B1-B2)
+аккуратный|adj||ordenado; cuidadoso|personas|Аккуратный почерк.|Letra cuidada.|
+бесполезный|adj||inútil|abstracto|Бесполезный спор.|Una discusión inútil.|
+бесконечный|adj||infinito; interminable|abstracto|Бесконечная очередь.|Una cola interminable.|
+благоприятный|adj||favorable|abstracto|Благоприятные условия.|Condiciones favorables.|
+верный|adj||fiel; correcto|personas|Верный друг.|Un amigo fiel.|
+взаимный|adj||mutuo|personas|Взаимная любовь.|Amor correspondido.|
+внимательный|adj||atento|personas|Внимательный слушатель.|Un oyente atento.|
+возмутительный|adj||indignante|emociones|Это возмутительно!|¡Es indignante!|
+выгодный|adj||ventajoso; rentable|economia|Выгодное предложение.|Una oferta ventajosa.|
+гибкий|adj||flexible|abstracto|Гибкий график.|Horario flexible.|
+гордый|adj||orgulloso|emociones|Гордый взгляд.|Una mirada orgullosa.|
+грубый|adj||grosero; tosco|personas|Грубый ответ.|Una respuesta grosera.|
+густой|adj||espeso; denso|naturaleza|Густой лес.|Un bosque espeso.|
+деловой|adj||de negocios; eficiente|trabajo|Деловая встреча.|Reunión de negocios.|
+доступный|adj||accesible; asequible|economia|Доступные цены.|Precios asequibles.|
+дружелюбный|adj||amistoso|personas|Дружелюбная собака.|Un perro simpático.|
+жадный|adj||avaro|personas|Не будь жадным.|No seas tacaño.|
+жестокий|adj||cruel|personas|Жестокий человек.|Una persona cruel.|
+заботливый|adj||atento; solícito|personas|Заботливая мать.|Una madre atenta.|
+загадочный|adj||misterioso|abstracto|Загадочная улыбка.|Una sonrisa misteriosa.|
+законный|adj||legal; legítimo|sociedad|Законное право.|Derecho legítimo.|
+занятой|adj||ocupado (persona atareada)|trabajo|Он занятой человек.|Es un hombre muy ocupado.|
+запасной|adj||de repuesto|transporte|Запасное колесо.|Rueda de repuesto.|
+искренний|adj||sincero|personas|Искренний человек.|Una persona sincera.|
+капризный|adj||caprichoso|personas|Капризный ребёнок.|Un niño caprichoso.|
+качественный|adj||de calidad|compras|Качественный товар.|Un producto de calidad.|
+красочный|adj||colorido|colores|Красочный праздник.|Una fiesta colorida.|
+кривой|adj||torcido|adjetivos_comunes|Кривая линия.|Una línea torcida.|
+любопытный|adj||curioso|personas|Любопытный ребёнок.|Un niño curioso.|
+мелкий|adj||pequeño; menudo; poco profundo|adjetivos_comunes|Мелкие деньги.|Dinero suelto.|
+мудрый|adj||sabio|personas|Мудрый совет.|Un consejo sabio.|
+надёжный|adj||fiable|abstracto|Надёжный друг.|Un amigo fiable.|
+наивный|adj||ingenuo|personas|Не будь наивным.|No seas ingenuo.|
+настойчивый|adj||insistente; perseverante|personas|Настойчивый продавец.|Un vendedor insistente.|
+небрежный|adj||descuidado|personas|Небрежный почерк.|Letra descuidada.|
+независимый|adj||independiente|sociedad|Независимая страна.|Un país independiente.|
+необычный|adj||insólito; inusual|abstracto|Необычный подарок.|Un regalo original.|
+неожиданный|adj||inesperado|abstracto|Неожиданный гость.|Un invitado inesperado.|
+нервный|adj||nervioso|emociones|Нервный день.|Un día de nervios.|
+обидный|adj||ofensivo; doloroso|emociones|Обидные слова.|Palabras hirientes.|
+обязательный|adj||obligatorio|sociedad|Обязательное условие.|Condición obligatoria.|
+одинокий|adj||solitario; solo|emociones|Одинокий человек.|Una persona sola.|
+опытный|adj||experimentado|trabajo|Опытный врач.|Un médico experimentado.|
+осторожный|adj||prudente|personas|Будь осторожен!|¡Ten cuidado!|
+отчаянный|adj||desesperado; temerario|emociones|Отчаянная попытка.|Un intento desesperado.|
+печальный|adj||triste|emociones|Печальная новость.|Una noticia triste.|
+подходящий|adj||adecuado|abstracto|Подходящий момент.|El momento adecuado.|
+покорный|adj||sumiso|personas|Покорный слуга.|Un servidor sumiso.|
+порядочный|adj||decente; honrado|personas|Порядочный человек.|Una persona decente.|
+потрясающий|adj||impresionante; genial|emociones|Потрясающий вид!|¡Una vista impresionante!|
+правдивый|adj||veraz|comunicacion|Правдивый рассказ.|Un relato verídico.|
+привлекательный|adj||atractivo|personas|Привлекательная женщина.|Una mujer atractiva.|
+приличный|adj||decente|abstracto|Приличная зарплата.|Un sueldo decente.|
+противный|adj||asqueroso; repelente|emociones|Противный запах.|Un olor asqueroso.|
+разумный|adj||razonable; sensato|abstracto|Разумное решение.|Una decisión sensata.|
+романтичный|adj||romántico|emociones|Романтичный вечер.|Una velada romántica.|
+скромный|adj||modesto|personas|Скромный человек.|Una persona modesta.|
+скупой|adj||tacaño|personas|Скупой старик.|Un viejo tacaño.|
+смешной|adj||gracioso|emociones|Смешной фильм.|Una película graciosa.|
+совместный|adj||conjunto|abstracto|Совместный проект.|Proyecto conjunto.|
+сознательный|adj||consciente; responsable|personas|Сознательный гражданин.|Un ciudadano responsable.|
+сонный|adj||soñoliento|salud|Сонный вид.|Cara de sueño.|
+стройный|adj||esbelto|cuerpo|Стройная девушка.|Una chica esbelta.|
+строгий|adj||estricto|personas|Строгий учитель.|Un profesor estricto.|
+сумасшедший|adj||loco|personas|Сумасшедший день.|Un día de locos.|
+талантливый|adj||talentoso|personas|Талантливый музыкант.|Un músico con talento.|
+терпеливый|adj||paciente|personas|Будь терпелив.|Sé paciente.|
+трогательный|adj||conmovedor|emociones|Трогательная история.|Una historia conmovedora.|
+трудолюбивый|adj||trabajador|personas|Трудолюбивый студент.|Un estudiante trabajador.|
+тупой|adj||romo; tonto|personas|Тупой нож.|Un cuchillo sin filo.|
+удивительный|adj||asombroso|emociones|Удивительная история.|Una historia asombrosa.|
+уникальный|adj||único|abstracto|Уникальный шанс.|Una oportunidad única.|
+хитрый|adj||astuto|personas|Хитрая лиса.|Un zorro astuto.|
+храбрый|adj||valiente|personas|Храбрый солдат.|Un soldado valiente.|
+хрупкий|adj||frágil|adjetivos_comunes|Хрупкая ваза.|Un jarrón frágil.|
+целеустремлённый|adj||decidido; con metas claras|personas|Целеустремлённый человек.|Una persona decidida.|
+честолюбивый|adj||ambicioso|personas|Честолюбивый политик.|Un político ambicioso.|
+чуткий|adj||sensible; atento|personas|Чуткий человек.|Una persona sensible.|
+шумный|adj||ruidoso|ciudad|Шумная улица.|Una calle ruidosa.|
+щедрый|adj||generoso|personas|Щедрый подарок.|Un regalo generoso.|
+экологический|adj||ecológico|naturaleza|Экологическая проблема.|Problema ecológico.|
+эффективный|adj||eficaz|abstracto|Эффективный метод.|Un método eficaz.|
+яркий|adj||vivo; brillante|colores|Яркое солнце.|Un sol radiante.|

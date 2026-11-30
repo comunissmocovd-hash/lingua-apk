@@ -1,0 +1,138 @@
+# Bloque 3 (b): verbos (B1-B2)
+беречь|verb||cuidar; conservar|verbos_comunes|Береги себя.|Cuídate.|
+блестеть|verb||brillar|naturaleza|Снег блестит на солнце.|La nieve brilla al sol.|
+болтать|verb||charlar; parlotear|comunicacion|Девочки болтают по телефону.|Las chicas charlan por teléfono.|
+вдохновлять|verb||inspirar|cultura|Природа вдохновляет художника.|La naturaleza inspira al pintor.|
+взвешивать|verb||pesar; sopesar|compras|Продавец взвешивает яблоки.|El vendedor pesa las manzanas.|
+взлететь|verb||despegar|viajes|Самолёт взлетел.|El avión despegó.|
+вмешиваться|verb||entrometerse|comunicacion|Не вмешивайся!|¡No te metas!|
+возражать|verb||objetar; oponerse|comunicacion|Вы не возражаете?|¿No le importa?|
+воспитывать|verb||educar; criar|familia|Она воспитывает трои'х детей.|Cría a tres hijos.|
+восхищаться|verb||admirar|emociones|Я восхищаюсь им.|Lo admiro.|
+выбрасывать|verb||tirar (a la basura)|casa|Не выбрасывай хлеб.|No tires el pan.|
+выдержать|verb||aguantar; soportar|emociones|Я больше не выдержу.|No aguanto más.|
+выражать|verb||expresar|comunicacion|Выражаю благодарность.|Expreso mi agradecimiento.|
+выразить|verb||expresar|comunicacion|Он выразил сочувствие.|Expresó su pésame.|
+вырастить|verb||criar; cultivar|naturaleza|Мы вырастили помидоры.|Cultivamos tomates.|
+гордиться|verb||estar orgulloso|emociones|Я горжусь тобо'й.|Estoy orgulloso de ti.|
+грустить|verb||estar triste|emociones|Не грусти!|¡No estés triste!|
+давить|verb||apretar; presionar|verbos_comunes|Ботинки давят.|Los zapatos aprietan.|
+делиться|verb||compartir|personas|Он делится опытом.|Comparte su experiencia.|
+доверять|verb||confiar|emociones|Я тебе доверяю.|Confío en ti.|
+догадаться|verb||adivinar; caer en la cuenta|abstracto|Я догадался.|Lo adiviné.|
+дружить|verb||ser amigos|personas|Мы дружим с детства.|Somos amigos desde la infancia.|
+жаловаться|verb||quejarse|comunicacion|На что жалуетесь?|¿De qué se queja? (en el médico)|
+жертвовать|verb||sacrificar; donar|sociedad|Он жертвует деньги.|Dona dinero.|
+завидовать|verb||envidiar|emociones|Я тебе завидую.|Te envidio.|
+загорать|verb||tomar el sol|viajes|Мы загораем на пляже.|Tomamos el sol en la playa.|
+заказать|verb||pedir; encargar|comida|Я заказал пиццу.|Pedí una pizza.|
+заказывать|verb||pedir; encargar|comida|Что вы заказываете?|¿Qué van a pedir?|
+заплакать|verb||echarse a llorar|emociones|Ребёнок заплакал.|El niño se echó a llorar.|
+заснуть|verb||dormirse|casa|Я не мог заснуть.|No podía dormirme.|
+защищать|verb||defender; proteger|sociedad|Мать защищает детей.|La madre protege a sus hijos.|
+защитить|verb||defender; proteger|sociedad|Защити меня!|¡Protégeme!|
+звучать|verb||sonar|comunicacion|Звучит хорошо.|Suena bien.|
+знакомить|verb||presentar (a alguien)|personas|Я знакомлю' тебя с сестрой.|Te presento a Anna.|
+изобрести|verb||inventar|tecnologia|Кто изобрёл радио?|¿Quién inventó la radio?|
+извиняться|verb||disculparse|comunicacion|Он всегда извиняется.|Siempre se disculpa.|
+искупаться|verb||bañarse|viajes|Мы искупались в море.|Nos bañamos en el mar.|
+купаться|verb||bañarse|viajes|Дети купаются в реке.|Los niños se bañan en el río.|
+кланяться|verb||inclinarse; saludar|cultura|Актёры кланяются.|Los actores saludan.|
+копить|verb||ahorrar; acumular|economia|Я коплю на машину.|Ahorro para un coche.|
+крутить|verb||girar; dar vueltas|verbos_comunes|Крути руль.|Gira el volante.|
+лаять|verb||ladrar|naturaleza|Собака лает.|El perro ladra.|
+лгать|verb||mentir|comunicacion|Не лги мне!|¡No me mientas!|
+мириться|verb||reconciliarse|emociones|Они ссорятся и мирятся.|Se pelean y se reconcilian.|
+молиться|verb||rezar|cultura|Бабушка молится.|La abuela reza.|
+мстить|verb||vengarse|sociedad|Он хочет отомстить.|Quiere vengarse.|
+наблюдать|verb||observar|verbos_comunes|Я наблюдаю за птицами.|Observo los pájaros.|
+наказывать|verb||castigar|familia|Родители редко наказывают сына.|Los padres castigaron al hijo.|
+намекать|verb||insinuar|comunicacion|На что ты намекаешь?|¿Qué insinúas?|
+напоминать|verb||recordar (a alguien)|comunicacion|Ты напоминаешь мне брата.|Me recuerdas a mi hermano.|
+напомнить|verb||recordar (a alguien)|comunicacion|Напомни мне позвонить.|Recuérdame que llame.|
+нарушать|verb||violar; infringir|sociedad|Не нарушай пра'вила.|No infrinjas las normas.|
+настаивать|verb||insistir|comunicacion|Я настаиваю.|Insisto.|
+обвинять|verb||acusar|sociedad|Его обвиняют в краже.|Lo acusan de robo.|
+обижать|verb||ofender|emociones|Не обижай сестру.|No ofendas a tu hermana.|
+облегчить|verb||aliviar; facilitar|salud|Лека'рство облегчило боль.|El medicamento alivió el dolor.|
+обманывать|verb||engañar|sociedad|Он всех обманывает.|Engaña a todo el mundo.|
+обмениваться|verb||intercambiar|comunicacion|Мы обмениваемся опытом.|Intercambiamos teléfonos.|
+образовать|verb||formar|abstracto|Они образовали группу.|Formaron un grupo.|
+описать|verb||describir|comunicacion|Опиши свою комнату.|Describe tu habitación.|
+описывать|verb||describir|comunicacion|Автор описывает природу.|El autor describe la naturaleza.|
+опоздать|verb||llegar tarde|tiempo|Я опоздал на поезд.|Perdí el tren.|
+оправдываться|verb||justificarse|comunicacion|Не оправдывайся.|No te justifiques.|
+осуждать|verb||condenar; criticar|sociedad|Не осуждай его.|No lo juzgues.|
+отличать|verb||distinguir|abstracto|Я их не отличаю.|No los distingo.|
+отмечать|verb||celebrar; señalar|cultura|Как вы отмечаете Новый год?|¿Cómo celebráis el Año Nuevo?|
+отпускать|verb||soltar; dejar ir|verbos_comunes|Мама не отпускает меня гулять.|Mamá no me deja salir.|
+пахать|verb||arar|naturaleza|Фермер пашет поле.|El granjero ara el campo.|
+переживать|verb||preocuparse; vivir (experiencia)|emociones|Не переживай!|¡No te preocupes!|
+перепутать|verb||confundir|abstracto|Я перепутал адрес.|Confundí la dirección.|
+повесить|verb||colgar|casa|Повесь куртку.|Cuelga la chaqueta.|
+погибать|verb||perecer|sociedad|Леса погибают.|Los bosques mueren.|
+поддерживать|verb||apoyar; mantener|abstracto|Я тебя поддерживаю.|Te apoyo.|
+поддержать|verb||apoyar|abstracto|Друзья меня поддержали.|Mis amigos me apoyaron.|
+подозревать|verb||sospechar|sociedad|Полиция подозревает соседа.|La policía sospecha del vecino.|
+пожалеть|verb||arrepentirse; compadecer|emociones|Ты пожалеешь!|¡Te arrepentirás!|
+пожаловаться|verb||quejarse|comunicacion|Он пожаловался директору.|Se quejó al director.|
+покорить|verb||conquistar|sociedad|Он покорил Эвере'ст.|Conquistó el Everest.|
+полюбить|verb||enamorarse; tomar cariño|emociones|Я полюбил этот город.|Le he cogido cariño a esta ciudad.|
+помириться|verb||reconciliarse|emociones|Мы помирились.|Hicimos las paces.|
+поправиться|verb||recuperarse; engordar|salud|Он быстро поправился.|Se recuperó rápido.|
+порезать|verb||cortar|comida|Порежь лук.|Corta la cebolla.|
+посадить|verb||plantar; sentar|naturaleza|Мы посадили дерево.|Plantamos un árbol.|
+похудеть|verb||adelgazar|salud|Она похудела на пять килограммов.|Adelgazó cinco kilos.|
+поцеловаться|verb||besarse|emociones|Они поцеловались.|Se besaron.|
+пошутить|verb||bromear|emociones|Я пошутил.|Era broma.|
+предупреждать|verb||advertir|comunicacion|Я тебя предупреждал!|¡Te lo advertí!|
+предупредить|verb||advertir; avisar|comunicacion|Предупреди, если опоздаешь.|Avisa si llegas tarde.|
+привыкнуть|verb||acostumbrarse|abstracto|Я привык к холоду.|Me he acostumbrado al frío.|
+привыкать|verb||acostumbrarse|abstracto|Я привыкаю к новой работе.|Me estoy acostumbrando al nuevo trabajo.|
+пригодиться|verb||ser útil|abstracto|Это пригодится.|Esto vendrá bien.|
+придумать|verb||inventar; idear|abstracto|Придумай что-нибудь.|Inventa algo.|
+прислать|verb||enviar|comunicacion|Пришли мне фото.|Mándame una foto.|
+продлить|verb||prolongar; renovar|abstracto|Мне нужно продлить визу.|Tengo que renovar el visado.|
+простудиться|verb||resfriarse|salud|Я простудился.|Me he resfriado.|
+прощаться|verb||despedirse|comunicacion|Мы прощаемся.|Nos despedimos.|
+попрощаться|verb||despedirse|comunicacion|Он попрощался и ушёл.|Se despidió y se fue.|
+пугать|verb||asustar|emociones|Не пугай меня!|¡No me asustes!|
+испугаться|verb||asustarse|emociones|Я испугался.|Me asusté.|
+радовать|verb||alegrar|emociones|Это меня радует.|Esto me alegra.|
+разбить|verb||romper|verbos_comunes|Я разбил чашку.|Rompí una taza.|
+раздражать|verb||irritar|emociones|Меня раздражает шум.|Me irrita el ruido.|
+разрушить|verb||destruir|sociedad|Война разрушила город.|La guerra destruyó la ciudad.|
+расстраиваться|verb||disgustarse|emociones|Не расстраивайся.|No te disgustes.|
+рассердиться|verb||enfadarse|emociones|Мама рассердилась.|Mamá se enfadó.|
+рисковать|verb||arriesgar|abstracto|Не рискуй!|¡No te arriesgues!|
+ругаться|verb||pelearse; decir palabrotas|emociones|Не ругайтесь!|¡No os peleéis!|
+сжечь|verb||quemar|naturaleza|Он сжёг письма.|Quemó las cartas.|
+скрывать|verb||ocultar|comunicacion|Что ты скрываешь?|¿Qué escondes?|
+скучать|verb||echar de menos; aburrirse|emociones|Я скучаю по тебе.|Te echo de menos.|
+слушаться|verb||obedecer|familia|Слушайся маму.|Obedece a mamá.|
+смущать|verb||avergonzar; turbar|emociones|Меня это смущает.|Esto me da apuro.|
+собирать|verb||recoger; reunir|verbos_comunes|Я собираю марки.|Colecciono sellos.|
+сожалеть|verb||lamentar|emociones|Я сожалею.|Lo lamento.|
+спасать|verb||salvar|salud|Врачи спасают жизни.|Los médicos salvan vidas.|
+спасти|verb||salvar|salud|Он спас ребёнка.|Salvó al niño.|
+ссориться|verb||pelearse|emociones|Не ссорьтесь!|¡No os peleéis!|
+стесняться|verb||tener vergüenza|emociones|Не стесняйся!|¡No te cortes!|
+стучать|verb||llamar (a la puerta); golpear|casa|Кто-то стучит.|Alguien llama.|
+считаться|verb||considerarse; tener en cuenta|abstracto|Он считается лучшим врачом.|Se le considera el mejor médico.|
+таять|verb||derretirse|naturaleza|Снег тает.|La nieve se derrite.|
+терпеть|verb||soportar; aguantar|emociones|Я терпеть не могу ложь.|No soporto las mentiras.|
+тонуть|verb||hundirse; ahogarse|naturaleza|Корабль тонет!|¡El barco se hunde!|
+убеждать|verb||convencer|comunicacion|Он убеждает меня остаться.|Intenta convencerme de quedarme.|
+убедить|verb||convencer|comunicacion|Ты меня убедил.|Me has convencido.|
+уважать|verb||respetar|emociones|Я уважаю твоё мнение.|Respeto tu opinión.|
+угадать|verb||adivinar|tiempo_libre|Угадай, кто пришёл!|¡Adivina quién ha venido!|
+удивлять|verb||sorprender|emociones|Ты меня удивляешь.|Me sorprendes.|
+ухаживать|verb||cuidar; cortejar|familia|Она ухаживает за мамой.|Cuida de su madre.|
+учесть|verb||tener en cuenta|abstracto|Учтите это.|Ténganlo en cuenta.|
+хвастаться|verb||presumir|personas|Не хвастайся!|¡No presumas!|
+хранить|verb||guardar; conservar|casa|Храните в холодильнике.|Consérvese en el frigorífico.|
+целоваться|verb||besarse|emociones|Они целуются.|Se están besando.|
+ценить|verb||valorar|emociones|Я ценю твою помощь.|Valoro tu ayuda.|
+шептать|verb||susurrar|comunicacion|Он шепчет.|Susurra.|
+шить|verb||coser|ropa|Бабушка шьёт платье.|La abuela cose un vestido.|
+экономить|verb||ahorrar|economia|Надо экономить воду.|Hay que ahorrar agua.|

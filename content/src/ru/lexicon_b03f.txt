@@ -1,0 +1,121 @@
+# Bloque 3 (f): verbos (II)
+арестовать|verb||arrestar|sociedad|Полиция арестовала вора.|La policía arrestó al ladrón.|
+вешать|verb||colgar|casa|Вешай одежду в шкаф.|Cuelga la ropa en el armario.|
+взвесить|verb||pesar|compras|Взвесьте, пожалуйста.|Péselo, por favor.|
+вкладывать|verb||invertir; meter|economia|Он вкладывает деньги в бизнес.|Invierte dinero en el negocio.|
+внедрять|verb||implantar|trabajo|Внедрять новые технологии.|Implantar nuevas tecnologías.|
+возникнуть|verb||surgir|abstracto|Возникла проблема.|Surgió un problema.|
+восстановить|verb||restablecer; restaurar|abstracto|Восстановить здоровье.|Recuperar la salud.|
+вспыхнуть|verb||estallar; encenderse|abstracto|Вспыхнул пожар.|Se declaró un incendio.|
+выбросить|verb||tirar|casa|Выброси мусор.|Tira la basura.|
+вылечить|verb||curar|salud|Врач вылечил меня.|El médico me curó.|
+выпить|verb||beber; tomarse|comida|Выпей воды.|Bebe agua.|
+высказать|verb||expresar (opinión)|comunicacion|Высказать мнение.|Expresar una opinión.|
+голосовать|verb||votar|sociedad|Я голосую за него.|Voto por él.|
+дорожать|verb||encarecerse|economia|Продукты дорожают.|La comida se encarece.|
+дышать|verb||respirar|salud|Дышите глубже.|Respire más hondo.|
+заблудиться|verb||perderse|viajes|Мы заблудились в лесу'.|Nos perdimos en el bosque.|
+задуматься|verb||ponerse a pensar|abstracto|Он задумался.|Se quedó pensativo.|
+закрыться|verb||cerrarse|compras|Магазин закрылся.|La tienda cerró.|
+занять|verb||ocupar; pedir prestado|verbos_comunes|Займи мне место.|Guárdame un sitio.|
+заполнить|verb||rellenar|comunicacion|Заполните анкету.|Rellene el cuestionario.|
+зарегистрироваться|verb||registrarse|tecnologia|Зарегистрируйтесь на сайте.|Regístrese en la web.|
+затронуть|verb||tocar; afectar|abstracto|Кризис затронул всех.|La crisis afectó a todos.|
+избегать|verb||evitar|abstracto|Избега'й конфликтов.|Evita los conflictos.|
+изменять|verb||cambiar; engañar (en pareja)|abstracto|Не изменяй своим принципам.|No traiciones tus principios.|
+исчезнуть|verb||desaparecer|abstracto|Кошка исчезла.|El gato desapareció.|
+кипеть|verb||hervir|comida|Вода кипит.|El agua hierve.|
+лечиться|verb||curarse; recibir tratamiento|salud|Он лечится в больнице.|Recibe tratamiento en el hospital.|
+мерить|verb||medir; probarse|ropa|Можно померить?|¿Me lo puedo probar?|
+наладить|verb||arreglar; organizar|trabajo|Наладить работу.|Organizar el trabajo.|
+нанять|verb||contratar|trabajo|Мы наняли няню.|Contratamos a una niñera.|
+напечатать|verb||imprimir|tecnologia|Напечатай документ.|Imprime el documento.|
+наполнить|verb||llenar|casa|Наполни стакан.|Llena el vaso.|
+обойтись|verb||arreglárselas; costar|abstracto|Обойдёмся без него.|Nos arreglaremos sin él.|
+обращаться|verb||dirigirse; tratar|comunicacion|Обращайтесь в справочную.|Diríjanse a información.|
+обратиться|verb||dirigirse; acudir|comunicacion|Обратитесь к врачу.|Acuda al médico.|
+объединить|verb||unir|sociedad|Объединить усилия.|Unir esfuerzos.|
+одолжить|verb||prestar|economia|Одолжи мне денег.|Préstame dinero.|
+опираться|verb||apoyarse|abstracto|Опираться на факты.|Basarse en hechos.|
+оплатить|verb||pagar|economia|Оплатить счёт.|Pagar la factura.|
+организовать|verb||organizar|trabajo|Организовать встречу.|Organizar una reunión.|
+освободить|verb||liberar|sociedad|Освободить заложников.|Liberar a los rehenes.|
+отвезти|verb||llevar (en vehículo)|transporte|Отвези меня домой.|Llévame a casa.|
+отключить|verb||desconectar; apagar|tecnologia|Отключите телефоны.|Apaguen los móviles.|
+отменить|verb||cancelar|viajes|Рейс отменили.|Cancelaron el vuelo.|
+отремонтировать|verb||reparar|casa|Отремонтировать машину.|Reparar el coche.|
+отстать|verb||quedarse atrás|abstracto|Я отстал от группы.|Me quedé atrás del grupo.|
+переписываться|verb||cartearse; escribirse|comunicacion|Мы переписываемся.|Nos escribimos.|
+перенести|verb||aplazar; trasladar|tiempo|Встречу перенесли.|Aplazaron la reunión.|
+пересесть|verb||hacer transbordo; cambiarse de sitio|transporte|Пересядьте на другую линию.|Hagan transbordo a otra línea.|
+повысить|verb||subir; ascender|trabajo|Его повысили.|Lo ascendieron.|
+подписаться|verb||suscribirse; firmar|medios|Подпишитесь на канал.|Suscríbanse al canal.|
+поесть|verb||comer (algo)|comida|Давай поедим.|Vamos a comer algo.|
+пожелать|verb||desear|comunicacion|Пожелай мне удачи.|Deséame suerte.|
+позавтракать|verb||desayunar|comida|Я уже позавтракал.|Ya he desayunado.|
+поужинать|verb||cenar|comida|Давай поужинаем вместе.|Cenemos juntos.|
+пообедать|verb||comer (a mediodía)|comida|Где пообедать?|¿Dónde comer?|
+поменять|verb||cambiar|abstracto|Поменять деньги.|Cambiar dinero.|
+понизить|verb||bajar; rebajar|economia|Понизить цены.|Bajar los precios.|
+поправить|verb||corregir; arreglar|abstracto|Поправь меня, если ошибаюсь.|Corrígeme si me equivoco.|
+пораниться|verb||herirse|salud|Он поранился.|Se hizo una herida.|
+посвятить|verb||dedicar|cultura|Он посвятил стихи жене.|Dedicó poemas a su mujer.|
+поселиться|verb||instalarse|casa|Мы поселились в центре.|Nos instalamos en el centro.|
+посетить|verb||visitar|viajes|Посетить музей.|Visitar el museo.|
+постирать|verb||lavar (ropa)|casa|Постирай рубашку.|Lava la camisa.|
+построиться|verb||formarse (en fila)|abstracto|Дети построились.|Los niños se pusieron en fila.|
+потеплеть|verb||templarse (el tiempo)|tiempo|Потеплело.|Ha templado.|
+похолодать|verb||refrescar (el tiempo)|tiempo|Похолодало.|Ha refrescado.|
+почистить|verb||limpiar; pelar|casa|Почисти картошку.|Pela las patatas.|
+появляться|verb||aparecer|abstracto|Он редко появляется.|Rara vez aparece.|
+превратиться|verb||convertirse|abstracto|Вода превратилась в лёд.|El agua se convirtió en hielo.|
+предпочитать|verb||preferir|emociones|Я предпочитаю чай.|Prefiero el té.|
+прекратить|verb||cesar; dejar de|abstracto|Прекрати!|¡Basta!|
+привлечь|verb||atraer|abstracto|Привлечь внимание.|Atraer la atención.|
+приготовить|verb||preparar|comida|Я приготовил у'жин.|Preparé la cena.|
+признаться|verb||confesar|comunicacion|Он признался в любви.|Se declaró.|
+провалиться|verb||fracasar; hundirse|abstracto|Он провалился на экзамене.|Suspendió el examen.|
+продолжить|verb||continuar|abstracto|Продолжим завтра.|Continuaremos mañana.|
+промокнуть|verb||mojarse|tiempo|Ты промо'кнешь без зонта.|Te vas a mojar sin paraguas.|
+прославиться|verb||hacerse famoso|cultura|Он прославился как певец.|Se hizo famoso como cantante.|
+пустить|verb||dejar pasar; soltar|verbos_comunes|Пустите меня!|¡Déjenme pasar!|
+развестись|verb||divorciarse|familia|Они развелись.|Se divorciaron.|
+развлекаться|verb||divertirse|tiempo_libre|Дети развлекаются.|Los niños se divierten.|
+разгадать|verb||resolver; descifrar|tiempo_libre|Разгадать загадку.|Resolver un acertijo.|
+разделить|verb||dividir; compartir|abstracto|Разделить пополам.|Dividir a medias.|
+расплатиться|verb||pagar; saldar|economia|Мы расплатились.|Pagamos.|
+расстаться|verb||separarse; despedirse|emociones|Они расстались.|Se separaron.|
+растить|verb||criar|familia|Растить детей.|Criar a los hijos.|
+сбежать|verb||escaparse|sociedad|Собака сбежала.|El perro se escapó.|
+сварить|verb||cocer; hacer (sopa, café)|comida|Свари кофе.|Haz café.|
+сдержать|verb||contener; cumplir (promesa)|comunicacion|Он сдержал слово.|Cumplió su palabra.|
+скрыть|verb||ocultar|comunicacion|Он скрыл правду.|Ocultó la verdad.|
+следить|verb||seguir; vigilar|abstracto|Следи за ребёнком.|Vigila al niño.|
+сломаться|verb||averiarse|tecnologia|Машина сломалась.|El coche se averió.|
+сменить|verb||cambiar; relevar|abstracto|Сменить работу.|Cambiar de trabajo.|
+снизить|verb||reducir|economia|Снизить цены.|Reducir los precios.|
+собраться|verb||reunirse; disponerse a|personas|Мы собрали'сь у меня.|Nos reunimos en mi casa.|
+согреться|verb||calentarse|tiempo|Выпей чаю, согрейся.|Tómate un té, entra en calor.|
+сократить|verb||reducir; acortar|abstracto|Сократить расходы.|Reducir gastos.|
+сохраниться|verb||conservarse|cultura|Храм сохранился.|El templo se conservó.|
+списать|verb||copiar|educacion|Он списал у соседа.|Copió al compañero.|
+сравнить|verb||comparar|abstracto|Сравни цены.|Compara los precios.|
+ссылаться|verb||remitirse; alegar|comunicacion|Он ссылается на болезнь.|Alega enfermedad.|
+стереть|verb||borrar|tecnologia|Сотри файл.|Borra el archivo.|
+стрелять|verb||disparar|sociedad|Не стреляйте!|¡No disparen!|
+теряться|verb||perderse|abstracto|Я теряюсь в догадках.|No sé qué pensar.|
+торговать|verb||comerciar; vender|economia|Он торгует фруктами.|Vende fruta.|
+тренироваться|verb||entrenar|deporte|Я тренируюсь три раза в неделю.|Entreno tres veces por semana.|
+убираться|verb||limpiar; largarse|casa|Я убираюсь дома.|Limpio la casa.|
+увеличиться|verb||aumentar|economia|Цены увеличились.|Los precios aumentaron.|
+угостить|verb||invitar (a comer o beber)|comida|Я угощу' тебя кофе.|Te invito a un café.|
+удалить|verb||eliminar; extraer|tecnologia|Удали сообщение.|Borra el mensaje.|
+украсть|verb||robar|sociedad|У меня украли кошелёк.|Me robaron la cartera.|
+улучшить|verb||mejorar|abstracto|Улучшить результат.|Mejorar el resultado.|
+уменьшиться|verb||disminuir|economia|Доходы уменьшились.|Los ingresos disminuyeron.|
+уронить|verb||dejar caer|verbos_comunes|Я уронил чашку.|Se me cayó la taza.|
+успокоиться|verb||calmarse|emociones|Успокойся!|¡Cálmate!|
+устроиться|verb||colocarse; instalarse|trabajo|Он устроился на работу.|Consiguió trabajo.|
+финансировать|verb||financiar|economia|Финансировать проект.|Financiar un proyecto.|
+худеть|verb||adelgazar|salud|Я худею.|Estoy adelgazando.|
+чихать|verb||estornudar|salud|Он всё время чихает.|No para de estornudar.|

@@ -1,0 +1,73 @@
+# Bloque 3 (h): adverbios, conectores y palabras frecuentes (B1-B2)
+абсолютно|adv||absolutamente|adverbios|Абсолютно верно.|Absolutamente cierto.|
+безусловно|adv||sin duda|adverbios|Безусловно, ты прав.|Sin duda tienes razón.|
+бесполезно|adv||inútil (es)|abstracto|Спорить бесполезно.|Es inútil discutir.|
+вдвоём|adv||los dos juntos|personas|Мы живём вдвоём.|Vivimos los dos solos.|
+вдали|adv||a lo lejos|lugares|Вдали видны' горы.|A lo lejos se ven montañas.|
+вдобавок|adv||además|adverbios|Вдобавок пошёл дождь.|Además, empezó a llover.|
+вероятно|adv||probablemente|adverbios|Вероятно, он опоздает.|Probablemente llegará tarde.|
+взаимно|adv||igualmente; mutuamente|comunicacion|Приятно познакомиться! — Взаимно.|¡Encantado! — Igualmente.|
+внезапно|adv||de repente|tiempo|Внезапно погас свет.|De repente se fue la luz.|
+вообще-то|adv||en realidad|adverbios|Вообще-то я занят.|En realidad estoy ocupado.|
+впереди|adv||delante|lugares|Впереди много работы.|Queda mucho trabajo por delante.|
+вполголоса|adv||a media voz|comunicacion|Говорить вполголоса.|Hablar en voz baja.|
+временно|adv||temporalmente|tiempo|Магазин временно закрыт.|La tienda está cerrada temporalmente.|
+всерьёз|adv||en serio|adverbios|Я говорю всерьёз.|Lo digo en serio.|
+вскоре|adv||poco después|tiempo|Вскоре он вернулся.|Poco después volvió.|
+вслед|adv||detrás; tras|adverbios|Он посмотрел ей вслед.|La siguió con la mirada.|
+втроём|adv||los tres juntos|personas|Мы пошли втроём.|Fuimos los tres.|
+выгодно|adv||ventajoso (es)|economia|Это выгодно.|Sale rentable.|
+дважды|adv||dos veces|numeros|Дважды два — четыре.|Dos por dos, cuatro.|
+естественно|adv||naturalmente|adverbios|Естественно, я согласен.|Naturalmente, estoy de acuerdo.|
+заодно|adv||de paso|adverbios|Купи заодно хлеба.|De paso, compra pan.|
+зря|adv||en vano; sin motivo|adverbios|Ты зря волнуешься.|Te preocupas sin motivo.|
+издалека|adv||de lejos|lugares|Видно издалека.|Se ve de lejos.|
+изредка|adv||de vez en cuando|tiempo|Изредка мы видимся.|De vez en cuando nos vemos.|
+искренне|adv||sinceramente|adverbios|Искренне благодарю.|Se lo agradezco sinceramente.|
+когда-нибудь|adv||algún día|tiempo|Когда-нибудь я поеду в Россию.|Algún día iré a Rusia.|
+конкретно|adv||concretamente|adverbios|Что конкретно?|¿Qué concretamente?|
+крайне|adv||extremadamente|adverbios|Крайне важно.|Extremadamente importante.|
+лично|adv||personalmente|adverbios|Я лично знаю его.|Lo conozco personalmente.|
+максимально|adv||al máximo|adverbios|Максимально быстро.|Lo más rápido posible.|
+мгновенно|adv||al instante|tiempo|Он мгновенно уснул.|Se durmió al instante.|
+навстречу|adv||al encuentro|lugares|Он шёл мне навстречу.|Venía a mi encuentro.|
+наедине|adv||a solas|personas|Нам надо поговорить наедине.|Tenemos que hablar a solas.|
+нарочно|adv||a propósito|adverbios|Я не нарочно.|No lo hice a propósito.|
+насквозь|adv||de parte a parte|adverbios|Промок насквозь.|Me empapé hasta los huesos.|
+наугад|adv||al azar|adverbios|Выбери наугад.|Elige al azar.|
+недалеко|adv||no lejos|lugares|Недалеко отсюда.|No lejos de aquí.|
+недаром|adv||no en vano|adverbios|Недаром говорят.|No en vano dicen.|
+нечаянно|adv||sin querer|adverbios|Я нечаянно разбил чашку.|Rompí la taza sin querer.|
+однозначно|adv||sin lugar a dudas|adverbios|Однозначно да.|Sin duda, sí.|
+отлично|adv||excelente|adverbios|Отлично!|¡Excelente!|
+отчасти|adv||en parte|adverbios|Отчасти ты прав.|En parte tienes razón.|
+очевидно|adv||evidentemente|adverbios|Очевидно, он устал.|Evidentemente, está cansado.|
+по-моему|adv||en mi opinión|comunicacion|По-моему, это ошибка.|En mi opinión, es un error.|
+по-прежнему|adv||como antes; todavía|tiempo|Он по-пре'жнему живёт там.|Sigue viviendo allí.|
+подряд|adv||seguidos|tiempo|Три дня подряд.|Tres días seguidos.|
+пожалуй|adv||quizá; tal vez|adverbios|Пожалуй, я пойду.|Creo que me voy.|
+полезно|adv||útil; sano (es)|salud|Это полезно для здоровья.|Es bueno para la salud.|
+поневоле|adv||a la fuerza|adverbios|Поневоле согласишься.|A la fuerza estarás de acuerdo.|
+понемногу|adv||poco a poco|tiempo|Понемногу всё наладится.|Poco a poco todo se arreglará.|
+посередине|adv||en medio|lugares|Стол стои'т посередине.|La mesa está en medio.|
+потихоньку|adv||poco a poco; despacito|tiempo|Потихоньку учу русский.|Poco a poco aprendo ruso.|
+пополам|adv||a medias|cantidad|Разделим пополам.|Lo dividimos a medias.|
+раньше|adv||antes|tiempo|Раньше я курил.|Antes fumaba.|
+самостоятельно|adv||por sí mismo|adverbios|Он учится самостоятельно.|Estudia por su cuenta.|
+сверху|adv||desde arriba; encima|lugares|Сверху видно всё.|Desde arriba se ve todo.|
+снизу|adv||desde abajo|lugares|Снизу доносится музыка.|Desde abajo llega música.|
+слегка|adv||ligeramente|adverbios|Слегка солёный.|Ligeramente salado.|
+случайно|adv||por casualidad|adverbios|Ты случайно не знаешь?|¿No sabrás por casualidad?|
+срочно|adv||urgentemente|tiempo|Мне срочно нужен врач.|Necesito un médico urgentemente.|
+тайком|adv||a escondidas|adverbios|Он курит тайком.|Fuma a escondidas.|
+тщательно|adv||minuciosamente|adverbios|Тщательно проверь.|Compruébalo con cuidado.|
+целиком|adv||entero; por completo|cantidad|Съел торт целиком.|Se comió la tarta entera.|
+частично|adv||parcialmente|adverbios|Частично согласен.|Estoy parcialmente de acuerdo.|
+чересчур|adv||demasiado|cantidad|Чересчур дорого.|Demasiado caro.|
+шёпотом|adv||en susurros|comunicacion|Говори шёпотом.|Habla en susurros.|
+явно|adv||claramente|adverbios|Он явно недоволен.|Está claramente descontento.|
+неужели|part||¿de verdad?; ¿acaso?|gramatical|Неужели это правда?|¿De verdad es cierto?|
+якобы|part||supuestamente|gramatical|Он якобы болен.|Supuestamente está enfermo.|
+причём|conj||y además|gramatical|Он пришёл, причём вовремя.|Vino, y además a tiempo.|
+следовательно|conj||por consiguiente|gramatical|Следовательно, он прав.|Por consiguiente, tiene razón.|
+ради|prep||por (el bien de)|gramatical|Ради тебя.|Por ti.|Rige genitivo.

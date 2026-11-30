@@ -1,0 +1,104 @@
+# Bloque 3 (e): sustantivos (sociedad, trabajo, naturaleza, cultura)
+аренда|noun||alquiler|casa|Аренда квартиры.|Alquiler de piso.|
+бензоколонка|noun||gasolinera|transporte|Заправимся на бензоколонке.|Repostemos en la gasolinera.|
+вход|noun||entrada|lugares|Вход бесплатный.|Entrada gratuita.|
+колесо|noun||rueda|transporte|Запасное колесо.|Rueda de repuesto.|
+руль|noun||volante|transporte|За рулём.|Al volante.|
+тормоз|noun||freno|transporte|Нажми на тормоз.|Pisa el freno.|
+штраф|noun||multa|transporte|Он заплатил штраф.|Pagó una multa.|
+шоссе|noun||carretera|transporte|Широкое шоссе.|Una carretera ancha.|Indeclinable.
+тротуар|noun||acera|ciudad|Иди по тротуару.|Ve por la acera.|
+окраина|noun||afueras|ciudad|Он живёт на окраине.|Vive en las afueras.|
+пригород|noun||suburbio; extrarradio|ciudad|Мы живём в пригороде.|Vivimos en las afueras.|
+деревушка|noun||aldea|lugares|Маленькая деревушка.|Una aldea pequeña.|
+посёлок|noun||pueblo; poblado|lugares|Дачный посёлок.|Urbanización de dachas.|
+губерния|noun||provincia (histórica)|lugares|Тверска'я губерния.|La provincia de Tver.|
+континент|noun||continente|lugares|Африканский континент.|El continente africano.|
+полуостров|noun||península|lugares|Крымский полуостров.|La península de Crimea.|
+залив|noun||golfo; bahía|naturaleza|Финский залив.|El golfo de Finlandia.|
+океан|noun||océano|naturaleza|Тихий океан.|El océano Pacífico.|
+пустыня|noun||desierto|naturaleza|Пустыня Сахара.|El desierto del Sáhara.|
+вулкан|noun||volcán|naturaleza|Действующий вулкан.|Un volcán activo.|
+водопад|noun||cascada|naturaleza|Высокий водопад.|Una cascada alta.|
+болото|noun||pantano|naturaleza|В лесу' болото.|En el bosque hay un pantano.|
+ручей|noun||arroyo|naturaleza|Холодный ручей.|Un arroyo frío.|
+скала|noun||roca; acantilado|naturaleza|Высокая скала'.|Un acantilado alto.|
+вершина|noun||cumbre|naturaleza|Вершина горы.|La cumbre de la montaña.|
+равнина|noun||llanura|naturaleza|Русская равнина.|La llanura rusa.|
+степь|noun||estepa|naturaleza|Бескрайняя степь.|Una estepa sin fin.|
+тайга|noun||taiga|naturaleza|Сибирская тайга.|La taiga siberiana.|
+зерно|noun||grano|naturaleza|Зерно пшеницы.|Un grano de trigo.|
+пшеница|noun||trigo|naturaleza|Поле пшеницы.|Un campo de trigo.|
+сено|noun||heno|naturaleza|Стог сена.|Un almiar de heno.|
+стадо|noun||rebaño|naturaleza|Стадо коров.|Un rebaño de vacas.|
+пастух|noun||pastor|naturaleza|Пастух пасёт овец.|El pastor apacienta las ovejas.|
+петух|noun||gallo|naturaleza|Петух кричит утром.|El gallo canta por la mañana.|
+воробей|noun||gorrión|naturaleza|Воробьи прыгают.|Los gorriones saltan.|
+ворона|noun||corneja; cuervo|naturaleza|Ворона на дереве.|Una corneja en el árbol.|
+орёл|noun||águila|naturaleza|Двуглавый орёл.|El águila bicéfala.|
+лягушка|noun||rana|naturaleza|Лягушка в пруду.|Una rana en el estanque.|
+черепаха|noun||tortuga|naturaleza|Черепаха ползёт медленно.|La tortuga avanza despacio.|
+дельфин|noun||delfín|naturaleza|Дельфины в море.|Delfines en el mar.|
+акула|noun||tiburón|naturaleza|Белая акула.|Tiburón blanco.|
+кит|noun||ballena|naturaleza|Синий кит.|Ballena azul.|
+насекомое|noun||insecto|naturaleza|Вредные насекомые.|Insectos dañinos.|Sustantivo de declinación adjetival.
+муравей|noun||hormiga|naturaleza|Муравьи работают.|Las hormigas trabajan.|
+паук|noun||araña|naturaleza|Паук плетёт паутину.|La araña teje su tela.|
+цветение|noun||floración|naturaleza|Цветение вишни.|La floración del cerezo.|
+листва|noun||follaje|naturaleza|Осенняя листва.|Follaje otoñal.|
+сосна|noun||pino|naturaleza|Высокие сосны.|Pinos altos.|
+дуб|noun||roble|naturaleza|Старый дуб.|Un viejo roble.|
+ель|noun||abeto|naturaleza|Ель в лесу'.|Un abeto en el bosque.|
+тюльпан|noun||tulipán|naturaleza|Красные тюльпаны.|Tulipanes rojos.|
+ромашка|noun||manzanilla; margarita|naturaleza|Чай с ромашкой.|Infusión de manzanilla.|
+сирень|noun||lila|naturaleza|Цветёт сирень.|Florece la lila.|
+букет|noun||ramo|naturaleza|Букет цветов.|Un ramo de flores.|
+загрязнение|noun||contaminación|naturaleza|Загрязнение воздуха.|Contaminación del aire.|
+переработка|noun||reciclaje; procesamiento|naturaleza|Переработка мусора.|Reciclaje de basura.|
+наводнение|noun||inundación|naturaleza|Сильное наводнение.|Una fuerte inundación.|
+засуха|noun||sequía|naturaleza|Летняя засуха.|Sequía estival.|
+ураган|noun||huracán|tiempo|Ураган разрушил дома.|El huracán destruyó casas.|
+метель|noun||ventisca|tiempo|Сильная метель.|Una fuerte ventisca.|
+сугроб|noun||montón de nieve|tiempo|Глубокие сугробы.|Grandes montones de nieve.|
+оттепель|noun||deshielo|tiempo|Весенняя оттепель.|Deshielo primaveral.|
+жара|noun||calor intenso|tiempo|Ужасная жара.|Un calor terrible.|
+прогноз|noun||pronóstico|tiempo|Прогноз погоды.|Previsión meteorológica.|
+градус|noun||grado|tiempo|Двадцать градусов.|Veinte grados.|
+работодатель|noun||empleador|trabajo|Работода'тель платит налоги.|El empleador paga impuestos.|
+профсоюз|noun||sindicato|trabajo|Член профсоюза.|Miembro del sindicato.|
+увольнение|noun||despido|trabajo|Приказ об увольнении.|Orden de despido.|
+карьера|noun||carrera (profesional)|trabajo|Успешная карьера.|Una carrera exitosa.|
+стаж|noun||antigüedad; experiencia laboral|trabajo|Стаж работы пять лет.|Cinco años de experiencia.|
+вакансия|noun||vacante|trabajo|Открытые вакансии.|Vacantes disponibles.|
+коллектив|noun||equipo; plantilla|trabajo|Дружный коллектив.|Un equipo unido.|
+совещание|noun||reunión (de trabajo)|trabajo|Совещание в десять.|Reunión a las diez.|
+отчёт|noun||informe|trabajo|Годовой отчёт.|Informe anual.|
+подпись|noun||firma|trabajo|Поставьте подпись.|Ponga su firma.|
+печать|noun||sello; prensa|trabajo|Нужна печать.|Hace falta el sello.|
+заказчик|noun||cliente (que encarga)|economia|Заказчик доволен.|El cliente está satisfecho.|
+поставщик|noun||proveedor|economia|Новый поставщик.|Un nuevo proveedor.|
+производитель|noun||fabricante|economia|Российский производитель.|Fabricante ruso.|
+потребитель|noun||consumidor|economia|Права потребителей.|Derechos de los consumidores.|
+избиратель|noun||elector|sociedad|Избиратели голосуют.|Los electores votan.|
+кандидат|noun||candidato|sociedad|Кандидат в президенты.|Candidato a la presidencia.|
+парламент|noun||parlamento|sociedad|Парламент принял закон.|El parlamento aprobó la ley.|
+оппозиция|noun||oposición|sociedad|Лидер оппозиции.|El líder de la oposición.|
+митинг|noun||mitin; concentración|sociedad|Митинг на площади.|Concentración en la plaza.|
+демонстрация|noun||manifestación|sociedad|Мирная демонстрация.|Manifestación pacífica.|
+беженец|noun||refugiado|sociedad|Лагерь беженцев.|Campo de refugiados.|
+эмигрант|noun||emigrante|sociedad|Русские эмигранты в Пари'же.|Emigrantes rusos en París.|
+гражданство|noun||ciudadanía|sociedad|Получить гражданство.|Obtener la ciudadanía.|
+адвокатура|noun||abogacía|sociedad|Он работает в адвокатуре.|Trabaja en la abogacía.|
+приговор|noun||sentencia|sociedad|Суд вынес приговор.|El tribunal dictó sentencia.|
+кража|noun||robo|sociedad|Кража в магазине.|Robo en una tienda.|
+преступник|noun||delincuente|sociedad|Преступника арестовали.|Arrestaron al delincuente.|
+жертва|noun||víctima; sacrificio|sociedad|Жертвы аварии.|Víctimas del accidente.|
+следователь|noun||investigador (policial)|sociedad|Следователь ведёт дело.|El investigador lleva el caso.|
+победитель|noun||vencedor|deporte|Победитель турнира.|El ganador del torneo.|
+тренировка|noun||entrenamiento|deporte|У меня тренировка.|Tengo entrenamiento.|
+вратарь|noun||portero|deporte|Вратарь поймал мяч.|El portero atrapó el balón.|
+ничья|noun||empate|deporte|Ничья' — это неплохо.|Un empate no está mal.|
+поражение|noun||derrota|deporte|Тяжёлое поражение.|Una dura derrota.|
+рекорд|noun||récord|deporte|Мировой рекорд.|Récord mundial.|
+спортсмен|noun||deportista|deporte|Известный спортсмен.|Un deportista famoso.|
+лыжник|noun||esquiador|deporte|Лыжники на трассе.|Esquiadores en la pista.|
