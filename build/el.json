@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "lang": "el",
- "generated_at": "2026-11-30T23:16:17+00:00",
+ "generated_at": "2026-11-30T23:53:15+00:00",
  "sources": [
   {
    "id": "claude",
@@ -170620,7 +170620,7 @@
      "text": "Πάω στο σούπερ μάρκετ.",
      "es": "Voy al supermercado.",
      "translit": "páo sto soúper márket.",
-     "highlight": "σούπερ",
+     "highlight": "μάρκετ",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -1179409,7 +1179409,7 @@
  ],
  "expressions": [
   {
-   "id": "el:expr:idiom:1",
+   "id": "el:expr:idiom:94307e0c2a",
    "lang": "el",
    "kind": "idiom",
    "text": "Χρόνια πολλά!",
@@ -1179432,7 +1179432,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:2",
+   "id": "el:expr:idiom:c729ede428",
    "lang": "el",
    "kind": "idiom",
    "text": "Καλή όρεξη!",
@@ -1179455,7 +1179455,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:3",
+   "id": "el:expr:idiom:0b0e4e01e5",
    "lang": "el",
    "kind": "idiom",
    "text": "Στην υγειά μας!",
@@ -1179478,7 +1179478,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:4",
+   "id": "el:expr:idiom:63d06d360b",
    "lang": "el",
    "kind": "idiom",
    "text": "Καλό ταξίδι!",
@@ -1179501,7 +1179501,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:5",
+   "id": "el:expr:idiom:eb4d6b05b5",
    "lang": "el",
    "kind": "idiom",
    "text": "Περαστικά!",
@@ -1179524,7 +1179524,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:6",
+   "id": "el:expr:idiom:beafb6e932",
    "lang": "el",
    "kind": "idiom",
    "text": "Τι να κάνουμε;",
@@ -1179547,7 +1179547,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:7",
+   "id": "el:expr:idiom:a005ea45fe",
    "lang": "el",
    "kind": "idiom",
    "text": "Δεν πειράζει.",
@@ -1179570,7 +1179570,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:8",
+   "id": "el:expr:idiom:0b7a9b75d0",
    "lang": "el",
    "kind": "idiom",
    "text": "Έλα ρε!",
@@ -1179593,7 +1179593,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:9",
+   "id": "el:expr:idiom:7c61859f9e",
    "lang": "el",
    "kind": "idiom",
    "text": "Σιγά σιγά.",
@@ -1179616,7 +1179616,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:10",
+   "id": "el:expr:idiom:d9e9256cdb",
    "lang": "el",
    "kind": "idiom",
    "text": "Τα λέμε!",
@@ -1179639,7 +1179639,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:11",
+   "id": "el:expr:idiom:843547293f",
    "lang": "el",
    "kind": "idiom",
    "text": "Κάνω το κορόιδο.",
@@ -1179662,7 +1179662,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:12",
+   "id": "el:expr:idiom:a8f4c1c04c",
    "lang": "el",
    "kind": "idiom",
    "text": "Τα έκανα θάλασσα.",
@@ -1179685,7 +1179685,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:13",
+   "id": "el:expr:idiom:558cdcedbb",
    "lang": "el",
    "kind": "idiom",
    "text": "Δεν μου πέφτει λόγος.",
@@ -1179708,7 +1179708,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:14",
+   "id": "el:expr:idiom:cd2a3c31bb",
    "lang": "el",
    "kind": "idiom",
    "text": "Έχω τα νεύρα μου.",
@@ -1179731,7 +1179731,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:15",
+   "id": "el:expr:idiom:976327cdfb",
    "lang": "el",
    "kind": "idiom",
    "text": "Με το ζόρι.",
@@ -1179754,7 +1179754,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:16",
+   "id": "el:expr:idiom:4a6893f0c2",
    "lang": "el",
    "kind": "idiom",
    "text": "Του κόστισε τα μαλλιά της κεφαλής του.",
@@ -1179777,7 +1179777,7 @@
    }
   },
   {
-   "id": "el:expr:proverb:17",
+   "id": "el:expr:proverb:34125c4ff0",
    "lang": "el",
    "kind": "proverb",
    "text": "Σιγά τα λάχανα!",
@@ -1179800,7 +1179800,7 @@
    }
   },
   {
-   "id": "el:expr:proverb:18",
+   "id": "el:expr:proverb:63477c75ab",
    "lang": "el",
    "kind": "proverb",
    "text": "Η καλή μέρα από το πρωί φαίνεται.",
@@ -1179823,7 +1179823,7 @@
    }
   },
   {
-   "id": "el:expr:proverb:19",
+   "id": "el:expr:proverb:299d791ea0",
    "lang": "el",
    "kind": "proverb",
    "text": "Όποιος βιάζεται σκοντάφτει.",
@@ -1179846,7 +1179846,7 @@
    }
   },
   {
-   "id": "el:expr:proverb:20",
+   "id": "el:expr:proverb:0888998fb2",
    "lang": "el",
    "kind": "proverb",
    "text": "Τα πολλά λόγια είναι φτώχεια.",
@@ -1179869,7 +1179869,7 @@
    }
   },
   {
-   "id": "el:expr:proverb:21",
+   "id": "el:expr:proverb:9df803c005",
    "lang": "el",
    "kind": "proverb",
    "text": "Κάλλιο αργά παρά ποτέ.",
@@ -1179892,7 +1179892,7 @@
    }
   },
   {
-   "id": "el:expr:collocation:22",
+   "id": "el:expr:collocation:d49a6fdb1a",
    "lang": "el",
    "kind": "collocation",
    "text": "κάνω μπάνιο",
@@ -1179915,7 +1179915,7 @@
    }
   },
   {
-   "id": "el:expr:collocation:23",
+   "id": "el:expr:collocation:faf32c4725",
    "lang": "el",
    "kind": "collocation",
    "text": "παίρνω τηλέφωνο",
@@ -1179938,7 +1179938,7 @@
    }
   },
   {
-   "id": "el:expr:collocation:24",
+   "id": "el:expr:collocation:1dd472b489",
    "lang": "el",
    "kind": "collocation",
    "text": "κάνω λάθος",
@@ -1179961,7 +1179961,7 @@
    }
   },
   {
-   "id": "el:expr:collocation:25",
+   "id": "el:expr:collocation:1a26f8a5e8",
    "lang": "el",
    "kind": "collocation",
    "text": "έχω δίκιο",
@@ -1179984,7 +1179984,7 @@
    }
   },
   {
-   "id": "el:expr:collocation:26",
+   "id": "el:expr:collocation:d32fa2d9e4",
    "lang": "el",
    "kind": "collocation",
    "text": "κάνω υπομονή",
@@ -1180007,7 +1180007,7 @@
    }
   },
   {
-   "id": "el:expr:slang:27",
+   "id": "el:expr:slang:a2bd6da1fb",
    "lang": "el",
    "kind": "slang",
    "text": "ρε",
@@ -1180030,7 +1180030,7 @@
    }
   },
   {
-   "id": "el:expr:slang:28",
+   "id": "el:expr:slang:3fa290e0f4",
    "lang": "el",
    "kind": "slang",
    "text": "φίλε",
@@ -1180053,7 +1180053,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:29",
+   "id": "el:expr:idiom:876eceea71",
    "lang": "el",
    "kind": "idiom",
    "text": "Καλή τύχη!",
@@ -1180076,7 +1180076,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:30",
+   "id": "el:expr:idiom:a6f180ef4d",
    "lang": "el",
    "kind": "idiom",
    "text": "Καλή επιτυχία!",
@@ -1180099,7 +1180099,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:31",
+   "id": "el:expr:idiom:5575487963",
    "lang": "el",
    "kind": "idiom",
    "text": "Καλή χρονιά!",
@@ -1180122,7 +1180122,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:32",
+   "id": "el:expr:idiom:d37be46b29",
    "lang": "el",
    "kind": "idiom",
    "text": "Καλό μήνα!",
@@ -1180145,7 +1180145,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:33",
+   "id": "el:expr:idiom:9596db9689",
    "lang": "el",
    "kind": "idiom",
    "text": "Με γεια!",
@@ -1180168,7 +1180168,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:34",
+   "id": "el:expr:idiom:f6e5cfa254",
    "lang": "el",
    "kind": "idiom",
    "text": "Καλή ξεκούραση!",
@@ -1180191,7 +1180191,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:35",
+   "id": "el:expr:idiom:d92e41b8f9",
    "lang": "el",
    "kind": "idiom",
    "text": "Δεν βαριέσαι!",
@@ -1180214,7 +1180214,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:36",
+   "id": "el:expr:idiom:a56d2fbf93",
    "lang": "el",
    "kind": "idiom",
    "text": "Άφησέ το!",
@@ -1180237,7 +1180237,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:37",
+   "id": "el:expr:idiom:4a2cd9287c",
    "lang": "el",
    "kind": "idiom",
    "text": "Πάει καλά;",
@@ -1180260,7 +1180260,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:38",
+   "id": "el:expr:idiom:233ac179c8",
    "lang": "el",
    "kind": "idiom",
    "text": "Κόβω δρόμο",
@@ -1180283,7 +1180283,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:39",
+   "id": "el:expr:idiom:01f35c31d8",
    "lang": "el",
    "kind": "idiom",
    "text": "Παίρνω τα βουνά",
@@ -1180306,7 +1180306,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:40",
+   "id": "el:expr:idiom:7d6e96588a",
    "lang": "el",
    "kind": "idiom",
    "text": "Τα βρήκαμε",
@@ -1180329,7 +1180329,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:41",
+   "id": "el:expr:idiom:3afa673862",
    "lang": "el",
    "kind": "idiom",
    "text": "Είναι στον κόσμο του",
@@ -1180352,7 +1180352,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:42",
+   "id": "el:expr:idiom:5c7349831d",
    "lang": "el",
    "kind": "idiom",
    "text": "Βάζω τα δυνατά μου",
@@ -1180375,7 +1180375,7 @@
    }
   },
   {
-   "id": "el:expr:proverb:43",
+   "id": "el:expr:proverb:020b9dd12f",
    "lang": "el",
    "kind": "proverb",
    "text": "Η υγεία είναι το παν.",
@@ -1180398,7 +1180398,7 @@
    }
   },
   {
-   "id": "el:expr:proverb:44",
+   "id": "el:expr:proverb:73a2271880",
    "lang": "el",
    "kind": "proverb",
    "text": "Ο καλός ο καπετάνιος στη φουρτούνα φαίνεται.",
@@ -1180421,7 +1180421,7 @@
    }
   },
   {
-   "id": "el:expr:proverb:45",
+   "id": "el:expr:proverb:0c121d0c8e",
    "lang": "el",
    "kind": "proverb",
    "text": "Η γλώσσα κόκαλα δεν έχει και κόκαλα τσακίζει.",
@@ -1180444,7 +1180444,7 @@
    }
   },
   {
-   "id": "el:expr:collocation:46",
+   "id": "el:expr:collocation:646ea63052",
    "lang": "el",
    "kind": "collocation",
    "text": "κάνω βόλτα",
@@ -1180467,7 +1180467,7 @@
    }
   },
   {
-   "id": "el:expr:collocation:47",
+   "id": "el:expr:collocation:902be72a72",
    "lang": "el",
    "kind": "collocation",
    "text": "παίρνω απόφαση",
@@ -1180490,7 +1180490,7 @@
    }
   },
   {
-   "id": "el:expr:collocation:48",
+   "id": "el:expr:collocation:0c9ef18efa",
    "lang": "el",
    "kind": "collocation",
    "text": "κάνω παρέα",
@@ -1180513,7 +1180513,7 @@
    }
   },
   {
-   "id": "el:expr:collocation:49",
+   "id": "el:expr:collocation:5ed58dded7",
    "lang": "el",
    "kind": "collocation",
    "text": "δίνω εξετάσεις",
@@ -1180536,7 +1180536,7 @@
    }
   },
   {
-   "id": "el:expr:collocation:50",
+   "id": "el:expr:collocation:59f47f25b5",
    "lang": "el",
    "kind": "collocation",
    "text": "βγάζω λεφτά",
@@ -1180559,7 +1180559,7 @@
    }
   },
   {
-   "id": "el:expr:slang:51",
+   "id": "el:expr:slang:9ba48f073b",
    "lang": "el",
    "kind": "slang",
    "text": "τέλειο",
@@ -1180582,7 +1180582,7 @@
    }
   },
   {
-   "id": "el:expr:slang:52",
+   "id": "el:expr:slang:16f8581f30",
    "lang": "el",
    "kind": "slang",
    "text": "μάγκας",
@@ -1180605,7 +1180605,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:53",
+   "id": "el:expr:idiom:d694bcb780",
    "lang": "el",
    "kind": "idiom",
    "text": "Κάνω τα στραβά μάτια",
@@ -1180628,7 +1180628,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:54",
+   "id": "el:expr:idiom:310fb0c5fc",
    "lang": "el",
    "kind": "idiom",
    "text": "Έχω τον νου μου",
@@ -1180651,7 +1180651,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:55",
+   "id": "el:expr:idiom:d0c432de4b",
    "lang": "el",
    "kind": "idiom",
    "text": "Μου την έδωσε",
@@ -1180674,7 +1180674,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:56",
+   "id": "el:expr:idiom:6fac869357",
    "lang": "el",
    "kind": "idiom",
    "text": "Τα έχω χαμένα",
@@ -1180697,7 +1180697,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:57",
+   "id": "el:expr:idiom:765d768b70",
    "lang": "el",
    "kind": "idiom",
    "text": "Βγάζω το ψωμί μου",
@@ -1180720,7 +1180720,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:58",
+   "id": "el:expr:idiom:9259549fcc",
    "lang": "el",
    "kind": "idiom",
    "text": "Ρίχνω μια ματιά",
@@ -1180743,7 +1180743,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:59",
+   "id": "el:expr:idiom:2bd2899fe8",
    "lang": "el",
    "kind": "idiom",
    "text": "Πιάνω κουβέντα",
@@ -1180766,7 +1180766,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:60",
+   "id": "el:expr:idiom:39db672ba3",
    "lang": "el",
    "kind": "idiom",
    "text": "Το ρίχνω έξω",
@@ -1180789,7 +1180789,7 @@
    }
   },
   {
-   "id": "el:expr:proverb:61",
+   "id": "el:expr:proverb:2258364a3e",
    "lang": "el",
    "kind": "proverb",
    "text": "Κάθε εμπόδιο για καλό.",
@@ -1180812,7 +1180812,7 @@
    }
   },
   {
-   "id": "el:expr:proverb:62",
+   "id": "el:expr:proverb:6889457f7d",
    "lang": "el",
    "kind": "proverb",
    "text": "Όποιος δεν θέλει να ζυμώσει, δέκα μέρες κοσκινίζει.",
@@ -1180835,7 +1180835,7 @@
    }
   },
   {
-   "id": "el:expr:proverb:63",
+   "id": "el:expr:proverb:273a90d754",
    "lang": "el",
    "kind": "proverb",
    "text": "Η ισχύς εν τη ενώσει.",
@@ -1180858,7 +1180858,7 @@
    }
   },
   {
-   "id": "el:expr:collocation:64",
+   "id": "el:expr:collocation:d2cacbddb5",
    "lang": "el",
    "kind": "collocation",
    "text": "παίρνω μέρος",
@@ -1180881,7 +1180881,7 @@
    }
   },
   {
-   "id": "el:expr:collocation:65",
+   "id": "el:expr:collocation:83c2c6dee2",
    "lang": "el",
    "kind": "collocation",
    "text": "δίνω σημασία",
@@ -1180904,7 +1180904,7 @@
    }
   },
   {
-   "id": "el:expr:collocation:66",
+   "id": "el:expr:collocation:92ea912436",
    "lang": "el",
    "kind": "collocation",
    "text": "κάνω αίτηση",
@@ -1180927,7 +1180927,7 @@
    }
   },
   {
-   "id": "el:expr:collocation:67",
+   "id": "el:expr:collocation:f8c6b4d805",
    "lang": "el",
    "kind": "collocation",
    "text": "βάζω τα γέλια",
@@ -1180950,7 +1180950,7 @@
    }
   },
   {
-   "id": "el:expr:slang:68",
+   "id": "el:expr:slang:dff6b0f3f9",
    "lang": "el",
    "kind": "slang",
    "text": "άραξε",
@@ -1180973,7 +1180973,7 @@
    }
   },
   {
-   "id": "el:expr:slang:69",
+   "id": "el:expr:slang:ddfa5d82ce",
    "lang": "el",
    "kind": "slang",
    "text": "ψιλά",
@@ -1180996,7 +1180996,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:70",
+   "id": "el:expr:idiom:cdb0295d02",
    "lang": "el",
    "kind": "idiom",
    "text": "Βάζω το χέρι μου στη φωτιά",
@@ -1181019,7 +1181019,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:71",
+   "id": "el:expr:idiom:a6b32a2bbe",
    "lang": "el",
    "kind": "idiom",
    "text": "Ψάχνω ψύλλους στα άχυρα",
@@ -1181042,7 +1181042,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:72",
+   "id": "el:expr:idiom:83b586c7ff",
    "lang": "el",
    "kind": "idiom",
    "text": "Τα βρήκε σκούρα",
@@ -1181065,7 +1181065,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:73",
+   "id": "el:expr:idiom:6c0c339cbb",
    "lang": "el",
    "kind": "idiom",
    "text": "Κόβω τον κώλο μου",
@@ -1181088,7 +1181088,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:74",
+   "id": "el:expr:idiom:f1d65a6954",
    "lang": "el",
    "kind": "idiom",
    "text": "Έφαγα πόρτα",
@@ -1181111,7 +1181111,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:75",
+   "id": "el:expr:idiom:9fb21aa8ee",
    "lang": "el",
    "kind": "idiom",
    "text": "Παίρνω κάτι στραβά",
@@ -1181134,7 +1181134,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:76",
+   "id": "el:expr:idiom:3db26b5a38",
    "lang": "el",
    "kind": "idiom",
    "text": "Κάνω την πάπια",
@@ -1181157,7 +1181157,7 @@
    }
   },
   {
-   "id": "el:expr:proverb:77",
+   "id": "el:expr:proverb:db21d6c609",
    "lang": "el",
    "kind": "proverb",
    "text": "Όποιος σκάβει τον λάκκο του αλλουνού, πέφτει ο ίδιος μέσα.",
@@ -1181180,7 +1181180,7 @@
    }
   },
   {
-   "id": "el:expr:proverb:78",
+   "id": "el:expr:proverb:8ef03e88d3",
    "lang": "el",
    "kind": "proverb",
    "text": "Από έξω κούκλα και από μέσα πανούκλα.",
@@ -1181203,7 +1181203,7 @@
    }
   },
   {
-   "id": "el:expr:collocation:79",
+   "id": "el:expr:collocation:6d615c434a",
    "lang": "el",
    "kind": "collocation",
    "text": "λαμβάνω μέτρα",
@@ -1181226,7 +1181226,7 @@
    }
   },
   {
-   "id": "el:expr:collocation:80",
+   "id": "el:expr:collocation:711a634b1a",
    "lang": "el",
    "kind": "collocation",
    "text": "θέτω υπό αμφισβήτηση",
@@ -1181249,7 +1181249,7 @@
    }
   },
   {
-   "id": "el:expr:collocation:81",
+   "id": "el:expr:collocation:c087c77abd",
    "lang": "el",
    "kind": "collocation",
    "text": "ασκώ κριτική",
@@ -1181272,7 +1181272,7 @@
    }
   },
   {
-   "id": "el:expr:collocation:82",
+   "id": "el:expr:collocation:4df743bb28",
    "lang": "el",
    "kind": "collocation",
    "text": "παίρνω θέση",
@@ -1181295,7 +1181295,7 @@
    }
   },
   {
-   "id": "el:expr:slang:83",
+   "id": "el:expr:slang:fed17a1b01",
    "lang": "el",
    "kind": "slang",
    "text": "κουλ",
@@ -1181319,7 +1181319,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:84",
+   "id": "el:expr:idiom:12fbfe58e4",
    "lang": "el",
    "kind": "idiom",
    "text": "Τα κάνω θάλασσα",
@@ -1181342,30 +1181342,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:85",
-   "lang": "el",
-   "kind": "idiom",
-   "text": "Κάνω τα στραβά μάτια",
-   "literal_es": "Hago los ojos torcidos",
-   "meaning_es": "Hacer la vista gorda",
-   "register": "neutral",
-   "example": {
-    "text": "Ο φύλακας έκανε τα στραβά μάτια.",
-    "es": "El vigilante hizo la vista gorda."
-   },
-   "translit": "káno ta stravá mátia",
-   "provenance": {
-    "status": "ai_draft",
-    "sources": [
-     "claude"
-    ],
-    "checks": [
-     "todas las palabras existen en el diccionario de control"
-    ]
-   }
-  },
-  {
-   "id": "el:expr:idiom:86",
+   "id": "el:expr:idiom:7ce31feffe",
    "lang": "el",
    "kind": "idiom",
    "text": "Του έψησε το ψάρι στα χείλη",
@@ -1181388,7 +1181365,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:87",
+   "id": "el:expr:idiom:afe66a7ec5",
    "lang": "el",
    "kind": "idiom",
    "text": "Πνίγομαι σε μια κουταλιά νερό",
@@ -1181411,7 +1181388,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:88",
+   "id": "el:expr:idiom:c06bf6ea1f",
    "lang": "el",
    "kind": "idiom",
    "text": "Χάνω τη γη κάτω από τα πόδια μου",
@@ -1181434,7 +1181411,7 @@
    }
   },
   {
-   "id": "el:expr:idiom:89",
+   "id": "el:expr:idiom:830b252c82",
    "lang": "el",
    "kind": "idiom",
    "text": "Βάζω νερό στο κρασί μου",
@@ -1181457,53 +1181434,7 @@
    }
   },
   {
-   "id": "el:expr:proverb:90",
-   "lang": "el",
-   "kind": "proverb",
-   "text": "Η καλή μέρα από το πρωί φαίνεται.",
-   "literal_es": "El buen día se ve desde la mañana.",
-   "meaning_es": "Lo que bien empieza, bien acaba",
-   "register": "neutral",
-   "example": {
-    "text": "Κερδίσαμε το πρώτο παιχνίδι· η καλή μέρα από το πρωί φαίνεται.",
-    "es": "Ganamos el primer partido: buen comienzo."
-   },
-   "translit": "i kalí méra apó to proí faínetai.",
-   "provenance": {
-    "status": "ai_draft",
-    "sources": [
-     "claude"
-    ],
-    "checks": [
-     "todas las palabras existen en el diccionario de control"
-    ]
-   }
-  },
-  {
-   "id": "el:expr:proverb:91",
-   "lang": "el",
-   "kind": "proverb",
-   "text": "Όποιος βιάζεται σκοντάφτει.",
-   "literal_es": "Quien tiene prisa tropieza.",
-   "meaning_es": "Vísteme despacio, que tengo prisa",
-   "register": "neutral",
-   "example": {
-    "text": "Πήγαινε σιγά· όποιος βιάζεται σκοντάφτει.",
-    "es": "Ve despacio: vísteme despacio, que tengo prisa."
-   },
-   "translit": "ópoios viázetai skontáftei.",
-   "provenance": {
-    "status": "ai_draft",
-    "sources": [
-     "claude"
-    ],
-    "checks": [
-     "todas las palabras existen en el diccionario de control"
-    ]
-   }
-  },
-  {
-   "id": "el:expr:collocation:92",
+   "id": "el:expr:collocation:291e8eeb19",
    "lang": "el",
    "kind": "collocation",
    "text": "θέτω σε εφαρμογή",
@@ -1181526,7 +1181457,7 @@
    }
   },
   {
-   "id": "el:expr:collocation:93",
+   "id": "el:expr:collocation:4508ff536f",
    "lang": "el",
    "kind": "collocation",
    "text": "λαμβάνω υπόψη",
@@ -1181549,7 +1181480,7 @@
    }
   },
   {
-   "id": "el:expr:collocation:94",
+   "id": "el:expr:collocation:4361217ee2",
    "lang": "el",
    "kind": "collocation",
    "text": "φέρνω στο φως",
@@ -1181572,7 +1181503,7 @@
    }
   },
   {
-   "id": "el:expr:collocation:95",
+   "id": "el:expr:collocation:948603d911",
    "lang": "el",
    "kind": "collocation",
    "text": "διαδραματίζω ρόλο",
@@ -1185353,6 +1185284,302 @@
    ],
    "references": [
     "Μπαμπινιώτης, Λεξικό της Νέας Ελληνικής Γλώσσας (4.ª ed.)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "el:gram:time-dates",
+   "lang": "el",
+   "title": "La hora, los días y las fechas",
+   "cefr": "A1",
+   "skills": [
+    "Preguntar y decir la hora",
+    "Dar la fecha con el mes en genitivo",
+    "Usar los ordinales básicos"
+   ],
+   "is_difficulty": false,
+   "body_md": "**La hora.** Se pregunta *Τι ώρα είναι;* y se responde con el número en **femenino**, porque concuerda con *ώρα*: *Είναι μία. Είναι τρεις. Είναι τέσσερις.* Para indicar a qué hora ocurre algo se usa **στις** (σε + τις): *Το μάθημα αρχίζει **στις** εννιά.* Ver la tabla para cuartos y medias; las medias se escriben en una palabra: *μιάμιση, δυόμισι, τρεισήμισι*.\n\n**Los días.** Con artículo en acusativo indican cuándo: ***τη** Δευτέρα* (el lunes), ***το** Σάββατο*. En plural, costumbre: *τις Κυριακές* (los domingos).\n\n**Las fechas.** El día se dice con número **cardinal** y el mes en **genitivo**: *Σήμερα είναι Τρίτη, **δύο Μαρτίου***. Para «el día X» se usa *στις*: *Γεννήθηκα **στις** δεκαπέντε Αυγούστου.* Solo el día 1 lleva **ordinal**: ***την πρώτη** Μαΐου* (η Πρωτομαγιά).\n\n**Los años** se dicen con artículo neutro: *το 2025* (*το δύο χιλιάδες είκοσι πέντε*), *τη δεκαετία του '90*.\n\n**Ordinales** (ver tabla): se usan para pisos, siglos, puestos: *στον τρίτο όροφο, τον εικοστό αιώνα*.",
+   "tables": [
+    "el:table:time",
+    "el:table:ordinals"
+   ],
+   "common_errors": [
+    {
+     "wrong": "Είναι τρία η ώρα.",
+     "right": "Είναι τρεις η ώρα.",
+     "why": "Concuerda con ώρα (femenino)."
+    },
+    {
+     "wrong": "σε τις πέντε",
+     "right": "στις πέντε",
+     "why": "σε + τις se contrae en στις."
+    },
+    {
+     "wrong": "στις μία Μαΐου",
+     "right": "την πρώτη Μαΐου",
+     "why": "El día 1 se dice con ordinal."
+    },
+    {
+     "wrong": "δύο Μάρτιος",
+     "right": "δύο Μαρτίου",
+     "why": "El mes va en genitivo."
+    },
+    {
+     "wrong": "τρεισήμιση",
+     "right": "τρεισήμισι",
+     "why": "La terminación es -μισι."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Τι ώρα φεύγει το τρένο; — Στις επτά και τέταρτο.",
+     "es": "¿A qué hora sale el tren? — A las siete y cuarto.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Τα γενέθλιά μου είναι στις είκοσι Απριλίου.",
+     "es": "Mi cumpleaños es el veinte de abril.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Μένω στον δεύτερο όροφο.",
+     "es": "Vivo en el segundo piso.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "el:ώρα:noun:1",
+    "el:πρώτος:adj:1",
+    "el:δεύτερος:num:1",
+    "el:τρίτος:num:1",
+    "el:Δευτέρα:noun:1",
+    "el:Κυριακή:noun:1",
+    "el:μήνας:noun:1",
+    "el:χρόνος:noun:1"
+   ],
+   "exam_competences": [
+    "Ellinomatheia A1: números, horas, precios",
+    "Ellinomatheia A1: pedir información"
+   ],
+   "references": [
+    "Holton, Mackridge, Philippaki-Warburton, Greek: A Comprehensive Grammar (2.ª ed.)",
+    "Triantafyllidis, Νεοελληνική Γραμματική (1941, reed.)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "el:gram:genitive-uses",
+   "lang": "el",
+   "title": "Usos del genitivo",
+   "cefr": "A2",
+   "skills": [
+    "Expresar posesión",
+    "Colocar los posesivos átonos",
+    "Usar el genitivo con αρέσει y para la edad"
+   ],
+   "is_difficulty": true,
+   "body_md": "El genitivo griego cumple funciones que en español hacen «de», «a / le» y otras construcciones:\n\n**Posesión y pertenencia**: el poseedor va detrás: *το σπίτι **του Νίκου**, η πόρτα **του σπιτιού***.\n\n**Posesivos átonos** (μου, σου, του, της, μας, σας, τους): van **detrás del sustantivo** (*ο φίλος **μου***); si hay adjetivo delante, pueden ir tras el adjetivo: *ο καλός **μου** φίλος*.\n\n**Complemento indirecto con pronombre átono**: *Μου έδωσε το βιβλίο* (me dio), *Δώσε **μου** το νερό*. Con sustantivo se usa normalmente **σε + acusativo**: *Έδωσα το βιβλίο **στη** Μαρία* = *Της έδωσα το βιβλίο*.\n\n**Verbos como αρέσει**: el experimentador va en genitivo: ***Μου** αρέσει η μουσική* (me gusta); *Της αρέσουν τα ταξίδια*.\n\n**Edad**: *Πόσων χρονών είσαι; — Είμαι είκοσι **χρονών*** (o *είκοσι χρόνων*).\n\n**Expresiones temporales**: *του χρόνου* (el año que viene) y el mes en las fechas: *δύο Μαρτίου*.\n\n**Ojo**: en las expresiones de **cantidad** el sustantivo **no** va en genitivo: *ένα ποτήρι νερό, ένα κιλό ντομάτες* (como «un vaso de agua» sin «de»).",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "ο μου φίλος",
+     "right": "ο φίλος μου",
+     "why": "El posesivo átono va detrás del sustantivo."
+    },
+    {
+     "wrong": "ένα ποτήρι του νερού",
+     "right": "ένα ποτήρι νερό",
+     "why": "Tras palabras de cantidad, el sustantivo no va en genitivo."
+    },
+    {
+     "wrong": "Εγώ αρέσει η μουσική.",
+     "right": "Μου αρέσει η μουσική.",
+     "why": "Con αρέσει, la persona va en genitivo."
+    },
+    {
+     "wrong": "Είμαι είκοσι χρόνια.",
+     "right": "Είμαι είκοσι χρονών.",
+     "why": "La edad se dice con genitivo."
+    },
+    {
+     "wrong": "Έδωσα το βιβλίο τη Μαρία.",
+     "right": "Έδωσα το βιβλίο στη Μαρία.",
+     "why": "Complemento indirecto nominal: σε + acusativo."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Αυτό είναι το αυτοκίνητο του πατέρα μου.",
+     "es": "Este es el coche de mi padre.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Της αρέσει πολύ να διαβάζει.",
+     "es": "Le gusta mucho leer.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Του χρόνου θα πάμε στην Κρήτη.",
+     "es": "El año que viene iremos a Creta.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "el:αρέσω:verb:1",
+    "el:δίνω:verb:1",
+    "el:χρόνος:noun:1",
+    "el:ποτήρι:noun:1",
+    "el:νερό:noun:1",
+    "el:φίλος:noun:1"
+   ],
+   "exam_competences": [
+    "Ellinomatheia A1-A2: uso del genitivo posesivo",
+    "Ellinomatheia A2: uso correcto del sistema de casos en sintagmas nominales"
+   ],
+   "references": [
+    "Holton, Mackridge, Philippaki-Warburton, Greek: A Comprehensive Grammar (2.ª ed.)",
+    "Κλαίρης, Μπαμπινιώτης, Γραμματική της Νέας Ελληνικής (Ελληνικά Γράμματα)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "el:gram:reflexive-reciprocal",
+   "lang": "el",
+   "title": "Reflexivo y recíproco: ο εαυτός μου, ο ένας τον άλλον, μόνος μου, ο ίδιος",
+   "cefr": "B1",
+   "skills": [
+    "Elegir entre voz medio-pasiva y ο εαυτός μου",
+    "Expresar reciprocidad con concordancia",
+    "Usar μόνος μου y ο ίδιος"
+   ],
+   "is_difficulty": true,
+   "body_md": "**Voz medio-pasiva.** La mayoría de las acciones que el español expresa con «se» reflexivo se dicen en griego con la **voz medio-pasiva**: *πλένομαι* (me lavo), *ντύνομαι* (me visto), *ξυρίζομαι* (me afeito). También muchos recíprocos: *φιλιούνται* (se besan), *αγκαλιάστηκαν* (se abrazaron).\n\n**Ο εαυτός μου** («yo mismo, a mí mismo») se usa cuando hace falta un complemento reflexivo explícito, sobre todo con verbos de percepción, sentimiento u opinión. Se declina como sustantivo masculino y lleva el posesivo de la persona: *Αγαπάει **τον εαυτό της**. Μιλάει **με τον εαυτό του**. Το έκανα για **τον εαυτό μου**.*\n\n**Ο ένας τον άλλον** expresa reciprocidad explícita y **concuerda** en género con los referentes: *Βοηθάμε **ο ένας τον άλλον**. Οι δύο αδελφές αγαπούν **η μία την άλλη**.*\n\n**Μόνος μου** = «yo solo, por mí mismo» (concuerda con el sujeto): *Το έφτιαξα **μόνος μου** / **μόνη μου***.\n\n**Ο ίδιος** = «el mismo, en persona» (enfático): *Μου το είπε **ο ίδιος**.* También «el mismo» de identidad: *Έχουμε **το ίδιο** αυτοκίνητο.*",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Πλένω τον εαυτό μου κάθε πρωί.",
+     "right": "Πλένομαι κάθε πρωί.",
+     "why": "Las acciones reflexivas habituales se expresan con la voz medio-pasiva."
+    },
+    {
+     "wrong": "Οι δύο αδελφές αγαπούν ο ένας τον άλλον.",
+     "right": "Οι δύο αδελφές αγαπούν η μία την άλλη.",
+     "why": "El recíproco concuerda en género con los referentes."
+    },
+    {
+     "wrong": "Η Μαρία το έφτιαξε μόνος της.",
+     "right": "Η Μαρία το έφτιαξε μόνη της.",
+     "why": "μόνος concuerda con el sujeto."
+    },
+    {
+     "wrong": "Αγαπάει τον εαυτό του (hablando de una mujer).",
+     "right": "Αγαπάει τον εαυτό της.",
+     "why": "El posesivo concuerda con el referente; εαυτός sigue en masculino."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Πρέπει να προσέχεις τον εαυτό σου.",
+     "es": "Tienes que cuidarte.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Γνωριστήκαμε πέρσι στην Αθήνα.",
+     "es": "Nos conocimos el año pasado en Atenas.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Ο ίδιος ο διευθυντής μάς υποδέχτηκε.",
+     "es": "El propio director nos recibió.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "el:εαυτός:noun:1",
+    "el:μόνος:adj:1",
+    "el:ίδιος:pron:1",
+    "el:άλλος:pron:1",
+    "el:πλένω:verb:1"
+   ],
+   "exam_competences": [
+    "Ellinomatheia B1: uso de pronombres",
+    "Ellinomatheia B1"
+   ],
+   "references": [
+    "Holton, Mackridge, Philippaki-Warburton, Greek: A Comprehensive Grammar (2.ª ed.)",
+    "Κλαίρης, Μπαμπινιώτης, Γραμματική της Νέας Ελληνικής (Ελληνικά Γράμματα)"
    ],
    "provenance": {
     "status": "ai_draft",
@@ -1195352,6 +1195579,185 @@
     }
    ],
    "note": "Formas heredadas de la katharévousa, normales en la lengua escrita y en el registro formal oral.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "tabla redactada; ejemplos comprobados contra el léxico"
+    ]
+   }
+  },
+  {
+   "id": "el:table:time",
+   "lang": "el",
+   "title": "La hora",
+   "columns": [
+    "Griego",
+    "Español"
+   ],
+   "rows": [
+    {
+     "label": "1:00",
+     "cells": [
+      "Είναι μία (η ώρα).",
+      "Es la una."
+     ]
+    },
+    {
+     "label": "3:00",
+     "cells": [
+      "Είναι τρεις.",
+      "Son las tres."
+     ]
+    },
+    {
+     "label": "3:15",
+     "cells": [
+      "τρεις και τέταρτο",
+      "las tres y cuarto"
+     ]
+    },
+    {
+     "label": "3:30",
+     "cells": [
+      "τρεισήμισι / τρεις και μισή",
+      "las tres y media"
+     ]
+    },
+    {
+     "label": "3:45",
+     "cells": [
+      "τέσσερις παρά τέταρτο",
+      "las cuatro menos cuarto"
+     ]
+    },
+    {
+     "label": "3:50",
+     "cells": [
+      "τέσσερις παρά δέκα",
+      "las cuatro menos diez"
+     ]
+    },
+    {
+     "label": "1:30, 2:30",
+     "cells": [
+      "μιάμιση, δυόμισι",
+      "la una y media, las dos y media"
+     ]
+    },
+    {
+     "label": "a las 4",
+     "cells": [
+      "στις τέσσερις",
+      "a las cuatro"
+     ]
+    }
+   ],
+   "note": "Las horas concuerdan con ώρα (femenino): μία, τρεις, τέσσερις; no ένα, τρία, τέσσερα.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "tabla redactada; ejemplos comprobados contra el léxico"
+    ]
+   }
+  },
+  {
+   "id": "el:table:ordinals",
+   "lang": "el",
+   "title": "Ordinales",
+   "columns": [
+    "Masculino",
+    "Femenino",
+    "Neutro"
+   ],
+   "rows": [
+    {
+     "label": "1.º",
+     "cells": [
+      "πρώτος",
+      "πρώτη",
+      "πρώτο"
+     ]
+    },
+    {
+     "label": "2.º",
+     "cells": [
+      "δεύτερος",
+      "δεύτερη",
+      "δεύτερο"
+     ]
+    },
+    {
+     "label": "3.º",
+     "cells": [
+      "τρίτος",
+      "τρίτη",
+      "τρίτο"
+     ]
+    },
+    {
+     "label": "4.º",
+     "cells": [
+      "τέταρτος",
+      "τέταρτη",
+      "τέταρτο"
+     ]
+    },
+    {
+     "label": "5.º",
+     "cells": [
+      "πέμπτος",
+      "πέμπτη",
+      "πέμπτο"
+     ]
+    },
+    {
+     "label": "6.º",
+     "cells": [
+      "έκτος",
+      "έκτη",
+      "έκτο"
+     ]
+    },
+    {
+     "label": "7.º",
+     "cells": [
+      "έβδομος",
+      "έβδομη",
+      "έβδομο"
+     ]
+    },
+    {
+     "label": "8.º",
+     "cells": [
+      "όγδοος",
+      "όγδοη",
+      "όγδοο"
+     ]
+    },
+    {
+     "label": "9.º",
+     "cells": [
+      "ένατος",
+      "ένατη",
+      "ένατο"
+     ]
+    },
+    {
+     "label": "10.º",
+     "cells": [
+      "δέκατος",
+      "δέκατη",
+      "δέκατο"
+     ]
+    }
+   ],
+   "note": "Se declinan como adjetivos en -ος, -η, -ο. Abreviatura: 1ος, 1η, 1ο.",
    "provenance": {
     "status": "ai_draft",
     "sources": [

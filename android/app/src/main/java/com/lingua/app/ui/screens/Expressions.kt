@@ -38,6 +38,9 @@ import com.lingua.app.ui.components.SpeakButton
 import com.lingua.app.ui.components.StatusBadge
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import kotlinx.coroutines.launch
+import androidx.compose.material.icons.filled.Add
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 
 @Composable
 fun ExpressionsScreen(vm: AppViewModel, settings: Settings, nav: Nav) {
@@ -49,6 +52,14 @@ fun ExpressionsScreen(vm: AppViewModel, settings: Settings, nav: Nav) {
     val shown = if (kind == null) all else all.filter { it.kind == kind }
     val snackbar = remember { SnackbarHostState() }
     val speak = rememberSpeak(vm, settings, snackbar)
+    val scope = androidx.compose.runtime.rememberCoroutineScope()
+    val version by vm.progress.version.collectAsStateWithLifecycle()
+    val marks by produceState(emptySet<String>(), lang, version) {
+        value = withContext(Dispatchers.IO) { vm.progress.bookmarks(lang).filter { it.second == "expression" }.map { it.first }.toSet() }
+    }
+    val studied by produceState(emptySet<String>(), lang, version) {
+        value = withContext(Dispatchers.IO) { vm.progress.cardsByKind(lang, com.lingua.app.srs.CardKind.EXPR).map { it.ref }.toSet() }
+    }
     ScreenScaffold("Expresiones · ${lang.label}", settings, onBack = nav::back, snackbar = snackbar) { pad ->
         LazyColumn(
             Modifier.fillMaxSize(),
@@ -84,7 +95,16 @@ fun ExpressionsScreen(vm: AppViewModel, settings: Settings, nav: Nav) {
                                 Text(e.exampleEs ?: "", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                             }
                         }
-                        SpeakButton { speak(e.text, lang) }
+                        Column {
+                            SpeakButton { speak(e.text, lang) }
+                            BookmarkButton(e.id in marks) { scope.launch(Dispatchers.IO) { vm.progress.toggleBookmark(e.id, lang, "expression") } }
+                            if (e.id !in studied) androidx.compose.material3.IconButton(onClick = {
+                                scope.launch {
+                                    withContext(Dispatchers.IO) { vm.progress.addCards(lang, listOf(com.lingua.app.srs.CardKind.EXPR to e.id)) }
+                                    snackbar.showSnackbar("Añadida al repaso.")
+                                }
+                            }) { androidx.compose.material3.Icon(androidx.compose.material.icons.Icons.Filled.Add, contentDescription = "Añadir al repaso") }
+                        }
                     }
                 }
             }

@@ -206,7 +206,139 @@ class ContentRepository(private val context: Context) {
         )
     }
 
+    // ------------------------------------------------------------------ estudio y cuestionarios (fase 5)
+    private val rowCols = "l.id, l.lang, l.lemma, l.lemma_accented, l.pos, l.glosses_es, l.cefr, l.freq_rank, l.irregular, l.status"
+
+    /** Lexemas por orden de frecuencia (opcionalmente hasta un nivel) para introducir palabras nuevas. */
+    fun studyCandidates(lang: Lang, maxLevel: String?, limit: Int = 6000): List<LexemeRow> {
+        val levels = levelsUpTo(maxLevel)
+        val lv = if (levels == null) "" else " AND l.cefr IN (${levels.joinToString(",") { "'$it'" }})"
+        return query("SELECT $rowCols FROM lexeme l WHERE l.lang=?$lv ORDER BY l.freq_rank LIMIT $limit", arrayOf(lang.code), ::rowOf)
+    }
+
+    /** Selección aleatoria con filtros, para cuestionarios y distractores. */
+    fun randomRows(
+        lang: Lang, n: Int, pos: String? = null, levels: List<String>? = null, category: String? = null,
+        needForms: Boolean = false, needGender: Boolean = false, needAspectPair: Boolean = false, exclude: Collection<String> = emptyList(),
+    ): List<LexemeRow> {
+        val w = StringBuilder("l.lang=?")
+        val args = mutableListOf(lang.code)
+        pos?.let { w.append(" AND l.pos=?"); args.add(it) }
+        if (!levels.isNullOrEmpty()) w.append(" AND l.cefr IN (${levels.joinToString(",") { "'$it'" }})")
+        category?.let { w.append(" AND l.id IN (SELECT lexeme_id FROM lexeme_category WHERE category=?)"); args.add(it) }
+        if (needForms) w.append(" AND EXISTS (SELECT 1 FROM form f WHERE f.lexeme_id=l.id)")
+        if (needGender) w.append(" AND l.gender IN ('m','f','n')")
+        if (needAspectPair) w.append(" AND l.aspect IN ('ipfv','pfv') AND l.aspect_partner IS NOT NULL AND l.aspect_partner<>''")
+        if (exclude.isNotEmpty()) w.append(" AND l.id NOT IN (${exclude.joinToString(",") { "'" + it.replace("'", "''") + "'" }})")
+        return query("SELECT $rowCols FROM lexeme l WHERE $w ORDER BY RANDOM() LIMIT $n", args.toTypedArray(), ::rowOf)
+    }
+
+    /** Distractores: palabras de la misma categoría gramatical y frecuencia parecida, con glosa distinta. */
+    fun distractors(target: LexemeRow, n: Int): List<LexemeRow> {
+        val lo = (target.rank - 600).coerceAtLeast(0)
+        val hi = target.rank + 600
+        val rows = query(
+            "SELECT $rowCols FROM lexeme l WHERE l.lang=? AND l.pos=? AND l.id<>? AND l.freq_rank BETWEEN ? AND ? ORDER BY RANDOM() LIMIT ${n * 4}",
+            arrayOf(target.lang.code, target.pos, target.id, lo.toString(), hi.toString()), ::rowOf
+        )
+        val g = normalize(target.gloss)
+        return rows.filter { normalize(it.gloss) != g && normalize(it.lemma) != normalize(target.lemma) }
+            .distinctBy { normalize(it.gloss) }.take(n)
+    }
+
+    /** Lemas que comparten una glosa exacta (sinónimos aceptables en los ejercicios de producción). */
+    fun lemmasWithGloss(lang: Lang, gloss: String): List<String> {
+        if (gloss.isBlank()) return emptyList()
+        val needle = "%\"" + gloss.replace("%", "").replace("_", "") + "\"%"
+        return query("SELECT lemma FROM lexeme WHERE lang=? AND glosses_es LIKE ? LIMIT 8", arrayOf(lang.code, needle)) { it.getString(0) }
+    }
+
+    fun row(id: String): LexemeRow? = query("SELECT $rowCols FROM lexeme l WHERE l.id=?", arrayOf(id), ::rowOf).firstOrNull()
+
+    fun lexemeGender(id: String): String? = query("SELECT gender FROM lexeme WHERE id=?", arrayOf(id)) { it.str("gender") }.firstOrNull()
+
+    data class TopicError(val topicId: String, val topicTitle: String, val cefr: String, val index: Int, val error: CommonError)
+
+    /** Errores frecuentes de los temas de gramática, que sirven de ejercicios de elección. */
+    fun grammarErrors(lang: Lang, levels: List<String>? = null, topicId: String? = null): List<TopicError> {
+        val w = StringBuilder("lang=?")
+        val args = mutableListOf(lang.code)
+        if (!levels.isNullOrEmpty()) w.append(" AND cefr IN (${levels.joinToString(",") { "'$it'" }})")
+        topicId?.let { w.append(" AND id=?"); args.add(it) }
+        return query("SELECT id, title, cefr, common_errors FROM grammar_topic WHERE $w ORDER BY cefr, ord", args.toTypedArray()) { c ->
+            val arr = JSONArray(c.str("common_errors") ?: "[]")
+            List(arr.length()) { i ->
+                val o = arr.getJSONObject(i)
+                TopicError(c.str("id")!!, c.str("title")!!, c.str("cefr")!!, i, CommonError(o.getString("wrong"), o.getString("right"), o.getString("why")))
+            }
+        }.flatten()
+    }
+
+    fun topicRow(id: String): GrammarTopicRow? = query("SELECT id, lang, title, cefr, is_difficulty, status FROM grammar_topic WHERE id=?", arrayOf(id)) {
+        GrammarTopicRow(it.str("id")!!, Lang.of(it.str("lang")!!), it.str("title")!!, it.str("cefr")!!, it.int("is_difficulty") == 1, Status.of(it.str("status")))
+    }.firstOrNull()
+
+    fun expression(id: String): Expression? = expressions(Lang.of(id.substringBefore(":"))).firstOrNull { it.id == id }
+
+    // ------------------------------------------------------------------ exámenes (fase 7)
+    fun exams(lang: Lang): List<Exam> = query("SELECT data, status FROM exam WHERE lang=? ORDER BY ord", arrayOf(lang.code)) {
+        examOf(JSONObject(it.getString(0)), Status.of(it.getString(1)))
+    }
+
+    fun exam(id: String): Exam? = query("SELECT data, status FROM exam WHERE id=?", arrayOf(id)) {
+        examOf(JSONObject(it.getString(0)), Status.of(it.getString(1)))
+    }.firstOrNull()
+
+    private fun examOf(o: JSONObject, status: Status): Exam {
+        val secs = o.getJSONArray("sections")
+        val help = o.optJSONObject("skill_help")
+        val src = o.optJSONArray("sources") ?: JSONArray()
+        return Exam(
+            id = o.getString("id"), lang = Lang.of(o.getString("lang")), cefr = o.getString("cefr"), name = o.getString("name"),
+            org = o.optString("org"), summary = o.optString("summary"),
+            sections = List(secs.length()) { i ->
+                secs.getJSONObject(i).let { ExamSection(it.getString("name"), it.getString("skill"), it.optString("duration"), it.optString("points"), it.optString("notes")) }
+            },
+            writtenTotal = o.optString("written_total"), passRule = o.optString("pass_rule"),
+            lexicalMinimum = if (o.isNull("lexical_minimum")) null else o.optString("lexical_minimum").ifBlank { null },
+            sources = List(src.length()) { src.getString(it) },
+            skillHelp = help?.keys()?.asSequence()?.associateWith { help.getString(it) } ?: emptyMap(),
+            status = status,
+        )
+    }
+
+    /** Temas cuyo campo de competencias de examen menciona el nombre corto del examen y el nivel (p. ej. «DELF B1»). */
+    fun topicsForExam(lang: Lang, cefr: String): List<GrammarTopicRow> {
+        val all = topics(lang)
+        val comps = query("SELECT id, exam_competences FROM grammar_topic WHERE lang=?", arrayOf(lang.code)) { it.getString(0) to (it.getString(1) ?: "[]") }.toMap()
+        val gr = cefr
+        return all.filter { t -> t.cefr == cefr || Regex("(^|[^A-Z])${gr}([^0-9]|$)").containsMatchIn(comps[t.id].orEmpty()) }
+            .sortedWith(compareBy({ LEVELS.indexOf(it.cefr) }, { !it.isDifficulty }))
+    }
+
+    /** Número de lexemas por nivel MCER orientativo. */
+    fun levelCounts(lang: Lang): Map<String, Int> =
+        query("SELECT cefr, COUNT(*) FROM lexeme WHERE lang=? GROUP BY cefr", arrayOf(lang.code)) { (it.getString(0) ?: "—") to it.getInt(1) }.toMap()
+
+    fun topicLevelCounts(lang: Lang): Map<String, Int> =
+        query("SELECT cefr, COUNT(*) FROM grammar_topic WHERE lang=? GROUP BY cefr", arrayOf(lang.code)) { it.getString(0) to it.getInt(1) }.toMap()
+
+    /** Ids de lexemas por nivel, para calcular la cobertura del progreso. */
+    fun lexemeIdsByLevel(lang: Lang): Map<String, List<String>> =
+        query("SELECT cefr, id FROM lexeme WHERE lang=?", arrayOf(lang.code)) { (it.getString(0) ?: "—") to it.getString(1) }
+            .groupBy({ it.first }, { it.second })
+
+    fun topicIdsByLevel(lang: Lang): Map<String, List<String>> =
+        query("SELECT cefr, id FROM grammar_topic WHERE lang=?", arrayOf(lang.code)) { it.getString(0) to it.getString(1) }
+            .groupBy({ it.first }, { it.second })
+
     companion object {
+        val LEVELS = listOf("A1", "A2", "B1", "B2", "C1")
+
+        /** Niveles hasta [max] incluido; null = todos. */
+        fun levelsUpTo(max: String?): List<String>? =
+            if (max == null || max == "ALL") null else LEVELS.take(LEVELS.indexOf(max).coerceAtLeast(0) + 1)
+
         /** Misma normalización que el generador de la base de datos (tools/build_db.py: plain). */
         fun normalize(s: String): String =
             Normalizer.normalize(s.lowercase(), Normalizer.Form.NFD)

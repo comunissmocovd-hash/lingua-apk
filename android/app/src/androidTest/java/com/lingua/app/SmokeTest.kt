@@ -12,6 +12,7 @@ import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithContentDescription
+import androidx.compose.ui.test.onAllNodesWithContentDescription
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.printToLog
 import androidx.compose.ui.test.performClick
@@ -58,6 +59,22 @@ class RepositoryTest {
         assertTrue(topics.size >= 44)
         assertTrue(Lang.entries.all { repo.topics(it).count { t -> t.isDifficulty } >= 20 })
         assertTrue(repo.topic(topics.first().id)!!.tables.isNotEmpty())
+        assertTrue(Lang.entries.all { repo.topics(it).size >= 48 })
+    }
+
+    @Test fun examsPerLanguage() {
+        Lang.entries.forEach { l ->
+            val ex = repo.exams(l)
+            assertEquals(5, ex.size)
+            assertEquals(ContentRepository.LEVELS, ex.map { it.cefr })
+            ex.forEach { e ->
+                assertTrue(e.sections.size >= 4)
+                assertTrue(e.passRule.isNotBlank())
+                assertTrue(e.sources.isNotEmpty())
+                assertTrue(repo.topicsForExam(l, e.cefr).isNotEmpty())
+            }
+        }
+        assertTrue(repo.exam("ru:trki-1")!!.sections.first().points == "165")
     }
 }
 
@@ -131,7 +148,10 @@ class UiSmokeTest {
         waitText("Errores frecuentes", 15_000)
         shot("05_tema_alfabeto")
 
-        rule.onNodeWithTag("tab_search").performClick()
+        rule.onNodeWithTag("tab_home").performClick()
+        waitText("Lingua ·")
+        rule.onAllNodesWithContentDescription("Buscar").onFirst().performClick()
+        rule.waitUntil(10_000) { rule.onAllNodes(hasSetTextAction()).fetchSemanticsNodes().isNotEmpty() }
         rule.onAllNodes(hasSetTextAction()).onFirst().performTextInput("hermana")
         waitText("sœur")
         shot("06_buscar_hermana")
@@ -175,5 +195,137 @@ class UiSmokeTest {
         rule.onAllNodesWithText("Refranes").onFirst().performClick()
         waitText("Refrán")
         shot("10_expresiones_fr")
+    }
+}
+
+@OptIn(ExperimentalTestApi::class)
+@RunWith(AndroidJUnit4::class)
+class PracticeFlowTest {
+    @get:Rule val rule = createAndroidComposeRule<MainActivity>()
+
+    private val shots: File by lazy {
+        val d = InstrumentationRegistry.getArguments().getString("additionalTestOutputDir")
+        (if (d != null) File(d) else File(InstrumentationRegistry.getInstrumentation().targetContext.getExternalFilesDir(null), "shots")).apply { mkdirs() }
+    }
+
+    private fun shot(name: String) {
+        rule.waitForIdle()
+        val bmp = rule.onRoot().captureToImage().asAndroidBitmap()
+        File(shots, "$name.png").outputStream().use { bmp.compress(Bitmap.CompressFormat.PNG, 100, it) }
+    }
+
+    private fun exists(tag: String) = rule.onAllNodes(hasTestTag(tag)).fetchSemanticsNodes().isNotEmpty()
+
+    private fun waitTag(vararg tags: String, ms: Long = 20_000) {
+        try {
+            rule.waitUntil(ms) { tags.any { exists(it) } }
+        } catch (e: Throwable) {
+            runCatching { shot("FAIL_tag_" + tags.joinToString("_")) }
+            rule.onRoot(useUnmergedTree = true).printToLog("LINGUA_TREE")
+            throw AssertionError("No apareció ninguna de ${tags.toList()}", e)
+        }
+    }
+
+    private fun tap(tag: String) {
+        rule.onNodeWithTag(tag).performScrollTo().performClick()
+        rule.waitForIdle()
+    }
+
+    /** Responde el ejercicio visible sea del tipo que sea (opción, escritura o tarjeta). */
+    private fun answerCurrent() {
+        waitTag("option_0", "answer_field", "reveal")
+        when {
+            exists("option_0") -> tap("option_0")
+            exists("answer_field") -> {
+                rule.onNodeWithTag("answer_field").performScrollTo().performTextInput("x")
+                tap("check")
+            }
+            else -> tap("reveal")
+        }
+    }
+
+    private fun openFromPractice(tag: String? = null, text: String? = null) {
+        rule.onNodeWithTag("tab_practice").performClick()
+        waitTag("practice_list")
+        val m = if (tag != null) hasTestTag(tag) else hasText(text!!)
+        rule.onNodeWithTag("practice_list").performScrollToNode(m)
+        rule.onNode(m).performClick()
+        rule.waitForIdle()
+    }
+
+    @Test fun reviewQuizProgressAndExams() {
+        rule.waitUntil(20_000) { rule.onAllNodesWithText("Lingua ·", substring = true).fetchSemanticsNodes().isNotEmpty() }
+        rule.onAllNodesWithText("Français").onFirst().performClick()
+        rule.onNodeWithTag("tab_practice").performClick()
+        waitTag("practice_list")
+        shot("20_practicar")
+
+        // Repaso espaciado: se introducen palabras nuevas y se califican
+        tap("start_review")
+        waitTag("exercise_prompt", "review_done")
+        shot("21_repaso_pregunta")
+        var n = 0
+        while (n < 6 && !exists("review_done")) {
+            answerCurrent()
+            waitTag("grade_GOOD")
+            if (n == 0) shot("22_repaso_respuesta")
+            tap("grade_GOOD")
+            waitTag("exercise_prompt", "review_done")
+            n++
+        }
+        assertTrue(n > 0)
+        rule.onNodeWithContentDescription("Atrás").performClick()
+
+        // Examencillo de significado completo
+        openFromPractice(tag = "quiz_meaning")
+        waitTag("quiz_start")
+        shot("23_quiz_config")
+        tap("quiz_start")
+        var q = 0
+        while (!exists("quiz_result") && q < 40) {
+            answerCurrent()
+            if (q == 0) shot("24_quiz_pregunta")
+            waitTag("quiz_next")
+            tap("quiz_next")
+            waitTag("quiz_result", "option_0", "answer_field", "reveal")
+            q++
+        }
+        waitTag("quiz_result")
+        shot("25_quiz_resultado")
+        rule.onNodeWithContentDescription("Atrás").performClick()
+        rule.onNodeWithContentDescription("Atrás").performClick()
+
+        // Progreso
+        openFromPractice(text = "Progreso y estadísticas")
+        waitTag("progress_screen")
+        shot("26_progreso")
+        rule.onNodeWithTag("export").performScrollTo()
+        shot("27_progreso_copia")
+        rule.onNodeWithContentDescription("Atrás").performClick()
+
+        // Exámenes oficiales
+        openFromPractice(text = "Exámenes oficiales y simulacros")
+        waitTag("exams_list")
+        shot("28_examenes_fr")
+        rule.onNodeWithTag("exams_list").performScrollToNode(hasTestTag("exam_B1"))
+        rule.onNodeWithTag("exam_B1").performClick()
+        waitTag("exam_detail")
+        shot("29_examen_delf_b1")
+        rule.onNodeWithTag("exam_detail").performScrollToNode(hasText("Cómo se aprueba"))
+        shot("30_examen_aprobado")
+        rule.onNodeWithTag("exam_detail").performScrollToNode(hasTestTag("exam_mock"))
+        rule.onNodeWithTag("exam_mock").performClick()
+        repeat(3) {
+            answerCurrent()
+            if (it == 0) shot("31_simulacro")
+            waitTag("quiz_next")
+            tap("quiz_next")
+        }
+        rule.onNodeWithContentDescription("Atrás").performClick()
+        rule.onNodeWithContentDescription("Atrás").performClick()
+        rule.onAllNodesWithText("Русский").onFirst().performClick()
+        waitTag("exams_list")
+        rule.waitUntil(10_000) { rule.onAllNodesWithText("ТРКИ-1", substring = true).fetchSemanticsNodes().isNotEmpty() }
+        shot("32_examenes_ru")
     }
 }

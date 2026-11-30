@@ -137,8 +137,27 @@ object Labels {
         "adverbios" to "Adverbios", "ideograficas" to "Descripciones ideográficas",
         "gramatical" to "Palabras gramaticales", "numeros" to "Números", "colores" to "Colores", "deporte" to "Deporte",
         "tiempo_libre" to "Tiempo libre", "medios" to "Medios de comunicación", "tecnologia" to "Tecnología",
-        "economia" to "Economía", "cultura" to "Cultura", "ropa" to "Ropa",
+        "economia" to "Economía", "cultura" to "Cultura", "ropa" to "Ropa", "ciencia" to "Ciencia", "historia" to "Historia",
     )
 
     fun category(c: String) = category[c] ?: c.replaceFirstChar { it.uppercase() }
 }
+
+/** Fase 7: un examen oficial por idioma y nivel (tools/exams.py). */
+data class ExamSection(val name: String, val skill: String, val duration: String, val points: String, val notes: String)
+
+data class Exam(
+    val id: String,
+    val lang: Lang,
+    val cefr: String,
+    val name: String,
+    val org: String,
+    val summary: String,
+    val sections: List<ExamSection>,
+    val writtenTotal: String,
+    val passRule: String,
+    val lexicalMinimum: String?,
+    val sources: List<String>,
+    val skillHelp: Map<String, String>,
+    val status: Status,
+)

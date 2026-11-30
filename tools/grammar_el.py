@@ -1,6 +1,6 @@
 from gram_common import *
 
-EXTRA = ["grammar_el_a", "grammar_el_bc"]  # módulos de la fase 4, por nivel
+EXTRA = ["grammar_el_a", "grammar_el_bc", "grammar_el_f7"]  # módulos de la fase 4, por nivel
 
 C = ["Singular", "Plural"]
 NROWS = [("Nominativo", [["N", "NOM", "SG"], ["N", "NOM", "PL"]]), ("Genitivo", [["N", "GEN", "SG"], ["N", "GEN", "PL"]]),

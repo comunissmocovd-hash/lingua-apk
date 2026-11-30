@@ -21,6 +21,13 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.material3.Button
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.ui.platform.testTag
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import kotlinx.coroutines.launch
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
@@ -52,7 +59,8 @@ fun GrammarListScreen(vm: AppViewModel, settings: Settings, nav: Nav, onlyDiffic
         value = withContext(Dispatchers.IO) { vm.content.topics(lang) }
     }
     val shown = if (onlyDifficulties) topics.filter { it.isDifficulty } else topics
-    ScreenScaffold(if (onlyDifficulties) "Dificultades · ${lang.label}" else "Gramática · ${lang.label}", settings, onBack = onBack) { pad ->
+    ScreenScaffold(if (onlyDifficulties) "Dificultades · ${lang.label}" else "Gramática · ${lang.label}", settings, onBack = onBack,
+        actions = { com.lingua.app.ui.components.SearchAction { nav.go("search") } }) { pad ->
         LazyColumn(Modifier.fillMaxSize(), contentPadding = PaddingValues(top = pad.calculateTopPadding(), bottom = 24.dp)) {
             item { LangSwitcher(vm, settings, Modifier.padding(horizontal = 16.dp)) }
             if (!onlyDifficulties) item {
@@ -90,8 +98,14 @@ fun GrammarTopicScreen(vm: AppViewModel, settings: Settings, nav: Nav, id: Strin
     }
     val snackbar = remember { SnackbarHostState() }
     val speak = rememberSpeak(vm, settings, snackbar)
+    val scope = rememberCoroutineScope()
     val t = topic
-    ScreenScaffold(t?.title ?: "", settings, onBack = nav::back, snackbar = snackbar) { pad ->
+    val version by vm.progress.version.collectAsStateWithLifecycle()
+    val marked by produceState(false, id, version) { value = withContext(Dispatchers.IO) { vm.progress.isBookmarked(id) } }
+    LaunchedEffect(t?.id) { t?.let { withContext(Dispatchers.IO) { vm.progress.markSeen(it.id, it.lang, "topic") } } }
+    ScreenScaffold(t?.title ?: "", settings, onBack = nav::back, snackbar = snackbar, actions = {
+        if (t != null) BookmarkButton(marked) { scope.launch(Dispatchers.IO) { vm.progress.toggleBookmark(t.id, t.lang, "topic") } }
+    }) { pad ->
         if (t == null) return@ScreenScaffold
         Column(
             Modifier.fillMaxSize().verticalScroll(rememberScrollState())
@@ -101,6 +115,17 @@ fun GrammarTopicScreen(vm: AppViewModel, settings: Settings, nav: Nav, id: Strin
                 Pill(t.cefr, MaterialTheme.colorScheme.primary)
                 if (t.isDifficulty) Pill("Dificultad prevalente", StatusColors.irregular)
                 if (settings.showStatus) StatusBadge(t.status)
+            }
+            if (t.errors.isNotEmpty()) Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(top = 8.dp)) {
+                Button(onClick = { nav.topicQuiz(t.id) }, modifier = Modifier.testTag("practice_topic")) { Text("Practicar este tema") }
+                OutlinedButton(onClick = {
+                    scope.launch {
+                        val n = withContext(Dispatchers.IO) {
+                            vm.progress.addCards(t.lang, t.errors.indices.map { com.lingua.app.srs.CardKind.GRAM to "${t.id}#$it" })
+                        }
+                        snackbar.showSnackbar(if (n > 0) "Añadidos $n ejercicios al repaso." else "Este tema ya estaba en tu repaso.")
+                    }
+                }) { Text("Añadir al repaso") }
             }
             if (t.skills.isNotEmpty()) {
                 SectionTitle("Puntos gramaticales y habilidades")

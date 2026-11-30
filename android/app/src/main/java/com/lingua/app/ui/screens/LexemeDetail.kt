@@ -21,6 +21,15 @@ import androidx.compose.material3.SnackbarResult
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Favorite
+import androidx.compose.material.icons.filled.FavoriteBorder
+import androidx.compose.ui.platform.testTag
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.produceState
@@ -85,9 +94,17 @@ fun LexemeScreen(vm: AppViewModel, settings: Settings, nav: Nav, id: String) {
     }
     val snackbar = remember { SnackbarHostState() }
     val speak = rememberSpeak(vm, settings, snackbar)
+    val scope = rememberCoroutineScope()
     val l = lx
+    val version by vm.progress.version.collectAsStateWithLifecycle()
+    val marked by produceState(false, id, version) { value = withContext(Dispatchers.IO) { vm.progress.isBookmarked(id) } }
+    val inStudy by produceState(false, id, version) { value = withContext(Dispatchers.IO) { vm.progress.cardsForRef(id).isNotEmpty() } }
+    LaunchedEffect(l?.id) { l?.let { withContext(Dispatchers.IO) { vm.progress.markSeen(it.id, it.lang, "lexeme") } } }
     ScreenScaffold(l?.display ?: "", settings, onBack = nav::back, snackbar = snackbar, actions = {
-        if (l != null) SpeakButton { speak(l.lemma, l.lang) }
+        if (l != null) {
+            SpeakButton { speak(l.lemma, l.lang) }
+            BookmarkButton(marked) { scope.launch(Dispatchers.IO) { vm.progress.toggleBookmark(l.id, l.lang, "lexeme") } }
+        }
     }) { pad ->
         if (l == null) return@ScreenScaffold
         Column(
@@ -113,6 +130,19 @@ fun LexemeScreen(vm: AppViewModel, settings: Settings, nav: Nav, id: String) {
             }
             SectionTitle("Significado")
             Text(l.glosses.joinToString("; "), style = MaterialTheme.typography.titleLarge)
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(top = 6.dp)) {
+                if (!inStudy) OutlinedButton(onClick = {
+                    scope.launch {
+                        val n = withContext(Dispatchers.IO) {
+                            val cards = vm.exercises.cardsForNewLexeme(l, settings.studyKinds) + vm.exercises.followUpCards(l, settings.studyKinds)
+                            vm.progress.addCards(l.lang, cards.ifEmpty { listOf(com.lingua.app.srs.CardKind.REC to l.id) })
+                        }
+                        snackbar.showSnackbar("Añadida al repaso ($n ${if (n == 1) "tarjeta" else "tarjetas"}).")
+                    }
+                }, modifier = Modifier.testTag("add_to_review")) { Text("Añadir al repaso") }
+                else Text("En tu repaso espaciado", style = MaterialTheme.typography.bodySmall, color = StatusColors.verified,
+                    modifier = Modifier.padding(top = 10.dp))
+            }
             if (l.categories.isNotEmpty()) {
                 Text(l.categories.joinToString(" · ") { Labels.category(it) }, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
             }
@@ -141,6 +171,13 @@ fun LexemeScreen(vm: AppViewModel, settings: Settings, nav: Nav, id: String) {
             FormsSection(l, settings)
             ProvenanceSection(l)
         }
+    }
+}
+
+@Composable
+fun BookmarkButton(marked: Boolean, onClick: () -> Unit) {
+    IconButton(onClick = onClick, modifier = Modifier.testTag("bookmark")) {
+        Icon(if (marked) Icons.Filled.Favorite else Icons.Filled.FavoriteBorder, contentDescription = if (marked) "Quitar de guardados" else "Guardar")
     }
 }
 

@@ -23,6 +23,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.filled.PlayArrow
+import androidx.compose.material.icons.filled.Search
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -102,6 +103,11 @@ fun Pill(text: String, color: Color, modifier: Modifier = Modifier) {
             .border(1.dp, color, RoundedCornerShape(50))
             .padding(horizontal = 8.dp, vertical = 2.dp)
     ) { Text(text, color = color, style = MaterialTheme.typography.labelSmall) }
+}
+
+@Composable
+fun SearchAction(onClick: () -> Unit) {
+    IconButton(onClick = onClick) { Icon(androidx.compose.material.icons.Icons.Filled.Search, contentDescription = "Buscar") }
 }
 
 @Composable

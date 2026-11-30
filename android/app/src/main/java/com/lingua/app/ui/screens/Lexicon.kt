@@ -63,7 +63,8 @@ fun LexiconScreen(vm: AppViewModel, settings: Settings, nav: Nav, initialIrregul
         value = withContext(Dispatchers.IO) { vm.content.categories(lang) }
     }
 
-    ScreenScaffold(if (initialIrregular) "Irregulares · ${lang.label}" else "Léxico · ${lang.label}", settings, onBack = onBack) { pad ->
+    ScreenScaffold(if (initialIrregular) "Irregulares · ${lang.label}" else "Léxico · ${lang.label}", settings, onBack = onBack,
+        actions = { com.lingua.app.ui.components.SearchAction { nav.go("search") } }) { pad ->
         LazyColumn(Modifier.fillMaxSize().testTag("list"), contentPadding = PaddingValues(top = pad.calculateTopPadding(), bottom = 24.dp)) {
             item {
                 Column(Modifier.padding(horizontal = 16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {

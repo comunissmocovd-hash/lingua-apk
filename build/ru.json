@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "lang": "ru",
- "generated_at": "2026-11-30T23:11:32+00:00",
+ "generated_at": "2026-11-30T23:53:25+00:00",
  "sources": [
   {
    "id": "claude",
@@ -37354,10 +37354,10 @@
    ],
    "examples": [
     {
-     "text": "У него́ бо́льшая си́ла.",
+     "text": "У него́ больша́я си́ла.",
      "es": "Tiene mucha fuerza.",
      "highlight": "сила",
-     "translit": "u negó bólʹšaâ síla.",
+     "translit": "u negó bolʹšáâ síla.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -109081,10 +109081,10 @@
    "usage_notes": "Locativо в аэропорту́.",
    "examples": [
     {
-     "text": "Я еду́ в аэропо́рт.",
+     "text": "Я е́ду в аэропо́рт.",
      "es": "Voy al aeropuerto.",
      "highlight": "аэропорт",
-     "translit": "â edú v aèropórt.",
+     "translit": "â édu v aèropórt.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -122057,10 +122057,10 @@
    "usage_notes": "Informal.",
    "examples": [
     {
-     "text": "Приве́т! Как де́ла?",
+     "text": "Приве́т! Как дела́?",
      "es": "¡Hola! ¿Qué tal?",
      "highlight": "привет",
-     "translit": "privét! kak déla?",
+     "translit": "privét! kak delá?",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -123389,10 +123389,10 @@
    "usage_notes": "мо́ю, мо́ешь.",
    "examples": [
     {
-     "text": "Я мою́ посу́ду.",
+     "text": "Я мо́ю посу́ду.",
      "es": "Friego los platos.",
      "highlight": "мою",
-     "translit": "â moû́ posúdu.",
+     "translit": "â móû posúdu.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -125642,10 +125642,10 @@
    ],
    "examples": [
     {
-     "text": "Я учу́ но́вые сло́ва.",
+     "text": "Я учу́ но́вые слова́.",
      "es": "Aprendo palabras nuevas.",
      "highlight": "учу",
-     "translit": "â učú nóvye slóva.",
+     "translit": "â učú nóvye slová.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -128272,10 +128272,10 @@
    "usage_notes": "т/ч: плачу́, пла́тишь.",
    "examples": [
     {
-     "text": "Я пла́чу за обе́д.",
+     "text": "Я плачу́ за обе́д.",
      "es": "Pago yo la comida.",
      "highlight": "плачу",
-     "translit": "â pláču za obéd.",
+     "translit": "â plačú za obéd.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -133347,10 +133347,10 @@
    "usage_notes": "д/ж: вхожу́.",
    "examples": [
     {
-     "text": "Вхо́дите!",
+     "text": "Входи́те!",
      "es": "¡Pasen!",
      "highlight": "входите",
-     "translit": "vhódite!",
+     "translit": "vhodíte!",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -162995,10 +162995,10 @@
    "forms": [],
    "examples": [
     {
-     "text": "Как де́ла? — Норма́льно.",
+     "text": "Как дела́? — Норма́льно.",
      "es": "¿Qué tal? — Bien.",
      "highlight": "нормально",
-     "translit": "kak déla? — normálʹno.",
+     "translit": "kak delá? — normálʹno.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -167055,10 +167055,10 @@
    ],
    "examples": [
     {
-     "text": "Пла́тите в ка́ссу.",
+     "text": "Плати́те в ка́ссу.",
      "es": "Pague en caja.",
      "highlight": "кассу",
-     "translit": "plátite v kássu.",
+     "translit": "platíte v kássu.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -185965,10 +185965,10 @@
    ],
    "examples": [
     {
-     "text": "Мы сто́им в о́череди.",
+     "text": "Мы стои́м в о́череди.",
      "es": "Estamos haciendo cola.",
      "highlight": "очереди",
-     "translit": "my stóim v óčeredi.",
+     "translit": "my stoím v óčeredi.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -191169,10 +191169,10 @@
    ],
    "examples": [
     {
-     "text": "Э́то бо́льшая честь.",
+     "text": "Э́то больша́я честь.",
      "es": "Es un gran honor.",
      "highlight": "честь",
-     "translit": "è́to bólʹšaâ čestʹ.",
+     "translit": "è́to bolʹšáâ čestʹ.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -204542,10 +204542,10 @@
    ],
    "examples": [
     {
-     "text": "Прохо́дите, пожа́луйста.",
+     "text": "Проходи́те, пожа́луйста.",
      "es": "Pasen, por favor.",
      "highlight": "проходите",
-     "translit": "prohódite, požálujsta.",
+     "translit": "prohodíte, požálujsta.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -217992,10 +217992,10 @@
    ],
    "examples": [
     {
-     "text": "Раздева́йтесь, прохо́дите.",
+     "text": "Раздева́йтесь, проходи́те.",
      "es": "Quítense el abrigo y pasen.",
      "highlight": "раздевайтесь",
-     "translit": "razdevájtesʹ, prohódite.",
+     "translit": "razdevájtesʹ, prohodíte.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -218179,10 +218179,10 @@
    ],
    "examples": [
     {
-     "text": "Он мо́ется в душе́.",
+     "text": "Он мо́ется в ду́ше.",
      "es": "Se ducha.",
      "highlight": "моется",
-     "translit": "on móetsâ v dušé.",
+     "translit": "on móetsâ v dúše.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -222818,10 +222818,10 @@
    ],
    "examples": [
     {
-     "text": "Це́лую, твоя́ ма́ма.",
+     "text": "Целу́ю, твоя́ ма́ма.",
      "es": "Besos, tu madre.",
      "highlight": "целую",
-     "translit": "céluû, tvoấ máma.",
+     "translit": "celúû, tvoấ máma.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -228596,10 +228596,10 @@
    ],
    "examples": [
     {
-     "text": "Я вы́учил но́вые сло́ва.",
+     "text": "Я вы́учил но́вые слова́.",
      "es": "Aprendí palabras nuevas.",
      "highlight": "выучил",
-     "translit": "â výučil nóvye slóva.",
+     "translit": "â výučil nóvye slová.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -260060,10 +260060,10 @@
    ],
    "examples": [
     {
-     "text": "Олимпи́йские игры́.",
+     "text": "Олимпи́йские и́гры.",
      "es": "Juegos Olímpicos.",
      "highlight": "олимпийские",
-     "translit": "olimpíjskie igrý.",
+     "translit": "olimpíjskie ígry.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -288815,10 +288815,10 @@
    "forms": [],
    "examples": [
     {
-     "text": "Спе́реди есть свобо́дные ме́ста.",
+     "text": "Спе́реди есть свобо́дные места́.",
      "es": "Delante hay asientos libres.",
      "highlight": "спереди",
-     "translit": "spéredi estʹ svobódnye mésta.",
+     "translit": "spéredi estʹ svobódnye mestá.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -306434,10 +306434,10 @@
    ],
    "examples": [
     {
-     "text": "Бо́льшие во́лны.",
+     "text": "Больши́е во́лны.",
      "es": "Olas grandes.",
      "highlight": "волны",
-     "translit": "bólʹšie vólny.",
+     "translit": "bolʹšíe vólny.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -310109,10 +310109,10 @@
    ],
    "examples": [
     {
-     "text": "Белка́ в па́рке.",
+     "text": "Бе́лка в па́рке.",
      "es": "Una ardilla en el parque.",
      "highlight": "белка",
-     "translit": "belká v párke.",
+     "translit": "bélka v párke.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -316343,10 +316343,10 @@
    ],
    "examples": [
     {
-     "text": "Золоты́е серьги́.",
+     "text": "Золоты́е се́рьги.",
      "es": "Pendientes de oro.",
      "highlight": "серьги",
-     "translit": "zolotýe serʹgí.",
+     "translit": "zolotýe sérʹgi.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -320905,10 +320905,10 @@
    ],
    "examples": [
     {
-     "text": "Запла́тите касси́ру.",
+     "text": "Заплати́те касси́ру.",
      "es": "Paguen al cajero.",
      "highlight": "кассиру",
-     "translit": "zaplátite kassíru.",
+     "translit": "zaplatíte kassíru.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -328015,10 +328015,10 @@
    ],
    "examples": [
     {
-     "text": "Она́ ра́но ста́ла вдо́вой.",
+     "text": "Она́ ра́но ста́ла вдово́й.",
      "es": "Se quedó viuda pronto.",
      "highlight": "вдовой",
-     "translit": "oná ráno stála vdóvoj.",
+     "translit": "oná ráno stála vdovój.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -333479,10 +333479,10 @@
    ],
    "examples": [
     {
-     "text": "Бо́льшие расхо́ды.",
+     "text": "Больши́е расхо́ды.",
      "es": "Grandes gastos.",
      "highlight": "расходы",
-     "translit": "bólʹšie rashódy.",
+     "translit": "bolʹšíe rashódy.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -339017,10 +339017,10 @@
    ],
    "examples": [
     {
-     "text": "Ся́дем в те́ни.",
+     "text": "Ся́дем в тени́.",
      "es": "Sentémonos a la sombra.",
      "highlight": "тени",
-     "translit": "sấdem v téni.",
+     "translit": "sấdem v tení.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -353056,10 +353056,10 @@
    ],
    "examples": [
     {
-     "text": "Э́то бо́льшая вы́года для всех.",
+     "text": "Э́то больша́я вы́года для всех.",
      "es": "Es una gran ventaja para todos.",
      "highlight": "выгода",
-     "translit": "è́to bólʹšaâ výgoda dlâ vseh.",
+     "translit": "è́to bolʹšáâ výgoda dlâ vseh.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -360509,10 +360509,10 @@
    ],
    "examples": [
     {
-     "text": "Э́то бо́льшая привиле́гия.",
+     "text": "Э́то больша́я привиле́гия.",
      "es": "Es un gran privilegio.",
      "highlight": "привилегия",
-     "translit": "è́to bólʹšaâ privilégiâ.",
+     "translit": "è́to bolʹšáâ privilégiâ.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -364403,10 +364403,10 @@
    ],
    "examples": [
     {
-     "text": "Бо́льшая толпа́.",
+     "text": "Больша́я толпа́.",
      "es": "Una gran multitud.",
      "highlight": "толпа",
-     "translit": "bólʹšaâ tolpá.",
+     "translit": "bolʹšáâ tolpá.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -370722,10 +370722,10 @@
    ],
    "examples": [
     {
-     "text": "Не гру́сти!",
+     "text": "Не грусти́!",
      "es": "¡No estés triste!",
      "highlight": "грусти",
-     "translit": "ne grústi!",
+     "translit": "ne grustí!",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -380903,10 +380903,10 @@
    ],
    "examples": [
     {
-     "text": "Ле́са погиба́ют.",
+     "text": "Леса́ погиба́ют.",
      "es": "Los bosques mueren.",
      "highlight": "погибают",
-     "translit": "lésa pogibáût.",
+     "translit": "lesá pogibáût.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -387607,10 +387607,10 @@
    ],
    "examples": [
     {
-     "text": "Он сжёг письма́.",
+     "text": "Он сжёг пи́сьма.",
      "es": "Quemó las cartas.",
      "highlight": "сжег",
-     "translit": "on sžëg pisʹmá.",
+     "translit": "on sžëg písʹma.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -406896,10 +406896,10 @@
    ],
    "examples": [
     {
-     "text": "Оби́дные сло́ва.",
+     "text": "Оби́дные слова́.",
      "es": "Palabras hirientes.",
      "highlight": "обидные",
-     "translit": "obídnye slóva.",
+     "translit": "obídnye slová.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -424121,10 +424121,10 @@
    ],
    "examples": [
     {
-     "text": "Перело́м ру́ки.",
+     "text": "Перело́м руки́.",
      "es": "Fractura de brazo.",
      "highlight": "перелом",
-     "translit": "perelóm rúki.",
+     "translit": "perelóm rukí.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -444598,10 +444598,10 @@
    ],
    "examples": [
     {
-     "text": "Пусты́ня Са́хара.",
+     "text": "Пусты́ня Саха́ра.",
      "es": "El desierto del Sáhara.",
      "highlight": "пустыня",
-     "translit": "pustýnâ sáhara.",
+     "translit": "pustýnâ sahára.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -455045,10 +455045,10 @@
    ],
    "examples": [
     {
-     "text": "Пра́ва потреби́телей.",
+     "text": "Права́ потреби́телей.",
      "es": "Derechos de los consumidores.",
      "highlight": "потребителей",
-     "translit": "práva potrebítelej.",
+     "translit": "pravá potrebítelej.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -461809,10 +461809,10 @@
    ],
    "examples": [
     {
-     "text": "Ды́шите глу́бже.",
+     "text": "Дыши́те глу́бже.",
      "es": "Respire más hondo.",
      "highlight": "дышите",
-     "translit": "dýšite glúbže.",
+     "translit": "dyšíte glúbže.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -473919,10 +473919,10 @@
    ],
    "examples": [
     {
-     "text": "Пу́стите меня́!",
+     "text": "Пусти́те меня́!",
      "es": "¡Déjenme pasar!",
      "highlight": "пустите",
-     "translit": "pústite menấ!",
+     "translit": "pustíte menấ!",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -479699,10 +479699,10 @@
    ],
    "examples": [
     {
-     "text": "У́дали сообще́ние.",
+     "text": "Удали́ сообще́ние.",
      "es": "Borra el mensaje.",
      "highlight": "удали",
-     "translit": "údali soobŝénie.",
+     "translit": "udalí soobŝénie.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -534344,10 +534344,10 @@
    ],
    "examples": [
     {
-     "text": "Го́лоса электора́та.",
+     "text": "Голоса́ электора́та.",
      "es": "Los votos del electorado.",
      "highlight": "электората",
-     "translit": "gólosa èlektoráta.",
+     "translit": "golosá èlektoráta.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -539898,10 +539898,10 @@
    ],
    "examples": [
     {
-     "text": "Он непра́вильно истолкова́л мои́ сло́ва.",
+     "text": "Он непра́вильно истолкова́л мои́ слова́.",
      "es": "Interpretó mal mis palabras.",
      "highlight": "истолковал",
-     "translit": "on neprávilʹno istolkovál moí slóva.",
+     "translit": "on neprávilʹno istolkovál moí slová.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -591542,10 +591542,10 @@
    ],
    "examples": [
     {
-     "text": "Вахтёр проверя́ет про́пуска.",
+     "text": "Вахтёр проверя́ет пропуска́.",
      "es": "El conserje revisa los pases.",
      "highlight": "вахтер",
-     "translit": "vahtër proverấet própuska.",
+     "translit": "vahtër proverấet propuská.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -592943,10 +592943,10 @@
    ],
    "examples": [
     {
-     "text": "Команди́р по́лка.",
+     "text": "Команди́р полка́.",
      "es": "El comandante del regimiento.",
      "highlight": "командир",
-     "translit": "komandír pólka.",
+     "translit": "komandír polká.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -594170,10 +594170,10 @@
    ],
    "examples": [
     {
-     "text": "Рабо́та по найму́.",
+     "text": "Рабо́та по на́йму.",
      "es": "Trabajo por cuenta ajena.",
      "highlight": "найму",
-     "translit": "rabóta po najmú.",
+     "translit": "rabóta po nájmu.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -602975,10 +602975,10 @@
    ],
    "examples": [
     {
-     "text": "Маши́на с бо́льшим пробе́гом.",
+     "text": "Маши́на с больши́м пробе́гом.",
      "es": "Coche con muchos kilómetros.",
      "highlight": "пробегом",
-     "translit": "mašína s bólʹšim probégom.",
+     "translit": "mašína s bolʹším probégom.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -620236,10 +620236,10 @@
    ],
    "examples": [
     {
-     "text": "У него́ бо́льшие амби́ции.",
+     "text": "У него́ больши́е амби́ции.",
      "es": "Tiene grandes ambiciones.",
      "highlight": "амбиции",
-     "translit": "u negó bólʹšie ambícii.",
+     "translit": "u negó bolʹšíe ambícii.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -634936,10 +634936,10 @@
    ],
    "examples": [
     {
-     "text": "С бо́льшим усе́рдием.",
+     "text": "С больши́м усе́рдием.",
      "es": "Con gran esmero.",
      "highlight": "усердием",
-     "translit": "s bólʹšim usérdiem.",
+     "translit": "s bolʹším usérdiem.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -637557,10 +637557,10 @@
    "forms": [],
    "examples": [
     {
-     "text": "Он сде́лал э́то ум́ышленно.",
+     "text": "Он сде́лал э́то умы́шленно.",
      "es": "Lo hizo intencionadamente.",
      "highlight": "умышленно",
-     "translit": "on sdélal è́to uḿyšlenno.",
+     "translit": "on sdélal è́to umýšlenno.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -649701,10 +649701,10 @@
    ],
    "examples": [
     {
-     "text": "Стены́ из бето́на.",
+     "text": "Сте́ны из бето́на.",
      "es": "Paredes de hormigón.",
      "highlight": "бетона",
-     "translit": "stený iz betóna.",
+     "translit": "stény iz betóna.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -664618,10 +664618,10 @@
    ],
    "examples": [
     {
-     "text": "Зарубе́жные страны́.",
+     "text": "Зарубе́жные стра́ны.",
      "es": "Países extranjeros.",
      "highlight": "зарубежные",
-     "translit": "zarubéžnye straný.",
+     "translit": "zarubéžnye strány.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -716536,10 +716536,10 @@
    ],
    "examples": [
     {
-     "text": "Доро́гой чита́тель!",
+     "text": "Дорого́й чита́тель!",
      "es": "¡Querido lector!",
      "highlight": "читатель",
-     "translit": "dorógoj čitátelʹ!",
+     "translit": "dorogój čitátelʹ!",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -802002,10 +802002,10 @@
    ],
    "examples": [
     {
-     "text": "Создава́ть но́вые рабо́чие ме́ста.",
+     "text": "Создава́ть но́вые рабо́чие места́.",
      "es": "Crear nuevos puestos de trabajo.",
      "highlight": "создавать",
-     "translit": "sozdavátʹ nóvye rabóčie mésta.",
+     "translit": "sozdavátʹ nóvye rabóčie mestá.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -807973,10 +807973,10 @@
    ],
    "examples": [
     {
-     "text": "Пропа́л без вести́.",
+     "text": "Пропа́л без ве́сти.",
      "es": "Desapareció sin dejar rastro.",
      "highlight": "пропал",
-     "translit": "propál bez vestí.",
+     "translit": "propál bez vésti.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -811331,10 +811331,10 @@
    ],
    "examples": [
     {
-     "text": "Захо́дите!",
+     "text": "Заходи́те!",
      "es": "¡Pasen!",
      "highlight": "заходите",
-     "translit": "zahódite!",
+     "translit": "zahodíte!",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -817797,10 +817797,10 @@
    ],
    "examples": [
     {
-     "text": "Воспо́льзоваться случаем.",
+     "text": "Воспо́льзоваться слу́чаем.",
      "es": "Aprovechar la ocasión.",
      "highlight": "воспользоваться",
-     "translit": "vospólʹzovatʹsâ slučaem.",
+     "translit": "vospólʹzovatʹsâ slúčaem.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -850056,10 +850056,10 @@
    ],
    "examples": [
     {
-     "text": "Ра́вные пра́ва.",
+     "text": "Ра́вные права́.",
      "es": "Igualdad de derechos.",
      "highlight": "равные",
-     "translit": "rávnye práva.",
+     "translit": "rávnye pravá.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -895930,10 +895930,10 @@
    ],
    "examples": [
     {
-     "text": "Развиты́е страны́.",
+     "text": "Развиты́е стра́ны.",
      "es": "Países desarrollados.",
      "highlight": "развитые",
-     "translit": "razvitýe straný.",
+     "translit": "razvitýe strány.",
      "provenance": {
       "status": "ai_draft",
       "sources": [
@@ -907551,7 +907551,7 @@
  ],
  "expressions": [
   {
-   "id": "ru:expr:idiom:1",
+   "id": "ru:expr:idiom:3efc914041",
    "lang": "ru",
    "kind": "idiom",
    "text": "Ни пу́ха ни пера́!",
@@ -907574,7 +907574,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:2",
+   "id": "ru:expr:idiom:62cf4cbd51",
    "lang": "ru",
    "kind": "idiom",
    "text": "Прия́тного аппетита!",
@@ -907597,7 +907597,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:3",
+   "id": "ru:expr:idiom:948b0e2ccf",
    "lang": "ru",
    "kind": "idiom",
    "text": "Не за что.",
@@ -907620,18 +907620,18 @@
    }
   },
   {
-   "id": "ru:expr:idiom:4",
+   "id": "ru:expr:idiom:f95ef7ae86",
    "lang": "ru",
    "kind": "idiom",
-   "text": "Как де́ла?",
+   "text": "Как дела́?",
    "literal_es": "¿Cómo van los asuntos?",
    "meaning_es": "¿Qué tal?",
    "register": "neutral",
    "example": {
-    "text": "Приве́т! Как де́ла?",
+    "text": "Приве́т! Как дела́?",
     "es": "¡Hola! ¿Qué tal?"
    },
-   "translit": "kak déla?",
+   "translit": "kak delá?",
    "provenance": {
     "status": "ai_draft",
     "sources": [
@@ -907643,7 +907643,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:5",
+   "id": "ru:expr:idiom:0d74c78e0c",
    "lang": "ru",
    "kind": "idiom",
    "text": "Ничего́ стра́шного.",
@@ -907666,7 +907666,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:6",
+   "id": "ru:expr:idiom:ec9004ee9e",
    "lang": "ru",
    "kind": "idiom",
    "text": "Ве́шать лапшу́ на у́ши",
@@ -907689,7 +907689,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:7",
+   "id": "ru:expr:idiom:5e008b9748",
    "lang": "ru",
    "kind": "idiom",
    "text": "Бить баклу́ши",
@@ -907712,7 +907712,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:8",
+   "id": "ru:expr:idiom:31bd65c9b5",
    "lang": "ru",
    "kind": "idiom",
    "text": "Когда́ рак на горе́ сви́стнет",
@@ -907735,7 +907735,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:9",
+   "id": "ru:expr:idiom:3d4511930e",
    "lang": "ru",
    "kind": "idiom",
    "text": "Как две ка́пли воды́",
@@ -907758,7 +907758,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:10",
+   "id": "ru:expr:idiom:c6dc99715e",
    "lang": "ru",
    "kind": "idiom",
    "text": "Душа́ в ду́шу",
@@ -907781,7 +907781,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:11",
+   "id": "ru:expr:idiom:d146f77ce6",
    "lang": "ru",
    "kind": "idiom",
    "text": "Сломя го́лову",
@@ -907804,18 +907804,18 @@
    }
   },
   {
-   "id": "ru:expr:idiom:12",
+   "id": "ru:expr:idiom:74e2696aef",
    "lang": "ru",
    "kind": "idiom",
-   "text": "С лёгким паро́м!",
+   "text": "С лёгким па́ром!",
    "literal_es": "¡Con vapor ligero!",
    "meaning_es": "¡Que te haya sentado bien el baño! (tras la sauna o el baño)",
    "register": "coloquial",
    "example": {
-    "text": "С лёгким паро́м! Как ба́ня?",
+    "text": "С лёгким па́ром! Как ба́ня?",
     "es": "¡Que aproveche el baño! ¿Qué tal la sauna?"
    },
-   "translit": "s lëgkim paróm!",
+   "translit": "s lëgkim párom!",
    "provenance": {
     "status": "ai_draft",
     "sources": [
@@ -907827,7 +907827,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:13",
+   "id": "ru:expr:idiom:6ea0e079b0",
    "lang": "ru",
    "kind": "idiom",
    "text": "Ру́ки не дохо́дят",
@@ -907850,7 +907850,7 @@
    }
   },
   {
-   "id": "ru:expr:proverb:14",
+   "id": "ru:expr:proverb:ff0b9cd889",
    "lang": "ru",
    "kind": "proverb",
    "text": "Ти́ше е́дешь — да́льше бу́дешь.",
@@ -907873,7 +907873,7 @@
    }
   },
   {
-   "id": "ru:expr:proverb:15",
+   "id": "ru:expr:proverb:0730c3d2c7",
    "lang": "ru",
    "kind": "proverb",
    "text": "Не име́й сто рубле́й, а име́й сто друзе́й.",
@@ -907896,7 +907896,7 @@
    }
   },
   {
-   "id": "ru:expr:proverb:16",
+   "id": "ru:expr:proverb:87e4b8e100",
    "lang": "ru",
    "kind": "proverb",
    "text": "Без труда́ не вы́тащишь и ры́бку из пруда́.",
@@ -907904,7 +907904,7 @@
    "meaning_es": "No hay atajo sin trabajo",
    "register": "neutral",
    "example": {
-    "text": "Учи́ сло́ва: без труда́ не вы́тащишь и ры́бку из пруда́.",
+    "text": "Учи́ слова́: без труда́ не вы́тащишь и ры́бку из пруда́.",
     "es": "Estudia las palabras: sin esfuerzo no hay recompensa."
    },
    "translit": "bez trudá ne výtaŝišʹ i rýbku iz prudá.",
@@ -907919,7 +907919,7 @@
    }
   },
   {
-   "id": "ru:expr:proverb:17",
+   "id": "ru:expr:proverb:2e94ac47ad",
    "lang": "ru",
    "kind": "proverb",
    "text": "Лу́чше по́здно, чем никогда́.",
@@ -907942,7 +907942,7 @@
    }
   },
   {
-   "id": "ru:expr:proverb:18",
+   "id": "ru:expr:proverb:a3745622d1",
    "lang": "ru",
    "kind": "proverb",
    "text": "У́тро ве́чера мудрене́е.",
@@ -907965,7 +907965,7 @@
    }
   },
   {
-   "id": "ru:expr:proverb:19",
+   "id": "ru:expr:proverb:20d06eff11",
    "lang": "ru",
    "kind": "proverb",
    "text": "В гостя́х хорошо́, а до́ма лу́чше.",
@@ -907988,7 +907988,7 @@
    }
   },
   {
-   "id": "ru:expr:proverb:20",
+   "id": "ru:expr:proverb:ea640ea7bb",
    "lang": "ru",
    "kind": "proverb",
    "text": "Аппети́т прихо́дит во вре́мя еды́.",
@@ -908011,7 +908011,7 @@
    }
   },
   {
-   "id": "ru:expr:collocation:21",
+   "id": "ru:expr:collocation:13ab4ca511",
    "lang": "ru",
    "kind": "collocation",
    "text": "принима́ть душ",
@@ -908034,7 +908034,7 @@
    }
   },
   {
-   "id": "ru:expr:collocation:22",
+   "id": "ru:expr:collocation:ed332ef2fc",
    "lang": "ru",
    "kind": "collocation",
    "text": "зада́ть вопро́с",
@@ -908057,7 +908057,7 @@
    }
   },
   {
-   "id": "ru:expr:collocation:23",
+   "id": "ru:expr:collocation:1c5768a89e",
    "lang": "ru",
    "kind": "collocation",
    "text": "приня́ть реше́ние",
@@ -908080,7 +908080,7 @@
    }
   },
   {
-   "id": "ru:expr:collocation:24",
+   "id": "ru:expr:collocation:ec8ff1aed9",
    "lang": "ru",
    "kind": "collocation",
    "text": "игра́ть роль",
@@ -908088,7 +908088,7 @@
    "meaning_es": "desempeñar un papel",
    "register": "neutral",
    "example": {
-    "text": "Э́то игра́ет бо́льшую роль.",
+    "text": "Э́то игра́ет большу́ю роль.",
     "es": "Esto desempeña un papel importante."
    },
    "translit": "igrátʹ rolʹ",
@@ -908103,7 +908103,7 @@
    }
   },
   {
-   "id": "ru:expr:slang:25",
+   "id": "ru:expr:slang:23385ca850",
    "lang": "ru",
    "kind": "slang",
    "text": "блин",
@@ -908126,7 +908126,7 @@
    }
   },
   {
-   "id": "ru:expr:slang:26",
+   "id": "ru:expr:slang:16dff51f0a",
    "lang": "ru",
    "kind": "slang",
    "text": "клёво",
@@ -908149,7 +908149,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:27",
+   "id": "ru:expr:idiom:54a5344256",
    "lang": "ru",
    "kind": "idiom",
    "text": "Счастли́вого пути́!",
@@ -908172,7 +908172,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:28",
+   "id": "ru:expr:idiom:98163aee57",
    "lang": "ru",
    "kind": "idiom",
    "text": "Будь здоро́в!",
@@ -908195,7 +908195,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:29",
+   "id": "ru:expr:idiom:2227fd3b41",
    "lang": "ru",
    "kind": "idiom",
    "text": "С днём рожде́ния!",
@@ -908218,7 +908218,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:30",
+   "id": "ru:expr:idiom:5446586b46",
    "lang": "ru",
    "kind": "idiom",
    "text": "С Но́вым го́дом!",
@@ -908241,7 +908241,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:31",
+   "id": "ru:expr:idiom:4486d72784",
    "lang": "ru",
    "kind": "idiom",
    "text": "Всё равно́",
@@ -908264,7 +908264,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:32",
+   "id": "ru:expr:idiom:bf2eb63c8f",
    "lang": "ru",
    "kind": "idiom",
    "text": "Так себе́",
@@ -908272,7 +908272,7 @@
    "meaning_es": "Regular; así así",
    "register": "coloquial",
    "example": {
-    "text": "Как де́ла? — Так себе́.",
+    "text": "Как дела́? — Так себе́.",
     "es": "¿Qué tal? — Regular."
    },
    "translit": "tak sebé",
@@ -908287,7 +908287,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:33",
+   "id": "ru:expr:idiom:98608c9421",
    "lang": "ru",
    "kind": "idiom",
    "text": "Ни за что!",
@@ -908310,7 +908310,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:34",
+   "id": "ru:expr:idiom:f26c602416",
    "lang": "ru",
    "kind": "idiom",
    "text": "Де́лать из му́хи слона́",
@@ -908333,7 +908333,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:35",
+   "id": "ru:expr:idiom:67a5dab57f",
    "lang": "ru",
    "kind": "idiom",
    "text": "Води́ть за нос",
@@ -908356,7 +908356,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:36",
+   "id": "ru:expr:idiom:8580d48253",
    "lang": "ru",
    "kind": "idiom",
    "text": "Как с гу́ся вода́",
@@ -908379,7 +908379,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:37",
+   "id": "ru:expr:idiom:f5910252fb",
    "lang": "ru",
    "kind": "idiom",
    "text": "Рабо́тать спустя́ рукава́",
@@ -908402,7 +908402,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:38",
+   "id": "ru:expr:idiom:f8cd3f8cf5",
    "lang": "ru",
    "kind": "idiom",
    "text": "Ни ры́ба ни мя́со",
@@ -908425,7 +908425,7 @@
    }
   },
   {
-   "id": "ru:expr:proverb:39",
+   "id": "ru:expr:proverb:d3bb49427d",
    "lang": "ru",
    "kind": "proverb",
    "text": "Друзья́ познаю́тся в беде́.",
@@ -908448,7 +908448,7 @@
    }
   },
   {
-   "id": "ru:expr:proverb:40",
+   "id": "ru:expr:proverb:02d5173b6c",
    "lang": "ru",
    "kind": "proverb",
    "text": "Век живи́ — век учи́сь.",
@@ -908471,7 +908471,7 @@
    }
   },
   {
-   "id": "ru:expr:proverb:41",
+   "id": "ru:expr:proverb:bc3492f756",
    "lang": "ru",
    "kind": "proverb",
    "text": "Повторе́ние — мать уче́ния.",
@@ -908479,7 +908479,7 @@
    "meaning_es": "La práctica hace al maestro",
    "register": "neutral",
    "example": {
-    "text": "Повторя́й сло́ва: повторе́ние — мать уче́ния.",
+    "text": "Повторя́й слова́: повторе́ние — мать уче́ния.",
     "es": "Repasa las palabras: la práctica hace al maestro."
    },
    "translit": "povtorénie — matʹ učéniâ.",
@@ -908494,7 +908494,7 @@
    }
   },
   {
-   "id": "ru:expr:proverb:42",
+   "id": "ru:expr:proverb:d627661e5b",
    "lang": "ru",
    "kind": "proverb",
    "text": "Москва́ не сра́зу стро́илась.",
@@ -908517,7 +908517,7 @@
    }
   },
   {
-   "id": "ru:expr:collocation:43",
+   "id": "ru:expr:collocation:49ef7ee921",
    "lang": "ru",
    "kind": "collocation",
    "text": "сдава́ть экза́мен",
@@ -908540,7 +908540,7 @@
    }
   },
   {
-   "id": "ru:expr:collocation:44",
+   "id": "ru:expr:collocation:e5295d3f0b",
    "lang": "ru",
    "kind": "collocation",
    "text": "обраща́ть внима́ние",
@@ -908563,7 +908563,7 @@
    }
   },
   {
-   "id": "ru:expr:collocation:45",
+   "id": "ru:expr:collocation:b2284a1458",
    "lang": "ru",
    "kind": "collocation",
    "text": "име́ть значе́ние",
@@ -908586,7 +908586,7 @@
    }
   },
   {
-   "id": "ru:expr:collocation:46",
+   "id": "ru:expr:collocation:2b278a21b6",
    "lang": "ru",
    "kind": "collocation",
    "text": "брать такси́",
@@ -908609,7 +908609,7 @@
    }
   },
   {
-   "id": "ru:expr:slang:47",
+   "id": "ru:expr:slang:41cd06964f",
    "lang": "ru",
    "kind": "slang",
    "text": "кру́то",
@@ -908632,7 +908632,7 @@
    }
   },
   {
-   "id": "ru:expr:slang:48",
+   "id": "ru:expr:slang:ef792b7f38",
    "lang": "ru",
    "kind": "slang",
    "text": "прико́льно",
@@ -908655,7 +908655,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:49",
+   "id": "ru:expr:idiom:31211eadd5",
    "lang": "ru",
    "kind": "idiom",
    "text": "Закрыва́ть глаза́ на что-то",
@@ -908678,7 +908678,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:50",
+   "id": "ru:expr:idiom:b269d14fbf",
    "lang": "ru",
    "kind": "idiom",
    "text": "Держа́ть себя́ в рука́х",
@@ -908701,7 +908701,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:51",
+   "id": "ru:expr:idiom:87cd96368b",
    "lang": "ru",
    "kind": "idiom",
    "text": "Вы́йти из себя́",
@@ -908724,7 +908724,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:52",
+   "id": "ru:expr:idiom:4a9650a37c",
    "lang": "ru",
    "kind": "idiom",
    "text": "Быть не в свое́й таре́лке",
@@ -908747,7 +908747,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:53",
+   "id": "ru:expr:idiom:45df78307b",
    "lang": "ru",
    "kind": "idiom",
    "text": "Заруби́ть на но́су",
@@ -908770,7 +908770,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:54",
+   "id": "ru:expr:idiom:23daedf470",
    "lang": "ru",
    "kind": "idiom",
    "text": "Сиде́ть сло́жа ру́ки",
@@ -908793,7 +908793,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:55",
+   "id": "ru:expr:idiom:762c1d6306",
    "lang": "ru",
    "kind": "idiom",
    "text": "Язы́к до Ки́ева доведёт",
@@ -908816,7 +908816,7 @@
    }
   },
   {
-   "id": "ru:expr:proverb:56",
+   "id": "ru:expr:proverb:b4dce0fbec",
    "lang": "ru",
    "kind": "proverb",
    "text": "Не откла́дывай на за́втра то, что мо́жно сде́лать сего́дня.",
@@ -908839,7 +908839,7 @@
    }
   },
   {
-   "id": "ru:expr:proverb:57",
+   "id": "ru:expr:proverb:8fd07462ce",
    "lang": "ru",
    "kind": "proverb",
    "text": "Сло́во — серебро́, молча́ние — зо́лото.",
@@ -908862,7 +908862,7 @@
    }
   },
   {
-   "id": "ru:expr:proverb:58",
+   "id": "ru:expr:proverb:d5fc7f30cd",
    "lang": "ru",
    "kind": "proverb",
    "text": "Нет ху́да без добра́.",
@@ -908885,7 +908885,7 @@
    }
   },
   {
-   "id": "ru:expr:collocation:59",
+   "id": "ru:expr:collocation:cbf1bfa38a",
    "lang": "ru",
    "kind": "collocation",
    "text": "принима́ть уча́стие",
@@ -908908,7 +908908,7 @@
    }
   },
   {
-   "id": "ru:expr:collocation:60",
+   "id": "ru:expr:collocation:ade48b920f",
    "lang": "ru",
    "kind": "collocation",
    "text": "ока́зывать по́мощь",
@@ -908931,7 +908931,7 @@
    }
   },
   {
-   "id": "ru:expr:collocation:61",
+   "id": "ru:expr:collocation:efd479194e",
    "lang": "ru",
    "kind": "collocation",
    "text": "де́лать поку́пки",
@@ -908954,7 +908954,7 @@
    }
   },
   {
-   "id": "ru:expr:collocation:62",
+   "id": "ru:expr:collocation:c2cbe2438c",
    "lang": "ru",
    "kind": "collocation",
    "text": "вести́ себя́",
@@ -908977,7 +908977,7 @@
    }
   },
   {
-   "id": "ru:expr:slang:63",
+   "id": "ru:expr:slang:e7745ae69a",
    "lang": "ru",
    "kind": "slang",
    "text": "прико́л",
@@ -909000,7 +909000,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:64",
+   "id": "ru:expr:idiom:5b0ac23ff9",
    "lang": "ru",
    "kind": "idiom",
    "text": "Ста́вить па́лки в колёса",
@@ -909023,7 +909023,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:65",
+   "id": "ru:expr:idiom:ff4046b90b",
    "lang": "ru",
    "kind": "idiom",
    "text": "Игра́ть с огнём",
@@ -909046,7 +909046,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:66",
+   "id": "ru:expr:idiom:4ceda291d7",
    "lang": "ru",
    "kind": "idiom",
    "text": "Пуска́ть пыль в глаза́",
@@ -909069,7 +909069,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:67",
+   "id": "ru:expr:idiom:e2d84c0794",
    "lang": "ru",
    "kind": "idiom",
    "text": "Лома́ть го́лову",
@@ -909092,7 +909092,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:68",
+   "id": "ru:expr:idiom:eb307df899",
    "lang": "ru",
    "kind": "idiom",
    "text": "Как снег на го́лову",
@@ -909115,7 +909115,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:69",
+   "id": "ru:expr:idiom:b19c26f46b",
    "lang": "ru",
    "kind": "idiom",
    "text": "Седьма́я вода́ на киселе́",
@@ -909138,7 +909138,7 @@
    }
   },
   {
-   "id": "ru:expr:proverb:70",
+   "id": "ru:expr:proverb:913ed7441d",
    "lang": "ru",
    "kind": "proverb",
    "text": "Что посе́ешь, то и пожнёшь.",
@@ -909161,7 +909161,7 @@
    }
   },
   {
-   "id": "ru:expr:proverb:71",
+   "id": "ru:expr:proverb:0ad5d0cb5d",
    "lang": "ru",
    "kind": "proverb",
    "text": "В ти́хом о́муте че́рти во́дятся.",
@@ -909184,7 +909184,7 @@
    }
   },
   {
-   "id": "ru:expr:collocation:72",
+   "id": "ru:expr:collocation:12dcf6d45d",
    "lang": "ru",
    "kind": "collocation",
    "text": "принима́ть ме́ры",
@@ -909207,7 +909207,7 @@
    }
   },
   {
-   "id": "ru:expr:collocation:73",
+   "id": "ru:expr:collocation:66ccb79f12",
    "lang": "ru",
    "kind": "collocation",
    "text": "ока́зывать влия́ние",
@@ -909230,7 +909230,7 @@
    }
   },
   {
-   "id": "ru:expr:collocation:74",
+   "id": "ru:expr:collocation:40f0748583",
    "lang": "ru",
    "kind": "collocation",
    "text": "ста́вить под сомне́ние",
@@ -909253,30 +909253,7 @@
    }
   },
   {
-   "id": "ru:expr:collocation:75",
-   "lang": "ru",
-   "kind": "collocation",
-   "text": "игра́ть роль",
-   "literal_es": "jugar papel",
-   "meaning_es": "desempeñar un papel",
-   "register": "neutral",
-   "example": {
-    "text": "Э́то игра́ет ва́жную роль.",
-    "es": "Esto desempeña un papel importante."
-   },
-   "translit": "igrátʹ rolʹ",
-   "provenance": {
-    "status": "ai_draft",
-    "sources": [
-     "claude"
-    ],
-    "checks": [
-     "todas las palabras existen en el diccionario de control"
-    ]
-   }
-  },
-  {
-   "id": "ru:expr:slang:76",
+   "id": "ru:expr:slang:8b81ddd5a4",
    "lang": "ru",
    "kind": "slang",
    "text": "забе́й",
@@ -909299,53 +909276,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:77",
-   "lang": "ru",
-   "kind": "idiom",
-   "text": "Ве́шать лапшу́ на у́ши",
-   "literal_es": "Colgar fideos en las orejas",
-   "meaning_es": "Engañar; contar milongas",
-   "register": "coloquial",
-   "example": {
-    "text": "Не ве́шай мне лапшу́ на у́ши!",
-    "es": "¡No me cuentes milongas!"
-   },
-   "translit": "véšatʹ lapšú na úši",
-   "provenance": {
-    "status": "ai_draft",
-    "sources": [
-     "claude"
-    ],
-    "checks": [
-     "todas las palabras existen en el diccionario de control"
-    ]
-   }
-  },
-  {
-   "id": "ru:expr:idiom:78",
-   "lang": "ru",
-   "kind": "idiom",
-   "text": "Бить баклу́ши",
-   "literal_es": "Golpear tarugos",
-   "meaning_es": "Holgazanear",
-   "register": "coloquial",
-   "example": {
-    "text": "Хва́тит бить баклу́ши!",
-    "es": "¡Basta de holgazanear!"
-   },
-   "translit": "bitʹ baklúši",
-   "provenance": {
-    "status": "ai_draft",
-    "sources": [
-     "claude"
-    ],
-    "checks": [
-     "todas las palabras existen en el diccionario de control"
-    ]
-   }
-  },
-  {
-   "id": "ru:expr:idiom:79",
+   "id": "ru:expr:idiom:afbab9f2f9",
    "lang": "ru",
    "kind": "idiom",
    "text": "Кот напла́кал",
@@ -909368,53 +909299,7 @@
    }
   },
   {
-   "id": "ru:expr:idiom:80",
-   "lang": "ru",
-   "kind": "idiom",
-   "text": "Де́лать из му́хи слона́",
-   "literal_es": "Hacer de una mosca un elefante",
-   "meaning_es": "Hacer una montaña de un grano de arena",
-   "register": "neutral",
-   "example": {
-    "text": "Не де́лай из му́хи слона́.",
-    "es": "No hagas una montaña de un grano de arena."
-   },
-   "translit": "délatʹ iz múhi sloná",
-   "provenance": {
-    "status": "ai_draft",
-    "sources": [
-     "claude"
-    ],
-    "checks": [
-     "todas las palabras existen en el diccionario de control"
-    ]
-   }
-  },
-  {
-   "id": "ru:expr:idiom:81",
-   "lang": "ru",
-   "kind": "idiom",
-   "text": "Води́ть за нос",
-   "literal_es": "Llevar por la nariz",
-   "meaning_es": "Tomar el pelo; engañar",
-   "register": "coloquial",
-   "example": {
-    "text": "Он до́лго води́л нас за нос.",
-    "es": "Nos estuvo engañando mucho tiempo."
-   },
-   "translit": "vodítʹ za nos",
-   "provenance": {
-    "status": "ai_draft",
-    "sources": [
-     "claude"
-    ],
-    "checks": [
-     "todas las palabras existen en el diccionario de control"
-    ]
-   }
-  },
-  {
-   "id": "ru:expr:idiom:82",
+   "id": "ru:expr:idiom:96a4b62c0a",
    "lang": "ru",
    "kind": "idiom",
    "text": "Выноси́ть сор из избы́",
@@ -909437,7 +909322,7 @@
    }
   },
   {
-   "id": "ru:expr:proverb:83",
+   "id": "ru:expr:proverb:262c4ccd49",
    "lang": "ru",
    "kind": "proverb",
    "text": "Не бы́ло бы сча́стья, да несча́стье помогло́.",
@@ -909460,7 +909345,7 @@
    }
   },
   {
-   "id": "ru:expr:proverb:84",
+   "id": "ru:expr:proverb:77fb267b55",
    "lang": "ru",
    "kind": "proverb",
    "text": "Терпе́ние и труд всё перетру́т.",
@@ -909483,7 +909368,7 @@
    }
   },
   {
-   "id": "ru:expr:collocation:85",
+   "id": "ru:expr:collocation:9b30028f0d",
    "lang": "ru",
    "kind": "collocation",
    "text": "придава́ть значе́ние",
@@ -909506,7 +909391,7 @@
    }
   },
   {
-   "id": "ru:expr:collocation:86",
+   "id": "ru:expr:collocation:320bb96037",
    "lang": "ru",
    "kind": "collocation",
    "text": "вноси́ть вклад",
@@ -909529,7 +909414,7 @@
    }
   },
   {
-   "id": "ru:expr:collocation:87",
+   "id": "ru:expr:collocation:94664ebc18",
    "lang": "ru",
    "kind": "collocation",
    "text": "подводи́ть ито́ги",
@@ -909552,7 +909437,7 @@
    }
   },
   {
-   "id": "ru:expr:collocation:88",
+   "id": "ru:expr:collocation:9d60bbe952",
    "lang": "ru",
    "kind": "collocation",
    "text": "идти́ на компроми́сс",
@@ -909560,7 +909445,7 @@
    "meaning_es": "transigir; ceder",
    "register": "neutral",
    "example": {
-    "text": "О́бе стороны́ пошли́ на компроми́сс.",
+    "text": "О́бе сто́роны пошли́ на компроми́сс.",
     "es": "Ambas partes cedieron."
    },
    "translit": "idtí na kompromíss",
@@ -912722,7 +912607,7 @@
      }
     },
     {
-     "text": "Э́то пла́тье тебе́ ма́ло.",
+     "text": "Э́то пла́тье тебе́ мало́.",
      "es": "Este vestido te queda pequeño.",
      "provenance": {
       "status": "ai_draft",
@@ -913254,7 +913139,7 @@
      }
     },
     {
-     "text": "Прохо́дите, сади́тесь!",
+     "text": "Проходи́те, сади́тесь!",
      "es": "¡Pasen, siéntense!",
      "provenance": {
       "status": "ai_draft",
@@ -913347,6 +913232,418 @@
    "references": [
     "Розенталь, Справочник по правописанию и стилистике (ред. 2018)",
     "Шведова (ред.), Русская грамматика (АН СССР, 1980), §§ 2900-3000"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:present-alternations",
+   "lang": "ru",
+   "title": "El presente: verbos en -овать, -авать y alternancias consonánticas",
+   "cefr": "A2",
+   "skills": [
+    "Conjugar los verbos en -овать y -авать",
+    "Aplicar la alternancia consonántica en la 1.ª persona",
+    "Reconocer el acento móvil"
+   ],
+   "is_difficulty": true,
+   "body_md": "Muchos verbos frecuentes **cambian la raíz** en presente; no basta con quitar -ть y añadir las terminaciones.\n\n**-овать / -евать → -у-** en todas las personas: рисова́ть → рису́ю, рису́ешь…; танцева́ть → танцу́ю; организова́ть → организу́ю. Es un grupo productivo (muchos préstamos: фотографи́ровать, интересова́ться).\n\n**-авать → -а-** (se pierde -ва-) en los verbos con raíz да-, зна-, ста-: дава́ть → даю́, даёшь; узнава́ть → узнаю́; встава́ть → встаю́. El imperativo, en cambio, conserva -ва-: дава́й, встава́й.\n\n**Alternancia en toda la conjugación (1.ª conjugación)**: писа́ть → пишу́, пи́шешь; сказа́ть → скажу́, ска́жешь; ре́зать → ре́жу.\n\n**Alternancia solo en la 1.ª persona del singular (2.ª conjugación)**: la consonante final de la raíz cambia en я y vuelve en las demás personas:\n- б, п, в, ф, м → +л: люби́ть → люблю́, лю́бишь; купи́ть → куплю́.\n- д, з → ж: ви́деть → ви́жу; ходи́ть → хожу́, хо́дишь.\n- с → ш: проси́ть → прошу́, про́сишь.\n- т → ч (o щ): плати́ть → плачу́, пла́тишь; отве́тить → отве́чу.\n- ст → щ: пусти́ть → пущу́.\n\n**Acento móvil**: en muchos de estos verbos el acento cae en la terminación en я y retrocede en las demás personas (люблю́ / лю́бишь, прошу́ / про́сишь). Las tablas generadas a partir del léxico lo muestran.",
+   "tables": [
+    "ru:table:prs-alt-рисовать",
+    "ru:table:prs-alt-давать",
+    "ru:table:prs-alt-любить",
+    "ru:table:prs-alt-платить"
+   ],
+   "common_errors": [
+    {
+     "wrong": "я рисоваю",
+     "right": "я рису́ю",
+     "why": "-овать → -у- en presente."
+    },
+    {
+     "wrong": "я даваю",
+     "right": "я даю́",
+     "why": "-авать pierde -ва- en presente."
+    },
+    {
+     "wrong": "я любю",
+     "right": "я люблю́",
+     "why": "б → бл en la 1.ª persona del singular."
+    },
+    {
+     "wrong": "ты хожишь",
+     "right": "ты хо́дишь",
+     "why": "La alternancia д → ж solo afecta a la 1.ª persona del singular."
+    },
+    {
+     "wrong": "я писаю",
+     "right": "я пишу́",
+     "why": "писать alterna с → ш en todas las personas."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Что ты рису́ешь?",
+     "es": "¿Qué dibujas?",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Я встаю́ в семь часо́в.",
+     "es": "Me levanto a las siete.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Я ча́сто хожу́ в бассе́йн.",
+     "es": "Voy a menudo a la piscina.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Я плачу́ за всех.",
+     "es": "Pago yo por todos.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:рисовать:verb:1",
+    "ru:танцевать:verb:1",
+    "ru:давать:verb:1",
+    "ru:вставать:verb:1",
+    "ru:узнавать:verb:1",
+    "ru:писать:verb:1",
+    "ru:любить:verb:1",
+    "ru:видеть:verb:1",
+    "ru:ходить:verb:1",
+    "ru:просить:verb:1",
+    "ru:платить:verb:1"
+   ],
+   "exam_competences": [
+    "TORFL A2: Лексика. Грамматика — formas verbales del presente",
+    "TORFL A1-A2"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011)",
+    "Шведова (ред.), Русская грамматика (АН СССР, 1980)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:study-verbs",
+   "lang": "ru",
+   "title": "Aprender, estudiar, saber y poder: учи́ть, изуча́ть, учи́ться, занима́ться, знать, уме́ть, мочь",
+   "cefr": "A2",
+   "skills": [
+    "Elegir el verbo adecuado para estudiar y aprender",
+    "Usar el caso que rige cada verbo",
+    "Distinguir знать, уметь y мочь"
+   ],
+   "is_difficulty": true,
+   "body_md": "El español usa «estudiar» y «aprender» para casi todo; el ruso distingue varios verbos y cada uno pide un caso distinto:\n\n- **учи́ть** + acusativo: aprender de memoria, estudiar algo concreto: *учи́ть слова́, учи́ть стихи́*. También «enseñar» (+ acusativo de la persona + dativo de la materia): *учи́ть дете́й матема́тике*.\n- **изуча́ть** + acusativo: estudiar a fondo una materia o un objeto: *изуча́ть исто́рию, изуча́ть ру́сский язы́к*.\n- **учи́ться**: ser estudiante, estudiar en un centro: *Он у́чится в университе́те*; aprender una habilidad, con dativo o infinitivo: *учи́ться пла́ванию / учи́ться пла́вать*.\n- **занима́ться** + instrumental: dedicarse a algo, practicar; sin complemento, «estudiar, hacer los deberes»: *занима́ться спо́ртом, занима́ться ру́сским; Я занима́юсь в библиоте́ке*.\n\n**Saber y poder**:\n- **знать** + acusativo / о + preposicional: conocer un dato o a alguien: *Я зна́ю его́ а́дрес. Я зна́ю об э́том.*\n- **уме́ть** + infinitivo: saber hacer algo aprendido: *Я уме́ю пла́вать.*\n- **мочь** + infinitivo: poder (capacidad física, posibilidad o permiso en una situación concreta): *Я не могу́ сего́дня пла́вать — я бо́лен.*",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Я учусь русский язык.",
+     "right": "Я изуча́ю ру́сский язы́к. / Я учу́ ру́сский язы́к.",
+     "why": "учиться no lleva complemento en acusativo."
+    },
+    {
+     "wrong": "Я занимаюсь спорт.",
+     "right": "Я занима́юсь спо́ртом.",
+     "why": "заниматься rige instrumental."
+    },
+    {
+     "wrong": "Я знаю плавать.",
+     "right": "Я уме́ю пла́вать.",
+     "why": "Saber hacer algo: уметь + infinitivo."
+    },
+    {
+     "wrong": "Он учит в университете (= es estudiante).",
+     "right": "Он у́чится в университе́те.",
+     "why": "Ser estudiante en un centro: учиться."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Моя́ сестра́ у́чится в шко́ле.",
+     "es": "Mi hermana va al colegio.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Ве́чером я учу́ но́вые слова́.",
+     "es": "Por la tarde aprendo palabras nuevas.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Ты уме́ешь игра́ть на гита́ре?",
+     "es": "¿Sabes tocar la guitarra?",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:учить:verb:1",
+    "ru:изучать:verb:1",
+    "ru:учиться:verb:1",
+    "ru:заниматься:verb:1",
+    "ru:знать:verb:1",
+    "ru:уметь:verb:1",
+    "ru:мочь:verb:1"
+   ],
+   "exam_competences": [
+    "TORFL A2: Лексика. Грамматика — régimen verbal",
+    "TORFL A1-A2: hablar de los estudios y el trabajo"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011)",
+    "Шведова (ред.), Русская грамматика (АН СССР, 1980)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:sebya-sam",
+   "lang": "ru",
+   "title": "Себя́, сам y друг дру́га",
+   "cefr": "B1",
+   "skills": [
+    "Usar себя en todos sus casos",
+    "Distinguir себя / его, сам / самый",
+    "Construir el recíproco друг друга con preposición"
+   ],
+   "is_difficulty": true,
+   "body_md": "**Себя́** es el pronombre reflexivo («a sí mismo, consigo») y sirve para **todas las personas**. No tiene nominativo:\n\n| Gen./Acus. | Dat./Prep. | Instr. |\n|---|---|---|\n| себя́ | себе́ | собо́й |\n\nSe usa cuando el complemento se refiere al **sujeto** de la oración: *Он ду́мает то́лько о себе́. Я купи́л себе́ кни́гу. Возьми́ зонт с собо́й.* Usar его́ / её aquí cambiaría el sentido (otra persona).\n\nMuchas expresiones fijas: *у себя́ (до́ма)* — en su casa; *чу́вствовать себя́* — sentirse; *вести́ себя́* — comportarse; *дово́лен собо́й* — satisfecho de sí mismo.\n\n**Сам, сама́, само́, са́ми** es enfático («él mismo, en persona, por sí solo»): *Я сам э́то сде́лал. Она́ сама́ позвони́ла.* No confundir con **са́мый** (superlativo: *са́мый большо́й*).\n\n**Друг дру́га** es recíproco («el uno al otro»). El primer elemento no cambia; el segundo toma el caso que pide el verbo, y **la preposición va en medio**: *Они́ лю́бят друг дру́га. Мы ду́маем друг о дру́ге. Они́ ча́сто говоря́т друг с дру́гом.*",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Он говорит только о нём (de sí mismo).",
+     "right": "Он говори́т то́лько о себе́.",
+     "why": "Referencia al sujeto: себя."
+    },
+    {
+     "wrong": "Возьми зонт с себя.",
+     "right": "Возьми зонт с собой.",
+     "why": "Instrumental de себя: собой."
+    },
+    {
+     "wrong": "Мы думаем о друг друге.",
+     "right": "Мы ду́маем друг о дру́ге.",
+     "why": "La preposición va entre los dos elementos."
+    },
+    {
+     "wrong": "Я чувствую хорошо.",
+     "right": "Я чу́вствую себя́ хорошо́.",
+     "why": "чувствовать себя = sentirse."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Как вы себя́ чу́вствуете?",
+     "es": "¿Cómo se encuentra?",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Она́ сама́ пригото́вила у́жин.",
+     "es": "Ella misma preparó la cena.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Они́ помога́ют друг дру́гу.",
+     "es": "Se ayudan el uno al otro.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:себя:pron:1",
+    "ru:сам:pron:1",
+    "ru:самый:adj:1",
+    "ru:друг:noun:1",
+    "ru:чувствовать:verb:1"
+   ],
+   "exam_competences": [
+    "TORFL B1: Лексика. Грамматика — pronombres",
+    "ТРКИ-1"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011)",
+    "Шведова (ред.), Русская грамматика (АН СССР, 1980)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "ru:gram:position-verbs",
+   "lang": "ru",
+   "title": "Verbos de posición: стоя́ть / ста́вить, лежа́ть / класть, сиде́ть / сажа́ть, висе́ть / ве́шать",
+   "cefr": "B1",
+   "skills": [
+    "Elegir el verbo según la posición",
+    "Distinguir где? (prep.) y куда? (acus.)",
+    "Usar los pares aspectuales irregulares"
+   ],
+   "is_difficulty": true,
+   "body_md": "El español dice «estar» y «poner» para todo; el ruso **especifica la posición** del objeto (ver tabla):\n\n- **стоя́ть / ста́вить** — en vertical o apoyado sobre su base: botellas, platos, muebles, coches. *Ва́за стои́т на столе́. Поста́вь буты́лку в холоди́льник.*\n- **лежа́ть / класть (положи́ть)** — en horizontal o sin posición definida: libros apilados, llaves, documentos, dinero. *Ключи́ лежа́т на сто́ле. Положи́ де́ньги в карма́н.*\n- **сиде́ть / сажа́ть (посади́ть)** — personas sentadas; *сажа́ть* también es «plantar»: *посади́ть де́рево*.\n- **висе́ть / ве́шать (пове́сить)** — colgado: *Карти́на виси́т на стене́.*\n\n**Dónde frente a adónde.** Los verbos de **estado** (стоя́ть, лежа́ть, сиде́ть, висе́ть) responden a **где?** y van con **в / на + preposicional**. Los de **colocación** (ста́вить, класть…) y los de **cambio de postura** (встать, лечь, сесть) responden a **куда́?** y van con **в / на + acusativo**: *сесть на стул*, *лечь на дива́н*.\n\nEl imperfectivo de *положи́ть* es **класть** (кладу́, кладёшь). La forma *ложи́ть* no es normativa.",
+   "tables": [
+    "ru:table:position-verbs"
+   ],
+   "common_errors": [
+    {
+     "wrong": "Я положил книгу на столе.",
+     "right": "Я положи́л кни́гу на стол.",
+     "why": "Colocar: куда? + acusativo."
+    },
+    {
+     "wrong": "Я ложу ключи в сумку.",
+     "right": "Я кладу́ ключи́ в су́мку.",
+     "why": "El imperfectivo normativo es класть."
+    },
+    {
+     "wrong": "Сядь на стуле.",
+     "right": "Сядь на стул.",
+     "why": "Cambio de postura: куда? + acusativo."
+    },
+    {
+     "wrong": "Бутылка лежит на столе (de pie).",
+     "right": "Буты́лка стои́т на столе́.",
+     "why": "Objeto en vertical: стоять."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Где мои́ очки́? — Они́ лежа́т на по́лке.",
+     "es": "¿Dónde están mis gafas? — Están en la estantería.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Пове́сь пальто́ в шкаф.",
+     "es": "Cuelga el abrigo en el armario.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Он сел у окна́.",
+     "es": "Se sentó junto a la ventana.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "ru:стоять:verb:1",
+    "ru:лежать:verb:1",
+    "ru:сидеть:verb:1",
+    "ru:висеть:verb:1",
+    "ru:поставить:verb:1",
+    "ru:класть:verb:1",
+    "ru:положить:verb:1",
+    "ru:посадить:verb:1",
+    "ru:вешать:verb:1",
+    "ru:повесить:verb:1",
+    "ru:встать:verb:1",
+    "ru:лечь:verb:1",
+    "ru:сесть:verb:1",
+    "ru:ложиться:verb:1",
+    "ru:садиться:verb:1"
+   ],
+   "exam_competences": [
+    "TORFL B1: Лексика. Грамматика — verbos de posición y movimiento",
+    "ТРКИ-1"
+   ],
+   "references": [
+    "Wade, A Comprehensive Russian Grammar (3.ª ed., 2011)",
+    "Шведова (ред.), Русская грамматика (АН СССР, 1980)"
    ],
    "provenance": {
     "status": "ai_draft",
@@ -920805,6 +921102,292 @@
      ]
     }
    ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "tabla redactada; ejemplos comprobados contra el léxico"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:prs-alt-рисовать",
+   "lang": "ru",
+   "title": "рисова́ть — presente",
+   "model_lexeme": "ru:рисовать:verb:1",
+   "columns": [
+    "Presente"
+   ],
+   "rows": [
+    {
+     "label": "я",
+     "cells": [
+      "рису́ю"
+     ]
+    },
+    {
+     "label": "ты",
+     "cells": [
+      "рису́ешь"
+     ]
+    },
+    {
+     "label": "он / она́",
+     "cells": [
+      "рису́ет"
+     ]
+    },
+    {
+     "label": "мы",
+     "cells": [
+      "рису́ем"
+     ]
+    },
+    {
+     "label": "вы",
+     "cells": [
+      "рису́ете"
+     ]
+    },
+    {
+     "label": "они́",
+     "cells": [
+      "рису́ют"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:prs-alt-давать",
+   "lang": "ru",
+   "title": "дава́ть — presente",
+   "model_lexeme": "ru:давать:verb:1",
+   "columns": [
+    "Presente"
+   ],
+   "rows": [
+    {
+     "label": "я",
+     "cells": [
+      "даю́"
+     ]
+    },
+    {
+     "label": "ты",
+     "cells": [
+      "даёшь"
+     ]
+    },
+    {
+     "label": "он / она́",
+     "cells": [
+      "даёт"
+     ]
+    },
+    {
+     "label": "мы",
+     "cells": [
+      "даём"
+     ]
+    },
+    {
+     "label": "вы",
+     "cells": [
+      "даёте"
+     ]
+    },
+    {
+     "label": "они́",
+     "cells": [
+      "даю́т"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:prs-alt-любить",
+   "lang": "ru",
+   "title": "люби́ть — presente",
+   "model_lexeme": "ru:любить:verb:1",
+   "columns": [
+    "Presente"
+   ],
+   "rows": [
+    {
+     "label": "я",
+     "cells": [
+      "люблю́"
+     ]
+    },
+    {
+     "label": "ты",
+     "cells": [
+      "лю́бишь"
+     ]
+    },
+    {
+     "label": "он / она́",
+     "cells": [
+      "лю́бит"
+     ]
+    },
+    {
+     "label": "мы",
+     "cells": [
+      "лю́бим"
+     ]
+    },
+    {
+     "label": "вы",
+     "cells": [
+      "лю́бите"
+     ]
+    },
+    {
+     "label": "они́",
+     "cells": [
+      "лю́бят"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:prs-alt-платить",
+   "lang": "ru",
+   "title": "плати́ть — presente",
+   "model_lexeme": "ru:платить:verb:1",
+   "columns": [
+    "Presente"
+   ],
+   "rows": [
+    {
+     "label": "я",
+     "cells": [
+      "плачу́"
+     ]
+    },
+    {
+     "label": "ты",
+     "cells": [
+      "пла́тишь"
+     ]
+    },
+    {
+     "label": "он / она́",
+     "cells": [
+      "пла́тит"
+     ]
+    },
+    {
+     "label": "мы",
+     "cells": [
+      "пла́тим"
+     ]
+    },
+    {
+     "label": "вы",
+     "cells": [
+      "пла́тите"
+     ]
+    },
+    {
+     "label": "они́",
+     "cells": [
+      "пла́тят"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "verified",
+    "sources": [
+     "claude",
+     "opencorpora",
+     "openrussian"
+    ],
+    "checks": [
+     "tabla generada a partir de las formas validadas del lexema"
+    ]
+   }
+  },
+  {
+   "id": "ru:table:position-verbs",
+   "lang": "ru",
+   "title": "Verbos de posición y de colocación",
+   "columns": [
+    "Estar (где? + prep.)",
+    "Poner (куда́? + acus.) impf. / pf.",
+    "Ponerse / sentarse (куда́?) impf. / pf."
+   ],
+   "rows": [
+    {
+     "label": "De pie, vertical",
+     "cells": [
+      "стоя́ть",
+      "ста́вить / поста́вить",
+      "встава́ть / встать"
+     ]
+    },
+    {
+     "label": "Tumbado, horizontal",
+     "cells": [
+      "лежа́ть",
+      "класть / положи́ть",
+      "ложи́ться / лечь"
+     ]
+    },
+    {
+     "label": "Sentado",
+     "cells": [
+      "сиде́ть",
+      "сажа́ть / посади́ть",
+      "сади́ться / сесть"
+     ]
+    },
+    {
+     "label": "Colgado",
+     "cells": [
+      "висе́ть",
+      "ве́шать / пове́сить",
+      "—"
+     ]
+    }
+   ],
+   "note": "Los verbos de estado responden a где? (preposicional); los de movimiento a куда́? (acusativo): Кни́га лежи́т на столе́ — Я кладу́ кни́гу на стол.",
    "provenance": {
     "status": "ai_draft",
     "sources": [

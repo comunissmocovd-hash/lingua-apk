@@ -1,5 +1,6 @@
 """Etapa 2 (todos los idiomas): valida ejemplos, acentúa ejemplos rusos, calcula procedencia,
 añade gramática y escribe build/<lang>.json validado contra el esquema."""
+import hashlib
 import sys, os, pickle, json, collections, re
 sys.path.insert(0, os.path.dirname(__file__))
 from common import *
@@ -25,6 +26,14 @@ def form_set(lex):
     return s
 
 
+RU_CONTEXT = {}
+_cx = os.path.join(ROOT, "content", "src", "ru", "stress_context.tsv")
+if os.path.exists(_cx):
+    for _l in open(_cx, encoding="utf-8"):
+        if _l.strip() and not _l.startswith("#"):
+            _s, _w, _f = _l.rstrip("\n").split("\t")
+            RU_CONTEXT[(_s.strip(), _w.strip().lower())] = _f.strip()
+RU_CONTEXT_USED = set()
 MANUAL_STRESS = {}
 _ms = os.path.join(ROOT, "content", "src", "ru", "stress_extra.txt")
 if os.path.exists(_ms):
@@ -63,6 +72,11 @@ def ru_stress_example(text, STRESS, extra):
         if "'" in tok:  # acento puesto a mano en la fuente
             out.append(ru_from_apostrophe(tok)); continue
         low = tok.lower()
+        if (text.strip(), low) in RU_CONTEXT:
+            c = RU_CONTEXT[(text.strip(), low)]
+            RU_CONTEXT_USED.add((text.strip(), low))
+            out.append(c if tok.islower() or c[0].isupper() else c[0].upper() + c[1:])
+            continue
         if ru_vowels(low) <= 1 or "ё" in low:
             out.append(tok); continue
         if low.replace("ё", "е") in MANUAL_STRESS:
@@ -199,17 +213,20 @@ def finalize(lang, grammar_mod=None):
         used.add(lx["id"])
     # --- expresiones, refranes, colocaciones y argot
     import glob as _g
-    exprs = []
+    exprs, seen_expr = [], set()
     for fp in sorted(_g.glob(os.path.join(ROOT, "content", "src", lang, "expressions_*.txt"))):
         for i, r in enumerate(read_pilot(fp, 7)):
             kind, text, lit, meaning, reg, ex, ex_es = r
+            if (kind, text.strip().rstrip(".").lower()) in seen_expr:
+                continue  # duplicado entre ficheros: se conserva la primera entrada
+            seen_expr.add((kind, text.strip().rstrip(".").lower()))
             iss, chk = [], []
             bad = tokens_ok(lang, text + " " + ex, aux if lang != "ru" else None)
             if bad:
                 iss.append("Palabras no reconocidas: " + ", ".join(bad))
             else:
                 chk.append("todas las palabras existen en el diccionario de control")
-            e = {"id": f"{lang}:expr:{kind}:{len(exprs) + 1}", "lang": lang, "kind": kind, "text": text,
+            e = {"id": f"{lang}:expr:{kind}:" + hashlib.sha1(text.encode("utf-8")).hexdigest()[:10], "lang": lang, "kind": kind, "text": text,
                  "literal_es": lit, "meaning_es": meaning, "register": reg if reg in ("neutral", "coloquial", "vulgar", "formal", "juvenil") else "neutral",
                  "example": {"text": ex, "es": ex_es}}
             if lang == "ru":
@@ -272,3 +289,6 @@ if __name__ == "__main__":
         except ModuleNotFoundError:
             gm = None
         finalize(lang, gm)
+    unused = set(RU_CONTEXT) - RU_CONTEXT_USED
+    if unused and ("ru" in (sys.argv[1:] or ["ru"])):
+        print("AVISO: correcciones de acento no aplicadas:", sorted(unused))

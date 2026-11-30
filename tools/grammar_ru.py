@@ -1,6 +1,6 @@
 from gram_common import *
 
-EXTRA = ["grammar_ru_a", "grammar_ru_bc"]  # módulos de la fase 4, por nivel
+EXTRA = ["grammar_ru_a", "grammar_ru_bc", "grammar_ru_f7"]  # módulos de la fase 4, por nivel
 
 C = ["Singular", "Plural"]
 CASES = [("Nominativo", "NOM"), ("Genitivo", "GEN"), ("Dativo", "DAT"), ("Acusativo", "ACC"), ("Instrumental", "INS"), ("Preposicional", "ESS")]

@@ -4,6 +4,7 @@ import sqlite3, json, os, sys, datetime, hashlib, unicodedata as ud
 sys.path.insert(0, os.path.dirname(__file__))
 from common import BUILD
 from lib import ACUTE
+import exams as EX
 
 DDL = """
 PRAGMA user_version = 1;
@@ -42,6 +43,7 @@ CREATE TABLE prep_gov (
 CREATE TABLE expression (
   id TEXT NOT NULL PRIMARY KEY, lang TEXT NOT NULL, kind TEXT NOT NULL, text TEXT NOT NULL, translit TEXT, ipa TEXT,
   literal_es TEXT NOT NULL, meaning_es TEXT NOT NULL, register TEXT, cefr TEXT, status TEXT NOT NULL, provenance TEXT NOT NULL);
+CREATE TABLE exam (id TEXT NOT NULL PRIMARY KEY, lang TEXT NOT NULL, cefr TEXT NOT NULL, ord INTEGER NOT NULL, data TEXT NOT NULL, status TEXT NOT NULL);
 CREATE VIRTUAL TABLE search_fts USING fts4(lexeme_id, lang, terms, glosses, notindexed=lexeme_id, notindexed=lang, tokenize=simple);
 """
 
@@ -116,9 +118,12 @@ def main():
                 e["id"], lang, e["kind"], e["text"], e.get("translit"), e.get("ipa"), e["literal_es"], e["meaning_es"],
                 e.get("register"), e.get("cefr"), e["provenance"]["status"], J({**e["provenance"], "example": e.get("example")})))
         counts[lang] = len(pack["lexemes"])
+    for i, e in enumerate(EX.EXAMS):
+        db.execute("INSERT INTO exam VALUES (?,?,?,?,?,?)", (e["id"], e["lang"], e["cefr"], i, J({**e, "skill_help": EX.SKILL_HELP}), EX.status(e)))
+    digest.update(open(EX.__file__, "rb").read())
     for s in srcs.values():
         db.execute("INSERT INTO source VALUES (?,?,?,?,?)", (s["id"], s["name"], s.get("url"), s["license"], s.get("note")))
-    version = "0.8.0-g4+" + digest.hexdigest()[:10]
+    version = "1.0.0+" + digest.hexdigest()[:10]
     for k, v in (("schema_version", "1"), ("content_version", version), ("generated_at", datetime.datetime.now(datetime.timezone.utc).isoformat()),
                  ("counts", J(counts))):
         db.execute("INSERT INTO meta VALUES (?,?)", (k, v))

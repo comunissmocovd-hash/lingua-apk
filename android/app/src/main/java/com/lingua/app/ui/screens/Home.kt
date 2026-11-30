@@ -29,6 +29,8 @@ import com.lingua.app.data.Section
 import com.lingua.app.data.Settings
 import com.lingua.app.ui.Nav
 import com.lingua.app.ui.components.ScreenScaffold
+import com.lingua.app.ui.components.SearchAction
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
@@ -51,7 +53,9 @@ fun HomeScreen(vm: AppViewModel, settings: Settings, nav: Nav) {
     val counts by produceState(initialValue = emptyMap<String, Int>(), lang) {
         value = withContext(Dispatchers.IO) { vm.content.counts(lang) }
     }
-    ScreenScaffold("Lingua · ${lang.label}", settings) { pad ->
+    val version by vm.progress.version.collectAsStateWithLifecycle()
+    val due by produceState(initialValue = -1, lang, version) { value = withContext(Dispatchers.IO) { vm.progress.stats(lang).dueNow } }
+    ScreenScaffold("Lingua · ${lang.label}", settings, actions = { SearchAction { nav.go("search") } }) { pad ->
         LazyColumn(
             Modifier.fillMaxSize().testTag("home_list"),
             contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = pad.calculateTopPadding() + 8.dp, bottom = 24.dp),
@@ -71,7 +75,10 @@ fun HomeScreen(vm: AppViewModel, settings: Settings, nav: Nav) {
                     Section.DIFFICULTIES -> "Lo que más cuesta en ${lang.label.lowercase()}" to { nav.go("difficulties") }
                     Section.PREPOSITIONS -> "${counts["preps"] ?: "…"} preposiciones con el caso que rigen" to { nav.go("preps") }
                     Section.EXPRESSIONS -> "${counts["expressions"] ?: "…"} frases hechas, refranes, colocaciones y coloquialismos" to { nav.go("expressions") }
-                    Section.QUIZZES -> "Próximamente (fase 5)" to { nav.go("soon/Examencillos") }
+                    Section.PRACTICE -> (if (due < 0) "…" else if (due == 0) "Nada pendiente ahora · aprende palabras nuevas o haz un examencillo"
+                        else "$due repasos pendientes · examencillos y simulacros") to { nav.tab("practice") }
+                    Section.EXAMS -> "DELF/DALF, TORFL y Certificado de Griego: formato, nivel y qué estudiar" to { nav.go("exams") }
+                    Section.PROGRESS -> "Cobertura por nivel, estadísticas y copia de seguridad" to { nav.go("progress") }
                 }
                 Card(
                     Modifier.fillMaxWidth().clickable(onClick = action),

@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "lang": "fr",
- "generated_at": "2026-11-30T23:15:23+00:00",
+ "generated_at": "2026-11-30T23:53:30+00:00",
  "sources": [
   {
    "id": "claude",
@@ -1051622,7 +1051622,7 @@
  ],
  "expressions": [
   {
-   "id": "fr:expr:idiom:1",
+   "id": "fr:expr:idiom:9ea5c792a6",
    "lang": "fr",
    "kind": "idiom",
    "text": "Bon appétit !",
@@ -1051644,7 +1051644,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:2",
+   "id": "fr:expr:idiom:8befffa29d",
    "lang": "fr",
    "kind": "idiom",
    "text": "Ça marche !",
@@ -1051666,7 +1051666,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:3",
+   "id": "fr:expr:idiom:4e68b370ab",
    "lang": "fr",
    "kind": "idiom",
    "text": "Avoir le cafard",
@@ -1051688,7 +1051688,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:4",
+   "id": "fr:expr:idiom:94ad67a083",
    "lang": "fr",
    "kind": "idiom",
    "text": "Poser un lapin",
@@ -1051710,7 +1051710,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:5",
+   "id": "fr:expr:idiom:4997c90ec5",
    "lang": "fr",
    "kind": "idiom",
    "text": "Coûter les yeux de la tête",
@@ -1051732,7 +1051732,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:6",
+   "id": "fr:expr:idiom:98de0e5fba",
    "lang": "fr",
    "kind": "idiom",
    "text": "Avoir la flemme",
@@ -1051754,7 +1051754,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:7",
+   "id": "fr:expr:idiom:04874f2317",
    "lang": "fr",
    "kind": "idiom",
    "text": "Tomber dans les pommes",
@@ -1051776,7 +1051776,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:8",
+   "id": "fr:expr:idiom:27fde4fe9e",
    "lang": "fr",
    "kind": "idiom",
    "text": "Il pleut des cordes.",
@@ -1051798,7 +1051798,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:9",
+   "id": "fr:expr:idiom:2336555b65",
    "lang": "fr",
    "kind": "idiom",
    "text": "Avoir un poil dans la main",
@@ -1051820,7 +1051820,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:10",
+   "id": "fr:expr:idiom:0b40f3b3c1",
    "lang": "fr",
    "kind": "idiom",
    "text": "Mettre les pieds dans le plat",
@@ -1051842,7 +1051842,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:11",
+   "id": "fr:expr:idiom:c3c6e73484",
    "lang": "fr",
    "kind": "idiom",
    "text": "C'est pas la mer à boire.",
@@ -1051864,7 +1051864,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:12",
+   "id": "fr:expr:idiom:27e747a5bc",
    "lang": "fr",
    "kind": "idiom",
    "text": "Être dans la lune",
@@ -1051886,7 +1051886,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:13",
+   "id": "fr:expr:idiom:3ee5baef2d",
    "lang": "fr",
    "kind": "idiom",
    "text": "Avoir le coup de foudre",
@@ -1051908,7 +1051908,7 @@
    }
   },
   {
-   "id": "fr:expr:proverb:14",
+   "id": "fr:expr:proverb:26148ef861",
    "lang": "fr",
    "kind": "proverb",
    "text": "Petit à petit, l'oiseau fait son nid.",
@@ -1051930,7 +1051930,7 @@
    }
   },
   {
-   "id": "fr:expr:proverb:15",
+   "id": "fr:expr:proverb:616b0b6ad4",
    "lang": "fr",
    "kind": "proverb",
    "text": "Mieux vaut tard que jamais.",
@@ -1051952,7 +1051952,7 @@
    }
   },
   {
-   "id": "fr:expr:proverb:16",
+   "id": "fr:expr:proverb:33c6c0df7b",
    "lang": "fr",
    "kind": "proverb",
    "text": "Qui se ressemble s'assemble.",
@@ -1051974,7 +1051974,7 @@
    }
   },
   {
-   "id": "fr:expr:proverb:17",
+   "id": "fr:expr:proverb:e23c3800d2",
    "lang": "fr",
    "kind": "proverb",
    "text": "L'habit ne fait pas le moine.",
@@ -1051996,7 +1051996,7 @@
    }
   },
   {
-   "id": "fr:expr:proverb:18",
+   "id": "fr:expr:proverb:6b77259604",
    "lang": "fr",
    "kind": "proverb",
    "text": "Il ne faut pas vendre la peau de l'ours avant de l'avoir tué.",
@@ -1052018,7 +1052018,7 @@
    }
   },
   {
-   "id": "fr:expr:proverb:19",
+   "id": "fr:expr:proverb:cafe9042b2",
    "lang": "fr",
    "kind": "proverb",
    "text": "Quand le chat n'est pas là, les souris dansent.",
@@ -1052040,7 +1052040,7 @@
    }
   },
   {
-   "id": "fr:expr:collocation:20",
+   "id": "fr:expr:collocation:dd578f5902",
    "lang": "fr",
    "kind": "collocation",
    "text": "faire la queue",
@@ -1052062,7 +1052062,7 @@
    }
   },
   {
-   "id": "fr:expr:collocation:21",
+   "id": "fr:expr:collocation:b55599b85e",
    "lang": "fr",
    "kind": "collocation",
    "text": "prendre une décision",
@@ -1052084,7 +1052084,7 @@
    }
   },
   {
-   "id": "fr:expr:collocation:22",
+   "id": "fr:expr:collocation:351149069e",
    "lang": "fr",
    "kind": "collocation",
    "text": "faire attention",
@@ -1052106,7 +1052106,7 @@
    }
   },
   {
-   "id": "fr:expr:collocation:23",
+   "id": "fr:expr:collocation:ac6a975f24",
    "lang": "fr",
    "kind": "collocation",
    "text": "avoir besoin de",
@@ -1052128,7 +1052128,7 @@
    }
   },
   {
-   "id": "fr:expr:slang:24",
+   "id": "fr:expr:slang:ba6d189136",
    "lang": "fr",
    "kind": "slang",
    "text": "bouffer",
@@ -1052150,7 +1052150,7 @@
    }
   },
   {
-   "id": "fr:expr:slang:25",
+   "id": "fr:expr:slang:52db803029",
    "lang": "fr",
    "kind": "slang",
    "text": "un truc",
@@ -1052172,7 +1052172,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:26",
+   "id": "fr:expr:idiom:9d0fd4dbb1",
    "lang": "fr",
    "kind": "idiom",
    "text": "Bonne chance !",
@@ -1052194,7 +1052194,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:27",
+   "id": "fr:expr:idiom:c22219972f",
    "lang": "fr",
    "kind": "idiom",
    "text": "Bon courage !",
@@ -1052216,7 +1052216,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:28",
+   "id": "fr:expr:idiom:3cb103cfbe",
    "lang": "fr",
    "kind": "idiom",
    "text": "Bonne année !",
@@ -1052238,7 +1052238,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:29",
+   "id": "fr:expr:idiom:0c7978a5f3",
    "lang": "fr",
    "kind": "idiom",
    "text": "À tes souhaits !",
@@ -1052260,7 +1052260,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:30",
+   "id": "fr:expr:idiom:0c0a3d4611",
    "lang": "fr",
    "kind": "idiom",
    "text": "Ça ne fait rien.",
@@ -1052282,7 +1052282,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:31",
+   "id": "fr:expr:idiom:09afca6eb4",
    "lang": "fr",
    "kind": "idiom",
    "text": "Tant pis !",
@@ -1052304,7 +1052304,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:32",
+   "id": "fr:expr:idiom:71ec3bd352",
    "lang": "fr",
    "kind": "idiom",
    "text": "Avoir la pêche",
@@ -1052326,7 +1052326,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:33",
+   "id": "fr:expr:idiom:a908817d20",
    "lang": "fr",
    "kind": "idiom",
    "text": "Avoir le moral à zéro",
@@ -1052348,7 +1052348,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:34",
+   "id": "fr:expr:idiom:6f46ae07f3",
    "lang": "fr",
    "kind": "idiom",
    "text": "Casser les pieds",
@@ -1052370,7 +1052370,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:35",
+   "id": "fr:expr:idiom:fee6cc0269",
    "lang": "fr",
    "kind": "idiom",
    "text": "Donner sa langue au chat",
@@ -1052392,7 +1052392,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:36",
+   "id": "fr:expr:idiom:7b9475f452",
    "lang": "fr",
    "kind": "idiom",
    "text": "Raconter des salades",
@@ -1052414,7 +1052414,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:37",
+   "id": "fr:expr:idiom:5fe4e4186c",
    "lang": "fr",
    "kind": "idiom",
    "text": "Être dans les nuages",
@@ -1052436,7 +1052436,7 @@
    }
   },
   {
-   "id": "fr:expr:proverb:38",
+   "id": "fr:expr:proverb:1bd3e84d32",
    "lang": "fr",
    "kind": "proverb",
    "text": "Loin des yeux, loin du cœur.",
@@ -1052458,7 +1052458,7 @@
    }
   },
   {
-   "id": "fr:expr:proverb:39",
+   "id": "fr:expr:proverb:51d763f185",
    "lang": "fr",
    "kind": "proverb",
    "text": "Après la pluie, le beau temps.",
@@ -1052480,7 +1052480,7 @@
    }
   },
   {
-   "id": "fr:expr:proverb:40",
+   "id": "fr:expr:proverb:da73ff4522",
    "lang": "fr",
    "kind": "proverb",
    "text": "Vouloir, c'est pouvoir.",
@@ -1052502,7 +1052502,7 @@
    }
   },
   {
-   "id": "fr:expr:proverb:41",
+   "id": "fr:expr:proverb:104af01ece",
    "lang": "fr",
    "kind": "proverb",
    "text": "Tout est bien qui finit bien.",
@@ -1052524,7 +1052524,7 @@
    }
   },
   {
-   "id": "fr:expr:collocation:42",
+   "id": "fr:expr:collocation:ab1006737e",
    "lang": "fr",
    "kind": "collocation",
    "text": "passer un examen",
@@ -1052546,7 +1052546,7 @@
    }
   },
   {
-   "id": "fr:expr:collocation:43",
+   "id": "fr:expr:collocation:3439cc5a4b",
    "lang": "fr",
    "kind": "collocation",
    "text": "faire la grasse matinée",
@@ -1052568,7 +1052568,7 @@
    }
   },
   {
-   "id": "fr:expr:collocation:44",
+   "id": "fr:expr:collocation:e487806e46",
    "lang": "fr",
    "kind": "collocation",
    "text": "prendre rendez-vous",
@@ -1052590,7 +1052590,7 @@
    }
   },
   {
-   "id": "fr:expr:collocation:45",
+   "id": "fr:expr:collocation:403f3dbf97",
    "lang": "fr",
    "kind": "collocation",
    "text": "faire les courses",
@@ -1052612,7 +1052612,7 @@
    }
   },
   {
-   "id": "fr:expr:slang:46",
+   "id": "fr:expr:slang:6a817dc427",
    "lang": "fr",
    "kind": "slang",
    "text": "bosser",
@@ -1052634,7 +1052634,7 @@
    }
   },
   {
-   "id": "fr:expr:slang:47",
+   "id": "fr:expr:slang:52f2de1f38",
    "lang": "fr",
    "kind": "slang",
    "text": "un boulot",
@@ -1052656,7 +1052656,7 @@
    }
   },
   {
-   "id": "fr:expr:slang:48",
+   "id": "fr:expr:slang:d8f7ce68d3",
    "lang": "fr",
    "kind": "slang",
    "text": "la bagnole",
@@ -1052678,7 +1052678,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:49",
+   "id": "fr:expr:idiom:e5d03d2c74",
    "lang": "fr",
    "kind": "idiom",
    "text": "Fermer les yeux sur quelque chose",
@@ -1052700,7 +1052700,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:50",
+   "id": "fr:expr:idiom:2ab1d26c50",
    "lang": "fr",
    "kind": "idiom",
    "text": "Perdre la tête",
@@ -1052722,7 +1052722,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:51",
+   "id": "fr:expr:idiom:25ecf371fa",
    "lang": "fr",
    "kind": "idiom",
    "text": "Avoir du pain sur la planche",
@@ -1052744,7 +1052744,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:52",
+   "id": "fr:expr:idiom:53205c35cc",
    "lang": "fr",
    "kind": "idiom",
    "text": "Mettre son grain de sel",
@@ -1052766,7 +1052766,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:53",
+   "id": "fr:expr:idiom:651f65341a",
    "lang": "fr",
    "kind": "idiom",
    "text": "Prendre la mouche",
@@ -1052788,7 +1052788,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:54",
+   "id": "fr:expr:idiom:7a9b11be93",
    "lang": "fr",
    "kind": "idiom",
    "text": "Tourner autour du pot",
@@ -1052810,7 +1052810,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:55",
+   "id": "fr:expr:idiom:83e26e2e3a",
    "lang": "fr",
    "kind": "idiom",
    "text": "Se serrer la ceinture",
@@ -1052832,7 +1052832,7 @@
    }
   },
   {
-   "id": "fr:expr:proverb:56",
+   "id": "fr:expr:proverb:c281c537af",
    "lang": "fr",
    "kind": "proverb",
    "text": "Qui ne risque rien n'a rien.",
@@ -1052854,7 +1052854,7 @@
    }
   },
   {
-   "id": "fr:expr:proverb:57",
+   "id": "fr:expr:proverb:e6bb9bbc9f",
    "lang": "fr",
    "kind": "proverb",
    "text": "Il n'y a pas de fumée sans feu.",
@@ -1052876,7 +1052876,7 @@
    }
   },
   {
-   "id": "fr:expr:proverb:58",
+   "id": "fr:expr:proverb:e51838ad3d",
    "lang": "fr",
    "kind": "proverb",
    "text": "À chaque jour suffit sa peine.",
@@ -1052898,7 +1052898,7 @@
    }
   },
   {
-   "id": "fr:expr:collocation:59",
+   "id": "fr:expr:collocation:c38d5fc725",
    "lang": "fr",
    "kind": "collocation",
    "text": "prendre conscience",
@@ -1052920,7 +1052920,7 @@
    }
   },
   {
-   "id": "fr:expr:collocation:60",
+   "id": "fr:expr:collocation:5c1007e6ba",
    "lang": "fr",
    "kind": "collocation",
    "text": "tenir compte de",
@@ -1052942,7 +1052942,7 @@
    }
   },
   {
-   "id": "fr:expr:collocation:61",
+   "id": "fr:expr:collocation:6b1841407a",
    "lang": "fr",
    "kind": "collocation",
    "text": "mettre en place",
@@ -1052964,7 +1052964,7 @@
    }
   },
   {
-   "id": "fr:expr:collocation:62",
+   "id": "fr:expr:collocation:4a7c0e18c0",
    "lang": "fr",
    "kind": "collocation",
    "text": "faire face à",
@@ -1052986,7 +1052986,7 @@
    }
   },
   {
-   "id": "fr:expr:slang:63",
+   "id": "fr:expr:slang:a0bfc39a2b",
    "lang": "fr",
    "kind": "slang",
    "text": "un pote",
@@ -1053008,7 +1053008,7 @@
    }
   },
   {
-   "id": "fr:expr:slang:64",
+   "id": "fr:expr:slang:c6a688ce88",
    "lang": "fr",
    "kind": "slang",
    "text": "c'est ouf",
@@ -1053030,7 +1053030,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:65",
+   "id": "fr:expr:idiom:4e25c80a56",
    "lang": "fr",
    "kind": "idiom",
    "text": "Mettre la main à la pâte",
@@ -1053052,7 +1053052,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:66",
+   "id": "fr:expr:idiom:2f79b39253",
    "lang": "fr",
    "kind": "idiom",
    "text": "Avoir le bras long",
@@ -1053074,7 +1053074,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:67",
+   "id": "fr:expr:idiom:0971adacfc",
    "lang": "fr",
    "kind": "idiom",
    "text": "Jeter l'éponge",
@@ -1053096,7 +1053096,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:68",
+   "id": "fr:expr:idiom:1bcb001c4b",
    "lang": "fr",
    "kind": "idiom",
    "text": "Chercher la petite bête",
@@ -1053118,7 +1053118,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:69",
+   "id": "fr:expr:idiom:31e9b5eae9",
    "lang": "fr",
    "kind": "idiom",
    "text": "Ne pas y aller par quatre chemins",
@@ -1053140,7 +1053140,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:70",
+   "id": "fr:expr:idiom:e854648f82",
    "lang": "fr",
    "kind": "idiom",
    "text": "Avoir un coup de barre",
@@ -1053162,7 +1053162,7 @@
    }
   },
   {
-   "id": "fr:expr:proverb:71",
+   "id": "fr:expr:proverb:1c954d61b9",
    "lang": "fr",
    "kind": "proverb",
    "text": "Les chiens aboient, la caravane passe.",
@@ -1053184,7 +1053184,7 @@
    }
   },
   {
-   "id": "fr:expr:proverb:72",
+   "id": "fr:expr:proverb:71e5325407",
    "lang": "fr",
    "kind": "proverb",
    "text": "Chat échaudé craint l'eau froide.",
@@ -1053206,7 +1053206,7 @@
    }
   },
   {
-   "id": "fr:expr:collocation:73",
+   "id": "fr:expr:collocation:69947fe9cd",
    "lang": "fr",
    "kind": "collocation",
    "text": "prendre des mesures",
@@ -1053228,7 +1053228,7 @@
    }
   },
   {
-   "id": "fr:expr:collocation:74",
+   "id": "fr:expr:collocation:eb8f49ad94",
    "lang": "fr",
    "kind": "collocation",
    "text": "mettre en œuvre",
@@ -1053250,7 +1053250,7 @@
    }
   },
   {
-   "id": "fr:expr:collocation:75",
+   "id": "fr:expr:collocation:0a17c67586",
    "lang": "fr",
    "kind": "collocation",
    "text": "porter atteinte à",
@@ -1053272,7 +1053272,7 @@
    }
   },
   {
-   "id": "fr:expr:collocation:76",
+   "id": "fr:expr:collocation:b62518402b",
    "lang": "fr",
    "kind": "collocation",
    "text": "tirer profit de",
@@ -1053294,7 +1053294,7 @@
    }
   },
   {
-   "id": "fr:expr:slang:77",
+   "id": "fr:expr:slang:133c542788",
    "lang": "fr",
    "kind": "slang",
    "text": "kiffer",
@@ -1053317,51 +1053317,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:78",
-   "lang": "fr",
-   "kind": "idiom",
-   "text": "Avoir du pain sur la planche",
-   "literal_es": "Tener pan sobre la tabla",
-   "meaning_es": "Tener mucho trabajo por delante",
-   "register": "coloquial",
-   "example": {
-    "text": "On a du pain sur la planche.",
-    "es": "Tenemos mucho trabajo por delante."
-   },
-   "provenance": {
-    "status": "ai_draft",
-    "sources": [
-     "claude"
-    ],
-    "checks": [
-     "todas las palabras existen en el diccionario de control"
-    ]
-   }
-  },
-  {
-   "id": "fr:expr:idiom:79",
-   "lang": "fr",
-   "kind": "idiom",
-   "text": "Tourner autour du pot",
-   "literal_es": "Dar vueltas alrededor del puchero",
-   "meaning_es": "Andarse con rodeos",
-   "register": "neutral",
-   "example": {
-    "text": "Arrête de tourner autour du pot.",
-    "es": "Deja de andarte con rodeos."
-   },
-   "provenance": {
-    "status": "ai_draft",
-    "sources": [
-     "claude"
-    ],
-    "checks": [
-     "todas las palabras existen en el diccionario de control"
-    ]
-   }
-  },
-  {
-   "id": "fr:expr:idiom:80",
+   "id": "fr:expr:idiom:ff61bb7fe6",
    "lang": "fr",
    "kind": "idiom",
    "text": "Mettre des bâtons dans les roues",
@@ -1053383,29 +1053339,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:81",
-   "lang": "fr",
-   "kind": "idiom",
-   "text": "Prendre la mouche",
-   "literal_es": "Coger la mosca",
-   "meaning_es": "Picarse; enfadarse por nada",
-   "register": "coloquial",
-   "example": {
-    "text": "Il prend la mouche pour un rien.",
-    "es": "Se pica por cualquier cosa."
-   },
-   "provenance": {
-    "status": "ai_draft",
-    "sources": [
-     "claude"
-    ],
-    "checks": [
-     "todas las palabras existen en el diccionario de control"
-    ]
-   }
-  },
-  {
-   "id": "fr:expr:idiom:82",
+   "id": "fr:expr:idiom:12adcaa2bc",
    "lang": "fr",
    "kind": "idiom",
    "text": "Se mettre le doigt dans l'œil",
@@ -1053427,7 +1053361,7 @@
    }
   },
   {
-   "id": "fr:expr:idiom:83",
+   "id": "fr:expr:idiom:52a9dad866",
    "lang": "fr",
    "kind": "idiom",
    "text": "Être dans de beaux draps",
@@ -1053449,29 +1053383,7 @@
    }
   },
   {
-   "id": "fr:expr:proverb:84",
-   "lang": "fr",
-   "kind": "proverb",
-   "text": "Il ne faut pas vendre la peau de l'ours avant de l'avoir tué.",
-   "literal_es": "No hay que vender la piel del oso antes de haberlo matado.",
-   "meaning_es": "No vendas la piel del oso antes de cazarlo",
-   "register": "neutral",
-   "example": {
-    "text": "Attends les résultats : il ne faut pas vendre la peau de l'ours avant de l'avoir tué.",
-    "es": "Espera a los resultados: no vendas la piel del oso antes de cazarlo."
-   },
-   "provenance": {
-    "status": "ai_draft",
-    "sources": [
-     "claude"
-    ],
-    "checks": [
-     "todas las palabras existen en el diccionario de control"
-    ]
-   }
-  },
-  {
-   "id": "fr:expr:proverb:85",
+   "id": "fr:expr:proverb:02dd0137ec",
    "lang": "fr",
    "kind": "proverb",
    "text": "Qui sème le vent récolte la tempête.",
@@ -1053493,51 +1053405,7 @@
    }
   },
   {
-   "id": "fr:expr:collocation:86",
-   "lang": "fr",
-   "kind": "collocation",
-   "text": "faire face à",
-   "literal_es": "hacer cara a",
-   "meaning_es": "afrontar",
-   "register": "neutral",
-   "example": {
-    "text": "Faire face à une crise.",
-    "es": "Afrontar una crisis."
-   },
-   "provenance": {
-    "status": "ai_draft",
-    "sources": [
-     "claude"
-    ],
-    "checks": [
-     "todas las palabras existen en el diccionario de control"
-    ]
-   }
-  },
-  {
-   "id": "fr:expr:collocation:87",
-   "lang": "fr",
-   "kind": "collocation",
-   "text": "tenir compte de",
-   "literal_es": "tener cuenta de",
-   "meaning_es": "tener en cuenta",
-   "register": "neutral",
-   "example": {
-    "text": "Il faut tenir compte de son avis.",
-    "es": "Hay que tener en cuenta su opinión."
-   },
-   "provenance": {
-    "status": "ai_draft",
-    "sources": [
-     "claude"
-    ],
-    "checks": [
-     "todas las palabras existen en el diccionario de control"
-    ]
-   }
-  },
-  {
-   "id": "fr:expr:collocation:88",
+   "id": "fr:expr:collocation:2b52e2047f",
    "lang": "fr",
    "kind": "collocation",
    "text": "mettre l'accent sur",
@@ -1053559,7 +1053427,7 @@
    }
   },
   {
-   "id": "fr:expr:collocation:89",
+   "id": "fr:expr:collocation:b74aaf569c",
    "lang": "fr",
    "kind": "collocation",
    "text": "dresser un bilan",
@@ -1057488,6 +1057356,588 @@
     ],
     "issues": []
    }
+  },
+  {
+   "id": "fr:gram:numbers-time",
+   "lang": "fr",
+   "title": "Números, fechas y la hora",
+   "cefr": "A1",
+   "skills": [
+    "Decir y entender números, precios y cantidades",
+    "Dar la fecha y la hora",
+    "Pronunciar six, dix, huit, neuf según el contexto"
+   ],
+   "is_difficulty": false,
+   "body_md": "Los números del francés de Francia son regulares hasta 69; a partir de ahí se cuentan **por veintenas**: 70 = *soixante-dix* (60 + 10), 80 = *quatre-vingts* (4 × 20), 90 = *quatre-vingt-dix* (4 × 20 + 10). Ver la tabla.\n\n**Pronunciación.** *Six* y *dix* se pronuncian [sis], [dis] solos, [si], [di] ante consonante (*six livres*) y [siz], [diz] ante vocal (*six ans*). *Huit* pierde la -t ante consonante (*huit jours* [ɥi ʒuʁ]). *Neuf* suena [nœv] en *neuf ans* y *neuf heures*.\n\n**Fechas.** El día se dice con número cardinal y artículo, salvo el primero: *le **premier** mai (le 1er mai)*, pero *le **deux** mai*. Días y meses van **en minúscula**: *lundi 3 mars*. Para preguntar la fecha: *On est le combien ? — On est le 12.* Meses y años con **en**: *en mai, en 2025* (también *au mois de mai*).\n\n**Días de la semana.** Sin artículo designan un día concreto (*Je pars lundi* = este lunes); con artículo, una costumbre (*Le lundi, je vais à la piscine* = los lunes).\n\n**La hora** se dice con *Il est … heure(s)*; en horarios, radio o transportes se usa el sistema de 24 h (ver tabla).",
+   "tables": [
+    "fr:table:numbers",
+    "fr:table:time"
+   ],
+   "common_errors": [
+    {
+     "wrong": "quatre-vingts-deux",
+     "right": "quatre-vingt-deux",
+     "why": "quatre-vingts pierde la -s cuando le sigue otro número."
+    },
+    {
+     "wrong": "deux milles",
+     "right": "deux mille",
+     "why": "mille es invariable."
+    },
+    {
+     "wrong": "le un mai",
+     "right": "le premier mai",
+     "why": "El día 1 se dice con ordinal."
+    },
+    {
+     "wrong": "trois heures et demi",
+     "right": "trois heures et demie",
+     "why": "demie concuerda con heure."
+    },
+    {
+     "wrong": "Lundi, le 3 Mars",
+     "right": "lundi 3 mars",
+     "why": "Días y meses en minúscula; no se necesita artículo tras el día de la semana."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Le train part à seize heures trente.",
+     "es": "El tren sale a las cuatro y media de la tarde.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Mon anniversaire, c'est le premier avril.",
+     "es": "Mi cumpleaños es el uno de abril.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Ça coûte quatre-vingt-dix euros.",
+     "es": "Cuesta noventa euros.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:heure:noun:1",
+    "fr:minute:noun:1",
+    "fr:jour:noun:1",
+    "fr:mois:noun:1",
+    "fr:année:noun:1",
+    "fr:lundi:noun:1",
+    "fr:premier:adj:1",
+    "fr:midi:noun:1",
+    "fr:minuit:noun:1",
+    "fr:quart:noun:1"
+   ],
+   "exam_competences": [
+    "DELF A1: números, horas, precios",
+    "DELF A1: compréhension de l'oral"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016)",
+    "Conseil supérieur de la langue française, Les rectifications de l'orthographe (1990)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:pronoms-toniques",
+   "lang": "fr",
+   "title": "Pronombres tónicos: moi, toi, lui, elle, nous, vous, eux, elles",
+   "cefr": "A1",
+   "skills": [
+    "Usar el pronombre correcto tras preposición y c'est",
+    "Expresar acuerdo con aussi / non plus",
+    "Distinguir à lui de y con penser à"
+   ],
+   "is_difficulty": false,
+   "body_md": "Los **pronombres tónicos** (*moi, toi, lui, elle, nous, vous, eux, elles*; y *soi* para *on, chacun, tout le monde*) se usan cuando el pronombre **no va pegado al verbo**:\n\n- **Tras preposición**: *avec moi, chez lui, pour elles, à côté de toi*.\n- **Solos o en respuestas breves**: *Qui a fini ? — Moi. — Et toi ? — Moi aussi / Moi non plus.*\n- **Tras c'est / ce sont**: *C'est moi. C'est lui qui l'a dit. Ce sont eux.*\n- **Para insistir** (el pronombre átono se mantiene): ***Moi**, je préfère le thé.*\n- **En comparaciones**: *Il est plus grand que **moi**.*\n- **Sujetos coordinados**: *Paul et moi, nous partons demain.*\n- **Con -même**: *moi-même, eux-mêmes*.\n- **Posesión con être à**: *Ce livre est à moi.*\n\nCon verbos como **penser à, s'intéresser à, faire attention à**, si el complemento es una **persona** se usa *à + tónico* (*Je pense à lui*); si es una cosa, *y* (*J'y pense*).\n\n**Moi non plus** equivale a «yo tampoco»: *Je n'aime pas ça. — Moi non plus.*",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "avec je",
+     "right": "avec moi",
+     "why": "Tras preposición: pronombre tónico."
+    },
+    {
+     "wrong": "C'est je.",
+     "right": "C'est moi.",
+     "why": "Tras c'est: pronombre tónico."
+    },
+    {
+     "wrong": "Je n'aime pas ça. — Moi aussi.",
+     "right": "Je n'aime pas ça. — Moi non plus.",
+     "why": "En negativo se responde con non plus."
+    },
+    {
+     "wrong": "Il est plus grand que je.",
+     "right": "Il est plus grand que moi.",
+     "why": "En comparaciones: tónico."
+    },
+    {
+     "wrong": "Je lui pense.",
+     "right": "Je pense à lui.",
+     "why": "penser à + persona: à + pronombre tónico."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Tu viens avec nous ? — Oui, j'arrive !",
+     "es": "¿Vienes con nosotros? — Sí, ¡ya voy!",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Moi, je ne suis pas d'accord.",
+     "es": "Yo no estoy de acuerdo.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "C'est à toi, ce sac ?",
+     "es": "¿Es tuyo este bolso?",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:moi:pron:1",
+    "fr:toi:pron:1",
+    "fr:lui:pron:1",
+    "fr:eux:pron:1",
+    "fr:même:adj:1",
+    "fr:aussi:adv:1"
+   ],
+   "exam_competences": [
+    "DELF A1: presentarse",
+    "DELF A2: expresar acuerdo y desacuerdo"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016)",
+    "Riegel, Pellat, Rioul, Grammaire méthodique du français (PUF, 7.ª ed.)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:geo-prepositions",
+   "lang": "fr",
+   "title": "Preposiciones con ciudades, países y regiones",
+   "cefr": "A2",
+   "skills": [
+    "Elegir à / en / au / aux",
+    "Indicar procedencia con de / d' / du / des",
+    "Reconocer el género de los países"
+   ],
+   "is_difficulty": true,
+   "body_md": "Donde el español usa siempre «en / a» y «de», el francés elige la preposición según el **tipo de lugar** y el **género del país** (ver tabla):\n\n- **Ciudades**: *à* (*à Rome*); si el nombre lleva artículo, se contrae: *au Havre, au Caire*.\n- **Países y regiones femeninos**: *en* (*en Espagne, en Normandie*); origen: *de* (*Je viens d'Italie*).\n- **Países masculinos**: *au* (*au Canada*); origen: *du* (*du Brésil*). Si empiezan por vocal, *en / d'*: *en Iran, d'Iran*.\n- **Plurales**: *aux / des* (*aux Philippines, des États-Unis*).\n- **Islas**: las pequeñas sin artículo llevan *à* (*à Cuba*); las grandes o las que son regiones, *en* (*en Corse, en Sicile*).\n\n**El género del país** se reconoce casi siempre por la terminación: en **-e** son femeninos (*la Grèce, la Russie*), los demás masculinos (*le Brésil, le Pérou*). Las excepciones más frecuentes son masculinos en -e: *le Mexique, le Cambodge, le Mozambique*.",
+   "tables": [
+    "fr:table:geo-prep"
+   ],
+   "common_errors": [
+    {
+     "wrong": "Je vais à France.",
+     "right": "Je vais en France.",
+     "why": "País femenino: en."
+    },
+    {
+     "wrong": "Il habite en Portugal.",
+     "right": "Il habite au Portugal.",
+     "why": "País masculino que empieza por consonante: au."
+    },
+    {
+     "wrong": "Elle travaille en Mexique.",
+     "right": "Elle travaille au Mexique.",
+     "why": "le Mexique es masculino pese a acabar en -e."
+    },
+    {
+     "wrong": "Je viens de le Japon.",
+     "right": "Je viens du Japon.",
+     "why": "de + le se contrae en du."
+    },
+    {
+     "wrong": "Nous allons à les États-Unis.",
+     "right": "Nous allons aux États-Unis.",
+     "why": "à + les se contrae en aux."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Mes parents vivent au Canada, mais moi, j'habite en Belgique.",
+     "es": "Mis padres viven en Canadá, pero yo vivo en Bélgica.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Elle revient des Pays-Bas.",
+     "es": "Ella vuelve de los Países Bajos.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:pays:noun:1",
+    "fr:ville:noun:1",
+    "fr:région:noun:1",
+    "fr:île:noun:1",
+    "fr:France:noun:1",
+    "fr:Espagne:noun:1"
+   ],
+   "exam_competences": [
+    "DELF A1-A2: presentar a alguien",
+    "DELF A2: hablar de viajes"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016)",
+    "Riegel, Pellat, Rioul, Grammaire méthodique du français (PUF, 7.ª ed.)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:periphrases",
+   "lang": "fr",
+   "title": "Perífrasis verbales: venir de, être en train de, être sur le point de",
+   "cefr": "A2",
+   "skills": [
+    "Expresar el pasado reciente",
+    "Expresar la acción en curso",
+    "Indicar comienzo, continuación y fin de una acción"
+   ],
+   "is_difficulty": true,
+   "body_md": "El francés no tiene un equivalente directo de «estar + gerundio» ni de «acabar de»; usa **perífrasis con infinitivo**:\n\n- **Pasado reciente**: *venir de* + infinitivo = «acabar de». *Je **viens de** finir.* Solo se usa en presente y en imperfecto (*Il **venait de** partir* = acababa de irse).\n- **Acción en curso**: *être en train de* + infinitivo = «estar + gerundio» cuando se quiere subrayar que la acción está ocurriendo: *Je **suis en train de** manger.* Muchas veces basta el presente: *Qu'est-ce que tu fais ? — Je mange.*\n- **Futuro inminente**: *être sur le point de* + infinitivo = «estar a punto de». Para el futuro próximo general se usa *aller* + infinitivo (ver «Futuro próximo y futuro simple»).\n- **Inicio, continuación y fin**: *commencer à, se mettre à* (ponerse a), *continuer à*, *arrêter de*, *finir de*.\n\nOjo: el gerundio francés (*en mangeant*) **no** sirve para la acción en curso; expresa simultaneidad o modo (ver «Gerundio y participio presente»).",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Je suis mangeant.",
+     "right": "Je mange. / Je suis en train de manger.",
+     "why": "No existe «être + participio presente» para la acción en curso."
+    },
+    {
+     "wrong": "J'ai venu de finir.",
+     "right": "Je viens de finir.",
+     "why": "venir de solo se usa en presente o imperfecto."
+    },
+    {
+     "wrong": "Je suis à point de partir.",
+     "right": "Je suis sur le point de partir.",
+     "why": "«A punto de» = sur le point de."
+    },
+    {
+     "wrong": "J'arrête fumer.",
+     "right": "J'arrête de fumer.",
+     "why": "arrêter exige de ante infinitivo."
+    },
+    {
+     "wrong": "Il a commencé pleuvoir.",
+     "right": "Il a commencé à pleuvoir.",
+     "why": "commencer à + infinitivo."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Le film vient de commencer.",
+     "es": "La película acaba de empezar.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Ne le dérange pas, il est en train de travailler.",
+     "es": "No lo molestes, está trabajando.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Quand je suis arrivé, elle venait de sortir.",
+     "es": "Cuando llegué, acababa de salir.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:venir:verb:1",
+    "fr:train:noun:1",
+    "fr:point:noun:1",
+    "fr:commencer:verb:1",
+    "fr:arrêter:verb:1",
+    "fr:continuer:verb:1",
+    "fr:finir:verb:1"
+   ],
+   "exam_competences": [
+    "DELF A2: contar acontecimientos recientes",
+    "DELF A2-B1"
+   ],
+   "references": [
+    "Riegel, Pellat, Rioul, Grammaire méthodique du français (PUF, 7.ª ed.)",
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:indefinis",
+   "lang": "fr",
+   "title": "Indefinidos: quelqu'un, personne, rien, chacun, aucun",
+   "cefr": "B1",
+   "skills": [
+    "Negar con personne, rien, aucun, jamais, nulle part",
+    "Colocar rien y personne en tiempos compuestos",
+    "Usar quelque chose de + adjetivo"
+   ],
+   "is_difficulty": true,
+   "body_md": "**Afirmativo y negativo.** Cada indefinido tiene su contrapartida negativa, que se construye con **ne** (ver tabla): *J'ai vu quelqu'un / Je n'ai vu personne*.\n\n**Posición en los tiempos compuestos.** *Rien* va **antes** del participio y *personne* **después**: *Je n'ai **rien** vu* / *Je n'ai vu **personne***. Lo mismo con el infinitivo: *Je ne veux rien dire / Je ne veux voir personne.*\n\n**Como sujeto**: *Personne n'est venu. Rien ne marche.* — con *ne* pero **sin pas**.\n\n**Con adjetivo**: *quelqu'un, quelque chose, personne, rien* + **de** + adjetivo masculino: *quelque chose **d'**intéressant, rien **de** nouveau, quelqu'un **de** sympa*.\n\n**Chaque / chacun.** *Chaque* es determinante (*chaque jour*); *chacun / chacune* es pronombre (*chacun son tour*).\n\n**Aucun(e)** («ningún/ninguno») se usa casi siempre en singular: *Je n'ai **aucune** idée.*\n\n**N'importe qui / quoi / où / quand / comment** = «cualquiera, cualquier cosa, en cualquier sitio…»: *Ne dis pas n'importe quoi !*",
+   "tables": [
+    "fr:table:indefinis"
+   ],
+   "common_errors": [
+    {
+     "wrong": "Je n'ai personne vu.",
+     "right": "Je n'ai vu personne.",
+     "why": "personne va detrás del participio."
+    },
+    {
+     "wrong": "Je n'ai vu rien.",
+     "right": "Je n'ai rien vu.",
+     "why": "rien va delante del participio."
+    },
+    {
+     "wrong": "Personne n'est pas venu.",
+     "right": "Personne n'est venu.",
+     "why": "Con personne / rien no se usa pas."
+    },
+    {
+     "wrong": "quelque chose intéressant",
+     "right": "quelque chose d'intéressant",
+     "why": "Indefinido + de + adjetivo."
+    },
+    {
+     "wrong": "Chaque a son avis.",
+     "right": "Chacun a son avis.",
+     "why": "chaque es determinante; el pronombre es chacun."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Il n'y a personne à la maison.",
+     "es": "No hay nadie en casa.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Tu as entendu quelque chose ? — Non, rien.",
+     "es": "¿Has oído algo? — No, nada.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "Je n'ai trouvé ton livre nulle part.",
+     "es": "No he encontrado tu libro en ninguna parte.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:quelqu'un:pron:1",
+    "fr:personne:pron:1",
+    "fr:rien:pron:1",
+    "fr:chaque:det:1",
+    "fr:chacun:pron:1",
+    "fr:aucun:det:1",
+    "fr:plusieurs:det:1",
+    "fr:jamais:adv:1"
+   ],
+   "exam_competences": [
+    "DELF B1: transmitir información",
+    "DELF A2-B1"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016)",
+    "Riegel, Pellat, Rioul, Grammaire méthodique du français (PUF, 7.ª ed.)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
+  },
+  {
+   "id": "fr:gram:subjonctif-passe",
+   "lang": "fr",
+   "title": "El subjuntivo pasado y la anterioridad",
+   "cefr": "B2",
+   "skills": [
+    "Formar el subjuntivo pasado",
+    "Elegir entre subjuntivo presente y pasado",
+    "Aplicar la norma de après que / avant que"
+   ],
+   "is_difficulty": true,
+   "body_md": "**Formación**: *avoir* o *être* en subjuntivo presente + participio pasado (con las mismas reglas de auxiliar y concordancia que el *passé composé*): *que j'**aie** fini, qu'elle **soit** partie, que nous nous **soyons** levés*.\n\n**Uso**: aparece donde el subjuntivo es obligatorio (ver «Subjuntivo o indicativo») cuando la acción subordinada es **anterior** a la principal o está terminada respecto a un momento:\n- *Je suis content que tu **sois venu**.* (ya has venido)\n- *Je doute qu'il **ait compris**.*\n- *Bien qu'il **ait plu**, le match a eu lieu.*\n- *Il faut que tu **aies fini** avant midi.* (acción terminada en un momento futuro)\n\nSi la acción es simultánea o posterior se usa el **subjuntivo presente**: *Je suis content que tu **viennes**.*\n\n**Après que / avant que.** La norma pide **indicativo** tras *après que* (*après qu'il **est** parti*), aunque en el uso se oye a menudo el subjuntivo; *avant que* rige subjuntivo (*avant qu'il **parte***), con *ne* expletivo opcional en registro cuidado.",
+   "tables": [],
+   "common_errors": [
+    {
+     "wrong": "Je suis content que tu es venu.",
+     "right": "Je suis content que tu sois venu.",
+     "why": "être content que exige subjuntivo; la acción es anterior: subjuntivo pasado."
+    },
+    {
+     "wrong": "Bien qu'il a plu…",
+     "right": "Bien qu'il ait plu…",
+     "why": "bien que + subjuntivo."
+    },
+    {
+     "wrong": "Je regrette qu'elle part hier.",
+     "right": "Je regrette qu'elle soit partie hier.",
+     "why": "regretter que + subjuntivo; hecho anterior: subjuntivo pasado."
+    },
+    {
+     "wrong": "après qu'il soit parti (registro escrito cuidado)",
+     "right": "après qu'il est parti",
+     "why": "La norma pide indicativo tras après que."
+    }
+   ],
+   "examples": [
+    {
+     "text": "Je ne crois pas qu'il ait reçu mon message.",
+     "es": "No creo que haya recibido mi mensaje.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    },
+    {
+     "text": "C'est le meilleur film que j'aie jamais vu.",
+     "es": "Es la mejor película que he visto nunca.",
+     "provenance": {
+      "status": "ai_draft",
+      "sources": [
+       "claude"
+      ]
+     }
+    }
+   ],
+   "related_lexemes": [
+    "fr:avant:prep:1",
+    "fr:après:prep:1",
+    "fr:douter:verb:1",
+    "fr:regretter:verb:1",
+    "fr:content:adj:1"
+   ],
+   "exam_competences": [
+    "DELF B2: textos argumentativos",
+    "DELF B2"
+   ],
+   "references": [
+    "Grevisse & Goosse, Le Bon Usage (16.ª ed., 2016)",
+    "Riegel, Pellat, Rioul, Grammaire méthodique du français (PUF, 7.ª ed.)"
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "redacción propia contrastada con las tablas validadas del léxico"
+    ],
+    "issues": []
+   }
   }
  ],
  "tables": [
@@ -1060824,6 +1061274,285 @@
      "cells": [
       "librería (tienda)",
       "biblioteca (= la bibliothèque)"
+     ]
+    }
+   ],
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "tabla redactada; ejemplos comprobados contra el léxico"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:numbers",
+   "lang": "fr",
+   "title": "Números: formación",
+   "columns": [
+    "Escritura",
+    "Observación"
+   ],
+   "rows": [
+    {
+     "label": "17–19",
+     "cells": [
+      "dix-sept, dix-huit, dix-neuf",
+      "dix + unidad"
+     ]
+    },
+    {
+     "label": "21, 31… 61",
+     "cells": [
+      "vingt et un, trente et un… soixante et un",
+      "con «et» y sin guion (ortografía tradicional)"
+     ]
+    },
+    {
+     "label": "22–29",
+     "cells": [
+      "vingt-deux… vingt-neuf",
+      "con guion"
+     ]
+    },
+    {
+     "label": "70–79",
+     "cells": [
+      "soixante-dix, soixante et onze, soixante-douze…",
+      "60 + 10…19"
+     ]
+    },
+    {
+     "label": "80",
+     "cells": [
+      "quatre-vingts",
+      "lleva -s porque no le sigue otro número"
+     ]
+    },
+    {
+     "label": "81–89",
+     "cells": [
+      "quatre-vingt-un, quatre-vingt-deux…",
+      "sin «et» y sin -s"
+     ]
+    },
+    {
+     "label": "90–99",
+     "cells": [
+      "quatre-vingt-dix, quatre-vingt-onze…",
+      "80 + 10…19"
+     ]
+    },
+    {
+     "label": "100, 200, 201",
+     "cells": [
+      "cent, deux cents, deux cent un",
+      "cent solo lleva -s si se multiplica y no le sigue otro número"
+     ]
+    },
+    {
+     "label": "1000, 2000",
+     "cells": [
+      "mille, deux mille",
+      "mille es invariable"
+     ]
+    },
+    {
+     "label": "1 000 000",
+     "cells": [
+      "un million, deux millions de…",
+      "million es un sustantivo: lleva -s y «de»"
+     ]
+    }
+   ],
+   "note": "En Bélgica y Suiza se usan septante (70) y nonante (90); en parte de Suiza también huitante (80). La reforma ortográfica de 1990 permite unir con guiones todos los elementos: vingt-et-un, deux-cents.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "tabla redactada; ejemplos comprobados contra el léxico"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:time",
+   "lang": "fr",
+   "title": "La hora",
+   "columns": [
+    "Lengua corriente",
+    "Lengua oficial (24 h)"
+   ],
+   "rows": [
+    {
+     "label": "3:00",
+     "cells": [
+      "Il est trois heures.",
+      "quinze heures"
+     ]
+    },
+    {
+     "label": "3:15",
+     "cells": [
+      "trois heures et quart",
+      "quinze heures quinze"
+     ]
+    },
+    {
+     "label": "3:30",
+     "cells": [
+      "trois heures et demie",
+      "quinze heures trente"
+     ]
+    },
+    {
+     "label": "3:45",
+     "cells": [
+      "quatre heures moins le quart",
+      "quinze heures quarante-cinq"
+     ]
+    },
+    {
+     "label": "3:50",
+     "cells": [
+      "quatre heures moins dix",
+      "quinze heures cinquante"
+     ]
+    },
+    {
+     "label": "12:00",
+     "cells": [
+      "midi / minuit",
+      "douze heures / zéro heure"
+     ]
+    },
+    {
+     "label": "12:30",
+     "cells": [
+      "midi et demi",
+      "douze heures trente"
+     ]
+    }
+   ],
+   "note": "Demie concuerda con heure (femenino): trois heures et demie. Detrás de midi y minuit se escribe demi.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "tabla redactada; ejemplos comprobados contra el léxico"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:geo-prep",
+   "lang": "fr",
+   "title": "Preposiciones con nombres de lugar",
+   "columns": [
+    "Estar en / ir a",
+    "Venir de"
+   ],
+   "rows": [
+    {
+     "label": "Ciudad",
+     "cells": [
+      "à Paris, au Havre, au Caire",
+      "de Paris, du Havre"
+     ]
+    },
+    {
+     "label": "País o región femeninos",
+     "cells": [
+      "en France, en Bretagne",
+      "de France, de Bretagne"
+     ]
+    },
+    {
+     "label": "País masculino que empieza por vocal",
+     "cells": [
+      "en Iran, en Israël",
+      "d'Iran, d'Israël"
+     ]
+    },
+    {
+     "label": "País masculino que empieza por consonante",
+     "cells": [
+      "au Portugal, au Japon, au Mexique",
+      "du Portugal, du Japon"
+     ]
+    },
+    {
+     "label": "País en plural",
+     "cells": [
+      "aux États-Unis, aux Pays-Bas",
+      "des États-Unis, des Pays-Bas"
+     ]
+    },
+    {
+     "label": "Isla pequeña (sin artículo)",
+     "cells": [
+      "à Cuba, à Malte, à Madagascar",
+      "de Cuba, de Malte"
+     ]
+    }
+   ],
+   "note": "Casi todos los países terminados en -e son femeninos (la France, l'Espagne); excepciones: le Mexique, le Cambodge, le Mozambique, le Zimbabwe.",
+   "provenance": {
+    "status": "ai_draft",
+    "sources": [
+     "claude"
+    ],
+    "checks": [
+     "tabla redactada; ejemplos comprobados contra el léxico"
+    ]
+   }
+  },
+  {
+   "id": "fr:table:indefinis",
+   "lang": "fr",
+   "title": "Indefinidos y sus negativos",
+   "columns": [
+    "Afirmativo",
+    "Negativo"
+   ],
+   "rows": [
+    {
+     "label": "Personas",
+     "cells": [
+      "quelqu'un",
+      "ne … personne / personne ne"
+     ]
+    },
+    {
+     "label": "Cosas",
+     "cells": [
+      "quelque chose",
+      "ne … rien / rien ne"
+     ]
+    },
+    {
+     "label": "Lugar",
+     "cells": [
+      "quelque part",
+      "ne … nulle part"
+     ]
+    },
+    {
+     "label": "Tiempo",
+     "cells": [
+      "toujours, quelquefois, déjà",
+      "ne … jamais / ne … pas encore"
+     ]
+    },
+    {
+     "label": "Cantidad",
+     "cells": [
+      "quelques, plusieurs, certains",
+      "ne … aucun(e) / aucun(e) ne"
      ]
     }
    ],
