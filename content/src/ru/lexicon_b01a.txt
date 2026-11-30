@@ -1,0 +1,152 @@
+# Bloque 1 (a): palabras gramaticales y de máxima frecuencia
+в|prep||en; a (dirección)|gramatical,lugares|Я живу в Мадриде.|Vivo en Madrid.|+ prep. (dónde) / + acus. (adónde). Ante consonante doble: во (во вторник).
+и|conj||y|gramatical|Мама и папа дома.|Mamá y papá están en casa.|
+на|prep||en; sobre; a|gramatical,lugares|Книга на столе.|El libro está sobre la mesa.|+ prep. (dónde) / + acus. (adónde).
+не|part||no|gramatical|Я не знаю.|No lo sé.|Se escribe separado del verbo.
+с|prep||con; desde|gramatical|Я гуляю с собакой.|Paseo con el perro.|+ instr. = con; + gen. = desde, de (superficie).
+я|pron||yo|gramatical,personas|Я студент.|Soy estudiante.|Gen./acus. меня́, dat./prep. мне, instr. мной.
+что|pron||qué; lo que|gramatical,comunicacion|Что это?|¿Qué es esto?|Se pronuncia [ʂto].
+что|conj||que|gramatical|Я знаю, что ты прав.|Sé que tienes razón.|Siempre con coma delante.
+он|pron||él|gramatical,personas|Он мой брат.|Él es mi hermano.|Tras preposición: него́, нему́ (con н-).
+по|prep||por; según|gramatical|Мы гуляем по парку.|Paseamos por el parque.|+ dat. en la mayoría de usos.
+а|conj||y; pero (contraste)|gramatical|Я дома, а он на работе.|Yo estoy en casa y él en el trabajo.|Contraste suave; но = pero (oposición).
+как|adv||cómo; como|gramatical,comunicacion|Как тебя зовут?|¿Cómo te llamas?|
+из|prep||de (procedencia)|gramatical,lugares|Я из Испании.|Soy de España.|+ gen.
+о|prep||sobre; acerca de|gramatical,comunicacion|Расскажи о себе.|Háblame de ti.|+ prep.; об ante vocal.
+они|pron||ellos; ellas|gramatical,personas|Они живут в Москве.|Viven en Moscú.|
+это|part||esto es; eso|gramatical|Это мой дом.|Esta es mi casa.|Partícula presentativa invariable.
+за|prep||detrás de; por; a por|gramatical|Спасибо за помощь.|Gracias por la ayuda.|+ instr. (detrás) / + acus. (por, a cambio de).
+для|prep||para|gramatical|Это подарок для тебя.|Es un regalo para ti.|+ gen.
+к|prep||hacia; a (persona)|gramatical,lugares|Я иду к врачу.|Voy al médico.|+ dat.
+который|pron||que; el cual|gramatical|Это книга, которую я читаю.|Es el libro que estoy leyendo.|Relativo; concuerda en género y número, el caso depende de su función.
+но|conj||pero|gramatical|Я хочу, но не могу.|Quiero, pero no puedo.|
+всё|pron||todo|gramatical,cantidad|Всё хорошо.|Todo está bien.|
+весь|pron||todo; entero|gramatical,cantidad|Весь день шёл дождь.|Llovió todo el día.|весь, вся, всё, все.
+у|prep||junto a; en casa de; (posesión)|gramatical|У меня есть машина.|Tengo coche.|+ gen. Construcción de posesión: у + gen. + есть.
+мы|pron||nosotros|gramatical,personas|Мы друзья.|Somos amigos.|
+ты|pron||tú|gramatical,personas|Ты откуда?|¿De dónde eres?|Trato informal.
+от|prep||de; desde (persona, punto de partida)|gramatical|Это письмо от мамы.|Es una carta de mamá.|+ gen.
+она|pron||ella|gramatical,personas|Она врач.|Ella es médica.|
+тот|pron||aquel; ese|gramatical|Тот дом очень старый.|Aquella casa es muy vieja.|
+свой|pron||su; propio (del sujeto)|gramatical|Он любит свою работу.|Le encanta su trabajo.|Reflexivo: remite al sujeto de la oración.
+этот|pron||este|gramatical|Этот фильм интересный.|Esta película es interesante.|
+вы|pron||vosotros; usted|gramatical,personas|Вы говорите по-русски?|¿Habla usted ruso?|Forma de cortesía; en cartas, con mayúscula: Вы.
+один|num||uno; solo|numeros,cantidad|У меня один брат.|Tengo un hermano.|Concuerda: один, одна, одно.
+такой|pron||tal; tan; así|gramatical|Он такой добрый!|¡Es tan bueno!|
+же|part||pues; (énfasis)|gramatical|Это же мой телефон!|¡Pero si es mi teléfono!|Partícula enclítica de énfasis.
+до|prep||hasta; antes de|gramatical,tiempo|Магазин работает до восьми.|La tienda abre hasta las ocho.|+ gen.
+кто|pron||quién|gramatical,comunicacion|Кто это?|¿Quién es?|
+если|conj||si (condicional)|gramatical|Если хочешь, приходи.|Si quieres, ven.|
+когда|adv||cuando; cuándo|gramatical,tiempo|Когда ты приедешь?|¿Cuándo vendrás?|
+бы|part||(condicional)|gramatical|Я бы хотел чаю.|Querría un té.|Pasado + бы = condicional.
+мой|pron||mi; mío|gramatical,personas|Это мой друг.|Es mi amigo.|мой, моя, моё, мои.
+или|conj||o|gramatical|Чай или кофе?|¿Té o café?|
+себя|pron||se; sí mismo|gramatical|Он любит только себя.|Solo piensa en sí mismo.|Reflexivo sin nominativo.
+при|prep||en presencia de; durante; junto a|gramatical|Не говори так при детях.|No hables así delante de los niños.|+ prep.
+какой|pron||qué; cuál; cómo (de cualidad)|gramatical,comunicacion|Какой сегодня день?|¿Qué día es hoy?|
+чтобы|conj||para que; para|gramatical|Я пришёл, чтобы помо'чь.|He venido para ayudar.|+ infinitivo o + pasado.
+другой|adj||otro; diferente|adjetivos_comunes|Дай мне другую ручку.|Dame otro bolígrafo.|
+после|prep||después de|gramatical,tiempo|После работы я иду домой.|Después del trabajo me voy a casa.|+ gen.
+наш|pron||nuestro|gramatical|Это наш дом.|Esta es nuestra casa.|
+нет|part||no; no hay|gramatical|Нет, спасибо.|No, gracias.|нет + gen. = no hay: нет времени.
+сам|pron||mismo; solo (por sí mismo)|gramatical|Я сделал это сам.|Lo hice yo solo.|
+также|adv||también; además|gramatical|Он также говорит по-английски.|Además habla inglés.|Más formal que то́же.
+два|num||dos|numeros,cantidad|У меня два брата.|Tengo dos hermanos.|два + gen. sg.; fem. две.
+вот|part||aquí está; he aquí|gramatical|Вот мой паспорт.|Aquí tiene mi pasaporte.|
+под|prep||debajo de|gramatical,lugares|Кошка под столом.|El gato está debajo de la mesa.|+ instr. (dónde) / + acus. (adónde).
+где|adv||dónde|gramatical,lugares|Где ты живёшь?|¿Dónde vives?|
+да|part||sí|gramatical,comunicacion|Да, конечно.|Sí, claro.|
+даже|part||incluso; hasta|gramatical|Даже дети это знают.|Hasta los niños lo saben.|
+можно|adv||se puede; ¿puedo?|gramatical|Можно войти?|¿Se puede pasar?|Predicativo; + dat. de persona: мне можно.
+просто|adv||simplemente; sencillo|adverbios|Это просто.|Es sencillo.|
+раз|noun||vez|tiempo,cantidad|Я был там один раз.|Estuve allí una vez.|Gen. pl. раз (igual que el nom. sg.).
+ну|part||bueno; pues|gramatical,comunicacion|Ну, пойдём!|¡Bueno, vamos!|Muletilla muy frecuente.
+без|prep||sin|gramatical|Кофе без сахара.|Café sin azúcar.|+ gen.
+иметь|verb||tener; poseer|verbos_comunes|Каждый имеет право на ошибку.|Todo el mundo tiene derecho a equivocarse.|Registro formal o abstracto; en el habla: у меня́ есть.
+ни|part||ni|gramatical|У меня нет ни минуты.|No tengo ni un minuto.|
+ли|part||(partícula interrogativa)|gramatical,comunicacion|Знаешь ли ты его?|¿Lo conoces?|Va tras la palabra preguntada; también «si» en preguntas indirectas.
+получить|verb||recibir; obtener|verbos_comunes|Я получил твоё письмо.|He recibido tu carta.|Perfectivo de получа́ть.
+теперь|adv||ahora (a partir de ahora)|adverbios,tiempo|Теперь всё понятно.|Ahora está todo claro.|Contraste con antes; сейча́с = en este momento.
+часть|noun||parte|abstracto,cantidad|Большая часть работы готова.|La mayor parte del trabajo está lista.|
+каждый|pron||cada; cada uno|gramatical,cantidad|Я звоню маме каждый день.|Llamo a mamá todos los días.|
+надо|adv||hay que; hace falta|gramatical|Мне надо идти.|Tengo que irme.|+ dat. de persona.
+через|prep||a través de; dentro de (tiempo)|gramatical,tiempo|Я вернусь через час.|Volveré dentro de una hora.|+ acus.
+игра|noun||juego; partido|tiempo_libre|Это очень интересная игра.|Es un juego muy interesante.|
+являться|verb||ser (formal); presentarse|verbos_comunes|Москва является столицей России.|Moscú es la capital de Rusia.|Registro formal; rige instrumental.
+группа|noun||grupo|sociedad,educacion|Наша группа поедет в Петербург.|Nuestro grupo irá a San Petersburgo.|
+пока|adv||mientras; de momento; ¡chao!|adverbios,comunicacion|Пока!|¡Chao!|Despedida informal.
+система|noun||sistema|abstracto|Это сложная система.|Es un sistema complejo.|
+второй|num||segundo|numeros,cantidad|Это мой второй урок.|Es mi segunda clase.|
+вид|noun||vista; aspecto; tipo|abstracto|Из окна красивый вид.|Desde la ventana hay una vista bonita.|También «aspecto verbal» en gramática.
+история|noun||historia|educacion,cultura|Я люблю историю.|Me encanta la historia.|
+право|noun||derecho|sociedad|У каждого есть право голоса.|Todos tienen derecho a voto.|
+между|prep||entre|gramatical,lugares|Между нами нет секретов.|Entre nosotros no hay secretos.|+ instr.
+сила|noun||fuerza|abstracto|У него большая сила.|Tiene mucha fuerza.|
+потому|adv||por eso (en потому что = porque)|gramatical|Я не пришёл, потому что болел.|No vine porque estaba enfermo.|
+результат|noun||resultado|abstracto,trabajo|Какой результат?|¿Cuál es el resultado?|
+три|num||tres|numeros,cantidad|Три часа' ночи.|Las tres de la madrugada.|три + gen. sg.
+случай|noun||caso; ocasión|abstracto|На всякий случай.|Por si acaso.|
+деньги|noun||dinero|compras,trabajo|У меня мало денег.|Tengo poco dinero.|Solo plural: де́нег, деньга́м.
+нужно|adv||hace falta; hay que|gramatical|Мне нужно больше времени.|Necesito más tiempo.|+ dat.
+конец|noun||fin; final|tiempo|В конце фильма все плакали.|Al final de la película todos lloraron.|Vocal móvil: конца́.
+начало|noun||comienzo; principio|tiempo|Это только начало.|Esto es solo el principio.|
+однако|conj||sin embargo|gramatical|Однако он не пришёл.|Sin embargo, no vino.|
+ничего|pron||nada; no pasa nada|gramatical,comunicacion|Ничего страшного.|No pasa nada.|Se pronuncia [nʲɪt͡ɕɪˈvo].
+тут|adv||aquí|adverbios,lugares|Я тут.|Estoy aquí.|Coloquial de здесь.
+найти|verb||encontrar|verbos_comunes|Я не могу найти ключи.|No encuentro las llaves.|Perfectivo de находи́ть.
+число|noun||número; fecha|numeros,tiempo|Какое сегодня число?|¿A qué fecha estamos hoy?|
+проблема|noun||problema|abstracto|Нет проблем.|No hay problema.|
+несколько|num||algunos; varios|cantidad|Я был там несколько раз.|Estuve allí varias veces.|+ gen. pl.
+тогда|adv||entonces|adverbios,tiempo|Тогда я был студентом.|Entonces yo era estudiante.|
+отношение|noun||relación; actitud|sociedad,emociones|У нас хорошие отношения.|Tenemos una buena relación.|
+ваш|pron||vuestro; su (de usted)|gramatical|Это ваш багаж?|¿Es este su equipaje?|
+помощь|noun||ayuda|sociedad|Спасибо за помощь!|¡Gracias por la ayuda!|
+фильм|noun||película|cultura,tiempo_libre|Мы смотрели хороший фильм.|Vimos una buena película.|
+потом|adv||luego; después|adverbios,tiempo|Сначала работа, потом отдых.|Primero el trabajo, luego el descanso.|
+против|prep||contra|gramatical|Я против.|Estoy en contra.|+ gen.
+находиться|verb||encontrarse; estar situado|verbos_comunes,lugares|Где находится вокзал?|¿Dónde está la estación?|
+твой|pron||tu; tuyo|gramatical|Это твой телефон?|¿Es tu teléfono?|
+война|noun||guerra|sociedad|Война и мир.|Guerra y paz.|
+принять|verb||aceptar; tomar (decisión, ducha)|verbos_comunes|Я принял решение.|He tomado una decisión.|Perfectivo de принима́ть.
+общий|adj||común; general|adjetivos_comunes|У нас общий друг.|Tenemos un amigo en común.|
+центр|noun||centro|ciudad,lugares|Мы живём в центре.|Vivimos en el centro.|
+смочь|verb||poder (lograr)|verbos_comunes|Я не смогу прийти.|No podré venir.|Perfectivo de мочь.
+развитие|noun||desarrollo|sociedad,economia|Развитие технологий идёт быстро.|El desarrollo de la tecnología va rápido.|
+район|noun||barrio; distrito; zona|ciudad,lugares|Это тихий район.|Es un barrio tranquilo.|
+некоторый|pron||cierto; alguno|gramatical,cantidad|Некоторые люди не любят кофе.|A algunas personas no les gusta el café.|
+организация|noun||organización|sociedad,trabajo|Это международная организация.|Es una organización internacional.|
+совет|noun||consejo|comunicacion,sociedad|Дай мне совет.|Dame un consejo.|
+вместе|adv||juntos|adverbios|Давай пойдём вместе.|Vamos juntos.|
+лишь|part||solo; solamente|gramatical|Это лишь начало.|Esto es solo el comienzo.|Más literario que то́лько.
+связь|noun||conexión; relación; comunicación|tecnologia,comunicacion|Здесь плохая связь.|Aquí hay mala cobertura.|
+команда|noun||equipo; orden|deporte,trabajo|Наша команда выиграла.|Nuestro equipo ganó.|
+над|prep||sobre; encima de|gramatical,lugares|Над городом летит самолёт.|Un avión vuela sobre la ciudad.|+ instr.
+никто|pron||nadie|gramatical|Никто не знает.|Nadie lo sabe.|Doble negación obligatoria.
+компания|noun||empresa; grupo de amigos|trabajo,sociedad|Он работает в большой компании.|Trabaja en una gran empresa.|
+перед|prep||delante de; antes de|gramatical,lugares|Я жду тебя перед входом.|Te espero delante de la entrada.|+ instr.
+решение|noun||decisión; solución|abstracto|Это правильное решение.|Es la decisión correcta.|
+выйти|verb||salir|verbos_comunes,viajes|Он вышел из дома в восемь.|Salió de casa a las ocho.|Perfectivo de выходи́ть; pasado вы́шел.
+остаться|verb||quedarse; permanecer|verbos_comunes|Я останусь дома.|Me quedaré en casa.|Perfectivo.
+пройти|verb||pasar; recorrer|verbos_comunes,viajes|Как пройти к метро?|¿Cómo se llega al metro?|Perfectivo; pasado прошёл.
+уровень|noun||nivel|abstracto,educacion|Какой у тебя уровень русского?|¿Qué nivel de ruso tienes?|
+хотя|conj||aunque|gramatical|Хотя было холодно, мы гуляли.|Aunque hacía frío, paseamos.|
+власть|noun||poder; autoridades|sociedad|Власть в стране меняется.|El poder en el país está cambiando.|
+закон|noun||ley|sociedad|Это против закона.|Es contra la ley.|
+земля|noun||tierra; suelo|naturaleza|Земля вращается вокруг Солнца.|La Tierra gira alrededor del Sol.|
+ведь|part||pues; ya que (énfasis)|gramatical|Ты ведь знаешь.|Tú ya lo sabes.|
+вообще|adv||en general; en absoluto|adverbios|Я вообще не понимаю.|No entiendo nada en absoluto.|
+настоящий|adj||verdadero; auténtico|adjetivos_comunes|Он настоящий друг.|Es un verdadero amigo.|
+следующий|adj||siguiente; próximo|adjetivos_comunes,tiempo|Следующая остановка — центр.|Próxima parada: centro.|
+спасибо|interj||gracias|comunicacion|Большое спасибо!|¡Muchas gracias!|
+стоить|verb||costar; valer la pena|verbos_comunes,compras|Сколько это сто'ит?|¿Cuánto cuesta esto?|
+любой|pron||cualquiera|gramatical|Приходи в любое время.|Ven cuando quieras.|
+считать|verb||contar; considerar|verbos_comunes,numeros|Я считаю, что ты прав.|Considero que tienes razón.|
+момент|noun||momento|tiempo|Подожди один момент.|Espera un momento.|
+член|noun||miembro|sociedad|Он член клуба.|Es miembro del club.|
+президент|noun||presidente|sociedad|Президент выступил по телевизору.|El presidente habló en la televisión.|
+решить|verb||decidir; resolver|verbos_comunes|Мы решили поехать на море.|Decidimos ir al mar.|Perfectivo de реша́ть.
+качество|noun||calidad|abstracto|Это товар хорошего качества.|Es un producto de buena calidad.|
+возможность|noun||posibilidad; oportunidad|abstracto|У меня нет такой возможности.|No tengo esa posibilidad.|
+играть|verb||jugar; tocar (instrumento)|verbos_comunes,tiempo_libre|Дети играют в футбол.|Los niños juegan al fútbol.|играть в + acus. (juego) / на + prep. (instrumento).
+около|prep||cerca de; alrededor de|gramatical,lugares|Аптека около дома.|La farmacia está cerca de casa.|+ gen.
+почти|adv||casi|adverbios,cantidad|Я почти готов.|Estoy casi listo.|

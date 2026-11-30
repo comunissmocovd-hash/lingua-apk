@@ -1,0 +1,183 @@
+# Bloque 1 (c)
+наиболее|adv||más (superlativo)|adverbios,cantidad|Это наиболее важный вопрос.|Es la cuestión más importante.|Registro formal; equivale a са́мый.
+прямо|adv||directamente; justo|adverbios,lugares|Идите прямо.|Siga recto.|
+август|noun||agosto|tiempo|В августе мы в отпуске.|En agosto estamos de vacaciones.|
+декабрь|noun||diciembre|tiempo|В декабре идёт снег.|En diciembre nieva.|Acento final: декабря́.
+ноябрь|noun||noviembre|tiempo|В ноябре темно и холодно.|En noviembre está oscuro y hace frío.|Acento final: ноября́.
+неделя|noun||semana|tiempo|На этой неделе я занят.|Esta semana estoy ocupado.|
+понедельник|noun||lunes|tiempo|В понедельник я работаю.|El lunes trabajo.|в + acus. para días de la semana.
+вторник|noun||martes|tiempo|Встретимся во вторник.|Nos vemos el martes.|
+среда|noun||miércoles; medio ambiente|tiempo|В среду у меня урок.|El miércoles tengo clase.|Acus. в сре́ду.
+четверг|noun||jueves|tiempo|В четверг я свободен.|El jueves estoy libre.|Acento final: четверга́.
+пятница|noun||viernes|tiempo|В пятницу мы идём в кино.|El viernes vamos al cine.|
+суббота|noun||sábado|tiempo|В субботу я сплю долго.|El sábado duermo mucho.|
+воскресенье|noun||domingo|tiempo|В воскресенье мы отдыхаем.|El domingo descansamos.|
+утром|adv||por la mañana|adverbios,tiempo|Утром я пью кофе.|Por la mañana tomo café.|
+вечером|adv||por la tarde; por la noche|adverbios,tiempo|Вечером я читаю.|Por la tarde leo.|
+ночью|adv||de noche|adverbios,tiempo|Ночью было холодно.|Por la noche hizo frío.|
+днём|adv||de día; por la tarde (temprano)|adverbios,tiempo|Днём я на работе.|De día estoy en el trabajo.|
+зима|noun||invierno|tiempo,naturaleza|Зимой здесь много снега.|En invierno aquí hay mucha nieve.|Acus. зи́му.
+весна|noun||primavera|tiempo,naturaleza|Весной всё цветёт.|En primavera todo florece.|
+осень|noun||otoño|tiempo,naturaleza|Осенью идут дожди.|En otoño llueve.|Femenino.
+погода|noun||tiempo (meteorológico)|naturaleza|Какая сегодня погода?|¿Qué tiempo hace hoy?|
+дождь|noun||lluvia|naturaleza|Идёт дождь.|Está lloviendo.|Lit. «va la lluvia». Acento final: дождя́.
+снег|noun||nieve|naturaleza|Идёт снег.|Está nevando.|Locativo в снегу́.
+ветер|noun||viento|naturaleza|Сильный ветер.|Viento fuerte.|Vocal móvil: ве́тра.
+солнце|noun||sol|naturaleza|Светит солнце.|Brilla el sol.|La л no se pronuncia: [ˈsont͡sə].
+небо|noun||cielo|naturaleza|Голубое не'бо.|Cielo azul.|Pl. небеса́ (poético).
+холодно|adv||hace frío|adverbios,naturaleza|Сегодня холодно.|Hoy hace frío.|Мне холодно = tengo frío.
+тепло|adv||hace calor (agradable)|adverbios,naturaleza|На улице тепло.|Fuera hace buen tiempo.|
+жарко|adv||hace calor|adverbios,naturaleza|Летом очень жарко.|En verano hace mucho calor.|
+ребята|noun||chicos; chavales|personas|Привет, ребята!|¡Hola, chicos!|Plural coloquial de ребёнок en el sentido de «chavales».
+бабушка|noun||abuela|familia|Бабушка печёт пироги.|La abuela hace empanadas.|
+дедушка|noun||abuelo|familia|Мой дедушка был моряком.|Mi abuelo era marinero.|Masculino con declinación en -а.
+папа|noun||papá|familia|Папа на работе.|Papá está en el trabajo.|Masculino con declinación en -а.
+дядя|noun||tío|familia|Мой дядя живёт в Киеве.|Mi tío vive en Kiev.|Masculino en -я.
+тётя|noun||tía|familia|Тётя Маша приехала.|Ha llegado la tía Masha.|
+подруга|noun||amiga|personas,emociones|Это моя лучшая подруга.|Es mi mejor amiga.|
+сосед|noun||vecino|personas,casa|Наш сосед очень шумный.|Nuestro vecino es muy ruidoso.|Pl. сосе́ди (irregular).
+гость|noun||invitado|personas,casa|Приходи в гости!|¡Ven a vernos!|идти в гости = ir de visita.
+учитель|noun||profesor; maestro|educacion,trabajo|Наш учитель очень строгий.|Nuestro profesor es muy estricto.|Pl. учителя́.
+студент|noun||estudiante|educacion|Я студент университета.|Soy estudiante universitario.|Fem. студе́нтка.
+университет|noun||universidad|educacion|Он учится в университете.|Estudia en la universidad.|
+урок|noun||clase; lección|educacion|Урок начинается в девять.|La clase empieza a las nueve.|
+экзамен|noun||examen|educacion|Завтра у меня экзамен.|Mañana tengo un examen.|
+вопрос|noun||pregunta|comunicacion|У меня вопрос.|Tengo una pregunta.|
+слово|noun||palabra|comunicacion|Повторите это слово.|Repita esa palabra.|
+книга|noun||libro|educacion|Интересная книга.|Un libro interesante.|
+ручка|noun||bolígrafo; asa; manita|educacion,casa|У тебя есть ручка?|¿Tienes un bolígrafo?|
+стол|noun||mesa|casa|Обед на столе.|La comida está en la mesa.|Acento final: стола́.
+стул|noun||silla|casa|Садись на стул.|Siéntate en la silla.|Pl. сту́лья (irregular).
+окно|noun||ventana|casa|Открой окно.|Abre la ventana.|Pl. о́кна, gen. о́кон.
+кровать|noun||cama|casa|Новая кровать.|Una cama nueva.|Femenino.
+кухня|noun||cocina|casa,comida|Мама на кухне.|Mamá está en la cocina.|Se usa con на. Gen. pl. ку́хонь.
+ванная|noun||cuarto de baño|casa|Где ванная?|¿Dónde está el baño?|Adjetivo sustantivado.
+туалет|noun||servicio; aseo|casa,viajes|Где здесь туалет?|¿Dónde está el aseo?|
+ключ|noun||llave; clave|casa|Я потерял ключ.|He perdido la llave.|Acento final: ключа́.
+лампа|noun||lámpara|casa|Включи лампу.|Enciende la lámpara.|
+холодильник|noun||frigorífico|casa,comida|Молоко в холодильнике.|La leche está en el frigorífico.|
+одежда|noun||ropa|ropa|Тёплая одежда.|Ropa de abrigo.|Colectivo, solo singular.
+платье|noun||vestido|ropa|Красивое платье.|Un vestido bonito.|Gen. pl. пла́тьев.
+рубашка|noun||camisa|ropa|Белая рубашка.|Una camisa blanca.|
+обувь|noun||calzado|ropa|Сними обувь.|Quítate los zapatos.|Colectivo, femenino.
+куртка|noun||chaqueta; cazadora|ropa|Надень куртку, холодно.|Ponte la chaqueta, hace frío.|
+шапка|noun||gorro|ropa|Зимняя шапка.|Un gorro de invierno.|
+еда|noun||comida|comida|Вкусная еда.|Comida rica.|
+завтрак|noun||desayuno|comida|Что на завтрак?|¿Qué hay para desayunar?|
+обед|noun||comida (del mediodía)|comida|Обед в два часа'.|La comida es a las dos.|
+ужин|noun||cena|comida|У'жин готов.|La cena está lista.|
+вода|noun||agua|comida|Стакан воды.|Un vaso de agua.|
+сок|noun||zumo|comida|Апельсиновый сок.|Zumo de naranja.|Partitivo со́ку.
+пиво|noun||cerveza|comida|Бутылка пива.|Una botella de cerveza.|
+вино|noun||vino|comida|Красное вино.|Vino tinto.|
+сахар|noun||azúcar|comida|Чай без сахара.|Té sin azúcar.|Partitivo са́хару.
+соль|noun||sal|comida|Передай соль, пожалуйста.|Pásame la sal, por favor.|Femenino.
+масло|noun||mantequilla; aceite|comida|Хлеб с маслом.|Pan con mantequilla.|
+сыр|noun||queso|comida|Я люблю сыр.|Me encanta el queso.|
+рыба|noun||pescado; pez|comida,naturaleza|На у'жин рыба.|De cena hay pescado.|
+курица|noun||pollo; gallina|comida|Суп с курицей.|Sopa con pollo.|Pl. ку́ры (gallinas).
+яйцо|noun||huevo|comida|Два яйца.|Dos huevos.|Pl. я́йца, gen. яи́ц.
+суп|noun||sopa|comida|Горячий суп.|Sopa caliente.|
+картошка|noun||patata|comida|Жареная картошка.|Patatas fritas.|Coloquial de карто́фель.
+овощ|noun||hortaliza; (pl.) verdura|comida|Свежие овощи.|Verdura fresca.|Casi siempre en plural: о́вощи, овоще́й.
+фрукт|noun||fruta; (pl.) fruta|comida|Я ем много фруктов.|Como mucha fruta.|Casi siempre en plural: фру́кты.
+яблоко|noun||manzana|comida|Зелёное яблоко.|Una manzana verde.|Pl. я́блоки.
+ресторан|noun||restaurante|comida,ciudad|Пойдём в ресторан.|Vamos a un restaurante.|
+кафе|noun||cafetería|comida,ciudad|Встретимся в кафе.|Nos vemos en la cafetería.|Indeclinable, neutro.
+магазин|noun||tienda|compras|Магазин открыт.|La tienda está abierta.|
+аптека|noun||farmacia|salud,ciudad|Где ближайшая аптека?|¿Dónde está la farmacia más cercana?|
+больница|noun||hospital|salud|Он в больнице.|Está en el hospital.|
+лекарство|noun||medicamento|salud|Купи лека'рство.|Compra el medicamento.|
+болезнь|noun||enfermedad|salud|Тяжёлая болезнь.|Una enfermedad grave.|
+больно|adv||duele; dolorosamente|salud|Мне больно.|Me duele.|
+болеть|verb||estar enfermo; doler|verbos_comunes,salud|У меня болит голова.|Me duele la cabeza.|Dos verbos homónimos: боле́ть (-е́ю) estar enfermo; боле́ть (-и́т) doler.
+зуб|noun||diente|cuerpo,salud|У меня болит зуб.|Me duele una muela.|
+рот|noun||boca|cuerpo|Открой рот.|Abre la boca.|Vocal móvil: рта, во рту.
+нос|noun||nariz|cuerpo|У него большой нос.|Tiene la nariz grande.|Locativo на носу́.
+ухо|noun||oreja; oído|cuerpo|У меня болит ухо.|Me duele el oído.|Pl. irregular: у́ши, уше́й.
+волос|noun||pelo (un cabello); (pl.) cabello|cuerpo|У неё длинные волосы.|Tiene el pelo largo.|Casi siempre en plural: во́лосы, воло́с.
+спина|noun||espalda|cuerpo|У меня болит спина.|Me duele la espalda.|Acus. спи́ну.
+палец|noun||dedo|cuerpo|Я порезал палец.|Me corté el dedo.|Vocal móvil: па́льца.
+вокзал|noun||estación (de tren)|transporte,viajes|Как доехать до вокзала?|¿Cómo se llega a la estación?|Se usa con на.
+аэропорт|noun||aeropuerto|transporte,viajes|Я еду в аэропорт.|Voy al aeropuerto.|Locativо в аэропорту́.
+самолёт|noun||avión|transporte,viajes|Самолёт опаздывает.|El avión va con retraso.|
+автобус|noun||autobús|transporte,ciudad|Я жду автобус.|Espero el autobús.|
+метро|noun||metro|transporte,ciudad|Я езжу на метро.|Voy en metro.|Indeclinable, neutro.
+такси|noun||taxi|transporte,ciudad|Вызови такси.|Pide un taxi.|Indeclinable, neutro.
+остановка|noun||parada|transporte,ciudad|Где остановка автобуса?|¿Dónde está la parada del autobús?|
+гостиница|noun||hotel|viajes|Мы живём в гостинице.|Nos alojamos en un hotel.|
+паспорт|noun||pasaporte|viajes|Ваш паспорт, пожалуйста.|Su pasaporte, por favor.|Pl. паспорта́.
+чемодан|noun||maleta|viajes|Тяжёлый чемодан.|Una maleta pesada.|
+путешествие|noun||viaje|viajes|Интересное путешествие.|Un viaje interesante.|
+отпуск|noun||vacaciones (del trabajo)|viajes,trabajo|Я в отпуске.|Estoy de vacaciones.|
+страна|noun||país|lugares|Какая красивая страна!|¡Qué país tan bonito!|
+деревня|noun||pueblo; aldea|lugares|Бабушка живёт в деревне.|La abuela vive en el pueblo.|Gen. pl. дереве́нь.
+река|noun||río|naturaleza|Широкая река.|Un río ancho.|Acus. ре́ку.
+лес|noun||bosque|naturaleza|Мы гуляли в лесу'.|Paseamos por el bosque.|Locativo в лесу́; pl. леса́.
+гора|noun||montaña|naturaleza|Высокая гора.|Una montaña alta.|Acus. го́ру; pl. го́ры.
+озеро|noun||lago|naturaleza|Байкал — глубокое озеро.|El Baikal es un lago profundo.|Pl. озёра.
+цветок|noun||flor|naturaleza|Красивый цветок.|Una flor bonita.|Pl. irregular: цветы́.
+дерево|noun||árbol; madera|naturaleza|Высокое дерево.|Un árbol alto.|Pl. irregular: дере́вья.
+собака|noun||perro|naturaleza,casa|У нас есть собака.|Tenemos un perro.|Femenino gramatical.
+кошка|noun||gata; gato|naturaleza,casa|Кошка спит.|El gato duerme.|
+животное|noun||animal|naturaleza|Домашнее животное.|Animal doméstico.|Adjetivo sustantivado.
+птица|noun||pájaro; ave|naturaleza|Птицы поют.|Los pájaros cantan.|
+синий|adj||azul (oscuro)|adjetivos_comunes,colores|Синее море.|El mar azul.|Declinación blanda. Ruso distingue dos azules.
+голубой|adj||azul claro; celeste|adjetivos_comunes,colores|Голубое не'бо.|El cielo celeste.|
+зелёный|adj||verde|adjetivos_comunes,colores|Зелёный чай.|Té verde.|
+жёлтый|adj||amarillo|adjetivos_comunes,colores|Жёлтый цвет.|El color amarillo.|
+серый|adj||gris|adjetivos_comunes,colores|Серый день.|Un día gris.|
+цвет|noun||color|colores|Какой твой любимый цвет?|¿Cuál es tu color favorito?|Pl. цвета́.
+длинный|adj||largo|adjetivos_comunes|Длинная дорога.|Un camino largo.|
+короткий|adj||corto|adjetivos_comunes|Короткое письмо.|Una carta corta.|
+новый|adj||nuevo|adjetivos_comunes|Новый год.|Año nuevo.|
+интересный|adj||interesante|adjetivos_comunes|Интересная идея.|Una idea interesante.|
+скучный|adj||aburrido|adjetivos_comunes,emociones|Скучный фильм.|Una película aburrida.|Se pronuncia [ˈskuʂnɨj].
+счастливый|adj||feliz|adjetivos_comunes,emociones|Счастливый день.|Un día feliz.|Las letras сч se pronuncian [ɕː].
+грустный|adj||triste|adjetivos_comunes,emociones|Грустная песня.|Una canción triste.|La т no se pronuncia.
+вкусный|adj||rico; sabroso|adjetivos_comunes,comida|Очень вкусный торт.|Una tarta muy rica.|
+тяжёлый|adj||pesado; difícil|adjetivos_comunes|Тяжёлая сумка.|Un bolso pesado.|
+лёгкий|adj||ligero; fácil|adjetivos_comunes|Лёгкий завтрак.|Un desayuno ligero.|
+чистый|adj||limpio|adjetivos_comunes,casa|Чистая вода.|Agua limpia.|
+грязный|adj||sucio|adjetivos_comunes,casa|Грязная посуда.|Platos sucios.|
+тихий|adj||tranquilo; silencioso|adjetivos_comunes|Тихая улица.|Una calle tranquila.|
+громкий|adj||fuerte (sonido); ruidoso|adjetivos_comunes|Громкая музыка.|Música alta.|
+быстрый|adj||rápido|adjetivos_comunes|Быстрый поезд.|Un tren rápido.|
+медленный|adj||lento|adjetivos_comunes|Медленный танец.|Un baile lento.|
+умный|adj||listo; inteligente|adjetivos_comunes,personas|Умная девочка.|Una niña lista.|
+глупый|adj||tonto|adjetivos_comunes,personas|Глупый вопрос.|Una pregunta tonta.|
+трудно|adv||es difícil|adverbios|Мне трудно говорить по-русски.|Me cuesta hablar ruso.|
+легко|adv||es fácil; fácilmente|adverbios|Это легко.|Es fácil.|La г se pronuncia [x].
+плохо|adv||mal|adverbios|Я плохо спал.|He dormido mal.|
+вкусно|adv||(está) rico|adverbios,comida|Очень вкусно!|¡Está riquísimo!|
+интересно|adv||es interesante; me pregunto|adverbios|Интересно, где он?|Me pregunto dónde estará.|
+поздно|adv||tarde|adverbios,tiempo|Уже поздно.|Ya es tarde.|La д no se pronuncia.
+рано|adv||temprano|adverbios,tiempo|Я встаю рано.|Me levanto temprano.|
+везде|adv||en todas partes|adverbios,lugares|Везде снег.|Hay nieve por todas partes.|
+домой|adv||a casa|adverbios,casa|Я иду домой.|Me voy a casa.|Dirección; до́ма = en casa.
+дома|adv||en casa|adverbios,casa|Я сегодня дома.|Hoy estoy en casa.|
+направо|adv||a la derecha|adverbios,lugares|Поверните направо.|Gire a la derecha.|
+налево|adv||a la izquierda|adverbios,lugares|Магазин налево.|La tienda está a la izquierda.|
+далеко|adv||lejos|adverbios,lugares|Это далеко?|¿Está lejos?|
+близко|adv||cerca|adverbios,lugares|Вокзал близко.|La estación está cerca.|
+вместо|prep||en lugar de|gramatical|Вместо кофе я пью чай.|En lugar de café tomo té.|+ gen.
+вокруг|prep||alrededor de|gramatical,lugares|Вокруг дома сад.|Alrededor de la casa hay un jardín.|+ gen.
+мимо|prep||por delante de; junto a (pasando)|gramatical,lugares|Мы прошли мимо магазина.|Pasamos por delante de la tienda.|+ gen.
+зато|conj||en cambio|gramatical|Дорого, зато вкусно.|Es caro, pero en cambio está rico.|
+поэтому|adv||por eso|gramatical|Я устал, поэтому иду спать.|Estoy cansado, por eso me voy a dormir.|
+чем|conj||que (comparativo)|gramatical|Он старше, чем я.|Es mayor que yo.|
+тоже|adv||también|adverbios|Я тоже!|¡Yo también!|
+шесть|num||seis|numeros|Шесть часов.|Las seis.|
+семь|num||siete|numeros|Семь дней.|Siete días.|
+восемь|num||ocho|numeros|Восемь лет.|Ocho años.|
+девять|num||nueve|numeros|Девять человек.|Nueve personas.|
+десять|num||diez|numeros|Десять минут.|Diez minutos.|
+двадцать|num||veinte|numeros|Двадцать рублей.|Veinte rublos.|
+сто|num||cien|numeros|Сто процентов.|Cien por cien.|
+первый|num||primero|numeros|Первый раз.|La primera vez.|
+привет|interj||hola|comunicacion|Привет! Как дела?|¡Hola! ¿Qué tal?|Informal.
+здравствуйте|interj||buenos días; hola (formal)|comunicacion|Здравствуйте, А'нна Ива'новна!|¡Buenos días, Anna Ivánovna!|La primera в no se pronuncia.
+пожалуйста|part||por favor; de nada|comunicacion|Дайте, пожалуйста, воду.|Deme agua, por favor.|También respuesta a «gracias».
+извините|interj||perdone; disculpe|comunicacion|Извините, где метро?|Disculpe, ¿dónde está el metro?|
+конечно|adv||claro; por supuesto|comunicacion|Конечно, помогу!|¡Claro que te ayudo!|Se pronuncia [kɐˈnʲeʂnə].
+хорошо|adv||bien; vale|comunicacion|Хорошо, договорились.|Vale, quedamos así.|

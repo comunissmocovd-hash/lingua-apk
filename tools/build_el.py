@@ -48,20 +48,67 @@ def form_rank(forms):
     return min(rs) if rs else 10**6
 
 
-rows = read_pilot(os.path.join(SRC, "el", "lexicon_pilot.txt"), 9)
+import glob
+from infer_el import infer_noun, infer_adj, infer_verb
+GEN = {"m-os": "m", "m-as": "m", "m-is": "m", "m-as-ad": "m", "m-is-ad": "m", "m-es-ad": "m", "m-ous-ad": "m",
+       "f-a": "f", "f-a-ad": "f", "f-i": "f", "f-i-eis": "f", "f-os": "f", "n-o": "n", "n-i": "n", "n-ma": "n", "n-os": "n"}
+
+
+def gender_of(cls, pp, inferred, lemma):
+    if pp.get("gender"):
+        return pp["gender"]
+    if cls == "IRR":
+        return IRR.NOUNS.get(lemma, ("n",))[0]
+    return inferred or GEN.get(cls, "n")
+
+
+rows = [r for f in sorted(glob.glob(os.path.join(SRC, "el", "lexicon_*.txt"))) for r in read_pilot(f, 9)]
+rows = dedupe(rows)
 lexemes, stats = [], collections.Counter()
 all_forms = set()
 for lemma, pos, cls, params, gl, cats, ex, ex_es, note in rows:
     pp = parse_params(params)
     forms, issues, checks = [], [], []
     srcs = ["claude"]
+    inferred_gender = None
+    if not cls and pos == "noun":
+        r = infer_noun(lemma, HUN)
+        if r:
+            cls = r["cls"]; pp = {**r["opts"], **pp}; inferred_gender = r["gender"]
+            checks.append(f"clase {cls} deducida automáticamente (formas en Hunspell: {r['score_all']:.0%})")
+        else:
+            issues.append("No se pudo deducir la clase flexiva")
+    elif not cls and pos == "adj":
+        r = infer_adj(lemma, HUN)
+        if r:
+            cls = r["cls"]; checks.append(f"clase {cls} deducida automáticamente ({r['score']:.0%} en Hunspell)")
+        else:
+            issues.append("No se pudo deducir la clase flexiva")
+    elif pos == "verb" and cls != "IRR":
+        r = infer_verb(lemma, HUN)
+        if r:
+            if not cls:
+                cls = r["cls"]
+            added = {k: v for k, v in r["pp"].items() if k not in pp and not (k == "aor" and "aor" in pp)}
+            if "aor" in pp or pp.get("noaor"):
+                added.pop("aor", None)
+            if pp.get("noinfer"):
+                added = {}
+            pp = {**added, **pp}
+            if added:
+                checks.append("partes deducidas y confirmadas en Hunspell: " + ", ".join(f"{k}={v}" for k, v in added.items() if v is not True) + (" (voz pasiva)" if added.get("pres_pass") else ""))
+        if cls in ("A", "B1", "B2") and not pp.get("aor") and not pp.get("noaor") and lemma not in IRR.VERBS:
+            issues.append("Aoristo no deducible: requiere revisión manual")
     if pos == "noun":
         if cls == "IRR":
             g, sg, pl = IRR.NOUNS[lemma]
             F = {(c, "SG"): f for c, f in zip(CASES, sg.split())}
             F.update({(c, "PL"): f for c, f in zip(CASES, pl.split())})
         else:
-            F = noun(lemma, cls, pp)
+            try:
+                F = noun(lemma, cls, pp)
+            except Exception as e:
+                F = {}; issues.append(f"Error al generar el paradigma: {e}")
         for (c, n), f in F.items():
             forms.append({"form": f, "tags": ["N", c, n]})
     elif pos == "adj":
@@ -71,7 +118,10 @@ for lemma, pos, cls, params, gl, cats, ex, ex_es, note in rows:
                 F.update({(g, c, "SG"): f for c, f in zip(CASES, sg.split())})
                 F.update({(g, c, "PL"): f for c, f in zip(CASES, pl.split())})
         else:
-            F = adjective(lemma, cls, pp)
+            try:
+                F = adjective(lemma, cls, pp)
+            except Exception as e:
+                F = {}; issues.append(f"Error al generar el paradigma: {e}")
         for (g, c, n), f in F.items():
             forms.append({"form": f, "tags": ["ADJ", c, n, g]})
     elif pos == "verb":
@@ -83,6 +133,7 @@ for lemma, pos, cls, params, gl, cats, ex, ex_es, note in rows:
             forms.append({"form": f, "tags": t.split(";")})
     # --- validación de formas
     n_ok = n_bad = n_um_ok = n_um_bad = 0
+    unconf = []
     um = UM.get(lemma, {})
     for fo in forms:
         f = fo["form"]
@@ -99,19 +150,24 @@ for lemma, pos, cls, params, gl, cats, ex, ex_es, note in rows:
             n_ok += 1
         else:
             n_bad += 1
-            issues.append(f"Forma no confirmada por Hunspell ni UniMorph: {f} ({';'.join(fo['tags'])})")
+            unconf.append(f"{f} ({';'.join(fo['tags'])})")
         if u is not None and not uok:
             issues.append(f"Discrepancia con UniMorph en {';'.join(fo['tags'])}: generado «{f}», UniMorph «{', '.join(sorted(u))}»")
         if lemma in IRR.IRREGULAR and lemma in IRR.VERBS and ";".join(fo["tags"]) in IRR.VERBS[lemma]:
             fo["irregular"] = True
         fo["translit"] = elot743(variants(f)[0])
+    if unconf:
+        if n_ok / len(forms) >= 0.9:
+            checks.append(f"{len(unconf)} formas regulares sin atestiguar en las fuentes: " + "; ".join(unconf[:6]))
+        else:
+            issues += [f"Forma no confirmada por Hunspell ni UniMorph: {u}" for u in unconf]
     if forms:
         srcs.append("hunspell_el")
         checks.append(f"formas confirmadas por Hunspell/UniMorph: {n_ok}/{len(forms)}")
         if um:
             srcs.append("unimorph_ell")
             checks.append(f"celdas cotejadas con UniMorph: {n_um_ok} coinciden, {n_um_bad} difieren")
-    elif pos in ("adv",):
+    if not forms and pos not in ("noun", "adj", "verb"):
         if lemma in HUN:
             srcs.append("hunspell_el"); checks.append("lema presente en Hunspell")
         else:
@@ -131,10 +187,7 @@ for lemma, pos, cls, params, gl, cats, ex, ex_es, note in rows:
     z = round(zipf_frequency(lemma, "el"), 2)
     lexemes.append({
         "id": make_id("el", lemma, pos), "lang": "el", "lemma": lemma, "translit": elot743(lemma), "pos": pos,
-        **({"gender": {"m-os": "m", "m-as": "m", "m-is": "m", "m-as-ad": "m", "m-es-ad": "m", "m-ous-ad": "m",
-                       "f-a": "f", "f-a-ad": "f", "f-i": "f", "f-i-eis": "f", "f-os": "f",
-                       "n-o": "n", "n-i": "n", "n-ma": "n", "n-os": "n"}.get(cls) or IRR.NOUNS.get(lemma, ("",))[0]}
-           if pos == "noun" else {}),
+        **({"gender": gender_of(cls, pp, inferred_gender, lemma)} if pos == "noun" else {}),
         **({"inflection_class": cls} if cls and cls != "IRR" else {}),
         "irregular": lemma in IRR.IRREGULAR or any(fo.get("irregular") for fo in forms),
         **({"principal_parts": {k: v for k, v in pp.items() if k in ("aor", "aor_pass", "part", "dep_stem")}} if pos == "verb" else {}),

@@ -1,0 +1,177 @@
+# Bloque 1 (d): verbos y vocabulario cotidiano
+спать|verb||dormir|verbos_comunes,casa|Ребёнок уже спит.|El niño ya duerme.|сплю, спишь; pasado спала́.
+вставать|verb||levantarse|verbos_comunes,casa|Я встаю в семь часов.|Me levanto a las siete.|Presente sin -ва-: встаю́, встаёшь.
+встать|verb||levantarse|verbos_comunes,casa|Сегодня я встал рано.|Hoy me he levantado temprano.|Perfectivo: вста́ну, вста́нешь.
+ложиться|verb||acostarse|verbos_comunes,casa|Я ложусь спать в одиннадцать.|Me acuesto a las once.|Perfectivo лечь.
+лечь|verb||acostarse; tumbarse|verbos_comunes,casa|Ляг и отдохни.|Túmbate y descansa.|Perfectivo irregular: ля́гу, ля́жешь; pasado лёг, легла́.
+мыть|verb||lavar|verbos_comunes,casa|Я мою посуду.|Friego los platos.|мо́ю, мо́ешь.
+гулять|verb||pasear|verbos_comunes,tiempo_libre|Мы гуляем в парке.|Paseamos por el parque.|
+бегать|verb||correr (en general)|verbos_comunes,deporte|Я бегаю по утра'м.|Corro por las mañanas.|Multidireccional de бежа́ть.
+плавать|verb||nadar|verbos_comunes,deporte|Ты умеешь плавать?|¿Sabes nadar?|
+петь|verb||cantar|verbos_comunes,cultura|Она красиво поёт.|Canta muy bien.|пою́, поёшь.
+танцевать|verb||bailar|verbos_comunes,tiempo_libre|Давай танцевать!|¡Vamos a bailar!|-ова-/-ева- → -у-: танцу́ю.
+готовить|verb||cocinar; preparar|verbos_comunes,comida|Папа готовит у'жин.|Papá prepara la cena.|в/вл: гото́влю.
+отдыхать|verb||descansar|verbos_comunes,tiempo_libre|Летом мы отдыхаем на даче.|En verano descansamos en la casa de campo.|
+звонить|verb||llamar (por teléfono)|verbos_comunes,comunicacion|Я звоню маме каждый день.|Llamo a mamá todos los días.|+ dat. Acento normativo final: звони́т (no *зво́нит).
+позвонить|verb||llamar (por teléfono)|verbos_comunes,comunicacion|Позвони мне вечером.|Llámame por la tarde.|Perfectivo de звони́ть.
+слушать|verb||escuchar|verbos_comunes,comunicacion|Я слушаю музыку.|Escucho música.|
+слышать|verb||oír|verbos_comunes,comunicacion|Я тебя не слышу.|No te oigo.|Conjugación -и-: слы́шу, слы́шишь.
+учить|verb||aprender (memorizar); enseñar|verbos_comunes,educacion|Я учу новые слова.|Aprendo palabras nuevas.|
+изучать|verb||estudiar (una materia)|verbos_comunes,educacion|Она изучает историю.|Estudia historia.|Transitivo: изучать + acus.
+объяснять|verb||explicar|verbos_comunes,educacion|Учитель объясняет пра'вило.|El profesor explica la regla.|Perfectivo объясни́ть.
+переводить|verb||traducir; trasladar|verbos_comunes,comunicacion|Я перевожу текст с русского на испанский.|Traduzco un texto del ruso al español.|д/ж: перевожу́.
+понравиться|verb||gustar (empezar a gustar)|verbos_comunes,emociones|Мне понравился фильм.|Me gustó la película.|Perfectivo de нра́виться.
+ездить|verb||ir (en vehículo, habitualmente)|verbos_comunes,transporte|Я езжу на работу на метро.|Voy al trabajo en metro.|Multidireccional; д/жж: е́зжу.
+летать|verb||volar (en general)|verbos_comunes,transporte|Я боюсь летать.|Me da miedo volar.|
+лететь|verb||volar (en una dirección)|verbos_comunes,transporte|Мы летим в Москву.|Volamos a Moscú.|т/ч: лечу́.
+нести|verb||llevar (a pie)|verbos_comunes|Он несёт сумку.|Lleva un bolso.|Unidireccional; pasado нёс, несла́.
+носить|verb||llevar (puesto); llevar habitualmente|verbos_comunes,ropa|Она носит очки.|Lleva gafas.|с/ш: ношу́.
+бежать|verb||correr (en una dirección)|verbos_comunes|Куда ты бежишь?|¿Adónde corres?|Mixto: бегу́, бежи́шь, бегу́т.
+встречать|verb||recibir; ir a buscar; encontrarse|verbos_comunes|Я встречаю друга в аэропорту'.|Voy a buscar a un amigo al aeropuerto.|
+встретить|verb||encontrarse con; recibir|verbos_comunes|Я встретил его на улице.|Me lo encontré en la calle.|Perfectivo; т/ч: встре́чу.
+потерять|verb||perder|verbos_comunes|Я потерял телефон.|He perdido el teléfono.|Perfectivo de теря́ть.
+платить|verb||pagar|verbos_comunes,compras|Я плачу за обед.|Pago yo la comida.|т/ч: плачу́, пла́тишь.
+заплатить|verb||pagar|verbos_comunes,compras|Сколько вы заплатили?|¿Cuánto pagaron?|Perfectivo.
+продавать|verb||vender|verbos_comunes,compras|Здесь продают цветы.|Aquí venden flores.|Presente sin -ва-: продаю́.
+продать|verb||vender|verbos_comunes,compras|Он про'дал машину.|Vendió el coche.|Perfectivo; como дать.
+садиться|verb||sentarse|verbos_comunes,casa|Садитесь, пожалуйста.|Siéntense, por favor.|д/ж: сажу́сь.
+сесть|verb||sentarse; subir (a un vehículo)|verbos_comunes,transporte|Мы сели в автобус.|Subimos al autobús.|Perfectivo: ся́ду, ся́дешь; pasado сел.
+курить|verb||fumar|verbos_comunes,salud|Я не курю.|No fumo.|
+лечить|verb||curar; tratar|verbos_comunes,salud|Врач лечит больного.|El médico trata al enfermo.|
+показывать|verb||mostrar; enseñar|verbos_comunes|Он показывает нам город.|Nos enseña la ciudad.|
+рассказывать|verb||contar|verbos_comunes,comunicacion|Он рассказывает интересные истории.|Cuenta historias interesantes.|
+приносить|verb||traer|verbos_comunes|Я приношу кофе на работу.|Traigo café al trabajo.|с/ш: приношу́.
+принести|verb||traer|verbos_comunes|Принеси мне воды.|Tráeme agua.|Perfectivo; pasado принёс.
+положить|verb||poner (tumbado); meter|verbos_comunes,casa|Положи книгу на стол.|Pon el libro en la mesa.|Perfectivo de класть.
+класть|verb||poner (tumbado)|verbos_comunes,casa|Куда ты кладёшь ключи?|¿Dónde dejas las llaves?|кладу́, кладёшь.
+звать|verb||llamar (a alguien); llamarse|verbos_comunes,comunicacion|Меня зовут А'нна.|Me llamo Anna.|зову́, зовёшь.
+кричать|verb||gritar|verbos_comunes,comunicacion|Не кричи!|¡No grites!|
+смеяться|verb||reír|verbos_comunes,emociones|Почему ты смеёшься?|¿Por qué te ríes?|смею́сь, смеёшься.
+плакать|verb||llorar|verbos_comunes,emociones|Ребёнок плачет.|El niño llora.|к/ч: пла́чу.
+улыбаться|verb||sonreír|verbos_comunes,emociones|Она всегда улыбается.|Siempre sonríe.|
+мечтать|verb||soñar (desear)|verbos_comunes,emociones|Я мечтаю о путешествии.|Sueño con un viaje.|мечтать о + prep.
+закончить|verb||terminar|verbos_comunes,tiempo|Я закончил работу.|He terminado el trabajo.|Perfectivo.
+опаздывать|verb||llegar tarde|verbos_comunes,tiempo|Не опаздывай!|¡No llegues tarde!|Perfectivo опозда́ть.
+успеть|verb||llegar a tiempo; tener tiempo de|verbos_comunes,tiempo|Мы успели на поезд.|Llegamos a tiempo al tren.|Perfectivo.
+торопиться|verb||tener prisa|verbos_comunes,tiempo|Я тороплюсь.|Tengo prisa.|п/пл: тороплю́сь.
+уезжать|verb||irse (en vehículo)|verbos_comunes,viajes|Завтра я уезжаю.|Mañana me voy.|
+уехать|verb||irse (en vehículo)|verbos_comunes,viajes|Он уехал в отпуск.|Se fue de vacaciones.|Perfectivo.
+уходить|verb||irse (a pie)|verbos_comunes|Уже уходишь?|¿Ya te vas?|д/ж: ухожу́.
+входить|verb||entrar|verbos_comunes|Входите!|¡Pasen!|д/ж: вхожу́.
+войти|verb||entrar|verbos_comunes|Можно войти?|¿Se puede pasar?|Perfectivo; pasado вошёл.
+подойти|verb||acercarse; quedar bien|verbos_comunes|Подойди ко мне.|Acércate a mí.|Perfectivo; pasado подошёл.
+возвращаться|verb||volver; regresar|verbos_comunes,viajes|Я возвращаюсь домой поздно.|Vuelvo a casa tarde.|
+понимать|verb||entender|verbos_comunes|Ты меня понимаешь?|¿Me entiendes?|
+думать|verb||pensar|verbos_comunes|О чём ты думаешь?|¿En qué piensas?|
+знакомиться|verb||conocerse; presentarse|verbos_comunes,personas|Мы знакомимся с новыми людьми.|Conocemos a gente nueva.|м/мл: знако́млюсь.
+жениться|verb||casarse (dicho del hombre)|verbos_comunes,familia|Он женился в прошлом году'.|Se casó el año pasado.|Biaspectual. La mujer: вы́йти за́муж.
+родиться|verb||nacer|verbos_comunes,familia|Я родился в Мадриде.|Nací en Madrid.|Perfectivo; pasado родила́сь.
+умирать|verb||morir|verbos_comunes,salud|Старые традиции умирают.|Las viejas tradiciones mueren.|
+помогать|verb||ayudar|verbos_comunes|Он всегда помогает другим.|Siempre ayuda a los demás.|
+выбрать|verb||elegir|verbos_comunes|Я выбрал синюю рубашку.|He elegido la camisa azul.|Perfectivo; вы́беру.
+выбирать|verb||elegir|verbos_comunes|Трудно выбирать.|Es difícil elegir.|
+менять|verb||cambiar|verbos_comunes|Я меняю деньги в банке.|Cambio dinero en el banco.|
+изменить|verb||cambiar; modificar|verbos_comunes|Это изменило мою жизнь.|Esto cambió mi vida.|Perfectivo.
+бросить|verb||tirar; dejar (un hábito)|verbos_comunes|Я бросил курить.|He dejado de fumar.|Perfectivo; с/ш: бро́шу.
+держать|verb||sostener; mantener|verbos_comunes|Держи мою руку.|Coge mi mano.|
+поднять|verb||levantar; subir|verbos_comunes|Подними руку.|Levanta la mano.|Perfectivo; подниму́.
+открывать|verb||abrir|verbos_comunes|Банк открывают в девять.|El banco abre a las nueve.|
+закрыть|verb||cerrar|verbos_comunes,casa|Закрой дверь.|Cierra la puerta.|Perfectivo.
+включить|verb||encender; incluir|verbos_comunes,casa|Включи телевизор.|Enciende la tele.|Perfectivo; acento normativo включи́т.
+выключить|verb||apagar|verbos_comunes,casa|Выключи свет.|Apaga la luz.|Perfectivo; acento en вы́-.
+пить|verb||beber|verbos_comunes,comida|Я пью воду.|Bebo agua.|
+кушать|verb||comer (afectivo, a niños)|verbos_comunes,comida|Кушай, пожалуйста.|Come, por favor.|No se usa en 1.ª persona en el registro cuidado: я ем.
+завтракать|verb||desayunar|verbos_comunes,comida|Я завтракаю в восемь.|Desayuno a las ocho.|
+обедать|verb||comer (al mediodía)|verbos_comunes,comida|Где ты обедаешь?|¿Dónde comes?|
+ужинать|verb||cenar|verbos_comunes,comida|Мы у'жинаем дома.|Cenamos en casa.|
+купить|verb||comprar|verbos_comunes,compras|Что купить на у'жин?|¿Qué compro para cenar?|
+снимать|verb||quitarse; alquilar; filmar|verbos_comunes,casa|Мы снимаем квартиру в центре.|Alquilamos un piso en el centro.|
+надеть|verb||ponerse (ropa)|verbos_comunes,ropa|Надень шапку.|Ponte el gorro.|Perfectivo; наде́ну. Distinto de оде́ть (vestir a alguien).
+одеваться|verb||vestirse|verbos_comunes,ropa|Одевайся быстрее!|¡Vístete más rápido!|
+отвечать|verb||responder|verbos_comunes|Отвечай на вопрос.|Responde a la pregunta.|
+ошибаться|verb||equivocarse|verbos_comunes|Все ошибаются.|Todo el mundo se equivoca.|
+ошибка|noun||error|educacion|Это моя ошибка.|Es mi error.|
+сомневаться|verb||dudar|verbos_comunes,abstracto|Я сомневаюсь.|Lo dudo.|
+согласиться|verb||estar de acuerdo; aceptar|verbos_comunes,comunicacion|Он согласился помо'чь.|Aceptó ayudar.|Perfectivo.
+согласен|adj||de acuerdo|adjetivos_comunes,comunicacion|Я согласен.|Estoy de acuerdo.|Solo forma corta: согла́сен, согла́сна.
+рад|adj||contento; encantado|adjetivos_comunes,emociones|Рад тебя видеть!|¡Me alegro de verte!|Solo forma corta: рад, ра́да, ра́ды.
+должен|adj||deber; tener que|adjetivos_comunes|Я должен идти.|Tengo que irme.|Solo forma corta: до́лжен, должна́.
+занят|adj||ocupado|adjetivos_comunes|Я сейчас занят.|Ahora estoy ocupado.|Forma corta de за́нятый; fem. занята́.
+устать|verb||cansarse|verbos_comunes,salud|Я очень устал.|Estoy muy cansado.|Perfectivo; el pasado expresa estado presente: я уста́л = estoy cansado.
+усталый|adj||cansado|adjetivos_comunes,salud|Усталый вид.|Aspecto cansado.|
+голодный|adj||hambriento|adjetivos_comunes,comida|Я голодный.|Tengo hambre.|
+дорогой|adj||caro; querido|adjetivos_comunes|Дорогая мама!|¡Querida mamá!|
+дешёвый|adj||barato|adjetivos_comunes|Дешёвый билет.|Un billete barato.|
+старший|adj||mayor (de edad)|adjetivos_comunes,familia|Мой старший брат.|Mi hermano mayor.|
+младший|adj||menor (de edad)|adjetivos_comunes,familia|Младшая сестра.|La hermana pequeña.|
+любимый|adj||favorito; querido|adjetivos_comunes,emociones|Мой любимый фильм.|Mi película favorita.|
+хороший|adj||bueno|adjetivos_comunes|Хорошая погода.|Buen tiempo.|
+прошлый|adj||pasado; anterior|adjetivos_comunes,tiempo|В прошлом году'.|El año pasado.|
+будущий|adj||futuro; próximo|adjetivos_comunes,tiempo|В будущем году'.|El año que viene.|
+целый|adj||entero|adjetivos_comunes,cantidad|Целый день.|Todo el día.|
+главный|adj||principal|adjetivos_comunes|Главная улица.|La calle principal.|
+правильный|adj||correcto|adjetivos_comunes|Правильный ответ.|La respuesta correcta.|
+правильно|adv||correctamente; correcto|adverbios|Правильно!|¡Correcto!|
+неправильно|adv||incorrectamente|adverbios|Это неправильно.|Esto está mal.|
+вчерашний|adj||de ayer|adjetivos_comunes,tiempo|Вчерашняя газета.|El periódico de ayer.|
+сегодняшний|adj||de hoy|adjetivos_comunes,tiempo|Сегодняшний день.|El día de hoy.|
+домашний|adj||casero; doméstico|adjetivos_comunes,casa|Домашнее задание.|Los deberes.|
+зимний|adj||de invierno|adjetivos_comunes,tiempo|Зимние каникулы.|Las vacaciones de invierno.|
+летний|adj||de verano|adjetivos_comunes,tiempo|Летний отдых.|Vacaciones de verano.|
+испанский|adj||español|adjetivos_comunes,comunicacion|Испанская кухня.|La cocina española.|
+английский|adj||inglés|adjetivos_comunes,comunicacion|Английский язык.|La lengua inglesa.|
+иностранный|adj||extranjero|adjetivos_comunes,comunicacion|Иностранный язык.|Lengua extranjera.|
+по-русски|adv||en ruso|adverbios,comunicacion|Я говорю по-русски.|Hablo ruso.|
+по-испански|adv||en español|adverbios,comunicacion|Скажи это по-испа'нски.|Dilo en español.|
+Россия|noun||Rusia|lugares|Я хочу поехать в Россию.|Quiero ir a Rusia.|
+Москва|noun||Moscú|lugares|Москва — столица России.|Moscú es la capital de Rusia.|
+столица|noun||capital|lugares|Столица Испании — Мадрид.|La capital de España es Madrid.|
+мир|noun|peace|paz|sociedad|Мир во всём мире.|Paz en el mundo.|Homónimo de мир «mundo».
+улица|noun||calle|ciudad|На улице холодно.|Fuera hace frío.|
+дорога|noun||camino; carretera|transporte|Дорога домой.|El camino a casa.|
+мост|noun||puente|ciudad|Старый мост.|El puente viejo.|Locativo на мосту́.
+парк|noun||parque|ciudad,tiempo_libre|Пойдём в парк.|Vamos al parque.|
+сад|noun||jardín; huerto|naturaleza,casa|В саду' цветут розы.|En el jardín florecen las rosas.|Locativo в саду́.
+дача|noun||casa de campo (dacha)|casa,tiempo_libre|Летом мы живём на даче.|En verano vivimos en la dacha.|
+этаж|noun||piso; planta|casa|Я живу на пятом этаже.|Vivo en el quinto piso.|Acento final: этажа́.
+комната|noun||habitación|casa|Светлая комната.|Una habitación luminosa.|
+дом|noun||casa|casa|Наш дом.|Nuestra casa.|
+работа|noun||trabajo|trabajo|Интересная работа.|Un trabajo interesante.|
+зарплата|noun||sueldo|trabajo,economia|Хорошая зарплата.|Un buen sueldo.|
+офис|noun||oficina|trabajo|Я в офисе.|Estoy en la oficina.|
+начальник|noun||jefe|trabajo|Мой начальник в отпуске.|Mi jefe está de vacaciones.|
+коллега|noun||colega; compañero de trabajo|trabajo,personas|Мой коллега из Москвы.|Mi compañero de trabajo es de Moscú.|Común: мой/моя́ колле́га.
+профессия|noun||profesión|trabajo|Какая у вас профессия?|¿Cuál es su profesión?|
+инженер|noun||ingeniero|trabajo|Мой отец инженер.|Mi padre es ingeniero.|
+компьютер|noun||ordenador|tecnologia|Новый компьютер.|Un ordenador nuevo.|
+сообщение|noun||mensaje|tecnologia,comunicacion|Я отправил сообщение.|He enviado un mensaje.|
+фотография|noun||fotografía|tecnologia,cultura|Красивая фотография.|Una foto bonita.|
+кино|noun||cine|cultura,tiempo_libre|Пойдём в кино?|¿Vamos al cine?|Indeclinable, neutro.
+книжный|adj||de libros|adjetivos_comunes,cultura|Книжный магазин.|Librería.|
+праздник|noun||fiesta; día festivo|cultura,tiempo_libre|С праздником!|¡Felices fiestas!|La д no se pronuncia: [ˈprazʲnʲɪk].
+подарок|noun||regalo|cultura,compras|Это подарок для тебя.|Es un regalo para ti.|Vocal móvil: пода́рка.
+день рождения|noun||cumpleaños|cultura,tiempo|У меня сегодня день рождения.|Hoy es mi cumpleaños.|Locución.
+счастье|noun||felicidad; suerte|emociones|Желаю тебе счастья!|¡Te deseo mucha felicidad!|
+любовь|noun||amor|emociones|Первая любовь.|El primer amor.|
+страх|noun||miedo|emociones|Страх темноты.|Miedo a la oscuridad.|
+радость|noun||alegría|emociones|Какая радость!|¡Qué alegría!|
+настроение|noun||humor; estado de ánimo|emociones|У меня хорошее настроение.|Estoy de buen humor.|
+сердиться|verb||enfadarse|verbos_comunes,emociones|Не сердись на меня.|No te enfades conmigo.|д/ж: сержу́сь.
+бояться|verb||temer|verbos_comunes|Не бойся!|¡No tengas miedo!|
+спорить|verb||discutir|verbos_comunes,comunicacion|Не будем спорить.|No discutamos.|
+шутить|verb||bromear|verbos_comunes,comunicacion|Я шучу!|¡Es broma!|т/ч: шучу́.
+шутка|noun||broma; chiste|comunicacion|Это была шутка.|Era una broma.|
+разговор|noun||conversación|comunicacion|Долгий разговор.|Una conversación larga.|
+разговаривать|verb||conversar|verbos_comunes,comunicacion|Мы разговариваем по-русски.|Conversamos en ruso.|
+пробовать|verb||probar; intentar|verbos_comunes|Я пробую новые блюда.|Pruebo platos nuevos.|пробу́ю. Perfectivo попро́бовать.
+попробовать|verb||probar; intentar|verbos_comunes|Можно попробовать?|¿Puedo probar?|Perfectivo.
+понять|verb||comprender|verbos_comunes|Я понял.|Entendido.|
+решать|verb||decidir; resolver|verbos_comunes|Решай сам.|Decide tú.|
+отдых|noun||descanso; vacaciones|tiempo_libre|Хорошего отдыха!|¡Que descanses!|
+каникулы|noun||vacaciones (escolares)|educacion,tiempo_libre|Летние каникулы.|Vacaciones de verano.|Solo plural.
+выходные|noun||fin de semana|tiempo|Что ты делаешь в выходные?|¿Qué haces el fin de semana?|Adjetivo sustantivado plural.
+неделя|noun||semana|tiempo|Через неделю.|Dentro de una semana.|
+минута|noun||minuto|tiempo|Пять минут.|Cinco minutos.|
+секунда|noun||segundo|tiempo|Одну' секунду!|¡Un segundo!|
+полчаса|noun||media hora|tiempo|Я жду уже полчаса'.|Llevo media hora esperando.|
+время|noun||tiempo|tiempo|Сколько времени?|¿Qué hora es?|

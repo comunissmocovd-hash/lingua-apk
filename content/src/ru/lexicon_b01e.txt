@@ -1,0 +1,138 @@
+# Bloque 1 (e)
+серьёзный|adj||serio|adjetivos_comunes|Это серьёзный разговор.|Es una conversación seria.|
+знакомый|adj||conocido|adjetivos_comunes,personas|Знакомое лицо.|Una cara conocida.|Como sustantivo: un conocido.
+встречаться|verb||quedar; verse; salir con|verbos_comunes,personas|Мы часто встречаемся в кафе.|Quedamos a menudo en una cafetería.|
+расти|verb||crecer|verbos_comunes|Дети быстро растут.|Los niños crecen rápido.|расту́; pasado рос, росла́.
+широкий|adj||ancho; amplio|adjetivos_comunes|Широкая улица.|Una calle ancha.|
+сообщить|verb||comunicar; informar|verbos_comunes,comunicacion|Сообщите нам о решении.|Comuníquenos la decisión.|Perfectivo.
+называться|verb||llamarse (cosas)|verbos_comunes,comunicacion|Как называется эта улица?|¿Cómo se llama esta calle?|
+собрать|verb||reunir; recoger|verbos_comunes|Собери свои вещи.|Recoge tus cosas.|Perfectivo; соберу́.
+внутри|prep||dentro de|gramatical,lugares|Внутри дома тепло.|Dentro de la casa hace calor.|+ gen.
+вполне|adv||bastante; completamente|adverbios|Это вполне возможно.|Es bastante posible.|
+памятник|noun||monumento|ciudad,cultura|Памятник Пушкину.|El monumento a Pushkin.|+ dat. de la persona.
+вперёд|adv||adelante|adverbios,lugares|Вперёд!|¡Adelante!|
+зал|noun||sala|casa,cultura|Концертный зал.|Sala de conciertos.|
+камень|noun||piedra|naturaleza|Тяжёлый камень.|Una piedra pesada.|Vocal móvil: ка́мня.
+вспомнить|verb||recordar (acordarse)|verbos_comunes|Я не могу вспомнить его имя.|No logro recordar su nombre.|Perfectivo.
+поехать|verb||ir (en vehículo, partir)|verbos_comunes,viajes|Давай поедем на море!|¡Vamos al mar!|Perfectivo de е́хать.
+послать|verb||enviar|verbos_comunes,comunicacion|Я послал тебе письмо.|Te envié una carta.|Perfectivo; пошлю́.
+откуда|adv||de dónde|gramatical,lugares|Откуда вы?|¿De dónde es usted?|
+сюда|adv||aquí (dirección)|adverbios,lugares|Иди сюда!|¡Ven aquí!|Dirección; здесь = ubicación.
+туда|adv||allí (dirección)|adverbios,lugares|Я туда не пойду.|No iré allí.|
+правый|adj||derecho; que tiene razón|adjetivos_comunes|Правая рука.|La mano derecha.|Forma corta прав = tiene razón.
+левый|adj||izquierdo|adjetivos_comunes|Левая сторона.|El lado izquierdo.|
+низкий|adj||bajo|adjetivos_comunes|Низкая цена.|Un precio bajo.|
+милый|adj||simpático; mono; querido|adjetivos_comunes,emociones|Какой милый ребёнок!|¡Qué niño tan mono!|
+спортивный|adj||deportivo|adjetivos_comunes,deporte|Спортивный костюм.|Chándal.|
+попросить|verb||pedir|verbos_comunes,comunicacion|Я попросил у него помощи.|Le pedí ayuda.|Perfectivo.
+долг|noun||deuda; deber|economia,abstracto|Я верну тебе долг.|Te devolveré la deuda.|
+упасть|verb||caer; caerse|verbos_comunes|Осторожно, не упади!|¡Cuidado, no te caigas!|Perfectivo; упаду́; pasado упа́л.
+пользоваться|verb||usar; utilizar|verbos_comunes|Я пользуюсь этим приложением.|Uso esta aplicación.|Rige instrumental.
+концерт|noun||concierto|cultura,tiempo_libre|Пойдём на концерт.|Vamos a un concierto.|Se usa con на.
+понятно|adv||entendido; está claro|adverbios,comunicacion|Понятно!|¡Entendido!|
+село|noun||pueblo (con iglesia); aldea|lugares|Он вырос в селе.|Creció en un pueblo.|Pl. сёла.
+стараться|verb||esforzarse; procurar|verbos_comunes|Я стараюсь говорить по-русски.|Me esfuerzo por hablar ruso.|
+означать|verb||significar|verbos_comunes,comunicacion|Что означает это слово?|¿Qué significa esta palabra?|
+уметь|verb||saber (hacer algo)|verbos_comunes|Я умею плавать.|Sé nadar.|Habilidad; знать = conocer un dato.
+обязательно|adv||sin falta; obligatoriamente|adverbios|Я обязательно приду.|Vendré sin falta.|
+уверенный|adj||seguro (de sí)|adjetivos_comunes,emociones|Ты уверен?|¿Estás seguro?|Forma corta уве́рен.
+страница|noun||página|educacion,tecnologia|Откройте страницу десять.|Abran la página diez.|
+объяснить|verb||explicar|verbos_comunes,educacion|Объясни мне, пожалуйста.|Explícamelo, por favor.|Perfectivo.
+добавить|verb||añadir|verbos_comunes|Добавь соль.|Añade sal.|Perfectivo; в/вл: доба́влю.
+древний|adj||antiguo|adjetivos_comunes,cultura|Древний город.|Una ciudad antigua.|
+ожидать|verb||esperar; aguardar|verbos_comunes|Мы ожидаем гостей.|Esperamos invitados.|Más formal que ждать.
+бумага|noun||papel|educacion,casa|Лист бумаги.|Una hoja de papel.|
+транспорт|noun||transporte|transporte,ciudad|Общественный тра'нспорт.|Transporte público.|
+адрес|noun||dirección (postal)|ciudad,comunicacion|Какой у вас адрес?|¿Cuál es su dirección?|Pl. адреса́.
+двор|noun||patio|casa,ciudad|Дети играют во дворе.|Los niños juegan en el patio.|Acento final: двора́.
+простить|verb||perdonar|verbos_comunes,emociones|Прости меня.|Perdóname.|Perfectivo; ст/щ: прощу́.
+ясно|adv||claro; despejado|adverbios|Всё ясно.|Está todo claro.|
+нормальный|adj||normal|adjetivos_comunes|Это нормально.|Es normal.|
+странный|adj||extraño; raro|adjetivos_comunes|Странный человек.|Una persona extraña.|
+традиция|noun||tradición|cultura|Это старая традиция.|Es una vieja tradición.|
+вес|noun||peso|cantidad,salud|Какой у тебя вес?|¿Cuánto pesas?|
+недавно|adv||hace poco; recientemente|adverbios,tiempo|Я недавно приехал.|Llegué hace poco.|
+популярный|adj||popular|adjetivos_comunes|Популярная песня.|Una canción popular.|
+шанс|noun||oportunidad|abstracto|Дай мне шанс.|Dame una oportunidad.|
+зависеть|verb||depender|verbos_comunes|Это зависит от погоды.|Depende del tiempo.|зависеть от + gen.
+лист|noun||hoja|naturaleza,educacion|Лист бумаги.|Una hoja de papel.|Pl. ли́стья (de árbol) / листы́ (de papel).
+гораздо|adv||mucho (con comparativo)|adverbios,cantidad|Гораздо лучше.|Mucho mejor.|
+нормально|adv||normal; bien|adverbios|Как дела? — Нормально.|¿Qué tal? — Bien.|
+серьёзно|adv||en serio|adverbios|Ты серьёзно?|¿En serio?|
+сутки|noun||día (24 horas)|tiempo|Двое суток.|Dos días enteros.|Solo plural; con numerales colectivos.
+чей|pron||de quién|gramatical|Чей это телефон?|¿De quién es este teléfono?|чей, чья, чьё, чьи.
+перестать|verb||dejar de|verbos_comunes|Перестань кричать!|¡Deja de gritar!|Perfectivo; + infinitivo imperfectivo.
+видимо|adv||por lo visto|adverbios|Видимо, он забыл.|Por lo visto, se le olvidó.|
+разве|part||¿acaso…?|gramatical,comunicacion|Разве ты не знал?|¿Acaso no lo sabías?|
+богатый|adj||rico (adinerado)|adjetivos_comunes,economia|Богатый человек.|Un hombre rico.|Sabroso = вку́сный.
+звук|noun||sonido|abstracto|Странный звук.|Un ruido extraño.|
+однажды|adv||una vez; un día|adverbios,tiempo|Однажды я видел медведя.|Una vez vi un oso.|
+приятно|adv||agradable; encantado|adverbios,comunicacion|Очень приятно!|¡Encantado!|
+сложно|adv||es complicado|adverbios|Это сложно объяснить.|Es complicado de explicar.|
+процент|noun||por ciento|numeros,economia|Десять процентов.|Diez por ciento.|
+растение|noun||planta|naturaleza|Комнатное растение.|Planta de interior.|
+стоять|verb||estar de pie|verbos_comunes|Почему ты стоишь?|¿Por qué estás de pie?|
+сложный|adj||complicado; complejo|adjetivos_comunes|Сложный вопрос.|Una pregunta complicada.|
+опасный|adj||peligroso|adjetivos_comunes|Опасная дорога.|Una carretera peligrosa.|
+полезный|adj||útil; sano|adjetivos_comunes,salud|Полезный совет.|Un consejo útil.|
+вредный|adj||perjudicial; malo para la salud|adjetivos_comunes,salud|Курить вредно.|Fumar es perjudicial.|
+бесплатный|adj||gratuito|adjetivos_comunes,compras|Бесплатный вход.|Entrada gratuita.|
+бесплатно|adv||gratis|adverbios,compras|Это бесплатно.|Es gratis.|
+дорого|adv||caro|adverbios,compras|Слишком дорого.|Demasiado caro.|
+дёшево|adv||barato|adverbios,compras|Здесь дёшево.|Aquí es barato.|
+цена|noun||precio|compras|Низкая цена.|Precio bajo.|
+сдача|noun||cambio (dinero)|compras|Возьмите сдачу.|Tome el cambio.|
+касса|noun||caja (para pagar)|compras|Платите в кассу.|Pague en caja.|
+покупка|noun||compra|compras|Удачной покупки!|¡Que disfrutes la compra!|
+скидка|noun||descuento|compras|Есть скидка?|¿Hay descuento?|
+пакет|noun||bolsa|compras|Вам нужен пакет?|¿Necesita bolsa?|
+сумка|noun||bolso; bolsa|ropa,compras|Моя сумка тяжёлая.|Mi bolso pesa.|
+очки|noun||gafas|ropa,salud|Где мои очки?|¿Dónde están mis gafas?|Solo plural.
+часы|noun||reloj; horas|tiempo|Мои часы спеша'т.|Mi reloj adelanta.|Solo plural como «reloj».
+телевизор|noun||televisor|tecnologia,casa|Мы смотрим телевизор.|Vemos la tele.|
+посуда|noun||vajilla; platos|casa,comida|Мыть посуду.|Fregar los platos.|Colectivo.
+чашка|noun||taza|casa,comida|Чашка чая.|Una taza de té.|
+тарелка|noun||plato|casa,comida|Глубокая тарелка.|Un plato hondo.|
+ложка|noun||cuchara|casa,comida|Чайная ложка.|Cucharilla.|
+нож|noun||cuchillo|casa,comida|Острый нож.|Un cuchillo afilado.|Acento final: ножа́.
+вилка|noun||tenedor|casa,comida|Дай мне вилку.|Dame un tenedor.|
+стакан|noun||vaso|casa,comida|Стакан молока.|Un vaso de leche.|
+бутылка|noun||botella|comida|Бутылка воды.|Una botella de agua.|
+хлеб|noun||pan|comida|Свежий хлеб.|Pan fresco.|
+торт|noun||tarta|comida|Шоколадный торт.|Tarta de chocolate.|
+мороженое|noun||helado|comida|Я хочу моро'женое.|Quiero un helado.|Adjetivo sustantivado.
+каша|noun||gachas; papilla|comida|На завтрак каша.|De desayuno hay gachas.|
+мясо|noun||carne|comida|Мясо с картошкой.|Carne con patatas.|
+помидор|noun||tomate|comida|Красный помидор.|Un tomate rojo.|Gen. pl. помидо́ров.
+огурец|noun||pepino|comida|Солёный огурец.|Pepinillo en salmuera.|Vocal móvil: огурца́.
+лук|noun||cebolla; arco|comida|Я режу лук.|Corto la cebolla.|
+апельсин|noun||naranja|comida|Сок из апельсинов.|Zumo de naranjas.|
+банан|noun||plátano|comida|Жёлтый банан.|Un plátano amarillo.|
+чай|noun||té|comida|Зелёный чай.|Té verde.|
+голова|noun||cabeza|cuerpo|Голова болит.|Me duele la cabeza.|
+лицо|noun||cara|cuerpo|Красивое лицо.|Una cara bonita.|
+живот|noun||barriga; vientre|cuerpo,salud|У меня болит живот.|Me duele la barriga.|Acento final: живота́.
+сердце|noun||corazón|cuerpo|Доброе сердце.|Buen corazón.|
+температура|noun||temperatura; fiebre|salud,naturaleza|У меня температура.|Tengo fiebre.|
+простуда|noun||resfriado|salud|У меня простуда.|Estoy resfriado.|
+кашель|noun||tos|salud|Сильный кашель.|Una tos fuerte.|Vocal móvil: ка́шля.
+здоровый|adj||sano|adjetivos_comunes,salud|Здоровый образ жизни.|Vida sana.|Forma corta здоро́в.
+спокойный|adj||tranquilo|adjetivos_comunes,emociones|Спокойной ночи!|¡Buenas noches!|
+весело|adv||(es) divertido|adverbios,emociones|Нам было весело.|Lo pasamos bien.|
+скучно|adv||(es) aburrido|adverbios,emociones|Мне скучно.|Me aburro.|
+страшно|adv||da miedo; terriblemente|adverbios,emociones|Мне страшно.|Tengo miedo.|
+жаль|adv||lástima; pena|adverbios,emociones|Очень жаль!|¡Qué pena!|
+удобный|adj||cómodo; conveniente|adjetivos_comunes|Удобное кресло.|Un sillón cómodo.|
+удобно|adv||cómodo; (es) conveniente|adverbios|Вам удобно в пять?|¿Le viene bien a las cinco?|
+красиво|adv||bonito; de forma bonita|adverbios|Как красиво!|¡Qué bonito!|
+тихо|adv||en silencio; bajo|adverbios|Говори тихо, ребёнок спит.|Habla bajo, el niño duerme.|
+громко|adv||en voz alta|adverbios|Не говори так громко.|No hables tan alto.|
+медленно|adv||despacio|adverbios|Говорите медленно, пожалуйста.|Hable despacio, por favor.|
+вниз|adv||abajo (dirección)|adverbios,lugares|Спускайтесь вниз.|Bajen.|
+наверх|adv||arriba (dirección)|adverbios,lugares|Поднимись наверх.|Sube.|
+внизу|adv||abajo (ubicación)|adverbios,lugares|Магазин внизу.|La tienda está abajo.|
+наверху|adv||arriba (ubicación)|adverbios,lugares|Спальня наверху.|El dormitorio está arriba.|
+снаружи|adv||fuera|adverbios,lugares|Снаружи холодно.|Fuera hace frío.|
+сначала|adv||primero; al principio|adverbios,tiempo|Сначала подумай.|Primero piensa.|
+навсегда|adv||para siempre|adverbios,tiempo|Я запомню это навсегда.|Lo recordaré para siempre.|
+вдруг|adv||de repente|adverbios,tiempo|Вдруг пошёл дождь.|De repente empezó a llover.|

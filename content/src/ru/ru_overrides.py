@@ -12,4 +12,32 @@ OVERRIDES = {
     "церковь": {"why": "Limpieza de un artefacto («о церквя́х») en OpenRussian.", "SET": {("N", "ESS", "PL"): "церква́х, церквя́х"}},
     "больной": {"why": "OpenRussian da un comparativo truncado («больн»); больной carece de comparativo sintético de uso.", "DROP": [("ADJ", "CMPR")]},
 }
-LEMMA_ALIASES = {"деньги": "деньга"}  # OpenCorpora lematiza el pluralia tantum como «деньга»
+LEMMA_ALIASES = {"деньги": "деньга"}
+
+# Palabras que OpenRussian no recoge o recoge sin acento: acento introducido a mano (fuente única: redacción propia)
+MANUAL_ACCENT = {"наш": "наш", "ваш": "ваш", "чем": "чем", "пусть": "пусть", "зачем": "заче́м", "полчаса": "полчаса́",
+                 "день рождения": "день рожде́ния", "согласен": "согла́сен", "должен": "до́лжен", "занят": "за́нят", "пять": "пять"}
+
+OVERRIDES.update({
+    "ряд": {"why": "OpenRussian da el locativo en la columna del preposicional: prep. о ря́де, loc. в ряду́.",
+            "SET": {("N", "ESS", "SG"): "ря́де"}, "ADD": [(("N", "LOC", "SG"), "ряду́")]},
+    "аэропорт": {"why": "Preposicional о аэропо́рте y locativo в аэропорту́.",
+                 "SET": {("N", "ESS", "SG"): "аэропо́рте"}, "ADD": [(("N", "LOC", "SG"), "аэропорту́")]},
+    "пиво": {"why": "No contable: se omite el plural técnico.", "DROP": [("N", c, "PL") for c in ("NOM", "GEN", "DAT", "ACC", "INS", "ESS")]},
+    "свет": {"why": "«Luz»: el plural (светы́/све́ты) es raro y técnico; se omite.", "DROP": [("N", c, "PL") for c in ("NOM", "GEN", "DAT", "ACC", "INS", "ESS")]},
+    "лето": {"why": "El plural лета́ es arcaico; gen. pl. лет se usa con numerales de años.", "DROP": [("N", c, "PL") for c in ("NOM", "GEN", "DAT", "ACC", "INS", "ESS")]},
+    "май": {"why": "Nombre de mes: plural sin uso real.", "DROP": [("N", c, "PL") for c in ("NOM", "GEN", "DAT", "ACC", "INS", "ESS")]},
+    "животное": {"why": "Sustantivo animado: el acusativo plural coincide con el genitivo (живо́тных); OpenRussian daba la forma inanimada.",
+                 "SET": {("N", "ACC", "PL"): "живо́тных"}},
+    "каникулы": {"why": "Errata de OpenRussian en el instrumental: кани́кулами.", "SET": {("N", "INS", "PL"): "кани́кулами"}},
+    "класть": {"why": "Acento del pasado e imperativo introducidos a mano (faltaban en OpenRussian).",
+               "SET": {("V", "PST", "FEM", "SG"): "кла́ла", ("V", "PST", "NEUT", "SG"): "кла́ло", ("V", "PST", "PL"): "кла́ли", ("V", "IMP", "2", "PL"): "клади́те"}},
+    "некоторый": {"why": "Acento añadido (faltaba en OpenRussian).", "SET": {("ADJ", "ESS", "NEUT", "SG"): "не́котором"}},
+    "мороженое": {"why": "OpenRussian sin acento y con errata (мороженомм); corregido: моро́женое.",
+                  "SET": {("N", "NOM", "SG"): "моро́женое", ("N", "GEN", "SG"): "моро́женого", ("N", "DAT", "SG"): "моро́женому",
+                          ("N", "ACC", "SG"): "моро́женое", ("N", "INS", "SG"): "моро́женым", ("N", "ESS", "SG"): "моро́женом"},
+                  "DROP": [("N", c, "PL") for c in ("NOM", "GEN", "DAT", "ACC", "INS", "ESS")]},
+    "выходные": {"why": "Acento añadido (OpenRussian no lo marca): выходны́е.",
+                 "SET": {("N", "NOM", "PL"): "выходны́е", ("N", "GEN", "PL"): "выходны́х", ("N", "DAT", "PL"): "выходны́м",
+                         ("N", "ACC", "PL"): "выходны́е", ("N", "INS", "PL"): "выходны́ми", ("N", "ESS", "PL"): "выходны́х"}},
+})  # OpenCorpora lematiza el pluralia tantum como «деньга»

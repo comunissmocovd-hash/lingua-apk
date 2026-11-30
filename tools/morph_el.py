@@ -262,7 +262,8 @@ def verb(lemma: str, cls: str, pp: dict):
         ends = ["ω", "εις", "ει", "ουμε", "ετε", "ουν"]
         pres = [_keep(st + e, L, 1, e) for e in ends]
         pres[3] = pres[3] + ", " + _keep(st + "ομε", L, 1, "ομε") if pp.get("ome") else pres[3]
-        impf = _past(st, ["α", "ες", "ε", "αμε", "ατε", "αν"], augment=pp.get("impf_aug", True))
+        impf = (_past(gr_strip(pp["impf"])[:-1], ["α", "ες", "ε", "αμε", "ατε", "αν"], augment=False) if pp.get("impf")
+                else _past(st, ["α", "ες", "ε", "αμε", "ατε", "αν"], augment=pp.get("impf_aug", True)))
         imp_ip = [_past(st, ["ε"], augment=False)[0], _keep(st + "ετε", L, 1, "ετε")]
         ger = _antepen(st + "οντας")
         pst = st
@@ -307,12 +308,12 @@ def verb(lemma: str, cls: str, pp: dict):
             add("V;IND;PST;PFV;ACT;" + t, f)
         dep_ends = ["ω", "εις", "ει", "ουμε", "ετε", "ουν"]
         n_st = gr_nsyl(d_st + "α") - 1
-        dep = pp.get("dep_forms") or [gr_put_accent(d_st + e, gr_nsyl(d_st + e) - n_st + 1) for e in dep_ends]
+        dep = ([x.strip() for x in pp["dep"].split(",")] if isinstance(pp.get("dep"), str) else None) or pp.get("dep_forms") or [gr_put_accent(d_st + e, gr_nsyl(d_st + e) - n_st + 1) for e in dep_ends]
         for t, f in zip(P, dep):
             add("V;SBJV;NPST;PFV;ACT;" + t, f)
         add("V.INF;PFV;ACT", dep[2])  # απαρέμφατο (έχω γράψει)
         e2 = "τε" if d_st[-1] in "σψξ" else "ετε"
-        im2 = pp.get("imp_pfv") or [_antepen(d_st + "ε") if gr_nsyl(d_st + "ε") >= 3 else _acc(d_st + "ε", 2),
+        im2 = (pp["imp"].split("/") if isinstance(pp.get("imp"), str) else None) or pp.get("imp_pfv") or [_antepen(d_st + "ε") if gr_nsyl(d_st + "ε") >= 3 else _acc(d_st + "ε", 2),
                                     gr_put_accent(d_st + e2, gr_nsyl(d_st + e2) - n_st + 1)]
         add("V;IMP;PFV;ACT;2;SG", im2[0]); add("V;IMP;PFV;ACT;2;PL", im2[1])
     # --- medio-pasiva

@@ -81,11 +81,16 @@ def conjugate(lemma):
     return out
 
 
-rows = read_pilot(os.path.join(SRC, "fr", "lexicon_pilot.txt"), 7)
+import glob
+rows = [r for fp in sorted(glob.glob(os.path.join(SRC, "fr", "lexicon_*.txt"))) for r in read_pilot(fp, 7)]
+rows = dedupe(rows)
 lexemes, stats = [], collections.Counter()
 for lemma, pos, gl, cats, ex, ex_es, note in rows:
     issues, checks, srcs, forms, extra = [], [], ["claude"], [], {}
-    lrows = [r for r in LEX.get(lx(lemma), []) if r["cgram"] in {"noun": ("NOM",), "verb": ("VER", "AUX"), "adj": ("ADJ",), "adv": ("ADV",)}[pos]]
+    CG = {"noun": ("NOM",), "verb": ("VER", "AUX"), "adj": ("ADJ",), "adv": ("ADV",), "prep": ("PRE",), "conj": ("CON",),
+          "pron": ("PRO:per", "PRO:dem", "PRO:ind", "PRO:int", "PRO:rel", "PRO:pos"), "det": ("ART:def", "ART:ind", "ADJ:pos", "ADJ:dem", "ADJ:ind", "ADJ:int"),
+          "num": ("ADJ:num",), "interj": ("ONO",), "part": ("ADV",)}
+    lrows = [r for r in LEX.get(lx(lemma), []) if r["cgram"] in CG[pos]]
     if lrows:
         srcs.append("lexique")
     else:

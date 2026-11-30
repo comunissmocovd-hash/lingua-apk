@@ -3,12 +3,17 @@ añade gramática y escribe build/<lang>.json validado contra el esquema."""
 import sys, os, pickle, json, collections, re
 sys.path.insert(0, os.path.dirname(__file__))
 from common import *
-from lib import ru_strip, ru_from_apostrophe, ru_vowels, iso9, elot743
+from lib import ru_strip, ru_from_apostrophe, ru_vowels, iso9, elot743, ru_count_stress
 import jsonschema
 import pymorphy3
 
 SCHEMA = json.load(open(os.path.join(ROOT, "content", "schema", "content.schema.json")))
 M = pymorphy3.MorphAnalyzer()
+
+
+def ContentNorm(s):
+    import unicodedata as _u
+    return "".join(c for c in _u.normalize("NFD", s.lower().replace("'", "")) if _u.category(c) != "Mn")
 
 
 def form_set(lex):
@@ -20,8 +25,37 @@ def form_set(lex):
     return s
 
 
+MANUAL_STRESS = {}
+_ms = os.path.join(ROOT, "content", "src", "ru", "stress_extra.txt")
+if os.path.exists(_ms):
+    for _l in open(_ms, encoding="utf-8"):
+        _l = _l.strip()
+        if _l and not _l.startswith("#"):
+            for _w in _l.split():
+                _s = ru_from_apostrophe(_w)
+                MANUAL_STRESS[ru_strip(_s).lower().replace("ё", "е")] = _s
+
+
+def ru_disambiguate(tok, cands, tagged):
+    """Elige el acento según el análisis morfológico más probable de pymorphy3."""
+    low = tok.lower().replace("ё", "е")
+    for p in M.parse(low)[:1]:
+        gr = set(p.tag.grammemes)
+        nf = p.normal_form.replace("ё", "е")
+        hits = {s for s, lem, g in tagged.get(low, []) if lem.replace("ё", "е") == nf and g <= gr}
+        if len(hits) == 1:
+            return next(iter(hits))
+        if p.tag.POS in ("ADVB", "PREP", "CONJ", "PRCL", "PRED"):
+            hits = {s for s, lem, g in tagged.get(low, []) if not g and lem.replace("ё", "е") == nf}
+            if len(hits) == 1:
+                return next(iter(hits))
+    return None
+
+
 def ru_stress_example(text, STRESS, extra):
-    """Acentúa cada palabra si todas las formas acentuadas posibles coinciden. Devuelve (texto, ambiguas)."""
+    """Acentúa cada palabra: índice sin ambigüedad, diccionario manual o análisis morfológico. Devuelve (texto, ambiguas)."""
+    tagged = STRESS.get("tagged", {}) if isinstance(STRESS, dict) and "tagged" in STRESS else {}
+    STRESS = STRESS.get("stress", STRESS) if isinstance(STRESS, dict) and "stress" in STRESS else STRESS
     amb, out = [], []
     for tok in re.split(r"([^\w']+)", text):
         if not tok or not re.match(r"[А-Яа-яЁё']", tok):
@@ -31,8 +65,18 @@ def ru_stress_example(text, STRESS, extra):
         low = tok.lower()
         if ru_vowels(low) <= 1 or "ё" in low:
             out.append(tok); continue
+        if low.replace("ё", "е") in MANUAL_STRESS:
+            c = MANUAL_STRESS[low.replace("ё", "е")]
+            out.append(c if tok.islower() else c[0].upper() + c[1:])
+            continue
         cands = set(STRESS.get(low.replace("ё", "е"), set())) | extra.get(low, set())
         cands = {c for c in cands if ru_vowels(c) > 1}
+        if any(ru_count_stress(c) == 1 for c in cands):
+            cands = {c for c in cands if ru_count_stress(c) == 1}
+        if len(cands) > 1:
+            d = ru_disambiguate(tok, cands, tagged)
+            if d:
+                cands = {d}
         if len(cands) == 1:
             c = next(iter(cands))
             out.append(c if tok.islower() else c[0].upper() + c[1:])
@@ -107,6 +151,8 @@ def finalize(lang, grammar_mod=None):
             if lang == "fr":
                 toks_plain = {p for t in toks for p in re.split(r"['’-]", t) if p} | set(toks)
             hit = toks_plain & fs_plain
+            if not hit and ContentNorm(lx["lemma"]) in ContentNorm(ex["text"]):
+                hit = {lx["lemma"]}
             if hit:
                 ex["highlight"] = sorted(hit, key=len, reverse=True)[0]
                 ex_checks.append("contiene una forma del lema")

@@ -28,6 +28,21 @@ def read_pilot(path, n_fields):
     return rows
 
 
+def dedupe(rows, pos_idx=1):
+    """Elimina entradas repetidas (mismo lema y categoría); conserva la primera."""
+    seen, out, dup = set(), [], []
+    for r in rows:
+        k = (r[0], r[pos_idx])
+        if k in seen:
+            dup.append(r[0])
+            continue
+        seen.add(k)
+        out.append(r)
+    if dup:
+        print(f"  duplicados omitidos ({len(dup)}): {', '.join(dup)}")
+    return out
+
+
 def parse_params(s):
     d = {}
     for kv in filter(None, s.split(";")):

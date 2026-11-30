@@ -1,0 +1,262 @@
+# Bloque 1 (b)
+участие|noun||participación|sociedad|Спасибо за участие.|Gracias por participar.|принима́ть уча́стие в + prep. = participar en.
+нужный|adj||necesario|adjetivos_comunes|Это очень нужная вещь.|Es una cosa muy necesaria.|Forma corta frecuente: ну́жен, нужна́, ну́жно.
+проект|noun||proyecto|trabajo|Мы работаем над новым проектом.|Trabajamos en un proyecto nuevo.|
+цель|noun||objetivo; meta|abstracto,trabajo|Какая у тебя цель?|¿Cuál es tu objetivo?|Femenino.
+использовать|verb||utilizar|verbos_comunes|Можно использовать словарь?|¿Se puede usar el diccionario?|Biaspectual.
+государство|noun||Estado|sociedad|Государство помогает семьям.|El Estado ayuda a las familias.|
+кроме|prep||excepto; además de|gramatical|Все пришли, кроме Ивана.|Vinieron todos menos Iván.|+ gen.
+готовый|adj||listo; preparado|adjetivos_comunes|Обед готов.|La comida está lista.|Forma corta: гото́в, гото́ва.
+действие|noun||acción|abstracto|Это первое действие пьесы.|Es el primer acto de la obra.|
+помочь|verb||ayudar|verbos_comunes|Помоги мне, пожалуйста.|Ayúdame, por favor.|Perfectivo; + dat.
+бог|noun||Dios; dios|sociedad,cultura|Слава богу!|¡Gracias a Dios!|Se pronuncia [box].
+полный|adj||lleno; completo|adjetivos_comunes,cantidad|Стакан полный.|El vaso está lleno.|
+клуб|noun||club|tiempo_libre,deporte|Он ходит в спортивный клуб.|Va a un club deportivo.|
+среди|prep||entre; en medio de|gramatical|Среди друзей я счастлив.|Entre amigos soy feliz.|+ gen.
+казаться|verb||parecer|verbos_comunes|Мне кажется, будет дождь.|Me parece que va a llover.|
+план|noun||plan|trabajo,tiempo|Какие у тебя планы на выходные?|¿Qué planes tienes para el fin de semana?|
+вернуться|verb||volver; regresar|verbos_comunes,viajes|Я вернусь в пять.|Volveré a las cinco.|Perfectivo.
+тип|noun||tipo|abstracto|Какой тип машины тебе нравится?|¿Qué tipo de coche te gusta?|
+песня|noun||canción|cultura,tiempo_libre|Это моя любимая песня.|Es mi canción favorita.|Gen. pl. пе́сен.
+правительство|noun||gobierno|sociedad|Правительство приняло новый закон.|El gobierno aprobó una nueva ley.|
+количество|noun||cantidad|cantidad|Большое количество людей.|Una gran cantidad de personas.|
+новость|noun||noticia|medios,comunicacion|У меня хорошая новость!|¡Tengo una buena noticia!|
+пора|noun||hora (es hora de); época|tiempo|Мне пора' домой.|Es hora de irme a casa.|
+территория|noun||territorio|lugares|Это частная территория.|Es una propiedad privada.|
+создать|verb||crear|verbos_comunes|Он создал свою компанию.|Creó su propia empresa.|Perfectivo.
+политический|adj||político|sociedad|Это политический вопрос.|Es una cuestión política.|
+период|noun||período|tiempo|Это был трудный период.|Fue un período difícil.|
+апрель|noun||abril|tiempo|В апреле тепло.|En abril hace buen tiempo.|Meses en minúscula.
+причина|noun||causa; motivo|abstracto|Какая причина?|¿Cuál es el motivo?|
+деятельность|noun||actividad|trabajo,sociedad|Это его основная деятельность.|Es su actividad principal.|
+девушка|noun||chica; novia|personas|Это моя девушка.|Es mi novia.|También para dirigirse a una camarera o dependienta joven.
+смерть|noun||muerte|salud,abstracto|Он боится смерти.|Le teme a la muerte.|
+глава|noun||capítulo; jefe|educacion,sociedad|Прочитай первую главу.|Lee el primer capítulo.|Como «jefe» es masculino gramatical en concordancia (глава́ сказа́л).
+либо|conj||o; o bien|gramatical|Либо ты, либо я.|O tú o yo.|
+сколько|adv||cuánto|gramatical,cantidad|Сколько тебе лет?|¿Cuántos años tienes?|+ gen.
+сезон|noun||temporada; estación|tiempo,deporte|Сейчас сезон дождей.|Ahora es la temporada de lluvias.|
+победа|noun||victoria|deporte,sociedad|Это наша победа!|¡Es nuestra victoria!|
+средство|noun||medio; remedio|abstracto|Это хорошее средство от кашля.|Es un buen remedio para la tos.|
+движение|noun||movimiento; tráfico|transporte,abstracto|В центре сильное движение.|En el centro hay mucho tráfico.|
+тысяча|noun||mil|numeros,cantidad|Это сто'ит тысячу рублей.|Cuesta mil rublos.|Se declina como sustantivo: + gen. pl.
+суд|noun||tribunal; juicio|sociedad|Дело передали в суд.|El caso pasó a los tribunales.|
+появиться|verb||aparecer|verbos_comunes|Он появился поздно вечером.|Apareció tarde por la noche.|Perfectivo.
+сентябрь|noun||septiembre|tiempo|Учёба начинается в сентябре.|Las clases empiezan en septiembre.|
+данные|noun||datos|tecnologia,abstracto|У нас нет данных.|No tenemos datos.|Adjetivo sustantivado plural.
+оказаться|verb||resultar; encontrarse|verbos_comunes|Он оказался хорошим человеком.|Resultó ser una buena persona.|Rige instrumental.
+производство|noun||producción; fabricación|economia,trabajo|Производство растёт.|La producción crece.|
+провести|verb||pasar (tiempo); realizar|verbos_comunes,tiempo|Мы провели отпуск на море.|Pasamos las vacaciones en el mar.|Perfectivo; pasado провёл.
+народ|noun||pueblo; gente|sociedad|Русский народ.|El pueblo ruso.|
+ряд|noun||fila; serie|lugares,cantidad|Мы сидим в первом ряду.|Estamos sentados en la primera fila.|Locativo в ряду́.
+известный|adj||conocido; famoso|adjetivos_comunes|Это известный писатель.|Es un escritor conocido.|
+увидеть|verb||ver|verbos_comunes|Я увидел его на улице.|Lo vi en la calle.|Perfectivo de ви́деть.
+важный|adj||importante|adjetivos_comunes|Это очень важно.|Es muy importante.|
+написать|verb||escribir|verbos_comunes,comunicacion|Напиши мне завтра.|Escríbeme mañana.|Perfectivo de писа́ть.
+разный|adj||diferente; diverso|adjetivos_comunes|У нас разные мнения.|Tenemos opiniones diferentes.|
+автор|noun||autor|cultura|Кто автор этой книги?|¿Quién es el autor de este libro?|
+условие|noun||condición|abstracto|Хорошие условия работы.|Buenas condiciones de trabajo.|
+ранний|adj||temprano; precoz|adjetivos_comunes,tiempo|Это был ранний утренний поезд.|Era un tren de primera hora de la mañana.|Declinación blanda.
+роль|noun||papel; rol|cultura,abstracto|Он играет главную роль.|Hace el papel principal.|
+третий|num||tercero|numeros,cantidad|Я живу на третьем этаже.|Vivo en el tercer piso.|Declinación especial: тре́тьего, тре́тья.
+показать|verb||mostrar; enseñar|verbos_comunes|Покажи мне фотографии.|Enséñame las fotos.|Perfectivo; з/ж: покажу́.
+рубль|noun||rublo|compras,economia|Сто рублей.|Cien rublos.|
+март|noun||marzo|tiempo|Восьмое марта.|El ocho de marzo.|
+общество|noun||sociedad|sociedad|Современное общество.|La sociedad moderna.|
+республика|noun||república|sociedad|Чешская Республика.|República Checa.|
+май|noun||mayo|tiempo|В мае цветут сады.|En mayo florecen los jardines.|
+образование|noun||educación; formación|educacion|У него высшее образование.|Tiene estudios superiores.|
+затем|adv||luego; después|adverbios,tiempo|Затем мы пошли в кафе.|Luego fuimos a una cafetería.|
+оно|pron||ello; él/ella (neutro)|gramatical|Где письмо? — Оно на столе.|¿Dónde está la carta? — Está en la mesa.|
+про|prep||sobre; acerca de (coloquial)|gramatical|Фильм про любовь.|Una película sobre el amor.|+ acus.
+сразу|adv||enseguida; de inmediato|adverbios,tiempo|Я сразу понял.|Lo entendí enseguida.|
+форма|noun||forma; uniforme|abstracto|Он в хорошей форме.|Está en buena forma.|
+экономический|adj||económico (de la economía)|economia|Экономический кризис.|La crisis económica.|Barato = дешёвый.
+великий|adj||grande; gran (ilustre)|adjetivos_comunes,cultura|Пётр Великий.|Pedro el Grande.|
+красный|adj||rojo|adjetivos_comunes,colores|Красная площадь.|La Plaza Roja.|
+сильный|adj||fuerte|adjetivos_comunes|Сильный ветер.|Viento fuerte.|
+класс|noun||clase; curso|educacion|Мой сын учится в пятом классе.|Mi hijo está en quinto curso.|Класс! = ¡genial! (coloquial).
+нельзя|adv||no se puede; está prohibido|gramatical|Здесь нельзя курить.|Aquí no se puede fumar.|
+снова|adv||de nuevo; otra vez|adverbios,tiempo|Он снова опоздал.|Ha vuelto a llegar tarde.|
+совсем|adv||completamente; del todo|adverbios,cantidad|Я совсем забыл!|¡Lo olvidé por completo!|
+информация|noun||información|medios,tecnologia|Спасибо за информацию.|Gracias por la información.|
+внимание|noun||atención|abstracto|Внимание, пожалуйста!|¡Atención, por favor!|
+посмотреть|verb||mirar; ver|verbos_comunes|Давай посмотрим фильм.|Veamos una película.|Perfectivo de смотре́ть.
+население|noun||población|sociedad|Население города — миллион человек.|La población de la ciudad es de un millón de personas.|
+пытаться|verb||intentar|verbos_comunes|Я пытаюсь понять.|Intento entender.|
+близкий|adj||cercano; íntimo|adjetivos_comunes|Это мой близкий друг.|Es un amigo íntimo.|
+жена|noun||esposa; mujer|familia|Моя жена из Испании.|Mi mujer es de España.|Pl. жёны.
+состояние|noun||estado; condición|abstracto,salud|Состояние больного хорошее.|El estado del enfermo es bueno.|
+правда|noun||verdad|abstracto|Это правда?|¿Es verdad?|
+никакой|pron||ninguno|gramatical|У меня нет никаких проблем.|No tengo ningún problema.|
+узнать|verb||enterarse; reconocer|verbos_comunes|Я тебя не узнал!|¡No te reconocí!|Perfectivo de узнава́ть.
+происходить|verb||ocurrir; suceder|verbos_comunes|Что происходит?|¿Qué está pasando?|
+порядок|noun||orden|abstracto,casa|Всё в порядке.|Todo está en orden.|Vocal móvil: поря́дка.
+куда|adv||adónde|gramatical,lugares|Куда ты идёшь?|¿Adónde vas?|Dirección; где = dónde (ubicación).
+собственный|adj||propio|adjetivos_comunes|У него собственный бизнес.|Tiene su propio negocio.|
+пять|num||cinco|numeros,cantidad|Пять минут.|Cinco minutos.|+ gen. pl.
+называть|verb||llamar; nombrar|verbos_comunes,comunicacion|Как вы называете этот цветок?|¿Cómo llamáis a esta flor?|
+парень|noun||chico; novio|personas|Её парень очень высокий.|Su novio es muy alto.|Vocal móvil: па́рня.
+вести|verb||llevar; conducir|verbos_comunes|Он ведёт машину.|Conduce el coche.|Unidireccional; веду́, ведёшь; pasado вёл.
+пара|noun||par; pareja|cantidad,personas|Пара минут.|Un par de minutos.|
+тело|noun||cuerpo|cuerpo|Человеческое тело.|El cuerpo humano.|Pl. тела́.
+процесс|noun||proceso|abstracto|Это долгий процесс.|Es un proceso largo.|
+местный|adj||local|adjetivos_comunes,lugares|Местное время.|Hora local.|
+житель|noun||habitante|personas,ciudad|Жители города.|Los habitantes de la ciudad.|
+оба|num||ambos|numeros,cantidad|Оба брата врачи.|Ambos hermanos son médicos.|Fem. о́бе.
+американский|adj||estadounidense; americano|adjetivos_comunes|Американский фильм.|Una película estadounidense.|
+наука|noun||ciencia|educacion|Наука и техника.|Ciencia y técnica.|
+рассказать|verb||contar; relatar|verbos_comunes,comunicacion|Расскажи мне всё.|Cuéntamelo todo.|Perfectivo.
+свет|noun||luz; mundo|casa,naturaleza|Включи свет.|Enciende la luz.|
+назвать|verb||llamar; nombrar|verbos_comunes|Как вы назвали сына?|¿Qué nombre le pusisteis a vuestro hijo?|Perfectivo.
+счёт|noun||cuenta; marcador|compras,deporte|Принесите счёт, пожалуйста.|La cuenta, por favor.|
+февраль|noun||febrero|tiempo|В феврале холодно.|En febrero hace frío.|Acento final: февраля́.
+январь|noun||enero|tiempo|Новый год — первого января.|Año Nuevo es el uno de enero.|Acento final: января́.
+министр|noun||ministro|sociedad|Министр культуры.|El ministro de Cultura.|
+политика|noun||política|sociedad|Я не интересуюсь политикой.|No me interesa la política.|
+армия|noun||ejército|sociedad|Он служил в армии.|Sirvió en el ejército.|
+душа|noun||alma|emociones|Он поёт от души.|Canta con el alma.|
+культура|noun||cultura|cultura|Русская культура.|La cultura rusa.|
+нравиться|verb||gustar|verbos_comunes,emociones|Мне нравится эта музыка.|Me gusta esta música.|Construcción como en español: мне нравится + nom.
+служба|noun||servicio|trabajo,sociedad|Служба поддержки.|Servicio de atención al cliente.|
+здание|noun||edificio|ciudad|Это красивое здание.|Es un edificio bonito.|
+заниматься|verb||dedicarse a; estudiar; hacer (deporte)|verbos_comunes,tiempo_libre|Я занимаюсь спортом.|Hago deporte.|Rige instrumental.
+современный|adj||moderno; contemporáneo|adjetivos_comunes|Современное искусство.|Arte contemporáneo.|
+правило|noun||regla; norma|educacion,abstracto|Это важное пра'вило.|Es una regla importante.|
+мнение|noun||opinión|comunicacion,abstracto|По моему мнению, это хорошо.|En mi opinión, está bien.|
+уйти|verb||irse; marcharse|verbos_comunes|Он уже ушёл.|Ya se ha ido.|Perfectivo; pasado ушёл.
+белый|adj||blanco|adjetivos_comunes,colores|Белый снег.|Nieve blanca.|
+слишком|adv||demasiado|adverbios,cantidad|Это слишком дорого.|Es demasiado caro.|
+встреча|noun||encuentro; reunión|trabajo,sociedad|У меня встреча в три часа'.|Tengo una reunión a las tres.|
+список|noun||lista|abstracto|Список покупок.|La lista de la compra.|Vocal móvil: спи́ска.
+бывший|adj||antiguo; ex-|adjetivos_comunes|Мой бывший муж.|Mi exmarido.|
+нога|noun||pierna; pie|cuerpo|У меня болит нога.|Me duele la pierna.|Acento móvil: но́гу, но́ги.
+ответ|noun||respuesta|comunicacion|Жду твоего ответа.|Espero tu respuesta.|
+иногда|adv||a veces|adverbios,tiempo|Иногда я хожу в театр.|A veces voy al teatro.|
+вещь|noun||cosa; objeto|casa,abstracto|Где мои вещи?|¿Dónde están mis cosas?|Femenino.
+статья|noun||artículo|medios|Я прочитал интересную статью.|He leído un artículo interesante.|
+искать|verb||buscar|verbos_comunes|Я ищу работу.|Busco trabajo.|ск/щ: ищу́, и́щешь.
+событие|noun||acontecimiento|sociedad|Это важное событие.|Es un acontecimiento importante.|
+чёрный|adj||negro|adjetivos_comunes,colores|Чёрный кофе.|Café solo.|
+умереть|verb||morir|verbos_comunes,salud|Его дедушка умер в прошлом году'.|Su abuelo murió el año pasado.|Perfectivo; pasado у́мер, умерла́.
+идея|noun||idea|abstracto|Хорошая идея!|¡Buena idea!|
+четыре|num||cuatro|numeros,cantidad|Четыре часа'.|Las cuatro.|+ gen. sg.
+октябрь|noun||octubre|tiempo|Я родился в октябре.|Nací en octubre.|Acento final: октября́.
+становиться|verb||hacerse; volverse|verbos_comunes|Становится холодно.|Empieza a hacer frío.|Imperfectivo de стать.
+основной|adj||principal; básico|adjetivos_comunes|Основная идея.|La idea principal.|
+курс|noun||curso; rumbo; tipo de cambio|educacion,economia|Я на втором курсе.|Estoy en segundo de carrera.|
+давно|adv||hace mucho; desde hace mucho|adverbios,tiempo|Я давно тебя не видел.|Hace mucho que no te veo.|
+зачем|adv||para qué|gramatical|Зачем ты это сделал?|¿Para qué lo hiciste?|
+рядом|adv||al lado; cerca|adverbios,lugares|Магазин рядом.|La tienda está al lado.|рядом с + instr.
+точно|adv||exactamente; seguro|adverbios|Точно!|¡Exacto!|
+часто|adv||a menudo|adverbios,tiempo|Я часто вижу его.|Lo veo a menudo.|
+июнь|noun||junio|tiempo|В июне начинается лето.|En junio empieza el verano.|
+смысл|noun||sentido; significado|abstracto|В этом нет смысла.|Eso no tiene sentido.|
+начаться|verb||empezar (algo)|verbos_comunes,tiempo|Фильм уже начался'.|La película ya ha empezado.|Perfectivo; sujeto = la cosa que empieza.
+голос|noun||voz; voto|cuerpo,comunicacion|У неё красивый голос.|Tiene una voz bonita.|Pl. голоса́.
+задача|noun||tarea; problema|trabajo,educacion|Это трудная задача.|Es una tarea difícil.|
+надеяться|verb||esperar (tener esperanza)|verbos_comunes,emociones|Надеюсь, ты прав.|Espero que tengas razón.|надеяться на + acus.
+ситуация|noun||situación|abstracto|Сложная ситуация.|Una situación complicada.|
+быстро|adv||rápido; deprisa|adverbios|Он быстро бегает.|Corre rápido.|
+действительно|adv||de verdad; realmente|adverbios|Это действительно так.|Realmente es así.|
+небольшой|adj||pequeño; no muy grande|adjetivos_comunes,cantidad|Небольшой город.|Una ciudad pequeña.|
+герой|noun||héroe; protagonista|cultura|Главный герой романа.|El protagonista de la novela.|
+добрый|adj||bueno; amable|adjetivos_comunes,emociones|Добрый день!|¡Buenos días! (por el día)|
+открыть|verb||abrir|verbos_comunes,casa|Открой окно.|Abre la ventana.|Perfectivo de открыва́ть.
+поле|noun||campo|naturaleza|Футбольное поле.|Campo de fútbol.|Pl. поля́.
+изменение|noun||cambio|abstracto|Изменения в расписании.|Cambios en el horario.|
+журнал|noun||revista|medios|Я читаю журнал.|Leo una revista.|Falso amigo: no es «periódico» (= газе́та).
+век|noun||siglo|tiempo|Двадцатый век.|El siglo veinte.|
+достаточно|adv||suficiente; bastante|adverbios,cantidad|Достаточно!|¡Basta!|
+июль|noun||julio|tiempo|В июле жарко.|En julio hace calor.|
+банк|noun||banco|economia,ciudad|Я иду в банк.|Voy al banco.|
+полиция|noun||policía|sociedad|Вызовите полицию!|¡Llamen a la policía!|
+простой|adj||sencillo; simple|adjetivos_comunes|Это простой вопрос.|Es una pregunta sencilla.|
+поставить|verb||poner (de pie); colocar|verbos_comunes,casa|Поставь чашку на стол.|Pon la taza en la mesa.|Perfectivo de ста́вить.
+существовать|verb||existir|verbos_comunes|Такой проблемы не существует.|Ese problema no existe.|
+впервые|adv||por primera vez|adverbios,tiempo|Я впервые в Москве.|Estoy en Moscú por primera vez.|
+пусть|part||que (+ deseo); deja que|gramatical|Пусть он придёт.|Que venga.|
+большинство|noun||mayoría|cantidad|Большинство людей согласны.|La mayoría de la gente está de acuerdo.|
+принимать|verb||aceptar; recibir; tomar|verbos_comunes,salud|Я принимаю лека'рство.|Tomo un medicamento.|
+восток|noun||este; oriente|lugares|Солнце встаёт на востоке.|El sol sale por el este.|
+средний|adj||medio; mediano|adjetivos_comunes|Средний класс.|La clase media.|
+музыка|noun||música|cultura,tiempo_libre|Я люблю классическую музыку.|Me encanta la música clásica.|
+просить|verb||pedir|verbos_comunes,comunicacion|Прошу тебя, помоги.|Te lo ruego, ayúdame.|с/ш: прошу́.
+факт|noun||hecho|abstracto|Это факт.|Es un hecho.|
+завод|noun||fábrica|trabajo,economia|Он работает на заводе.|Trabaja en una fábrica.|Se usa con на.
+экономика|noun||economía|economia|Экономика страны растёт.|La economía del país crece.|
+искусство|noun||arte|cultura|Современное искусство.|Arte moderno.|
+мысль|noun||pensamiento; idea|abstracto|Хорошая мысль!|¡Buena idea!|
+газета|noun||periódico|medios|Папа читает газету.|Papá lee el periódico.|
+немного|adv||un poco|adverbios,cantidad|Я немного устал.|Estoy un poco cansado.|
+тема|noun||tema|comunicacion,educacion|Это интересная тема.|Es un tema interesante.|
+положение|noun||situación; posición|abstracto|Трудное положение.|Una situación difícil.|
+чувствовать|verb||sentir|verbos_comunes,emociones|Я чувствую себя хорошо.|Me siento bien.|La primera в no se pronuncia: [ˈt͡ɕustvəvətʲ].
+площадь|noun||plaza; superficie|ciudad|Красная площадь.|La Plaza Roja.|
+действовать|verb||actuar; funcionar|verbos_comunes|Лека'рство уже действует.|El medicamento ya hace efecto.|
+море|noun||mar|naturaleza,viajes|Мы поедем на море.|Iremos al mar.|Pl. моря́.
+продолжать|verb||continuar|verbos_comunes|Продолжай!|¡Continúa!|
+чувство|noun||sentimiento|emociones|Чувство юмора.|Sentido del humor.|La в no se pronuncia.
+документ|noun||documento|trabajo,viajes|Покажите ваши документы.|Muestre sus documentos.|
+направление|noun||dirección|lugares,transporte|В каком направлении?|¿En qué dirección?|
+оружие|noun||arma; armamento|sociedad|Оружие запрещено.|Las armas están prohibidas.|
+бояться|verb||tener miedo|verbos_comunes,emociones|Я боюсь собак.|Tengo miedo a los perros.|Rige genitivo.
+игрок|noun||jugador|deporte|Лучший игрок команды.|El mejor jugador del equipo.|Acento final: игрока́.
+значение|noun||significado; importancia|comunicacion,abstracto|Какое значение у этого слова?|¿Qué significado tiene esta palabra?|
+размер|noun||tamaño; talla|compras,cantidad|Какой у вас размер?|¿Cuál es su talla?|
+интернет|noun||internet|tecnologia|Здесь есть интернет?|¿Hay internet aquí?|
+телефон|noun||teléfono|tecnologia,comunicacion|Какой у тебя номер телефона?|¿Cuál es tu número de teléfono?|
+квартира|noun||piso; apartamento|casa|Мы снимаем квартиру.|Alquilamos un piso.|
+родитель|noun||padre o madre; (pl.) padres|familia|Мои родители живут в деревне.|Mis padres viven en el pueblo.|Casi siempre en plural: роди́тели.
+способ|noun||modo; manera|abstracto|Это лучший способ.|Es la mejor manera.|
+наконец|adv||por fin|adverbios,tiempo|Наконец ты пришёл!|¡Por fin has llegado!|
+верить|verb||creer|verbos_comunes,abstracto|Я тебе верю.|Te creo.|+ dat.; верить в + acus. (creer en).
+звезда|noun||estrella|naturaleza,cultura|На не'бе много звёзд.|Hay muchas estrellas en el cielo.|Pl. звёзды, gen. звёзд.
+номер|noun||número; habitación (de hotel)|numeros,viajes|Номер в гостинице.|Habitación de hotel.|Pl. номера́.
+детский|adj||infantil; de niños|adjetivos_comunes,familia|Детский сад.|Guardería (jardín de infancia).|
+рабочий|adj||laboral; de trabajo|trabajo|Рабочий день.|Jornada laboral.|Como sustantivo: obrero.
+забыть|verb||olvidar|verbos_comunes|Я забыл ключи дома.|Me olvidé las llaves en casa.|Perfectivo de забыва́ть.
+директор|noun||director|trabajo|Директор школы.|El director del colegio.|Pl. директора́.
+получать|verb||recibir|verbos_comunes|Я получаю много писем.|Recibo muchas cartas.|
+карта|noun||mapa; tarjeta|viajes,compras|Можно заплатить картой?|¿Se puede pagar con tarjeta?|
+память|noun||memoria; recuerdo|abstracto|У меня плохая память.|Tengo mala memoria.|Femenino.
+будущее|noun||futuro|tiempo|Я думаю о будущем.|Pienso en el futuro.|Adjetivo sustantivado.
+девочка|noun||niña|personas,familia|Маленькая девочка.|Una niña pequeña.|
+выходить|verb||salir|verbos_comunes|Я выхожу' на следующей остановке.|Me bajo en la próxima parada.|д/ж: выхожу́.
+ходить|verb||ir (a pie, varias veces); andar|verbos_comunes|Я хожу в бассейн.|Voy a la piscina (habitualmente).|Multidireccional; д/ж: хожу́.
+интерес|noun||interés|abstracto|С интересом.|Con interés.|
+письмо|noun||carta|comunicacion|Я пишу письмо.|Escribo una carta.|Pl. пи́сьма, gen. пи́сем.
+муж|noun||marido|familia|Мой муж врач.|Mi marido es médico.|Pl. irregular: мужья́.
+доллар|noun||dólar|economia,compras|Сто долларов.|Cien dólares.|
+огромный|adj||enorme|adjetivos_comunes,cantidad|Огромный дом.|Una casa enorme.|
+оставить|verb||dejar|verbos_comunes|Оставь меня в покое.|Déjame en paz.|Perfectivo; в/вл: оставлю.
+опять|adv||otra vez|adverbios,tiempo|Опять дождь!|¡Otra vez lluvia!|
+скоро|adv||pronto|adverbios,tiempo|Скоро лето.|Pronto llegará el verano.|
+чуть|adv||apenas; un poco|adverbios,cantidad|Подожди чуть-чуть.|Espera un poquito.|
+выход|noun||salida|lugares,transporte|Где выход?|¿Dónde está la salida?|
+спорт|noun||deporte|deporte|Я люблю спорт.|Me encanta el deporte.|
+вечер|noun||tarde; noche|tiempo|Добрый вечер!|¡Buenas tardes/noches!|Pl. вечера́. Вечером = por la tarde.
+продукт|noun||producto; (pl.) alimentos|comida,compras|Я купил продукты.|He comprado comida.|
+миллион|noun||millón|numeros,cantidad|Миллион рублей.|Un millón de rublos.|
+собираться|verb||reunirse; disponerse a|verbos_comunes|Я собираюсь в отпуск.|Me preparo para irme de vacaciones.|
+обычно|adv||normalmente|adverbios,tiempo|Обычно я встаю в семь.|Normalmente me levanto a las siete.|
+приехать|verb||llegar (en vehículo)|verbos_comunes,viajes|Он приехал вчера.|Llegó ayer.|Perfectivo; приеду, приедешь.
+предложение|noun||propuesta; oración (gramática)|comunicacion|У меня есть предложение.|Tengo una propuesta.|
+название|noun||nombre (de cosa); título|comunicacion|Название фильма.|El título de la película.|
+особенно|adv||especialmente|adverbios|Мне особенно нравится зима.|Me gusta especialmente el invierno.|
+предложить|verb||proponer; ofrecer|verbos_comunes|Я хочу предложить тост.|Quiero proponer un brindis.|Perfectivo.
+возраст|noun||edad|personas|В каком возрасте?|¿A qué edad?|
+театр|noun||teatro|cultura|Мы идём в театр.|Vamos al teatro.|
+свобода|noun||libertad|sociedad|Свобода слова.|Libertad de expresión.|
+речь|noun||habla; discurso|comunicacion|Он произнёс речь.|Pronunció un discurso.|Femenino.
+безопасность|noun||seguridad|sociedad|Безопасность прежде всего.|La seguridad ante todo.|
+половина|noun||mitad|cantidad|Половина пятого.|Las cuatro y media.|
+рынок|noun||mercado|compras,economia|Я покупаю овощи на рынке.|Compro la verdura en el mercado.|Vocal móvil: ры́нка.
+автомобиль|noun||automóvil|transporte|Новый автомобиль.|Un coche nuevo.|
+успех|noun||éxito|abstracto,trabajo|Желаю успехов!|¡Te deseo éxito!|
+дверь|noun||puerta|casa|Закрой дверь.|Cierra la puerta.|Femenino; в двери́ (locativo).
+свободный|adj||libre|adjetivos_comunes|Это место свободно?|¿Está libre este sitio?|
+лето|noun||verano|tiempo,naturaleza|Летом мы ездим на море.|En verano vamos al mar.|Летом = en verano.
+особый|adj||especial; particular|adjetivos_comunes|Особый случай.|Un caso especial.|
+доктор|noun||doctor; médico|salud|Позовите доктора!|¡Llamen a un médico!|Pl. доктора́.
+живой|adj||vivo|adjetivos_comunes|Рыба ещё живая.|El pez todavía está vivo.|
+долго|adv||mucho tiempo|adverbios,tiempo|Я долго ждал.|Esperé mucho tiempo.|
