@@ -1,0 +1,8 @@
+12-01 00:18:48.061  5058  5076 I TestRunner: started: examsPerLanguage(com.lingua.app.RepositoryTest)
+12-01 00:18:48.066  5058  5069 I zygote64: Background concurrent copying GC freed 218158(6MB) AllocSpace objects, 11(220KB) LOS objects, 37% free, 9MB/15MB, paused 705us total 115.781ms
+12-01 00:18:48.073  1776  5158 I native  : fst-model.cc:323 Created LM accumulator /data/user/0/com.google.android.inputmethod.latin/files/cache/en_US_d3.dict.20170404.lm.acc
+12-01 00:18:48.099  1776  5158 I native  : proto-store.cc:43 File not found: '/data/user/0/com.google.android.inputmethod.latin/files/personal/adapt_state.en.dat'.
+12-01 00:18:48.099  1776  5158 I native  : (This might be OK for example when a language is being loaded for the first time.)
+12-01 00:18:48.104  1776  5158 I native  : blacklist-assembly.cc:112 LoadBlacklist en
+12-01 00:18:48.105  1776  5158 I native  : blacklist.cc:212 No blacklist file for a language. (This is OK if the language is loaded for the first time.) /data/user/0/com.google.android.inputmethod.latin/files/personal/blacklist.en_us.list
+12-01 00:18:48.108  5058  5076 I TestRunner: finished: examsPerLanguage(com.lingua.app.RepositoryTest)

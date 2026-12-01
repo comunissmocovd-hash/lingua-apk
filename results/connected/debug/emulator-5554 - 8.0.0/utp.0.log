@@ -1,0 +1,72 @@
+INFO: Constructing runner from config.
+INFO: Configuring Android Instrumentation driver: android_instrumentation_runtime {
+  instrumentation_info {
+    app_package: "com.lingua.app"
+    test_package: "com.lingua.app.test"
+    test_runner_class: "androidx.test.runner.AndroidJUnitRunner"
+  }
+  instrumentation_args {
+    args_map {
+      key: "additionalTestOutputDir"
+      value: "/storage/emulated/0/Android/data/com.lingua.app/files/test_data"
+    }
+  }
+}
+am_instrument_timeout: 31536000
+
+INFO: Configuring AndroidTestApkInstallerPlugin: apks_to_install {
+  apk_paths: "/home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/apk/debug/app-debug.apk"
+  install_options {
+  }
+  uninstall_after_test: true
+}
+apks_to_install {
+  apk_paths: "/home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk"
+  install_options {
+  }
+  uninstall_after_test: true
+}
+
+INFO: No installables found in test fixture. Nothing to install.
+INFO: Installing [/home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/apk/debug/app-debug.apk] on device emulator-5554.
+INFO: Installing [/home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/apk/androidTest/debug/app-debug-androidTest.apk] on device emulator-5554.
+INFO: Start logcat streaming.
+INFO: Running Android Instrumentation driver.
+INFO: Copying files from device to host: /storage/emulated/0/Android/data/com.lingua.app/files/test_data to /home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 8.0.0
+INFO: Copying /storage/emulated/0/Android/data/com.lingua.app/files/test_data/00_arranque.png to /home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 8.0.0/00_arranque.png
+INFO: Copying /storage/emulated/0/Android/data/com.lingua.app/files/test_data/01_inicio.png to /home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 8.0.0/01_inicio.png
+INFO: Copying /storage/emulated/0/Android/data/com.lingua.app/files/test_data/02_lexico_el.png to /home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 8.0.0/02_lexico_el.png
+INFO: Copying /storage/emulated/0/Android/data/com.lingua.app/files/test_data/02a_lexico_inicio.png to /home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 8.0.0/02a_lexico_inicio.png
+INFO: Copying /storage/emulated/0/Android/data/com.lingua.app/files/test_data/03_ficha_anthropos.png to /home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 8.0.0/03_ficha_anthropos.png
+INFO: Copying /storage/emulated/0/Android/data/com.lingua.app/files/test_data/04_ficha_chelovek.png to /home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 8.0.0/04_ficha_chelovek.png
+INFO: Copying /storage/emulated/0/Android/data/com.lingua.app/files/test_data/04b_declinacion_chelovek.png to /home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 8.0.0/04b_declinacion_chelovek.png
+INFO: Copying /storage/emulated/0/Android/data/com.lingua.app/files/test_data/05_tema_alfabeto.png to /home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 8.0.0/05_tema_alfabeto.png
+INFO: Copying /storage/emulated/0/Android/data/com.lingua.app/files/test_data/06_buscar_hermana.png to /home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 8.0.0/06_buscar_hermana.png
+INFO: Copying /storage/emulated/0/Android/data/com.lingua.app/files/test_data/06b_grafo_aoristo.png to /home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 8.0.0/06b_grafo_aoristo.png
+INFO: Copying /storage/emulated/0/Android/data/com.lingua.app/files/test_data/06c_grafo_pasiva.png to /home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 8.0.0/06c_grafo_pasiva.png
+INFO: Copying /storage/emulated/0/Android/data/com.lingua.app/files/test_data/07_ajustes_oscuro.png to /home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 8.0.0/07_ajustes_oscuro.png
+INFO: Copying /storage/emulated/0/Android/data/com.lingua.app/files/test_data/08_ficha_etre_oscuro.png to /home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 8.0.0/08_ficha_etre_oscuro.png
+INFO: Copying /storage/emulated/0/Android/data/com.lingua.app/files/test_data/09_etre_subjuntivo.png to /home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 8.0.0/09_etre_subjuntivo.png
+INFO: Copying /storage/emulated/0/Android/data/com.lingua.app/files/test_data/10_expresiones_fr.png to /home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 8.0.0/10_expresiones_fr.png
+INFO: Copying /storage/emulated/0/Android/data/com.lingua.app/files/test_data/20_practicar.png to /home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 8.0.0/20_practicar.png
+INFO: Copying /storage/emulated/0/Android/data/com.lingua.app/files/test_data/21_repaso_pregunta.png to /home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 8.0.0/21_repaso_pregunta.png
+INFO: Copying /storage/emulated/0/Android/data/com.lingua.app/files/test_data/22_repaso_respuesta.png to /home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 8.0.0/22_repaso_respuesta.png
+INFO: Copying /storage/emulated/0/Android/data/com.lingua.app/files/test_data/23_quiz_config.png to /home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 8.0.0/23_quiz_config.png
+INFO: Copying /storage/emulated/0/Android/data/com.lingua.app/files/test_data/24_quiz_pregunta.png to /home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 8.0.0/24_quiz_pregunta.png
+INFO: Copying /storage/emulated/0/Android/data/com.lingua.app/files/test_data/25_quiz_resultado.png to /home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 8.0.0/25_quiz_resultado.png
+INFO: Copying /storage/emulated/0/Android/data/com.lingua.app/files/test_data/26_progreso.png to /home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 8.0.0/26_progreso.png
+INFO: Copying /storage/emulated/0/Android/data/com.lingua.app/files/test_data/27_progreso_copia.png to /home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 8.0.0/27_progreso_copia.png
+INFO: Copying /storage/emulated/0/Android/data/com.lingua.app/files/test_data/28_examenes_fr.png to /home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 8.0.0/28_examenes_fr.png
+INFO: Copying /storage/emulated/0/Android/data/com.lingua.app/files/test_data/29_examen_delf_b1.png to /home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 8.0.0/29_examen_delf_b1.png
+INFO: Copying /storage/emulated/0/Android/data/com.lingua.app/files/test_data/30_examen_aprobado.png to /home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 8.0.0/30_examen_aprobado.png
+INFO: Copying /storage/emulated/0/Android/data/com.lingua.app/files/test_data/31_simulacro.png to /home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 8.0.0/31_simulacro.png
+INFO: Copying /storage/emulated/0/Android/data/com.lingua.app/files/test_data/32_examenes_ru.png to /home/runner/work/lingua-apk/lingua-apk/android/app/build/outputs/connected_android_test_additional_output/debugAndroidTest/connected/emulator-5554 - 8.0.0/32_examenes_ru.png
+INFO: Stop logcat streaming.
+INFO: Uninstalling com.lingua.app for device emulator-5554.
+INFO: Uninstalling com.lingua.app.test for device emulator-5554.
+INFO: Execute com.lingua.app.PracticeFlowTest.reviewQuizProgressAndExams: PASSED
+INFO: Execute com.lingua.app.RepositoryTest.searchByInflectedFormAndGloss: PASSED
+INFO: Execute com.lingua.app.RepositoryTest.lexemeDetailAndGrammar: PASSED
+INFO: Execute com.lingua.app.RepositoryTest.countsPerLanguage: PASSED
+INFO: Execute com.lingua.app.RepositoryTest.examsPerLanguage: PASSED
+INFO: Execute com.lingua.app.UiSmokeTest.navigateMainScreens: PASSED

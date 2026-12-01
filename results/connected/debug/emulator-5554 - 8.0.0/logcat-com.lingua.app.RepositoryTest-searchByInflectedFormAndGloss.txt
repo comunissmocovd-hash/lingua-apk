@@ -1,0 +1,3 @@
+12-01 00:18:47.601  5058  5076 I TestRunner: started: searchByInflectedFormAndGloss(com.lingua.app.RepositoryTest)
+12-01 00:18:47.613  2522  2628 D EGL_emulation: eglMakeCurrent: 0x7165198872a0: ver 3 0 (tinfo 0x716519d48500)
+12-01 00:18:47.622  5058  5076 I TestRunner: finished: searchByInflectedFormAndGloss(com.lingua.app.RepositoryTest)

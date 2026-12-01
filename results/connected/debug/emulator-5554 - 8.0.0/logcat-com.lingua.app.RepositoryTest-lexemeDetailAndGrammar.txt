@@ -1,0 +1,8 @@
+12-01 00:18:47.633  5058  5076 I TestRunner: started: lexemeDetailAndGrammar(com.lingua.app.RepositoryTest)
+12-01 00:18:47.657  2614  2614 I MicroDetectionWorker: #updateMicroDetector [detectionMode: [mDetectionMode: [1]]]
+12-01 00:18:47.657  2614  2614 I MicroDetectionWorker: #startMicroDetector [speakerMode: 0]
+12-01 00:18:47.658  2614  2614 I AudioController: Using mInputStreamFactoryBuilder
+12-01 00:18:47.660  2614  2832 I zygote  : Deoptimizing void com.google.protobuf.bd.a(com.google.protobuf.bp, com.google.protobuf.bd) due to JIT inline cache
+12-01 00:18:47.662  2614  2817 I MicroRecognitionRunner: Starting detection.
+12-01 00:18:47.663  2614  2614 I MicroDetectionWorker: onReady
+12-01 00:18:47.664  5058  5076 I TestRunner: finished: lexemeDetailAndGrammar(com.lingua.app.RepositoryTest)
