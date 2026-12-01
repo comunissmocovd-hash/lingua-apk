@@ -1,0 +1,145 @@
+12-01 00:19:20.945  5954  5975 I TestRunner: started: countsPerLanguage(com.lingua.app.RepositoryTest)
+12-01 00:19:20.963   519  1704 I ImeTracker: com.google.android.apps.nexuslauncher:cb6e6c61: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-01 00:19:20.964   519  1704 I ImeTracker: com.google.android.apps.nexuslauncher:cb6e6c61: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-01 00:19:20.965  1525  1525 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3227
+12-01 00:19:20.967  1525  1525 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 0, unlocked = true
+12-01 00:19:20.967  1525  1525 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.google.android.apps.nexuslauncher fieldId=0 fieldName=null extras=null}, false)
+12-01 00:19:20.967  1525  1525 I GoogleInputMethodService: GoogleInputMethodService.shouldHideHeaderOnInitialState():4008 ShouldHideHeaderOnInitialState = false
+12-01 00:19:20.975  1759  2264 I A       : #enqueuePeriodicJob: running = false
+12-01 00:19:20.975  1759  2264 I A       : #scheduledRefresh: enable_prod_refresh is true but we have no valid refresh schedule
+12-01 00:19:20.977  1525  1525 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2087 repeatCheckTimes = 2, unlocked = true
+12-01 00:19:20.999  1759  2259 I A       : loading data on surface MinusOne.
+12-01 00:19:21.028  6139  6139 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@260e04
+12-01 00:19:21.031   839   879 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@59c96a
+12-01 00:19:21.032   519  1873 W InputManager-JNI: Input channel object '332f6b7 Splash Screen com.lingua.app.test (client)' was disposed without first being removed with the input manager!
+12-01 00:19:21.038  1759  1759 I A       : onApplyWindowInsets: systemWindowInsets=Insets{left=0, top=24, right=0, bottom=0}
+12-01 00:19:21.039  1759  1759 I A       : onApplyWindowInsets: systemWindowInsets=Insets{left=0, top=24, right=0, bottom=0}
+12-01 00:19:21.042   519   904 W InputManager-JNI: Input channel object '8f9e5c6 com.lingua.app.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+12-01 00:19:21.056  3072  3072 I DialerStatusSmsFetcher: com.android.voicemail.impl.sms.StatusSmsFetcher.onReceive:106 Request SMS successfully sent [CONTEXT enable_persistent_logger=true ]
+12-01 00:19:21.064  1759  1808 I earchbox:search: JIT allocated 64KB for compiled code of java.lang.Object com.google.android.apps.gsa.binaries.velvet.app.ala.e()
+12-01 00:19:21.079  5954  5961 I com.lingua.app: Background young concurrent copying GC freed 174008(6841KB) AllocSpace objects, 8(160KB) LOS objects, 45% free, 8543KB/15MB, paused 25us,12us total 130.648ms
+12-01 00:19:21.094  1759  1759 I A       : Created gRPC endpoint to "search" for service class com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService
+12-01 00:19:21.143  5954  5963 W System  : A resource failed to call close.
+12-01 00:19:21.144  1759  2233 W A       : Didn't find the session (MAIN_FEED, true)
+12-01 00:19:21.145  5382  5382 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.auth.account.data.service.START pkg=com.google.android.gms }
+12-01 00:19:21.146  5382  5382 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.auth.account.data.service.START pkg=com.google.android.gms }
+12-01 00:19:21.150  1759  2233 W A       : Didn't find the session (MAIN_FEED, false)
+12-01 00:19:21.151  5954  5963 W System  : A resource failed to call close.
+12-01 00:19:21.166  5954  5963 W System  : A resource failed to call release.
+12-01 00:19:21.169  1759  2259 W A       : RenderableStreamDataSource#loadData - failed precheck
+12-01 00:19:21.169  1759  2259 W A       : DiscoverPrecheckException(precheckFailureReason=com.google.android.apps.search.googleapp.discover.w.a.c@b3a5665)
+12-01 00:19:21.169  1759  2259 W A       : 	at com.google.android.apps.search.googleapp.discover.w.bb.d(PG:16)
+12-01 00:19:21.169  1759  2259 W A       : 	at com.google.android.apps.search.googleapp.discover.w.ap.invokeSuspend(PG:5)
+12-01 00:19:21.169  1759  2259 W A       : 	at com.google.android.apps.search.googleapp.discover.w.ap.invoke(PG:1)
+12-01 00:19:21.169  1759  2259 W A       : 	at kotlinx.coroutines.f.b.a(PG:1)
+12-01 00:19:21.169  1759  2259 W A       : 	at kotlinx.coroutines.m.a(PG:11)
+12-01 00:19:21.169  1759  2259 W A       : 	at com.google.android.apps.search.googleapp.discover.v.bb.f(PG:2)
+12-01 00:19:21.169  1759  2259 W A       : 	at com.google.android.apps.search.googleapp.discover.v.bb.d(PG:15)
+12-01 00:19:21.169  1759  2259 W A       : 	at com.google.android.apps.search.googleapp.discover.v.an.invokeSuspend(PG:1)
+12-01 00:19:21.169  1759  2259 W A       : 	at i.c.b.a.a.resumeWith(PG:4)
+12-01 00:19:21.169  1759  2259 W A       : 	at kotlinx.coroutines.bk.run(PG:14)
+12-01 00:19:21.169  1759  2259 W A       : 	at com.google.apps.tiktok.coroutines.f.run(PG:1)
+12-01 00:19:21.169  1759  2259 W A       : 	at com.google.android.libraries.i.ae.run(PG:1)
+12-01 00:19:21.169  1759  2259 W A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-01 00:19:21.169  1759  2259 W A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-01 00:19:21.169  1759  2259 W A       : 	at com.google.android.libraries.i.k.run(PG:2)
+12-01 00:19:21.169  1759  2259 W A       : 	at com.google.android.libraries.i.p.run(PG:4)
+12-01 00:19:21.169  1759  2259 W A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-01 00:19:21.193  1759  1759 I A       : StreamFragmentPeer#onPending
+12-01 00:19:21.199  1759  1759 I A       : #fetchAndStoreData() on surface MinusOne.
+12-01 00:19:21.206  1759  2259 W A       : Fetch failed. Renderable stream failure reason: USER_SIGNED_OUT
+12-01 00:19:21.206  1759  2259 W A       : DiscoverPrecheckException(precheckFailureReason=com.google.android.apps.search.googleapp.discover.w.a.c@b3a5665)
+12-01 00:19:21.206  1759  2259 W A       : 	at com.google.android.apps.search.googleapp.discover.w.bb.d(PG:16)
+12-01 00:19:21.206  1759  2259 W A       : 	at com.google.android.apps.search.googleapp.discover.w.ax.invokeSuspend(PG:5)
+12-01 00:19:21.206  1759  2259 W A       : 	at com.google.android.apps.search.googleapp.discover.w.ax.invoke(PG:1)
+12-01 00:19:21.206  1759  2259 W A       : 	at kotlinx.coroutines.f.b.a(PG:1)
+12-01 00:19:21.206  1759  2259 W A       : 	at kotlinx.coroutines.m.a(PG:11)
+12-01 00:19:21.206  1759  2259 W A       : 	at com.google.android.apps.search.googleapp.discover.w.bb.c(PG:2)
+12-01 00:19:21.206  1759  2259 W A       : 	at com.google.android.apps.search.googleapp.discover.v.am.invokeSuspend(PG:5)
+12-01 00:19:21.206  1759  2259 W A       : 	at com.google.android.apps.search.googleapp.discover.v.am.invoke(PG:1)
+12-01 00:19:21.206  1759  2259 W A       : 	at kotlinx.coroutines.f.b.a(PG:1)
+12-01 00:19:21.206  1759  2259 W A       : 	at kotlinx.coroutines.m.a(PG:11)
+12-01 00:19:21.206  1759  2259 W A       : 	at com.google.android.apps.search.googleapp.discover.v.al.invokeSuspend(PG:4)
+12-01 00:19:21.206  1759  2259 W A       : 	at i.c.b.a.a.resumeWith(PG:4)
+12-01 00:19:21.206  1759  2259 W A       : 	at kotlinx.coroutines.bk.run(PG:14)
+12-01 00:19:21.206  1759  2259 W A       : 	at com.google.apps.tiktok.coroutines.f.run(PG:1)
+12-01 00:19:21.206  1759  2259 W A       : 	at com.google.android.libraries.i.ae.run(PG:1)
+12-01 00:19:21.206  1759  2259 W A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-01 00:19:21.206  1759  2259 W A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-01 00:19:21.206  1759  2259 W A       : 	at com.google.android.libraries.i.k.run(PG:2)
+12-01 00:19:21.206  1759  2259 W A       : 	at com.google.android.libraries.i.p.run(PG:4)
+12-01 00:19:21.206  1759  2259 W A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-01 00:19:21.214  1759  2259 I A       : Creating in-process transport to InProcessServerAddress[com.google.android.googlequicksearchbox/OnDeviceServer[Hash:134917050]]
+12-01 00:19:21.219  1759  1759 W A       : Failed RenderableStream callback; SubscriptionCallbacks#onError(Throwable) called.
+12-01 00:19:21.219  1759  1759 W A       : com.google.android.apps.search.googleapp.discover.v.i: DiscoverPrecheckException(precheckFailureReason=com.google.android.apps.search.googleapp.discover.w.a.c@b3a5665)
+12-01 00:19:21.219  1759  1759 W A       : 	at com.google.android.apps.search.googleapp.discover.v.ak.a(PG:1)
+12-01 00:19:21.219  1759  1759 W A       : 	at com.google.android.apps.search.googleapp.discover.v.am.invokeSuspend(PG:17)
+12-01 00:19:21.219  1759  1759 W A       : 	at com.google.android.apps.search.googleapp.discover.v.am.invoke(PG:1)
+12-01 00:19:21.219  1759  1759 W A       : 	at kotlinx.coroutines.f.b.a(PG:1)
+12-01 00:19:21.219  1759  1759 W A       : 	at kotlinx.coroutines.m.a(PG:11)
+12-01 00:19:21.219  1759  1759 W A       : 	at com.google.android.apps.search.googleapp.discover.v.al.invokeSuspend(PG:4)
+12-01 00:19:21.219  1759  1759 W A       : 	at i.c.b.a.a.resumeWith(PG:4)
+12-01 00:19:21.219  1759  1759 W A       : 	at kotlinx.coroutines.bk.run(PG:14)
+12-01 00:19:21.219  1759  1759 W A       : 	at com.google.apps.tiktok.coroutines.f.run(PG:1)
+12-01 00:19:21.219  1759  1759 W A       : 	at com.google.android.libraries.i.ae.run(PG:1)
+12-01 00:19:21.219  1759  1759 W A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-01 00:19:21.219  1759  1759 W A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-01 00:19:21.219  1759  1759 W A       : 	at com.google.android.libraries.i.k.run(PG:2)
+12-01 00:19:21.219  1759  1759 W A       : 	at com.google.android.libraries.i.p.run(PG:4)
+12-01 00:19:21.219  1759  1759 W A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-01 00:19:21.219  1759  1759 W A       : Caused by: DiscoverPrecheckException(precheckFailureReason=com.google.android.apps.search.googleapp.discover.w.a.c@b3a5665)
+12-01 00:19:21.219  1759  1759 W A       : 	at com.google.android.apps.search.googleapp.discover.w.bb.d(PG:16)
+12-01 00:19:21.219  1759  1759 W A       : 	at com.google.android.apps.search.googleapp.discover.w.ax.invokeSuspend(PG:5)
+12-01 00:19:21.219  1759  1759 W A       : 	at com.google.android.apps.search.googleapp.discover.w.ax.invoke(PG:1)
+12-01 00:19:21.219  1759  1759 W A       : 	at kotlinx.coroutines.f.b.a(PG:1)
+12-01 00:19:21.219  1759  1759 W A       : 	at kotlinx.coroutines.m.a(PG:11)
+12-01 00:19:21.219  1759  1759 W A       : 	at com.google.android.apps.search.googleapp.discover.w.bb.c(PG:2)
+12-01 00:19:21.219  1759  1759 W A       : 	at com.google.android.apps.search.googleapp.discover.v.am.invokeSuspend(PG:5)
+12-01 00:19:21.219  1759  1759 W A       : 	... 13 more
+12-01 00:19:21.234  1759  2386 I A       : Using proto config with mendel
+12-01 00:19:21.237  1759  2386 W A       : Queue length for executor EventBus is now 11. Perhaps some tasks are too long, or the pool is too small.
+12-01 00:19:21.238  1759  1759 W View    : requestLayout() improperly called by android.widget.FrameLayout{312afed V.E...... ......ID 0,0-320,200 #7f0b0fee app:id/googleapp_discover_header_container} during layout: running second layout pass
+12-01 00:19:21.258  1759  1808 I earchbox:search: JIT allocated 65KB for compiled code of java.lang.Object com.google.android.apps.gsa.binaries.velvet.app.ala.d()
+12-01 00:19:21.274  1759  2386 I A       : Using proto config with mendel
+12-01 00:19:21.276  1759  2264 I A       : group apa_head_suggest present without account in *
+12-01 00:19:21.277  1759  2264 I A       : incrementApaDataDownloadStoreStatus(latency = PT0.046S, appVersion = 13.17.16.23, status = OK, locale = *, fileGroupnames = apa_head_suggest, accountScoped = false, localGroupsAvailable = false, timeSinceSearchBoot = Optional[PT2M48.503S] (ONE_TO_FIVE_MINUTES), timeSinceDataDownloadInit = PT1M34.154S (ONE_TO_FIVE_MINUTES))
+12-01 00:19:21.303  1759  1808 I earchbox:search: JIT allocated 50KB for compiled code of java.lang.Object com.google.android.apps.gsa.binaries.velvet.app.mw.a()
+12-01 00:19:21.406  5382  5388 I .gms.persistent: Background concurrent copying GC freed 464309(19MB) AllocSpace objects, 11(532KB) LOS objects, 49% free, 12MB/25MB, paused 28us,57us total 338.938ms
+12-01 00:19:21.425  1759  2264 I A       : GMSCore Auth returned 0 accounts.
+12-01 00:19:21.425  1759  2264 I A       : GoogleOwnersProvider returned 0 accounts.
+12-01 00:19:21.510  1525  1745 I SP      : Download stopped: next-word-predictor:tflite-nwp-be541314788c7304827a9710c3ac4edb, succeeded, size: 1950106
+12-01 00:19:21.516  1097  1097 D SearchTargetUtil:  query= size=15
+12-01 00:19:21.517  1097  1097 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=kenneth jouppi airplane forfeiture,group_id=web183218,response_id=1435fb40-ab2a-40e4-a6d0-db0b9f6548cd,support_query_builder=false,} searchAction=kenneth jouppi airplane forfeiture searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: f37c7fa5-91be-49f6-97f4-5b3f17a3896e
+12-01 00:19:21.517  1097  1097 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=delta pilots fatigue,group_id=web183218,response_id=1435fb40-ab2a-40e4-a6d0-db0b9f6548cd,support_query_builder=false,} searchAction=delta pilots fatigue searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: b3a6e9fa-237c-49e2-ad2e-4b9746a78cb5
+12-01 00:19:21.517  1097  1097 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=alcaraz tennis davis cup,group_id=web183218,response_id=1435fb40-ab2a-40e4-a6d0-db0b9f6548cd,support_query_builder=false,} searchAction=alcaraz tennis davis cup searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: c78925c8-facd-4928-99e0-4a5ccac4a018
+12-01 00:19:21.518  1097  1097 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=nvidia linux driver rust rewrite,group_id=web183218,response_id=1435fb40-ab2a-40e4-a6d0-db0b9f6548cd,support_query_builder=false,} searchAction=nvidia linux driver rust rewrite searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 376624a5-66ac-4113-8fab-29102093302b
+12-01 00:19:21.518  1097  1097 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=planets beyond neptune,group_id=web183218,response_id=1435fb40-ab2a-40e4-a6d0-db0b9f6548cd,support_query_builder=false,} searchAction=planets beyond neptune searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: dc0b05e1-3201-437f-9d2a-a08aeab134ce
+12-01 00:19:21.518  1097  1097 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=hp omen 35l rtx 5080 deal,group_id=web183218,response_id=1435fb40-ab2a-40e4-a6d0-db0b9f6548cd,support_query_builder=false,} searchAction=hp omen 35l rtx 5080 deal searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 70e2412b-849f-4fdd-b2eb-506ebe461f41
+12-01 00:19:21.519  1097  1097 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=sophie cunningham trade,group_id=web183218,response_id=1435fb40-ab2a-40e4-a6d0-db0b9f6548cd,support_query_builder=false,} searchAction=sophie cunningham trade searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 0841e929-f0f2-4de6-bc4c-39fdbdcd778b
+12-01 00:19:21.519  1097  1097 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=kade auberon cade skywalker,group_id=web183218,response_id=1435fb40-ab2a-40e4-a6d0-db0b9f6548cd,support_query_builder=false,} searchAction=kade auberon cade skywalker searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: bbb68437-1403-40ec-a6fd-1956b6ebe6ca
+12-01 00:19:21.519  1097  1097 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=dunkin donuts free coffee promo code,group_id=web183218,response_id=1435fb40-ab2a-40e4-a6d0-db0b9f6548cd,support_query_builder=false,} searchAction=dunkin donuts free coffee promo code searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 4b407fd3-6010-4772-af8b-60e07b1b0e35
+12-01 00:19:21.520  1097  1097 D SearchTargetUtil: layoutType=extra_tall_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{bitmap_url=data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIADAAMAMBIgACEQEDEQH/xAAaAAADAQEBAQAAAAAAAAAAAAADBAYFBwIB/8QANRAAAgIBAgQEAQoHAQAAAAAAAQIDBBEABRIxQVEGEyFhcSIjMkJTgZGSobEUQ1JyotHhB//EABgBAAMBAQAAAAAAAAAAAAAAAAQFBgMC/8QAKBEAAQIEBQMFAQAAAAAAAAAAAQACAwQREhMUIUHwBjFhIjJxgbEF/9oADAMBAAIRAxEAPwB3wFvbXqi0LLZnrR4jJ5vGOX4cvgRqns2YqsfHM2M8h31yPw3dNDd6VkHCpKFf+xvkn98/dq+8VyEXa6EnhVOIjv6n/Q006glGy82XNGjhX7355WEi8xGWnZFtoN6Xhai08aNxL8rhAPfPXWVa2Cq4by6jV5mwPMV+JfbI1o1rM/kYWM49tEmkmMPylx2x01O4nhNsBtO6h7Ff+BsSV7TxrIh/qGCO40PzK/20f5xq4oJRsyFbccD2Scp5iAlgOfPtp6o+3RytC23VJivaBQR+ntra3VBmoXIYhxF06surV7E91oLEjs5nrpLGWPohxhl/MDqV3Pb7G0brJUsD5yFsZ6OvQj2I1VbCwn8MWlUEz0JSyY+zfBOfv4jq16mhiLKsjs1p+HgS7+a6yKWO3Qtvj3Z7qpLMywscEEfscDOmKNLchcLW5GZB/Mx09vXH6aSO53a0/mk5f6gaNioHfI5acjvWJZUlWRsSD5wCMqnxGdQhBpVUIAW5sm2SXd3Z42CosJ4Sfqnln/I/hpur4Zubc8NgSmyTJwtjPovw16225ch2yNNvji8yRy7sQOILyB9xkNolOXfGeM25VA4uJvLfGOXpj/vXWzfaAUFFcS80+Fk/+h7fVtUkuNLFFag+jxtjzV6r7nqPv76jNo3iTbJZVqFc2VWFiwzj1+kB8CeffWbYuzW7DTWpGkkbmzHOvFXBv12bl5qZ+GRptno2WyxPp5ohMFt9+6rNySPb5jFZhdoGYmB0JHp2z3GntrqHc41WrG8VYHLyyHP4dzonjcywUY2SdoVMuEiUDMnock57Dp8PbGvtNufavDhn3QLKYq/mJPEvowxlVPvyGevt1XmVowPPYlF5l1LVIeKt6kr+IkXbZWiSjEIVI6nm2e/QevbRk8dbi6fNw0+MdSGwf11IySPLM8krZkdizN3JOTr5E31uQ10WAihWVV//2Q==,suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=true,is_personal=false,suggest_raw_text=benjamin netanyahu,group_id=web183218,response_id=1435fb40-ab2a-40e4-a6d0-db0b9f6548cd,support_query_builder=false,} searchAction=Benjamin Netanyahu searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: c1d73ac0-a696-4241-a443-7ec34712c96b
+12-01 00:19:21.520  1097  1097 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=remaster,group_id=web183218,response_id=1435fb40-ab2a-40e4-a6d0-db0b9f6548cd,support_query_builder=false,} searchAction=remaster searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 4c363e9d-c477-446b-9c86-9b37ff6a0daf
+12-01 00:19:21.520  1097  1097 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=nfl nfc playoff picture,group_id=web183218,response_id=1435fb40-ab2a-40e4-a6d0-db0b9f6548cd,support_query_builder=false,} searchAction=nfl nfc playoff picture searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 004c5bb1-d84e-4130-919e-af298332529d
+12-01 00:19:21.521  1097  1097 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=spotify wrapped 2026,group_id=web183218,response_id=1435fb40-ab2a-40e4-a6d0-db0b9f6548cd,support_query_builder=false,} searchAction=spotify wrapped 2026 searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: df28c421-8940-4bdc-84d3-fc13c6926cd9
+12-01 00:19:21.521  1097  1097 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=mega millions jackpot winner,group_id=web183218,response_id=1435fb40-ab2a-40e4-a6d0-db0b9f6548cd,support_query_builder=false,} searchAction=mega millions jackpot winner searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 1f6d730a-11a5-4629-8450-0b81d95c110c
+12-01 00:19:21.521  1097  1097 D SearchTargetUtil: layoutType=short_icon_row resultType=131072 packageName=com.google.android.googlequicksearchbox extras=Bundle{suggestion_type=33,suggest_truncate_start=false,is_answer=false,is_entity=false,is_personal=false,suggest_raw_text=wassily v blanche,group_id=web183218,response_id=1435fb40-ab2a-40e4-a6d0-db0b9f6548cd,support_query_builder=false,} searchAction=wassily v blanche searchActionExtras=Bundle{learn_more_url=https://support.google.com/websearch/answer/106230?hl=106230,suggestion_action_text=Report this,should_start_for_result=true,allow_pinning=true,skip_logging_in_target_handler=false,suggestion_action_rpc=2,}ParentID: null targetID: 6fc44977-edc8-4ba4-9e62-8ffa15e4868b
+12-01 00:19:21.547  1525  1745 I SP      : Scheduling: download stopped, 0 started, 0 paused, 0 scheduled, 2 pending: transformer_expression:2023012316_en @ {m:b:u:l, bg}, expressive_concepts_triggering:2022011819_en @ {m:b:u:l, bg}
+12-01 00:19:21.749  1525  1745 I SP      : Sync for next-word-predictor succeeded in 1969 ms: {added: [tflite-nwp-be541314788c7304827a9710c3ac4edb], metadata: false
+12-01 00:19:21.759  1525  1745 I SP      : Download stopped: transformer_expression:2023012316_en, succeeded, size: 2270669
+12-01 00:19:21.785  1525  1745 I SP      : Scheduling: download stopped, 0 started, 0 paused, 0 scheduled, 1 pending: expressive_concepts_triggering:2022011819_en @ {m:b:u:l, bg}
+12-01 00:19:21.795  1525  1745 I SP      : GC for 'next-word-predictor' (10) with ttl of 0 ms took 0 ms (0/0/0)
+12-01 00:19:21.861  1525  1745 I SP      : <==== Finishing job {m:b:u:l, bg}, 2047 ms. elapsed since start
+12-01 00:19:21.861  1525  1745 I SP      : Download stopped: expressive_concepts_triggering:2022011819_en, succeeded, size: 1097741
+12-01 00:19:21.967  1525  1745 I SP      : Sync for transformer_expression succeeded in 2171 ms: {added: [2023012316_en], metadata: false
+12-01 00:19:21.975  1525  1745 I SP      : Sync for expressive_concepts_triggering succeeded in 2141 ms: {added: [2022011819_en], metadata: false
+12-01 00:19:21.982  1525  1745 I SP      : GC for 'transformer_expression' (10) with ttl of 0 ms took 0 ms (0/0/0)
+12-01 00:19:21.983  1525  1745 I SP      : GC for 'expressive_concepts_triggering' (10) with ttl of 0 ms took 0 ms (0/0/0)
+12-01 00:19:22.484  5954  5961 W com.lingua.app: Cleared Reference was only reachable from finalizer (only reported once)
+12-01 00:19:22.491  5954  5963 W System  : A resource failed to call close.
+12-01 00:19:22.491  5954  5963 W System  : A resource failed to call close.
+12-01 00:19:22.522   336   363 I netd    : tetherGetStats() -> {[]} <1.11ms>
+12-01 00:19:22.531   336   363 I netd    : bandwidthRemoveInterfaceQuota(eth0) <0.61ms>
+12-01 00:19:22.533   336   363 I netd    : bandwidthSetInterfaceQuota(eth0, 9223372036854775807) <1.88ms>
+12-01 00:19:22.534   336   363 I netd    : bandwidthSetGlobalAlert(2097152) <0.18ms>
+12-01 00:19:22.625  5954  5975 I TestRunner: finished: countsPerLanguage(com.lingua.app.RepositoryTest)

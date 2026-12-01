@@ -1,0 +1,3 @@
+12-01 00:19:20.781  5954  5975 I TestRunner: started: searchByInflectedFormAndGloss(com.lingua.app.RepositoryTest)
+12-01 00:19:20.783  1607  1913 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-01 00:19:20.893  5954  5975 I TestRunner: finished: searchByInflectedFormAndGloss(com.lingua.app.RepositoryTest)

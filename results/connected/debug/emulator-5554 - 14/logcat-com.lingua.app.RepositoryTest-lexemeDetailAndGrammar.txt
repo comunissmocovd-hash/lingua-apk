@@ -1,0 +1,8 @@
+12-01 00:19:20.894  5954  5975 I TestRunner: started: lexemeDetailAndGrammar(com.lingua.app.RepositoryTest)
+12-01 00:19:20.915  1759  1759 I A       : Constructor was called
+12-01 00:19:20.916  1759  1759 I A       : No savedInstanceState.
+12-01 00:19:20.916  1759  1759 I A       : makeRequest: subscribing to new source
+12-01 00:19:20.918  1759  1759 I A       : OnCreate Was Called
+12-01 00:19:20.934   839   892 D EGL_emulation: app_time_stats: avg=10308.57ms min=10308.57ms max=10308.57ms count=1
+12-01 00:19:20.943  1759  1759 I A       : getMinusOnePromotion
+12-01 00:19:20.944  5954  5975 I TestRunner: finished: lexemeDetailAndGrammar(com.lingua.app.RepositoryTest)

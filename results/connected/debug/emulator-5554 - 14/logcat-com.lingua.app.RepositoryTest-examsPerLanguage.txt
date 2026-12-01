@@ -1,0 +1,2 @@
+12-01 00:19:22.627  5954  5975 I TestRunner: started: examsPerLanguage(com.lingua.app.RepositoryTest)
+12-01 00:19:22.701  5954  5975 I TestRunner: finished: examsPerLanguage(com.lingua.app.RepositoryTest)

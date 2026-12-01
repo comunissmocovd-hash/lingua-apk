@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuite name="com.lingua.app.PracticeFlowTest" tests="6" failures="0" errors="0" skipped="0" time="37.439" timestamp="2026-12-01T00:19:36" hostname="localhost">
+  <properties>
+    <property name="device" value="emulator-5554 - 14" />
+    <property name="flavor" value="" />
+    <property name="project" value=":app" />
+  </properties>
+  <testcase name="reviewQuizProgressAndExams" classname="com.lingua.app.PracticeFlowTest" time="21.983" />
+  <testcase name="searchByInflectedFormAndGloss" classname="com.lingua.app.RepositoryTest" time="0.038" />
+  <testcase name="lexemeDetailAndGrammar" classname="com.lingua.app.RepositoryTest" time="0.03" />
+  <testcase name="countsPerLanguage" classname="com.lingua.app.RepositoryTest" time="1.686" />
+  <testcase name="examsPerLanguage" classname="com.lingua.app.RepositoryTest" time="0.077" />
+  <testcase name="navigateMainScreens" classname="com.lingua.app.UiSmokeTest" time="10.591" />
+</testsuite>
