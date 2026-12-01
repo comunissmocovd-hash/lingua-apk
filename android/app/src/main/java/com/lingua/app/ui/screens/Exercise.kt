@@ -3,6 +3,7 @@ package com.lingua.app.ui.screens
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -213,7 +214,7 @@ private fun ChoiceView(ex: Exercise.Choice, st: ExState, speak: (String) -> Unit
 /** Botones de autoevaluación con el intervalo previsto bajo cada uno. */
 @Composable
 fun GradeButtons(preview: Map<Fsrs.Rating, Double>, suggested: Fsrs.Rating?, onGrade: (Fsrs.Rating) -> Unit) {
-    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(4.dp)) {
         Fsrs.Rating.entries.forEach { r ->
             val color = when (r) {
                 Fsrs.Rating.AGAIN -> StatusColors.pending; Fsrs.Rating.HARD -> StatusColors.ai
@@ -221,11 +222,13 @@ fun GradeButtons(preview: Map<Fsrs.Rating, Double>, suggested: Fsrs.Rating?, onG
             }
             val primary = suggested == null || suggested == r
             Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally) {
-                if (primary) Button(onClick = { onGrade(r) }, colors = ButtonDefaults.buttonColors(containerColor = color),
-                    modifier = Modifier.fillMaxWidth().testTag("grade_${r.name}")) { Text(r.label, maxLines = 1, style = MaterialTheme.typography.labelMedium) }
-                else OutlinedButton(onClick = { onGrade(r) }, modifier = Modifier.fillMaxWidth().testTag("grade_${r.name}")) {
-                    Text(r.label, maxLines = 1, style = MaterialTheme.typography.labelMedium)
+                val pad = PaddingValues(horizontal = 2.dp, vertical = 8.dp)
+                val label: @Composable () -> Unit = {
+                    Text(r.label, maxLines = 1, softWrap = false, style = MaterialTheme.typography.labelMedium, textAlign = TextAlign.Center)
                 }
+                if (primary) Button(onClick = { onGrade(r) }, colors = ButtonDefaults.buttonColors(containerColor = color), contentPadding = pad,
+                    modifier = Modifier.fillMaxWidth().testTag("grade_${r.name}")) { label() }
+                else OutlinedButton(onClick = { onGrade(r) }, contentPadding = pad, modifier = Modifier.fillMaxWidth().testTag("grade_${r.name}")) { label() }
                 Text(preview[r]?.let { Fsrs.formatInterval(it) } ?: "", style = MaterialTheme.typography.labelSmall,
                     color = MaterialTheme.colorScheme.onSurfaceVariant)
             }

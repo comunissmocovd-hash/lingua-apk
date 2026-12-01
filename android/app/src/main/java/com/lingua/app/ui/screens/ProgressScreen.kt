@@ -17,6 +17,7 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
@@ -95,45 +96,9 @@ fun ProgressScreen(vm: AppViewModel, settings: Settings, nav: Nav) {
             LangSwitcher(vm, settings)
             Text("El progreso solo informa: todo el contenido sigue disponible en cualquier orden.",
                 style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            val d = data ?: return@Column
-            val s = d.stats
-            SectionTitle("Resumen")
-            Card(Modifier.fillMaxWidth()) {
-                Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                    Text("Racha: ${s.streak} ${if (s.streak == 1) "día" else "días"} · repasos totales: ${s.totalReviews}")
-                    Text("Tarjetas: ${s.cards} (nuevas ${s.newCards}, aprendiendo ${s.learning}, en repaso ${s.review}, consolidadas ${s.mature}" +
-                        (if (s.suspended > 0) ", suspendidas ${s.suspended}" else "") + ")")
-                    Text("Palabras en estudio: ${s.lexemesInCards} · fichas consultadas: ${s.seenLexemes} · temas leídos: ${s.seenTopics}")
-                    Text("Pendientes hoy: ${s.dueToday} · repasos hechos hoy: ${s.reviewsToday}")
-                    s.accuracy30?.let { Text("Acierto en repasos (30 días): ${(it * 100).toInt()} %") }
-                }
-            }
-            SectionTitle("Cobertura por nivel (orientativo)")
-            Text("Consolidada = estabilidad de memoria de 21 días o más. Los niveles del léxico son orientativos (frecuencia).",
-                style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            d.coverage.forEach { c ->
-                Column(Modifier.fillMaxWidth().padding(vertical = 4.dp)) {
-                    Text("${c.level} · palabras: ${c.learning}/${c.total} en estudio, ${c.mature} consolidadas · fichas vistas ${c.seen}",
-                        style = MaterialTheme.typography.bodyMedium)
-                    LinearProgressIndicator(progress = { if (c.total == 0) 0f else c.mature.toFloat() / c.total }, modifier = Modifier.fillMaxWidth().height(6.dp))
-                    LinearProgressIndicator(progress = { if (c.total == 0) 0f else c.learning.toFloat() / c.total }, modifier = Modifier.fillMaxWidth().height(4.dp),
-                        color = MaterialTheme.colorScheme.tertiary)
-                    Text("Gramática ${c.level}: ${c.topicsSeen}/${c.topics} temas leídos · ${c.topicsPracticed} practicados",
-                        style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                }
-            }
-            SectionTitle("Repasos de los últimos 30 días")
-            BarChart(d.perDay, MaterialTheme.colorScheme.primary)
-            SectionTitle("Previsión de repasos (14 días)")
-            BarChart(d.forecast, MaterialTheme.colorScheme.tertiary)
-            Text("Hoy → dentro de 13 días", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-            if (d.quizzes.isNotEmpty()) {
-                SectionTitle("Últimos examencillos")
-                d.quizzes.forEach { r ->
-                    val name = if (r.type == "topic") "Tema de gramática" else QuizType.of(r.type).title
-                    Text("${formatDate(r.ts)} · $name · ${r.level ?: "todos"} · ${r.correct}/${r.total}", style = MaterialTheme.typography.bodyMedium)
-                }
-            }
+            val d = data
+            if (d == null) Row(Modifier.fillMaxWidth().padding(24.dp), horizontalArrangement = Arrangement.Center) { CircularProgressIndicator() }
+            else ProgressBody(d)
             BackupSection(vm, settings, snackbar)
         }
     }
@@ -154,6 +119,48 @@ private fun BarChart(values: List<Int>, color: Color) {
             }
         }
         Text("  máx. $max", style = MaterialTheme.typography.labelSmall, modifier = Modifier.width(56.dp))
+    }
+}
+
+@Composable
+private fun ProgressBody(d: ProgressData) {
+    val s = d.stats
+    SectionTitle("Resumen")
+    Card(Modifier.fillMaxWidth()) {
+        Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+            Text("Racha: ${s.streak} ${if (s.streak == 1) "día" else "días"} · repasos totales: ${s.totalReviews}")
+            Text("Tarjetas: ${s.cards} (nuevas ${s.newCards}, aprendiendo ${s.learning}, en repaso ${s.review}, consolidadas ${s.mature}" +
+                (if (s.suspended > 0) ", suspendidas ${s.suspended}" else "") + ")")
+            Text("Palabras en estudio: ${s.lexemesInCards} · fichas consultadas: ${s.seenLexemes} · temas leídos: ${s.seenTopics}")
+            Text("Pendientes hoy: ${s.dueToday} · repasos hechos hoy: ${s.reviewsToday}")
+            s.accuracy30?.let { Text("Acierto en repasos (30 días): ${(it * 100).toInt()} %") }
+        }
+    }
+    SectionTitle("Cobertura por nivel (orientativo)")
+    Text("Consolidada = estabilidad de memoria de 21 días o más. Los niveles del léxico son orientativos (frecuencia).",
+        style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+    d.coverage.forEach { c ->
+        Column(Modifier.fillMaxWidth().padding(vertical = 4.dp)) {
+            Text("${c.level} · palabras: ${c.learning}/${c.total} en estudio, ${c.mature} consolidadas · fichas vistas ${c.seen}",
+                style = MaterialTheme.typography.bodyMedium)
+            LinearProgressIndicator(progress = { if (c.total == 0) 0f else c.mature.toFloat() / c.total }, modifier = Modifier.fillMaxWidth().height(6.dp))
+            LinearProgressIndicator(progress = { if (c.total == 0) 0f else c.learning.toFloat() / c.total }, modifier = Modifier.fillMaxWidth().height(4.dp),
+                color = MaterialTheme.colorScheme.tertiary)
+            Text("Gramática ${c.level}: ${c.topicsSeen}/${c.topics} temas leídos · ${c.topicsPracticed} practicados",
+                style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        }
+    }
+    SectionTitle("Repasos de los últimos 30 días")
+    BarChart(d.perDay, MaterialTheme.colorScheme.primary)
+    SectionTitle("Previsión de repasos (14 días)")
+    BarChart(d.forecast, MaterialTheme.colorScheme.tertiary)
+    Text("Hoy → dentro de 13 días", style = MaterialTheme.typography.labelSmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+    if (d.quizzes.isNotEmpty()) {
+        SectionTitle("Últimos examencillos")
+        d.quizzes.forEach { r ->
+            val name = if (r.type == "topic") "Tema de gramática" else QuizType.of(r.type).title
+            Text("${formatDate(r.ts)} · $name · ${r.level ?: "todos"} · ${r.correct}/${r.total}", style = MaterialTheme.typography.bodyMedium)
+        }
     }
 }
 

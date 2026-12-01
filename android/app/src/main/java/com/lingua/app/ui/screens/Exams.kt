@@ -170,7 +170,7 @@ fun ExamDetailScreen(vm: AppViewModel, settings: Settings, nav: Nav, id: String)
                     Column(Modifier.fillMaxWidth().padding(14.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                         Text("Entrenar para este examen", style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.onPrimaryContainer)
                         Text(
-                            "El simulacro mezcla vocabulario, gramática, formas y expresiones de los niveles ${levels.replace(",", ", ")}. " +
+                            "Los botones «Gramática» y «Léxico» preguntan solo el nivel ${e.cefr}. El simulacro mezcla vocabulario, gramática, formas y expresiones de los niveles ${levels.replace(",", ", ")}. " +
                                 "Entrena la parte de lengua (léxico y gramática); no sustituye a las pruebas de comprensión y expresión.",
                             style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onPrimaryContainer,
                         )
@@ -179,10 +179,10 @@ fun ExamDetailScreen(vm: AppViewModel, settings: Settings, nav: Nav, id: String)
                         }
                         Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.fillMaxWidth()) {
                             OutlinedButton(onClick = { nav.go("quiz/grammar?levels=${e.cefr}&cat=&n=20") }, modifier = Modifier.weight(1f)) {
-                                Text("Gramática ${e.cefr}")
+                                Text("Gramática", maxLines = 1)
                             }
                             OutlinedButton(onClick = { nav.go("quiz/meaning?levels=${e.cefr}&cat=&n=20") }, modifier = Modifier.weight(1f)) {
-                                Text("Léxico ${e.cefr}")
+                                Text("Léxico", maxLines = 1)
                             }
                         }
                         OutlinedButton(onClick = { nav.go("quiz/listen?levels=$levels&cat=&n=15") }, modifier = Modifier.fillMaxWidth()) {

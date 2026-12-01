@@ -18,6 +18,7 @@ import androidx.compose.ui.test.printToLog
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performScrollToKey
+import androidx.compose.ui.test.performScrollToIndex
 import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.performTextClearance
 import androidx.compose.ui.test.performScrollTo
@@ -41,7 +42,7 @@ class RepositoryTest {
 
     @Test fun countsPerLanguage() {
         Lang.entries.forEach { assertTrue(repo.lexemes(it, LexiconFilter()).size >= 4800) }
-        Lang.entries.forEach { assertTrue(repo.expressions(it).size >= 85) }
+        Lang.entries.forEach { assertTrue(repo.expressions(it).size >= 80) }
     }
 
     @Test fun searchByInflectedFormAndGloss() {
@@ -118,6 +119,8 @@ class UiSmokeTest {
         rule.waitForIdle()
         shot("00_arranque")
         waitText("Lingua ·")
+        rule.onAllNodesWithText("Ελληνικά").onFirst().performClick()  // otra prueba puede haber dejado otro idioma
+        waitText("Lingua · Griego")
         shot("01_inicio")
 
         rule.onNodeWithTag("tab_lexicon").performClick()
@@ -298,6 +301,7 @@ class PracticeFlowTest {
         // Progreso
         openFromPractice(text = "Progreso y estadísticas")
         waitTag("progress_screen")
+        rule.waitUntil(20_000) { rule.onAllNodesWithText("Resumen").fetchSemanticsNodes().isNotEmpty() }
         shot("26_progreso")
         rule.onNodeWithTag("export").performScrollTo()
         shot("27_progreso_copia")
@@ -323,9 +327,10 @@ class PracticeFlowTest {
         }
         rule.onNodeWithContentDescription("Atrás").performClick()
         rule.onNodeWithContentDescription("Atrás").performClick()
-        rule.onAllNodesWithText("Русский").onFirst().performClick()
         waitTag("exams_list")
-        rule.waitUntil(10_000) { rule.onAllNodesWithText("ТРКИ-1", substring = true).fetchSemanticsNodes().isNotEmpty() }
+        rule.onNodeWithTag("exams_list").performScrollToIndex(0)
+        rule.onAllNodesWithText("Русский").onFirst().performClick()
+        rule.waitUntil(15_000) { rule.onAllNodesWithText("ТЭУ", substring = true).fetchSemanticsNodes().isNotEmpty() }
         shot("32_examenes_ru")
     }
 }

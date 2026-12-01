@@ -92,7 +92,7 @@ class ExerciseFactory(private val content: ContentRepository) {
 
     private fun display(lx: Lexeme, showStress: Boolean): String = if (showStress) lx.display else lx.lemma
 
-    private fun pron(lx: Lexeme): String? = listOfNotNull(lx.translit, lx.ipa?.let { "/$it/" }).joinToString("  ").ifBlank { null }
+    private fun pron(lx: Lexeme): String? = listOfNotNull(lx.translit, lx.ipa?.let { "/${it.trim('/')}/" }).joinToString("  ").ifBlank { null }
 
     private fun posLine(lx: Lexeme): String = buildList {
         add(Labels.pos[lx.pos] ?: lx.pos)
