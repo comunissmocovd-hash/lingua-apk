@@ -117,7 +117,7 @@ Muchas expresiones fijas: *у себя́ (до́ма)* — en su casa; *чу́в
 El español dice «estar» y «poner» para todo; el ruso **especifica la posición** del objeto (ver tabla):
 
 - **стоя́ть / ста́вить** — en vertical o apoyado sobre su base: botellas, platos, muebles, coches. *Ва́за стои́т на столе́. Поста́вь буты́лку в холоди́льник.*
-- **лежа́ть / класть (положи́ть)** — en horizontal o sin posición definida: libros apilados, llaves, documentos, dinero. *Ключи́ лежа́т на сто́ле. Положи́ де́ньги в карма́н.*
+- **лежа́ть / класть (положи́ть)** — en horizontal o sin posición definida: libros apilados, llaves, documentos, dinero. *Ключи́ лежа́т на столе́. Положи́ де́ньги в карма́н.*
 - **сиде́ть / сажа́ть (посади́ть)** — personas sentadas; *сажа́ть* también es «plantar»: *посади́ть де́рево*.
 - **висе́ть / ве́шать (пове́сить)** — colgado: *Карти́на виси́т на стене́.*
 

@@ -159,7 +159,7 @@ El **genitivo** es el caso más frecuente del ruso después del nominativo. Usos
 - **Cantidad**: *мно́го, ма́ло, ско́лько, не́сколько* + genitivo plural (o singular para incontables): *мно́го книг, мно́го воды́*.
 - **Preposiciones**: из, от, до, без, для, у, по́сле, о́коло, кро́ме…
 
-**Terminaciones del singular:** masc./neutros **-а / -я**; femeninos **-ы / -и**. El **genitivo plural** es el más irregular: masc. **-ов / -ев / -ей** (столо́в, музе́ев, слова́рей); fem. y neutros en -а/-о **sin terminación** (книг, окон, с vocal móvil); en -ь **-ей** (тетра́дей).
+**Terminaciones del singular:** masc./neutros **-а / -я**; femeninos **-ы / -и**. El **genitivo plural** es el más irregular: masc. **-ов / -ев / -ей** (столо́в, музе́ев, словаре́й); fem. y neutros en -а/-о **sin terminación** (книг, окон, с vocal móvil); en -ь **-ей** (тетра́дей).
 """, ["Usar у + gen. para la posesión", "Usar нет + gen.", "Formar el genitivo plural"],
             [("У меня нет машина.", "У меня́ нет маши́ны.", "Tras нет, genitivo."),
              ("Я имею брата (habla corriente).", "У меня́ есть брат.", "La posesión se expresa con у + genitivo."),

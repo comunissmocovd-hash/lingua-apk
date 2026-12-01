@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "lang": "ru",
- "generated_at": "2026-11-30T23:53:25+00:00",
+ "generated_at": "2026-12-01T00:05:29+00:00",
  "sources": [
   {
    "id": "claude",
@@ -910057,7 +910057,7 @@
     "Formar el genitivo plural"
    ],
    "is_difficulty": true,
-   "body_md": "El **genitivo** es el caso más frecuente del ruso después del nominativo. Usos básicos:\n\n- **Posesión y pertenencia**: *кни́га бра́та* (el libro del hermano), *центр го́рода*.\n- **Tener**: **у + genitivo + (есть)**: *У меня́ есть маши́на.* En pasado y futuro se conjuga быть: *У меня́ была́ / бу́дет маши́на.*\n- **Ausencia**: **нет / не́ было / не бу́дет + genitivo**: *У меня́ нет маши́ны. Его́ нет до́ма.*\n- **Cantidad**: *мно́го, ма́ло, ско́лько, не́сколько* + genitivo plural (o singular para incontables): *мно́го книг, мно́го воды́*.\n- **Preposiciones**: из, от, до, без, для, у, по́сле, о́коло, кро́ме…\n\n**Terminaciones del singular:** masc./neutros **-а / -я**; femeninos **-ы / -и**. El **genitivo plural** es el más irregular: masc. **-ов / -ев / -ей** (столо́в, музе́ев, слова́рей); fem. y neutros en -а/-о **sin terminación** (книг, окон, с vocal móvil); en -ь **-ей** (тетра́дей).",
+   "body_md": "El **genitivo** es el caso más frecuente del ruso después del nominativo. Usos básicos:\n\n- **Posesión y pertenencia**: *кни́га бра́та* (el libro del hermano), *центр го́рода*.\n- **Tener**: **у + genitivo + (есть)**: *У меня́ есть маши́на.* En pasado y futuro se conjuga быть: *У меня́ была́ / бу́дет маши́на.*\n- **Ausencia**: **нет / не́ было / не бу́дет + genitivo**: *У меня́ нет маши́ны. Его́ нет до́ма.*\n- **Cantidad**: *мно́го, ма́ло, ско́лько, не́сколько* + genitivo plural (o singular para incontables): *мно́го книг, мно́го воды́*.\n- **Preposiciones**: из, от, до, без, для, у, по́сле, о́коло, кро́ме…\n\n**Terminaciones del singular:** masc./neutros **-а / -я**; femeninos **-ы / -и**. El **genitivo plural** es el más irregular: masc. **-ов / -ев / -ей** (столо́в, музе́ев, словаре́й); fem. y neutros en -а/-о **sin terminación** (книг, окон, с vocal móvil); en -ь **-ей** (тетра́дей).",
    "tables": [
     "ru:table:decl-музей",
     "ru:table:decl-тетрадь"
@@ -911812,7 +911812,7 @@
     "Usar мо́жно, нельзя́, пора́"
    ],
    "is_difficulty": true,
-   "body_md": "El ruso construye muchas oraciones **sin sujeto en nominativo**; la persona afectada va en **dativo**:\n\n- **Predicativos en -о**: *Мне хо́лодно, ве́село, ску́чно, интере́сно, тру́дно.* Pasado y futuro con было / бу́дет: *Мне бы́ло ску́чно.*\n- **Modales**: *мо́жно* (se puede), *нельзя́* (no se puede / está prohibido), *на́до / ну́жно* (hay que), *пора́* (es hora de): *Нам пора́ идти́.*\n- **Verbos impersonales**: *Мне везёт* (tengo suerte), *Мне не хвата́ет вре́мени* (me falta tiempo, + genitivo), *Его́ тошни́т* (+ acusativo).\n- **Fenómenos naturales**: *Темне́ет. Холода́ет.* Y la forma neutra pasada: *Дорогу́ занесло́ сне́гом* (la nieve cubrió la carretera).\n- **Infinitivo + dativo** (obligación, fatalidad, duda): *Что мне де́лать? Тебе́ не поня́ть.*",
+   "body_md": "El ruso construye muchas oraciones **sin sujeto en nominativo**; la persona afectada va en **dativo**:\n\n- **Predicativos en -о**: *Мне хо́лодно, ве́село, ску́чно, интере́сно, тру́дно.* Pasado y futuro con было / бу́дет: *Мне бы́ло ску́чно.*\n- **Modales**: *мо́жно* (se puede), *нельзя́* (no se puede / está prohibido), *на́до / ну́жно* (hay que), *пора́* (es hora de): *Нам пора́ идти́.*\n- **Verbos impersonales**: *Мне везёт* (tengo suerte), *Мне не хвата́ет вре́мени* (me falta tiempo, + genitivo), *Его́ тошни́т* (+ acusativo).\n- **Fenómenos naturales**: *Темне́ет. Холода́ет.* Y la forma neutra pasada: *Доро́гу занесло́ сне́гом* (la nieve cubrió la carretera).\n- **Infinitivo + dativo** (obligación, fatalidad, duda): *Что мне де́лать? Тебе́ не поня́ть.*",
    "tables": [],
    "common_errors": [
     {
@@ -912566,7 +912566,7 @@
     "Construir formas cortas con complemento"
    ],
    "is_difficulty": false,
-   "body_md": "Las **formas cortas** de los adjetivos tienen usos propios en B2:\n\n- **Estado temporal o relativo** frente a cualidad permanente: *Он бо́лен* (está enfermo) / *Он больно́й челове́к* (es una persona enfermiza).\n- **Exceso relativo a algo**: *Ту́фли мне велики́ / малы́* (los zapatos me quedan grandes / pequeños).\n- **Con complemento**: *Он гото́в к экза́мену. Я дово́лен результа́том. Она́ похо́жа на мать.* Solo la forma corta admite complemento.\n- **Obligatorias**: *рад, до́лжен, на́мерен, согла́сен, ну́жен*.\n- **Registro**: la forma corta es más categórica y libresca: *Зада́ча сложна́.*\n\nLa forma corta neutra coincide con el **adverbio** y con el **predicativo**: *Ему́ ве́село* (predicativo), *Он ве́село поёт* (adverbio).",
+   "body_md": "Las **formas cortas** de los adjetivos tienen usos propios en B2:\n\n- **Estado temporal o relativo** frente a cualidad permanente: *Он бо́лен* (está enfermo) / *Он больно́й челове́к* (es una persona enfermiza).\n- **Exceso relativo a algo**: *Ту́фли мне велики́ / малы́* (los zapatos me quedan grandes / pequeños).\n- **Con complemento**: *Он гото́в к экза́мену. Я дово́лен результа́том. Она́ похо́жа на мать.* Solo la forma corta admite complemento.\n- **Obligatorias**: *рад, до́лжен, наме́рен, согла́сен, ну́жен*.\n- **Registro**: la forma corta es más categórica y libresca: *Зада́ча сложна́.*\n\nLa forma corta neutra coincide con el **adverbio** y con el **predicativo**: *Ему́ ве́село* (predicativo), *Он ве́село поёт* (adverbio).",
    "tables": [],
    "common_errors": [
     {
@@ -912889,7 +912889,7 @@
     "Usar la raya entre sujeto y predicado"
    ],
    "is_difficulty": false,
-   "body_md": "La puntuación rusa es **gramatical** y más estricta que la española:\n\n- **Coma antes de toda subordinada**: *Я зна́ю, что он придёт. Ска́жи, где ты живёшь.*\n- **Oraciones de participio y de gerundio**: el participio pospuesto y todo gerundio con complementos van entre comas: *Студе́нт, сда́вший экза́мен, ушёл. Прочита́в письмо́, он ушёл.*\n- **Coma ante а, но, одна́ко**, y entre oraciones coordinadas con **и** si cada una tiene sujeto propio.\n- **Incisos**: *коне́чно, наве́рное, ка́жется, к сожале́нию, во-пе́рвых* van entre comas.\n- **Raya** (тире́) entre sujeto y predicado nominal cuando ambos son sustantivos: *Москва́ — столи́ца Росси́и.*\n- **Comillas** «ёлочки» en la escritura estándar.",
+   "body_md": "La puntuación rusa es **gramatical** y más estricta que la española:\n\n- **Coma antes de toda subordinada**: *Я зна́ю, что он придёт. Скажи́, где ты живёшь.*\n- **Oraciones de participio y de gerundio**: el participio pospuesto y todo gerundio con complementos van entre comas: *Студе́нт, сда́вший экза́мен, ушёл. Прочита́в письмо́, он ушёл.*\n- **Coma ante а, но, одна́ко**, y entre oraciones coordinadas con **и** si cada una tiene sujeto propio.\n- **Incisos**: *коне́чно, наве́рное, ка́жется, к сожале́нию, во-пе́рвых* van entre comas.\n- **Raya** (тире́) entre sujeto y predicado nominal cuando ambos son sustantivos: *Москва́ — столи́ца Росси́и.*\n- **Comillas** «ёлочки» en la escritura estándar.",
    "tables": [],
    "common_errors": [
     {
@@ -913037,7 +913037,7 @@
     "Adecuar el registro"
    ],
    "is_difficulty": false,
-   "body_md": "El ruso hablado espontáneo difiere notablemente del escrito:\n\n- **Reducción fonética**: *сейча́с* [ɕːas], *здра́вствуйте* [ˈzdrastʲɪ], *ты́сяча* [ˈtɨɕːə], *что* [ʂto] / [ʂə].\n- **Vocativo truncado**: *Ма́м! Са́ш! Тань!* (de ма́ма, Са́ша, Та́ня).\n- **Elipsis**: *Я в магази́н.* (me voy a la tienda), *Ты куда́?*\n- **Partículas y muletillas**: *ну, вот, как бы, ти́па, ко́роче, зна́чит, слу́шай*.\n- **Sufijos expresivos**: *-ух-, -ищ-, -к-* (*мужи́к, руча́ища, ко́мпик*).\n- **Préstamos y argot juvenil**: *клёво, кру́то, прико́льно, ле́нь*.\n\nUn hablante C1 **entiende** este registro y sabe **cuándo no usarlo** (entrevistas, escritos, desconocidos de más edad).",
+   "body_md": "El ruso hablado espontáneo difiere notablemente del escrito:\n\n- **Reducción fonética**: *сейча́с* [ɕːas], *здра́вствуйте* [ˈzdrastʲɪ], *ты́сяча* [ˈtɨɕːə], *что* [ʂto] / [ʂə].\n- **Vocativo truncado**: *Ма́м! Са́ш! Тань!* (de ма́ма, Са́ша, Та́ня).\n- **Elipsis**: *Я в магази́н.* (me voy a la tienda), *Ты куда́?*\n- **Partículas y muletillas**: *ну, вот, как бы, ти́па, коро́че, зна́чит, слу́шай*.\n- **Sufijos expresivos**: *-ух-, -ищ-, -к-* (*мужи́к, руча́ища, ко́мпик*).\n- **Préstamos y argot juvenil**: *клёво, кру́то, прико́льно, ле́нь*.\n\nUn hablante C1 **entiende** este registro y sabe **cuándo no usarlo** (entrevistas, escritos, desconocidos de más edad).",
    "tables": [],
    "common_errors": [
     {
@@ -913562,7 +913562,7 @@
     "Usar los pares aspectuales irregulares"
    ],
    "is_difficulty": true,
-   "body_md": "El español dice «estar» y «poner» para todo; el ruso **especifica la posición** del objeto (ver tabla):\n\n- **стоя́ть / ста́вить** — en vertical o apoyado sobre su base: botellas, platos, muebles, coches. *Ва́за стои́т на столе́. Поста́вь буты́лку в холоди́льник.*\n- **лежа́ть / класть (положи́ть)** — en horizontal o sin posición definida: libros apilados, llaves, documentos, dinero. *Ключи́ лежа́т на сто́ле. Положи́ де́ньги в карма́н.*\n- **сиде́ть / сажа́ть (посади́ть)** — personas sentadas; *сажа́ть* también es «plantar»: *посади́ть де́рево*.\n- **висе́ть / ве́шать (пове́сить)** — colgado: *Карти́на виси́т на стене́.*\n\n**Dónde frente a adónde.** Los verbos de **estado** (стоя́ть, лежа́ть, сиде́ть, висе́ть) responden a **где?** y van con **в / на + preposicional**. Los de **colocación** (ста́вить, класть…) y los de **cambio de postura** (встать, лечь, сесть) responden a **куда́?** y van con **в / на + acusativo**: *сесть на стул*, *лечь на дива́н*.\n\nEl imperfectivo de *положи́ть* es **класть** (кладу́, кладёшь). La forma *ложи́ть* no es normativa.",
+   "body_md": "El español dice «estar» y «poner» para todo; el ruso **especifica la posición** del objeto (ver tabla):\n\n- **стоя́ть / ста́вить** — en vertical o apoyado sobre su base: botellas, platos, muebles, coches. *Ва́за стои́т на столе́. Поста́вь буты́лку в холоди́льник.*\n- **лежа́ть / класть (положи́ть)** — en horizontal o sin posición definida: libros apilados, llaves, documentos, dinero. *Ключи́ лежа́т на столе́. Положи́ де́ньги в карма́н.*\n- **сиде́ть / сажа́ть (посади́ть)** — personas sentadas; *сажа́ть* también es «plantar»: *посади́ть де́рево*.\n- **висе́ть / ве́шать (пове́сить)** — colgado: *Карти́на виси́т на стене́.*\n\n**Dónde frente a adónde.** Los verbos de **estado** (стоя́ть, лежа́ть, сиде́ть, висе́ть) responden a **где?** y van con **в / на + preposicional**. Los de **colocación** (ста́вить, класть…) y los de **cambio de postura** (встать, лечь, сесть) responden a **куда́?** y van con **в / на + acusativo**: *сесть на стул*, *лечь на дива́н*.\n\nEl imperfectivo de *положи́ть* es **класть** (кладу́, кладёшь). La forma *ложи́ть* no es normativa.",
    "tables": [
     "ru:table:position-verbs"
    ],

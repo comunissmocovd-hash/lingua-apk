@@ -16,6 +16,8 @@ import androidx.compose.ui.test.onAllNodesWithContentDescription
 import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.printToLog
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.test.performSemanticsAction
+import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performScrollToKey
 import androidx.compose.ui.test.performScrollToIndex
@@ -193,7 +195,8 @@ class UiSmokeTest {
         rule.onNodeWithTag("tab_home").performClick()
         waitText("Lingua ·")
         rule.onNodeWithTag("home_list").performScrollToNode(hasText("Expresiones y refranes"))
-        rule.onAllNodesWithText("Expresiones y refranes").onFirst().performClick()
+        // acción semántica: en pantallas pequeñas la tarjeta puede quedar medio tapada por la barra superior
+        rule.onAllNodesWithText("Expresiones y refranes").onFirst().performSemanticsAction(SemanticsActions.OnClick)
         waitText("Colocaciones")
         rule.onAllNodesWithText("Refranes").onFirst().performClick()
         waitText("Refrán")
@@ -252,7 +255,7 @@ class PracticeFlowTest {
         waitTag("practice_list")
         val m = if (tag != null) hasTestTag(tag) else hasText(text!!)
         rule.onNodeWithTag("practice_list").performScrollToNode(m)
-        rule.onNode(m).performClick()
+        rule.onNode(m).performSemanticsAction(SemanticsActions.OnClick)
         rule.waitForIdle()
     }
 

@@ -232,7 +232,7 @@ El ruso construye muchas oraciones **sin sujeto en nominativo**; la persona afec
 - **Predicativos en -о**: *Мне хо́лодно, ве́село, ску́чно, интере́сно, тру́дно.* Pasado y futuro con было / бу́дет: *Мне бы́ло ску́чно.*
 - **Modales**: *мо́жно* (se puede), *нельзя́* (no se puede / está prohibido), *на́до / ну́жно* (hay que), *пора́* (es hora de): *Нам пора́ идти́.*
 - **Verbos impersonales**: *Мне везёт* (tengo suerte), *Мне не хвата́ет вре́мени* (me falta tiempo, + genitivo), *Его́ тошни́т* (+ acusativo).
-- **Fenómenos naturales**: *Темне́ет. Холода́ет.* Y la forma neutra pasada: *Дорогу́ занесло́ сне́гом* (la nieve cubrió la carretera).
+- **Fenómenos naturales**: *Темне́ет. Холода́ет.* Y la forma neutra pasada: *Доро́гу занесло́ сне́гом* (la nieve cubrió la carretera).
 - **Infinitivo + dativo** (obligación, fatalidad, duda): *Что мне де́лать? Тебе́ не поня́ть.*
 """, ["Construir impersonales con dativo", "Usar мо́жно, нельзя́, пора́"],
             [("Я холодно.", "Мне хо́лодно.", "Estado: dativo + predicativo."),
@@ -394,7 +394,7 @@ Las **formas cortas** de los adjetivos tienen usos propios en B2:
 - **Estado temporal o relativo** frente a cualidad permanente: *Он бо́лен* (está enfermo) / *Он больно́й челове́к* (es una persona enfermiza).
 - **Exceso relativo a algo**: *Ту́фли мне велики́ / малы́* (los zapatos me quedan grandes / pequeños).
 - **Con complemento**: *Он гото́в к экза́мену. Я дово́лен результа́том. Она́ похо́жа на мать.* Solo la forma corta admite complemento.
-- **Obligatorias**: *рад, до́лжен, на́мерен, согла́сен, ну́жен*.
+- **Obligatorias**: *рад, до́лжен, наме́рен, согла́сен, ну́жен*.
 - **Registro**: la forma corta es más categórica y libresca: *Зада́ча сложна́.*
 
 La forma corta neutra coincide con el **adverbio** y con el **predicativo**: *Ему́ ве́село* (predicativo), *Он ве́село поёт* (adverbio).
@@ -464,7 +464,7 @@ El acento ruso es **libre y móvil**. No hay reglas sencillas, pero sí **patron
         topic("ru", "punctuation", "Puntuación", "C1", """
 La puntuación rusa es **gramatical** y más estricta que la española:
 
-- **Coma antes de toda subordinada**: *Я зна́ю, что он придёт. Ска́жи, где ты живёшь.*
+- **Coma antes de toda subordinada**: *Я зна́ю, что он придёт. Скажи́, где ты живёшь.*
 - **Oraciones de participio y de gerundio**: el participio pospuesto y todo gerundio con complementos van entre comas: *Студе́нт, сда́вший экза́мен, ушёл. Прочита́в письмо́, он ушёл.*
 - **Coma ante а, но, одна́ко**, y entre oraciones coordinadas con **и** si cada una tiene sujeto propio.
 - **Incisos**: *коне́чно, наве́рное, ка́жется, к сожале́нию, во-пе́рвых* van entre comas.
@@ -501,7 +501,7 @@ El ruso hablado espontáneo difiere notablemente del escrito:
 - **Reducción fonética**: *сейча́с* [ɕːas], *здра́вствуйте* [ˈzdrastʲɪ], *ты́сяча* [ˈtɨɕːə], *что* [ʂto] / [ʂə].
 - **Vocativo truncado**: *Ма́м! Са́ш! Тань!* (de ма́ма, Са́ша, Та́ня).
 - **Elipsis**: *Я в магази́н.* (me voy a la tienda), *Ты куда́?*
-- **Partículas y muletillas**: *ну, вот, как бы, ти́па, ко́роче, зна́чит, слу́шай*.
+- **Partículas y muletillas**: *ну, вот, как бы, ти́па, коро́че, зна́чит, слу́шай*.
 - **Sufijos expresivos**: *-ух-, -ищ-, -к-* (*мужи́к, руча́ища, ко́мпик*).
 - **Préstamos y argot juvenil**: *клёво, кру́то, прико́льно, ле́нь*.
 
